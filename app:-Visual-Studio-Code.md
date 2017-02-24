@@ -10,6 +10,7 @@
 
 * [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
 * [AutoFileName](https://marketplace.visualstudio.com/items?itemName=JerryHong.autofilename)
+* [beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
 * [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
 * [Bootstrap 3 Snippets](https://marketplace.visualstudio.com/items?itemName=wcwhitehead.bootstrap-3-snippets)
 * [Class autocomplete for HTML](https://marketplace.visualstudio.com/items?itemName=AESSoft.aessoft-class-autocomplete)
@@ -27,7 +28,6 @@
 * [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
 * [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
 * [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
-* [Stylesheet Formatter](https://marketplace.visualstudio.com/items?itemName=dbalage.vscode-stylesheet-formatter)
 * [VS Color Picker](https://marketplace.visualstudio.com/items?itemName=lihui.vs-color-picker)
 * [vscode-todo](https://marketplace.visualstudio.com/items?itemName=MattiasPernhult.vscode-todo)
 * [Wordpress Snippet](https://marketplace.visualstudio.com/items?itemName=tungvn.wordpress-snippet)
