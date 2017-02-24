@@ -19,7 +19,7 @@
 * [ftp-sync](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple)
 * [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
 * [Git Project Manager](https://marketplace.visualstudio.com/items?itemName=felipecaputo.git-project-manager)
-* [Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+* [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 * [HTML Boilerplate](https://marketplace.visualstudio.com/items?itemName=sidthesloth.html5-boilerplate)
 * [HTML CSS Support](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css)
 * [HTML Hint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint)
