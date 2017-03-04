@@ -1,3 +1,15 @@
+# Settings.json
+
+From top menu bar: File > Preferences > Settings
+
+    {
+        "editor.fontSize": 16,
+        "editor.renderWhitespace": "boundary",
+        "editor.wordWrap": "on",
+        "editor.renderIndentGuides": true,
+        "html.format.wrapLineLength": 0
+    }
+
 # Shortcuts
 
 [Keyboard Shortcuts Reference](https://code.visualstudio.com/docs/customization/keybindings#_keyboard-shortcuts-reference)
