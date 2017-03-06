@@ -1,3 +1,7 @@
+# Download
+
+### <https://code.visualstudio.com/>
+
 # Settings.json
 
 From top menu bar: File > Preferences > Settings
