@@ -1,6 +1,6 @@
 # Git app set-up for GitHub
 
-First you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some king of obscure modification that will allow Git to work properly.
+**Mac OS users**, first you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some king of obscure modification that will allow Git to work properly.
 <https://developer.apple.com/xcode/>
 
 ### Download and install Git: 
