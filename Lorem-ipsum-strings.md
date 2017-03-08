@@ -1,8 +1,6 @@
-# Lorem ipsum variables
+Strings of _lorem ipsum_ text with **character count (bytes)**
 
-Strings of _lorem ipsum_ text with *character count (bytes)*
-
-## Strings as plain text
+# Plain text strings
 
 The same strings displayed as pure text (within `<li>` tags):
 
@@ -41,7 +39,7 @@ The same strings displayed as pure text (within `<li>` tags):
 - 500 bytes lôrem ïpsum dolor sit àmet, consectetur adipiscing elit. Sed ut ornare enim, ac tempor velit. Pellentesque id Ôdio scelerisque, feugiat lectus non, tristique leo. Aenean tincidunt vel risus at imperdiet. Donec rutrum malesuada urna at lacinia. Praesent pharetra porttitor elit vitae varius. çras commodo magna quis erat ultrices, et ultrices erat cursus. Maecenas eget orci lôrem. Suspendisse at arcu ac nisl blandit pretium quis et elit. Quisque ultrices dolor rhoncus, feugiat nulla àmet.
 - 900 bytes lôrem ïpsum plain text example dolor sit àmet, consectetur adipiscing elit. Ut lobortis malesuada quam ut pellentesque. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nunc ultricies egestas mauris quis ornare. Vestibulum non risus adipiscing, accumsan libero ac, vestibulum neque. Nam at nunc sed nulla varius pulvinar. Sed posuere metus velit. çras sodales nulla sit àmet feugiat dignissim. Aenean elementum dictum sapien, a iaculis augue euismod quis. Ut neque elit, pulvinar ut lectus id, adipiscing lobortis sapien. Nunc in massa elementum, dapibus dolor nec, luctus justo. Morbi eget lectus sed tortor consectetur condimentum vel quis neque. Morbi feugiat et nisl sed pretium. In bibendum vel eros id pulvinar. Nam vitae diam non lôrem sodales facilisis. Nam nunc augue, ullamcorper id eros vitae, aliquet ultricies ligula. Fusce sit àmet sem enim, nullamsed.
 
-##PHP variables
+#Strings as PHP variables
 
     <?php
     /*
