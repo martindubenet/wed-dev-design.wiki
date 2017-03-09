@@ -32,7 +32,7 @@ From top menu bar: File > Preferences > Settings
 * [Class autocomplete for HTML](https://marketplace.visualstudio.com/items?itemName=AESSoft.aessoft-class-autocomplete)
 * [Color Info](https://marketplace.visualstudio.com/items?itemName=bierner.color-info)
 * [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple)
-* [ftp-sync](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple)
+* [ftp-sync](https://marketplace.visualstudio.com/items?itemName=lukasz-wronski.ftp-sync)
 * [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
 * [Git Project Manager](https://marketplace.visualstudio.com/items?itemName=felipecaputo.git-project-manager)
 * [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
