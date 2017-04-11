@@ -48,3 +48,10 @@ From top menu bar: File > Preferences > Settings
 * [VS Color Picker](https://marketplace.visualstudio.com/items?itemName=lihui.vs-color-picker)
 * [vscode-todo](https://marketplace.visualstudio.com/items?itemName=MattiasPernhult.vscode-todo)
 * [Wordpress Snippet](https://marketplace.visualstudio.com/items?itemName=tungvn.wordpress-snippet)
+
+# Cool Regular Expression
+
+## Replace line breaks `\r` and new line `\n` by a comma character
+
+1. Find: `.(\r\n|\n|\r)`
+2. Replace by: `,`
