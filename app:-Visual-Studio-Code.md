@@ -44,6 +44,7 @@ From top menu bar: File > Preferences > Settings
 * [Output Colorizer](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer)
 * [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
 * [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
+* [Placeholder Images](https://marketplace.visualstudio.com/items?itemName=JakeWilson.vscode-placeholder-images)
 * [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
 * [VS Color Picker](https://marketplace.visualstudio.com/items?itemName=lihui.vs-color-picker)
 * [vscode-todo](https://marketplace.visualstudio.com/items?itemName=MattiasPernhult.vscode-todo)
