@@ -7,11 +7,15 @@
 From top menu bar: File > Preferences > Settings
 
     {
+        "editor.codeLens": false,
         "editor.fontSize": 16,
+        "editor.renderControlCharacters": true,
+        "editor.renderIndentGuides": true,
         "editor.renderWhitespace": "boundary",
         "editor.wordWrap": "on",
-        "editor.renderIndentGuides": true,
-        "html.format.wrapLineLength": 0
+        "html.format.wrapLineLength": 0,
+        "window.zoomLevel": -1,
+        "workbench.welcome.enabled": false
     }
 
 # Shortcuts
