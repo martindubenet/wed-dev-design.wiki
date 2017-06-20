@@ -1,5 +1,12 @@
+## Front-end development
 
-* [Ant Renamer](http://www.antp.be/software/renamer)
-* [Color Picker](http://www.colorschemer.com/colorpix_info.php)
-* [InkScape](http://www.inkscape.org/)
-* [Pure Text](https://stevemiller.net/puretext/)
+* [cmder](http://cmder.net/) : Linux terminal imulator for Windows OS
+* [NodeJS](https://nodejs.org/en/download/)
+* [GulpJS](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
+
+## Web integration
+
+* [Ant Renamer](http://www.antp.be/software/renamer) : Batch renaming files.
+* [Color Picker](http://www.colorschemer.com/colorpix_info.php) : Floating color picker with magnafier.
+* [InkScape](http://www.inkscape.org/) : Vertorial drawing app. Great for SVG files.
+* [Pure Text](https://stevemiller.net/puretext/) : Clean text formating from clipboard copied text contents.
