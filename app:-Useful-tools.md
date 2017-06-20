@@ -4,7 +4,7 @@
 * [NodeJS](https://nodejs.org/en/download/)
 * [GulpJS](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
 
-## Web integration
+## Content design and/or content integration
 
 * [Ant Renamer](http://www.antp.be/software/renamer) : Batch renaming files.
 * [Color Picker](http://www.colorschemer.com/colorpix_info.php) : Floating color picker with magnafier.
