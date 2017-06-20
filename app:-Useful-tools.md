@@ -8,5 +8,6 @@
 
 * [Ant Renamer](http://www.antp.be/software/renamer) : Batch renaming files.
 * [Color Picker](http://www.colorschemer.com/colorpix_info.php) : Floating color picker with magnafier.
+* [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_
 * [InkScape](http://www.inkscape.org/) : Vertorial drawing app. Great for SVG files.
 * [Pure Text](https://stevemiller.net/puretext/) : Clean text formating from clipboard copied text contents.
