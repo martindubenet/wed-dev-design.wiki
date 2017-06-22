@@ -3,6 +3,7 @@
 * [cmder](http://cmder.net/) : Linux terminal imulator for Windows OS
 * [NodeJS](https://nodejs.org/en/download/)
 * [GulpJS](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
+* [Python](https://www.python.org/downloads/)
 
 ## Content integration on Windows OS
 
