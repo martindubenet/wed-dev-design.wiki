@@ -1,0 +1,44 @@
+# Coding Tips
+
+## Shortcuts
+
+Tab navigation within Main Menu Bar
+
+1. `alt` : Turn hotkeys visible for easy navigation,
+2. then press `whatever letter` : Opens the contextual window.
+
+Box Selection & Multiline Text Editing
+
+* `shift` + `alt` = Box selection
+* `shift`+ `alt` + `arrow down/up` = multi-line box selection
+
+Formating and/or Tab indexing files automatically
+
+* Combination of `Ctrl` + `K` then `D`.
+
+Search & Replace
+
+* `Ctrl` + `F` = Search within file,
+* `Ctrl` + `shift` + `F` = Search in the entire solution.
+
+# Preferences
+
+## Launch PoEdit app when opening a `.po` file
+
+To force Visual Studio 2015 to launch PoEdit when clicking on a “.po” files it first needs to exist as a tool within Visual Studio echosystem. Then it is just a matter of setting it as the default editor of `.po` files.
+
+1) Set PoEdit as an External Tool
+
+![Set PoEdit as External Tools within Visual Studio 2015](http://i.imgur.com/Qo9ohCj.png)
+
+2) Set PoEdit as default editor for .po files within Visual Studio 2015
+
+![Set PoEdit app as default editor for po files within Visual Studio 2015](http://i.imgur.com/FHpxArK.jpg)
+
+## Solution Explorer Window
+
+Track active file in Solution Explorer Window
+
+1. Main menu > Tools > Options
+2. From `Options` window > Projects and Solutions
+3. Check “Track Active Item…”
