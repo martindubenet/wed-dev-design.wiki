@@ -11,7 +11,7 @@
 * [Pencil](http://pencil.evolus.vn/) : Free open sourced wireframing app (for Windows).
 
 
-## On Windows OS
+## For Windows OS workstations
 
 ### Content edition/integration
 
