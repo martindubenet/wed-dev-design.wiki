@@ -8,9 +8,9 @@ This _binding_ class gets printed in the DOM simply to indicate that Angular gen
 
 Part of script within angular.module
 
-`binding: {
-`    displayPageTitle: '@'`
-`}
+`binding: {`
+`displayPageTitle: '@'`
+`}`
 
 ## IF/ELSE
 
