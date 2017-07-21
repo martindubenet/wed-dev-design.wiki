@@ -24,7 +24,7 @@ Short and clean for simple conditions based on a boolean (**true VS false**) que
 
 #### Manage CSS class with ternary operator
 
-If parameter is defined, render the class `block`. If NOT defined, render the class `not-a-block`.
+If parameter **is defined**, render the class `page-title`. If **NOT defined**, render the class `not-page-title`.
 
 `<h1 class="{{$ctrl.displayPageTitle && 'page-title' || 'not-page-title' }}">...</h1>`
 
