@@ -1,0 +1,33 @@
+# `ng` Conditional statements
+
+### Javascript code reference for all following examples
+
+Part of script within angular.module
+
+`binding: {
+`    displayedAsBlock: '@'`
+`}
+
+## IF/ELSE
+
+Short and clean for simple conditions based on a boolean (**true VS false**) question.
+
+### Code examples for the parent HTML view:
+
+`<article displayed-as-row="true">`
+
+### Code example for within the child controler:
+
+#### Ternary operator
+
+If parameter is defined, render the class `block`. If NOT defined, render the class `not-a-block`.
+
+`<h1 class="{{$ctrl.displayedAsBlock && 'block' || 'not-a-block' }}">...</h1>`
+
+#### Display this HTML _IF_ true
+
+Using **ng-if** will manage the visibility of the HTML block that it is applied on.
+
+`<section class="header" ng-if="$ctrl.displayedAsBlock !== undefined">`
+`  <h1>...</h1>`
+`</section>`
