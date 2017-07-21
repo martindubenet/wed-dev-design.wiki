@@ -1,3 +1,7 @@
+# What is `ng-binding` class?
+
+This _binding_ class gets printed in the DOM simply to indicate that Angular generated some binding in there. This class is *NOT* to be used for CSS styling.
+
 # `ng` Conditional statements
 
 ### Javascript code reference for all following examples
