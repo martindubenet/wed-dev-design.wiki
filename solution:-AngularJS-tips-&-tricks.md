@@ -5,7 +5,7 @@
 Part of script within angular.module
 
 `binding: {
-`    displayedAsBlock: '@'`
+`    displayPageTitle: '@'`
 `}
 
 ## IF/ELSE
@@ -22,12 +22,12 @@ Short and clean for simple conditions based on a boolean (**true VS false**) que
 
 If parameter is defined, render the class `block`. If NOT defined, render the class `not-a-block`.
 
-`<h1 class="{{$ctrl.displayedAsBlock && 'block' || 'not-a-block' }}">...</h1>`
+`<h1 class="{{$ctrl.displayPageTitle && 'page-title' || 'not-page-title' }}">...</h1>`
 
 #### Display this HTML _IF_ true
 
 Using **ng-if** will manage the visibility of the HTML block that it is applied on.
 
-`<section class="header" ng-if="$ctrl.displayedAsBlock !== undefined">`
+`<section class="header" ng-if="$ctrl.displayPageTitle !== undefined">`
 `  <h1>...</h1>`
 `</section>`
