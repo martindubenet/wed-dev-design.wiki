@@ -18,13 +18,13 @@ Short and clean for simple conditions based on a boolean (**true VS false**) que
 
 ### Code example for within the child controler:
 
-#### Ternary operator
+#### Manage CSS class with ternary operator
 
 If parameter is defined, render the class `block`. If NOT defined, render the class `not-a-block`.
 
 `<h1 class="{{$ctrl.displayPageTitle && 'page-title' || 'not-page-title' }}">...</h1>`
 
-#### Display this HTML _IF_ true
+#### Displaying HTML container only _IF_ true
 
 Using either [ng-if](https://docs.angularjs.org/api/ng/directive/ngIf) or [ng-show](https://docs.angularjs.org/api/ng/directive/ngShow) in the DOM will manage the visibility of the HTML block that it is applied on.
 
