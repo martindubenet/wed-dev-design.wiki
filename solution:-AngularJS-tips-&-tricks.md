@@ -26,7 +26,7 @@ If parameter is defined, render the class `block`. If NOT defined, render the cl
 
 #### Display this HTML _IF_ true
 
-Using **ng-if** will manage the visibility of the HTML block that it is applied on.
+Using either **ng-if** or **ng-show** will manage the visibility of the HTML block that it is applied on.
 
 `<section class="header" ng-if="$ctrl.displayPageTitle !== undefined">`
 `  <h1>...</h1>`
