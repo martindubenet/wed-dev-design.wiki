@@ -25,7 +25,8 @@ Using `"true"` is subjective. It could be anything within those double-quotes, a
 
 `<h1 class="heading" ng-class="{'page-title not-page-title': $ctrl.displayPageTitle}>...</h1>`
 
-If parameter **is defined**, render the class `.heading.page-title`. If **NOT defined**, render the class `.heading.not-page-title`. The `ng-class`
+* If parameter **is defined**, css = `h1.heading.page-title`.
+* If parameter **NOT defined**, css = `h1.heading.not-page-title`.
 
 #### Displaying HTML container only _IF_ true
 
