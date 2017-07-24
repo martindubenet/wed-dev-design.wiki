@@ -1,5 +1,11 @@
 # `ng` Conditional statements
 
+## Sources
+
+### HTML Component (to be include)
+
+
+
 ### Javascript code reference for all following examples
 
 Part of script within angular.module
@@ -20,9 +26,9 @@ Short and clean for simple conditions based on a boolean (**true VS false**) que
 
 #### Manage CSS class with ternary operator
 
-If parameter **is defined**, render the class `page-title`. If **NOT defined**, render the class `not-page-title`.
+If parameter **is defined**, render the class `.heading.page-title`. If **NOT defined**, render the class `.heading.not-page-title`. The `ng-class`
 
-`<h1 class="{{$ctrl.displayPageTitle && 'page-title' || 'not-page-title' }}">...</h1>`
+`<h1 class="heading" ng-class="{'page-title not-page-title': $ctrl.displayPageTitle}>...</h1>`
 
 #### Displaying HTML container only _IF_ true
 
