@@ -10,15 +10,17 @@
 * [InkScape](http://www.inkscape.org/) : Vertorial drawing app. Great for SVG files.
 * [Pencil](http://pencil.evolus.vn/) : Free open sourced wireframing app (for Windows).
 
+## Content edition/integration
+
+* [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
 
 ## For Windows OS workstations
 
-### Content edition/integration
+### Content edition/integration on Windows
 
 * [Ant Renamer](http://www.antp.be/software/renamer) : Batch renaming files.
 * [Color Picker](http://www.colorschemer.com/colorpix_info.php) : Floating color picker with magnafier.
 * [Greenshot](http://getgreenshot.org/) : Screenshot capture and edit tool.
-* [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
 * [Pure Text](https://stevemiller.net/puretext/) : Clean text formating from clipboard copied text contents.
 
 ### Linux stuff on Windows
