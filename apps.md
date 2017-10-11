@@ -4,7 +4,7 @@
 
 1. [NodeJS](https://nodejs.org/en/download/)
 2. [GulpJS](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
-* [Python](https://www.python.org/download
+* [Python](https://www.python.org/download)
 * [Git for GitHub](https://github.com/smartdub/wed-dev/wiki/app:-Git-for-GitHub)
 
 ## Design tools
