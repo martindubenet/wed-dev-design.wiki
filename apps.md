@@ -3,6 +3,7 @@
 ## Front-end development
 
 * [NodeJS](https://nodejs.org/en/download/)
+* [Git for GitHub](https://github.com/smartdub/wed-dev/wiki/app:-Git-for-GitHub)
 * [GulpJS](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
 * [Python](https://www.python.org/downloads/)
 
@@ -16,6 +17,7 @@
 ## Content edition/integration
 
 * [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
+* [Visual Studio Code](https://github.com/smartdub/wed-dev/wiki/app:-Visual-Studio-Code) : Source code editor
 
 ## For Windows OS workstations
 
