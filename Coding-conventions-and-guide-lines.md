@@ -4,7 +4,7 @@
 
 - <https://pages.18f.gov/frontend/#css-formatting>
 
-Everything in the above link is recommended **EXCEPT** for the 2 spaces indentation. Please set your **indentation preferences to 1 tab character equivalent to 4 spaces**.
+I recommended using everything in the above link **EXCEPT** for the 2 spaces indentation. I prefer setting my **indentation preferences to 1 tab character equivalent to 4 spaces**.
 
 ## Validation
 
