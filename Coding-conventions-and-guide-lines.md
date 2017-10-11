@@ -4,7 +4,7 @@
 
 - <https://pages.18f.gov/frontend/#css-formatting>
 
-I recommended using everything in the above link **EXCEPT** for the 2 spaces indentation. I prefer setting my **indentation preferences to 1 tab character equivalent to 4 spaces**.
+I recommended using everything in the above link **EXCEPT** for the 2 spaces indentation. I prefer setting my **indentation preferences to 1 tab character equivalent to 4 spaces** but, this is a personal preference that I apply when I'm creating a new project. It is *mandatory* to follow whatever preference the lead of a project goes for. Otherwise every time you edit and commit a file you will generate pollution in source control logs, applying change on every lines even if you editing only one of then.
 
 ## Validation
 
