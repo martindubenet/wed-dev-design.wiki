@@ -1,3 +1,5 @@
+# Useful workstation tools
+
 ## Front-end development
 
 * [NodeJS](https://nodejs.org/en/download/)
@@ -28,3 +30,4 @@
 
 * [cmder](http://cmder.net/) : Linux terminal imulator for Windows OS
 * [WinPython](https://winpython.github.io/) : Running Python on Windows OS (7, 8 and 10)
+* [Wox launcher](https://github.com/Wox-launcher/Wox) : Fast task launcher for Windows
