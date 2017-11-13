@@ -1,13 +1,13 @@
-# Liste des caractères HTML incluant les caractères latins utilisés pour le français
+## Liste des caractères HTML incluant les caractères latins utilisés pour le français
 
-## Web utility
+### Web utility
 
 | sign | html | hex | english description | description française |
 | --- | --- | --- | --- | --- |
 | @ | | 0040 | Commercial at | Arobase |
 | © | `&copy;` | Copyrights | Droits |
 
-## Punctuation
+### Punctuation
 
 | sign | html | hex | english description | description française |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@
 | – | `&ndash;` | | EN Dash (medium hyphen) | Trait d’union moyen |
 | — | `&mdash;` | | EM Dash (large hyphen) | Trait d’union large |
 
-## Signs
+### Signs
 
 | sign | html | hex | english description | description française |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@
 | ↔ | `&harr;` | | Left Right arrow | Gauche Droite |
 
 
-## Caractères mathématiques
+### Caractères mathématiques
 
 * `&deg;` 	= °	_Degré_
 * `&permil;` 	= ‰	_Pour mille_	
