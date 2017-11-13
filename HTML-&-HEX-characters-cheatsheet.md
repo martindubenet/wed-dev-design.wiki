@@ -1,12 +1,14 @@
 Liste des caractères HTML incluant les caractères latins utilisés pour le français
 
-### Web utility
+### Utility
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
 | & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) |
 | @ | | 0040 | Commercial at | Arobase |
 | © | `&copy;` | | Copyrights | Droits |
+| • | `&bull;` | | Bullet | Boulet |
+| ° | `&deg;` | | Degree sign | Degré |
 
 ### Punctuation
 
@@ -22,13 +24,14 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ” | `&rdquo;` | 201d | French closing double quotation mark | Doubles guillemets anglais de fermeture |
 | « | `&laquo;` | 00ab | French opening (double) quotes | Guillemets français de d'ouverture |
 | » | `&raquo;`| 00bb | French closing (double) quotes | Guillemets français de fermeture |
-| • | `&bull;` | | Bullet | Boulet |
-| ° | `&deg;` | | Degree sign | Degré |
+| – | `&ndash;` | | EN Dash (medium hyphen) | Trait d’union moyen |
+| — | `&mdash;` | | EM Dash (large hyphen) | Trait d’union large |
+
+### Units
+
 | ℃ | | | Celsius degree | Degré Celsius |
 | ℉ | | | Fahrenheight degree | Degré Fahrenheight |
 | № | | | Number sign | Numéro |
-| – | `&ndash;` | | EN Dash (medium hyphen) | Trait d’union moyen |
-| — | `&mdash;` | | EM Dash (large hyphen) | Trait d’union large |
 
 ### Signs
 
@@ -43,6 +46,9 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | † | `&dagger;` | | Dagger | Croix (simple) |
 | ‡ | `&Dagger;`| | Double dagger | Croix double |
 | ◊ | `&loz;`| | Lozenge | Losange |
+
+### Arrows
+
 | ↑ | `&uarr;`| | Arrow to Top | Flèche vers le Haut |
 | ↓ | `&darr;`| | Arrow to Bottom | Flèche vers le Bas |
 | → | `&rarr;` | | Arrow to Right | Flèche vers la Droite |
