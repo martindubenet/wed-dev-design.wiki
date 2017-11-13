@@ -3,14 +3,14 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 ### Web utility
 
 | sign | html | hex | english description | description française |
-| --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | --- | --- |
 | @ | | 0040 | Commercial at | Arobase |
 | © | `&copy;` | | Copyrights | Droits |
 
 ### Punctuation
 
 | sign | html | hex | english description | description française |
-| --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | --- | --- |
 | | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc |
 | & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) |
 | … | `&hellip;` | | Horizontal ellipsis (three dots) | Trois points |
@@ -33,7 +33,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 ### Signs
 
 | sign | html | hex | english description | description française |
-| --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | --- | --- |
 | ⁋ | | | Reversed pilcrow sign, Paragraph return | Retour de paragraphe |
 | ‖ | | | Double vertical line, Script operator | Doubles lignes verticales |
 | ⊕ | `&oplus;` | | Circled plus, tager sign | Cercle en plus, cicble |
