@@ -34,7 +34,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
-| ⁋ | | | Reversed pilcrow sign, Paragraph return | Retour de paragraphe |
+| ⁋ | `&para;` | | Reversed pilcrow sign, Paragraph return | Retour de paragraphe |
 | ↩ | | 21a9 | Soft return, Line break sign | Indication de retour de ligne |
 | ↵ | `&crarr;` | 21b5 | Return keyboard sign | Symbole du retour sur clavier |
 | ‖ | | | Double vertical line, Script operator | Doubles lignes verticales |
