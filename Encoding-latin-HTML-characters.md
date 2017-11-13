@@ -27,8 +27,8 @@
 | ℃ | | | Celsius degree | Degré Celsius |
 | ℉ | | | Fahrenheight degree | Degré Fahrenheight |
 | № | | | Number sign | Numéro |
-| – | | | `&ndash;` | EN Dash (medium hyphen) | Trait d’union moyen |
-| — | | | `&mdash;` | EM Dash (large hyphen) | Trait d’union large |
+| – | `&ndash;` | | EN Dash (medium hyphen) | Trait d’union moyen |
+| — | `&mdash;` | | EM Dash (large hyphen) | Trait d’union large |
 
 ## Signs
 
