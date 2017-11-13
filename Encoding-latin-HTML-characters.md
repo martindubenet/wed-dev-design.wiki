@@ -1,4 +1,4 @@
-## Liste des caractères HTML incluant les caractères latins utilisés pour le français
+Liste des caractères HTML incluant les caractères latins utilisés pour le français
 
 ### Web utility
 
