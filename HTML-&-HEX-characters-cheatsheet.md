@@ -35,6 +35,8 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
 | ⁋ | | | Reversed pilcrow sign, Paragraph return | Retour de paragraphe |
+| ↩ | | 21a9 | Soft return, Line break sign | Indication de retour de ligne |
+| ↵ | `&crarr;` | 21b5 | Return keyboard sign | Symbole du retour sur clavier |
 | ‖ | | | Double vertical line, Script operator | Doubles lignes verticales |
 | ⊕ | `&oplus;` | | Circled plus, tager sign | Cercle en plus, cicble |
 | ⊗ | `&otimes;` | | Circled times, close round sign | Cercle en X, Signe de fermeture rond |
@@ -46,6 +48,12 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | → | `&rarr;` | | Arrow to Right | Flèche vers la Droite |
 | ← | `&larr;` | | Arrow to Left | Flèche vers la Gauche |
 | ↔ | `&harr;` | | Left Right arrow | Gauche Droite |
+| ↻ | | 21bb | Undo | |
+| ↺ | | 21ba | Redo | |
+| ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur |
+| ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur |
+| ↦ | | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite |
+| ↤ | | 21a4 | Tab key, left indentation | Touche de tabulation vers la gauche |
 
 
 ### Caractères mathématiques
