@@ -34,8 +34,9 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | :---: | :---: | :---: | --- | --- |
 | ℃ | | | Celsius degree | Degré Celsius |
 | ℉ | | | Fahrenheight degree | Degré Fahrenheight |
-| € | `&euro;` | | Europeen curency | Euro |
+| € | `&euro;` | | Europeen currency | Euro |
 | £ | `&pound;` | | Pound sterling, England currency | Livre sterling |
+| ¥ | `&yen;` | | | Yen, Chinese currency | |
 | № | | | Number sign | Numéro |
 
 ### Signs
@@ -68,10 +69,8 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ↦ | | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite |
 | ↤ | | 21a4 | Tab key, left indentation | Touche de tabulation vers la gauche |
 
-
 ### Caractères mathématiques
 
-* `&deg;` 	= °	_Degré_
 * `&permil;` 	= ‰	_Pour mille_	
 * `&lt;` 	= < 	_Inférieur à_
 * `&gt;` 	= > 	_Supérieur à_
@@ -83,23 +82,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 * `&frac14;` 	= ¼ 	_Fraction d'un quart, 1/4_
 * `&frac34;` 	= ½ 	_Fraction de trois quarts, 3/4_
 * `&prime;` 	= ′ 	_Prime_
-* `&Prime;` 	= ″ 	_Seconde_
-
-## Caractères spécifiques
-
-* `&nbsp;` 	= 	[Espace vide](https://en.wikipedia.org/wiki/Whitespace_character)
-* `&amp;` 	= &	[Esperluette](https://fr.wikipedia.org/wiki/Esperluette)
-* `&quot;` 	= " 	_Double guillemets anglais_	
-* `&laquo;` 	= « 	_Guillemets français de d'ouverture_
-* `&raquo;`	= » 	_Guillemets français de fermeture_	
-* `&euro;` 	= €	_Euro_
-* `&pound;` 	= £	_Livre sterling_
-* `&yen;` 	= ¥	_Yen_
-* `&copy;` 	= ©	_Copyrights_
-* `&reg;` 	= ®	_Registered_
-* `&larr;` 	= ← →	_Flèches horizontales_
-* `&uarr` 	= ↑ ↓	_Flèches verticales_
-* `&para;` 	= ¶ 	_Paragraphe_
+* `&Prime;` 	= ″ 	_Seconde_	
 
 ## Lettres accentuées
 
@@ -127,4 +110,4 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 * `&ugrave;` 	= ù
 * `&œ;` 	= œ
 
-*[_How to render HTML table in Markdown_](https://help.github.com/articles/organizing-information-with-tables/)
+* _How to render [HTML table in Markdown](https://help.github.com/articles/organizing-information-with-tables/)_
