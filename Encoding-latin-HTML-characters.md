@@ -2,11 +2,12 @@
 
 ## Web utility
 
-| ----- | ----- | ----- | ----------------------------- | ------------------------------ |
 | sign | html | hex | english description | description française |
-| ----- | ----- | ----- | ----------------------------- | ------------------------------ |
+| --- | --- | --- | --- | --- |
 | | `&nbsp;` | 0020 | Space, Empty space, White space | Espacement |
 | & | `&amp;` | 0026 | Ampersand | Esperluette |
+
+
 | … | `&hellip;` | | Horizontal ellipsis (three dots) | Trois points |
 | : |  | 003a | Colon | Deux points |
 | ; |  | 003b | Semicolon | Point virgule |
