@@ -4,6 +4,13 @@
 
 | sign | html | hex | english description | description française |
 | --- | --- | --- | --- | --- |
+| @ | | 0040 | Commercial at | Arobase |
+| © | `&copy;` | Copyrights | Droits |
+
+## Punctuation
+
+| sign | html | hex | english description | description française |
+| --- | --- | --- | --- | --- |
 | | `&nbsp;` | 0020 | Space, Empty space, White space | Espacement |
 | & | `&amp;` | 0026 | Ampersand | Esperluette |
 | … | `&hellip;` | | Horizontal ellipsis (three dots) | Trois points |
@@ -20,9 +27,25 @@
 | ℃ | | | Celsius degree | Degré Celsius |
 | ℉ | | | Fahrenheight degree | Degré Fahrenheight |
 | № | | | Number sign | Numéro |
-| ⁋ | | | Reversed pilcrow sign, Paragraph return | Retour de paragraphe |
 | – | | | `&ndash;` | EN Dash (medium hyphen) | Trait d’union moyen |
 | — | | | `&mdash;` | EM Dash (large hyphen) | Trait d’union large |
+
+## Signs
+
+| sign | html | hex | english description | description française |
+| --- | --- | --- | --- | --- |
+| ⁋ | | | Reversed pilcrow sign, Paragraph return | Retour de paragraphe |
+| ‖ | | | Double vertical line, Script operator | Doubles lignes verticales |
+| ⊕ | `&oplus;` | | Circled plus, tager sign | Cercle en plus, cicble |
+| ⊗ | `&otimes;` | Circled times, close round sign | Cercle en X, Signe de fermeture rond |
+| † | `&dagger;` | | Dagger | Croix (simple) |
+| ‡ | `&Dagger;`| | Double dagger | Croix double |
+| ◊ | `&loz;`| | Lozenge | Losange |
+| ↑ | `&uarr;`| | Arrow to Top | Flèche vers le Haut |
+| ↓ | `&darr;`| | Arrow to Bottom | Flèche vers le Bas |
+| → | `&rarr;` | | Arrow to Right | Flèche vers la Droite |
+| ← | `&larr;` | | Arrow to Left | Flèche vers la Gauche |
+| ↔ | `&harr;` | | Left Right arrow | Gauche Droite |
 
 
 ## Caractères mathématiques
