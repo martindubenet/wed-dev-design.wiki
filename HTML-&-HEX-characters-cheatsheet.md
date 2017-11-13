@@ -4,6 +4,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
+| ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc |
 | & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) |
 | @ | | 0040 | Commercial at | Arobase |
 | © | `&copy;` | | Copyrights | Droits |
@@ -14,7 +15,6 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
-| | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc |
 | … | `&hellip;` | | Horizontal ellipsis (three dots) | Trois points |
 | : |  | 003a | Colon | Deux points |
 | ; |  | 003b | Semicolon | Point virgule |
