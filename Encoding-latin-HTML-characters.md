@@ -1,5 +1,29 @@
 # Liste des caractères HTML incluant les caractères latins utilisés pour le français
 
+## Web utility
+
+| sign | html | hex | english description | description française |
+| | `&nbsp;` | 0020 | Space, Empty space, White space | Espacement |
+| & | `&amp;` | 0026 | Ampersand | Esperluette |
+| … | `&hellip;` | | Horizontal ellipsis (three dots) | Trois points |
+| : |  | 003a | Colon | Deux points |
+| ; |  | 003b | Semicolon | Point virgule |
+| ‘ | `&lsquo;` | | Left single quotation mark | Apostrophe d’ouverture, Simple guillemet |
+| ’ | `&rsquo;` | | Right single quotation mark | Apostrophe d’ouverture, Simple guillemet |
+| “ | `&ldquo;` | 201c | English opening double quotation mark | Doubles guillemets anglais d’ouverture |
+| ” | `&rdquo;` | 201d | French closing double quotation mark | Doubles guillemets anglais de fermeture |
+| « | `&laquo;` | 00ab | French opening (double) quotes | Guillemets français de d'ouverture |
+| » | `&raquo;`| 00bb | French closing (double) quotes | Guillemets français de fermeture |
+| • | `&bull;` | | Bullet | Boulet |
+| ° | `&deg;` | | Degree sign | Degré |
+| ℃ | | | Celsius degree | Degré Celsius |
+| ℉ | | | Fahrenheight degree | Degré Fahrenheight |
+| № | | | Number sign | Numéro |
+| ⁋ | | | Reversed pilcrow sign, Paragraph return | Retour de paragraphe |
+| – | | | `&ndash;` | EN Dash (medium hyphen) | Trait d’union moyen |
+| — | | | `&mdash;` | EM Dash (large hyphen) | Trait d’union large |
+
+
 ## Caractères mathématiques
 
 * `&deg;` 	= °	_Degré_
