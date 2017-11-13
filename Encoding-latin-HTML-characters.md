@@ -37,7 +37,7 @@
 | ⁋ | | | Reversed pilcrow sign, Paragraph return | Retour de paragraphe |
 | ‖ | | | Double vertical line, Script operator | Doubles lignes verticales |
 | ⊕ | `&oplus;` | | Circled plus, tager sign | Cercle en plus, cicble |
-| ⊗ | `&otimes;` | Circled times, close round sign | Cercle en X, Signe de fermeture rond |
+| ⊗ | `&otimes;` | | Circled times, close round sign | Cercle en X, Signe de fermeture rond |
 | † | `&dagger;` | | Dagger | Croix (simple) |
 | ‡ | `&Dagger;`| | Double dagger | Croix double |
 | ◊ | `&loz;`| | Lozenge | Losange |
