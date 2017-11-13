@@ -5,7 +5,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | sign | html | hex | english description | description française |
 | --- | --- | --- | --- | --- |
 | @ | | 0040 | Commercial at | Arobase |
-| © | `&copy;` | Copyrights | Droits |
+| © | `&copy;` | | Copyrights | Droits |
 
 ### Punctuation
 
