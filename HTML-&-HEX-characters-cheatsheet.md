@@ -54,6 +54,8 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 ### Arrows
 
+| sign | html | hex | english description | description française |
+| :---: | :---: | :---: | --- | --- |
 | ↑ | `&uarr;`| | Arrow to Top | Flèche vers le Haut |
 | ↓ | `&darr;`| | Arrow to Bottom | Flèche vers le Bas |
 | → | `&rarr;` | | Arrow to Right | Flèche vers la Droite |
