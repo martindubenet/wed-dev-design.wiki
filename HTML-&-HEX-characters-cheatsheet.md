@@ -11,8 +11,8 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 | sign | html | hex | english description | description française |
 | --- | --- | --- | --- | --- |
-| | `&nbsp;` | 0020 | Space, Empty space, White space | Espacement |
-| & | `&amp;` | 0026 | Ampersand | Esperluette |
+| | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc |
+| & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) |
 | … | `&hellip;` | | Horizontal ellipsis (three dots) | Trois points |
 | : |  | 003a | Colon | Deux points |
 | ; |  | 003b | Semicolon | Point virgule |
