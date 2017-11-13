@@ -29,6 +29,8 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 ### Units
 
+| sign | html | hex | english description | description française |
+| :---: | :---: | :---: | --- | --- |
 | ℃ | | | Celsius degree | Degré Celsius |
 | ℉ | | | Fahrenheight degree | Degré Fahrenheight |
 | № | | | Number sign | Numéro |
