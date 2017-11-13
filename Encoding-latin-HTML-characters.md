@@ -6,8 +6,6 @@
 | --- | --- | --- | --- | --- |
 | | `&nbsp;` | 0020 | Space, Empty space, White space | Espacement |
 | & | `&amp;` | 0026 | Ampersand | Esperluette |
-
-
 | … | `&hellip;` | | Horizontal ellipsis (three dots) | Trois points |
 | : |  | 003a | Colon | Deux points |
 | ; |  | 003b | Semicolon | Point virgule |
@@ -25,7 +23,6 @@
 | ⁋ | | | Reversed pilcrow sign, Paragraph return | Retour de paragraphe |
 | – | | | `&ndash;` | EN Dash (medium hyphen) | Trait d’union moyen |
 | — | | | `&mdash;` | EM Dash (large hyphen) | Trait d’union large |
-| ----- | ----- | ----- | ----------------------------- | ------------------------------ |
 
 
 ## Caractères mathématiques
