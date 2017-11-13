@@ -8,6 +8,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) |
 | @ | | 0040 | Commercial at | Arobase |
 | © | `&copy;` | | Copyrights | Droits |
+| ® | `&reg;` | | Registered | _Enregistré_ |
 | • | `&bull;` | | Bullet | Boulet |
 | ° | `&deg;` | | Degree sign | Degré |
 
@@ -33,6 +34,8 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | :---: | :---: | :---: | --- | --- |
 | ℃ | | | Celsius degree | Degré Celsius |
 | ℉ | | | Fahrenheight degree | Degré Fahrenheight |
+| € | `&euro;` | | Europeen curency | Euro |
+| £ | `&pound;` | | Pound sterling, England currency | Livre sterling |
 | № | | | Number sign | Numéro |
 
 ### Signs
