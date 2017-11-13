@@ -105,3 +105,5 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 * `&Ugrave;` 	= Ù
 * `&ugrave;` 	= ù
 * `&œ;` 	= œ
+
+*[_How to generate HTML <table> in Markdown_](https://help.github.com/articles/organizing-information-with-tables/)
