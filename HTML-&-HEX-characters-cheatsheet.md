@@ -84,7 +84,9 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 * `&prime;` 	= ′ 	_Prime_
 * `&Prime;` 	= ″ 	_Seconde_	
 
-## Lettres accentuées
+## Latin characters with accent
+
+Lettres accentuées couramment utilisées en français
 
 * `&Acirc;` 	= Â
 * `&acirc;` 	= â
