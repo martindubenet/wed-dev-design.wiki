@@ -45,7 +45,6 @@ From top menu bar: File > Preferences > Settings
 * [Placeholder Images](https://marketplace.visualstudio.com/items?itemName=JakeWilson.vscode-placeholder-images)
 * [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server)
 * [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
-* [Wordpress Snippet](https://marketplace.visualstudio.com/items?itemName=tungvn.wordpress-snippet)
 
 ## CSS preprocessors
 
@@ -75,6 +74,7 @@ From top menu bar: File > Preferences > Settings
 
 * [PHP Server](https://marketplace.visualstudio.com/items?itemName=brapifra.phpserver)
 * [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
+* [Wordpress Snippet](https://marketplace.visualstudio.com/items?itemName=tungvn.wordpress-snippet)
 
 ### ASP.NET
 
