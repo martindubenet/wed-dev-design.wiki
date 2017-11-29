@@ -41,15 +41,18 @@ From top menu bar: File > Preferences > Settings
 * [HTML CSS Support](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css)
 * [HTMLHint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint)
 * [jQUery Code Snippets](https://marketplace.visualstudio.com/items?itemName=donjayamanne.jquerysnippets)
-* [Less IntelliSense](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-less)
 * [Output Colorizer](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer)
 * [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
 * [Placeholder Images](https://marketplace.visualstudio.com/items?itemName=JakeWilson.vscode-placeholder-images)
 * [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server)
-* [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
-* [VS Color Picker](https://marketplace.visualstudio.com/items?itemName=lihui.vs-color-picker)
 * [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
 * [Wordpress Snippet](https://marketplace.visualstudio.com/items?itemName=tungvn.wordpress-snippet)
+
+## CSS preprocessors
+
+* [Less IntelliSense](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-less)
+* [Live SASS Compiler](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass)
+* [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
 
 ## Source control
 
@@ -76,6 +79,7 @@ From top menu bar: File > Preferences > Settings
 
 ### ASP.NET
 
+* [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 * [IIS Express](https://marketplace.visualstudio.com/items?itemName=warren-buckley.iis-express)
 
 # Cool Regular Expression
