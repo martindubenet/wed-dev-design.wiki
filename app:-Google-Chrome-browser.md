@@ -1,6 +1,7 @@
 ## Recommended Extensions
 
 - [All in one web searcher](https://chrome.google.com/webstore/detail/all-in-one-web-searcher/enofjgiadilpmldfknojklfjbeaooiap)
+- [Alt CSS](https://chrome.google.com/webstore/detail/alt-css/deaodobjfcolfhkecnnghdclnlmfjdje?hl=en)
 - [Clear Cache](https://chrome.google.com/webstore/detail/clear-cache/cppjkneekbjaeellbfkmgnhonkkjfpdn?hl=en)
 - [Fireshot](https://chrome.google.com/webstore/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg?hl=en)
 - [Google Maps API Checker](https://chrome.google.com/webstore/detail/google-maps-api-checker/mlikepnkghhlnkgeejmlkfeheihlehne?hl=en)
