@@ -58,7 +58,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ® | `&reg;` | | Registered | _Enregistré_ |
 | / | | 002f | Forward slash mark | Barre oblique |
 | \ | `&#92;` | 005c | Backward slash, Escaping slash | |
-| | | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
+| `|` | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
 | ‖ | | | Double vertical line, Script operator | Doubles lignes verticales |
 
 ### Validation states & form actions
