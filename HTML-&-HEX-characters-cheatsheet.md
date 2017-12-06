@@ -84,8 +84,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ↕ | | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas |
 | ↶ | | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente |
 | ↷ | | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante |
-| ↩ | | 21a9 | Soft return, Line break sign | Indication de retour de ligne |
-| ↵ | `&crarr;` | 21b5 | Return keyboard sign | Symbole du retour sur clavier |
+| ↵ | `&crarr;` | 21b5 | Return sign as illustrated in hidden caracters; Arrow with square corner leftwards; HTML break line icon | Symbole utilisé pour identifier un retour de ligne |
 | ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur |
 | ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur |
 | ↦ | | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite |
