@@ -1,21 +1,13 @@
 Liste des caractères HTML incluant les caractères latins utilisés pour le français
 
-### Utility
-
-| sign | html | hex | english description | description française |
-| :---: | :---: | :---: | --- | --- |
-| ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc |
-| & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) |
-| @ | | 0040 | Commercial at | Arobase |
-| © | `&copy;` | | Copyrights | Droits |
-| ® | `&reg;` | | Registered | _Enregistré_ |
-| • | `&bull;` | | Bullet | Boulet |
-| ° | `&deg;` | | Degree sign | Degré |
-
 ### Punctuation
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
+| ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc |
+| # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon |
+| ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation |
+| ? | `&quest;` | 003f | Question mark | Point d’interrogation |
 | … | `&hellip;` | | Horizontal ellipsis (three dots) | Trois points |
 | : |  | 003a | Colon | Deux points |
 | ; |  | 003b | Semicolon | Point virgule |
@@ -25,45 +17,75 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ” | `&rdquo;` | 201d | French closing double quotation mark | Doubles guillemets anglais de fermeture |
 | « | `&laquo;` | 00ab | French opening (double) quotes | Guillemets français de d'ouverture |
 | » | `&raquo;`| 00bb | French closing (double) quotes | Guillemets français de fermeture |
+| • | `&bull;` | 2022 | Bullet | Boulet |
+| ‣ | `&#8227;` | 2023 | Triangle pointer, Mini play icon | |
+| † | `&dagger;` | | Dagger | Croix (simple) |
+| ‡ | `&Dagger;`| | Double dagger | Croix double |
+| & | `&amp;` | 0026 | Ampersand | Esperluette |
+| ¶ | `&para;` | 00b6 | Reversed pilcrow sign, Paragraph return | Retour de paragraphe `</p>` |
+| ¦ | `&brvbar;` | 00a6 | Broken bar | Barre verticale discontinue, barre déjointe |
 | – | `&ndash;` | | EN Dash (medium hyphen) | Trait d’union moyen |
 | — | `&mdash;` | | EM Dash (large hyphen) | Trait d’union large |
+| ◊ | `&loz;`| | Lozenge | Losange |
+| ♦ | `&diams;` | 2662 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
+| ♥ | `&hearts; | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
+| ♠ | `&spades;` | 2664 | $hex-spades | Black Spade Suit | Piques _(jeux de cartes)_ |
+| ♣ | `&clubs;` | 2667 | $hex-clubs | Black Club Suit	Trèfles (jeux de cartes)
+| 👍 | | 1f44d | Thumbs up sign, Facebook like | |
+| 👎 | | 1f44e | Thumbs down sign, Facebook dislike | |
 
 ### Units
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
-| ℃ | | | Celsius degree | Degré Celsius |
-| ℉ | | | Fahrenheight degree | Degré Fahrenheight |
-| € | `&euro;` | | Europeen currency | Euro |
-| £ | `&pound;` | | Pound sterling, England currency | Livre sterling |
-| ¥ | `&yen;` | | | Yen, Chinese currency | |
-| № | | | Number sign | Numéro |
+| ° | `&deg;` | 00b0 | Degree sign | Degré |
+| ℃ | `&deg;C` | 2103 | Celsius degree | Degré Celsius |
+| ℉ | `&deg;F` | 2109 | Fahrenheight degree | Degré Fahrenheight |
+| $ | `&dollar;` | 0024 | CDN & USD currency | Monnaie américaine |
+| ¢ | `&cent;` | 00a2 | Cent currency | Centime de dollar, pièce de monnaie |
+| € | `&euro;` | 20ac | Europeen currency | Euro |
+| £ | `&pound;` | 00a3 | Pound sterling, England currency | Livre sterling |
+| ¥ | `&yen;` | 00a5 | Yen, Chinese currency | |
+| № | `&#8470;` | 2116 | Number sign | Numéro |
 
-### Signs
+### Utilities
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
-| ⁋ | `&para;` | | Reversed pilcrow sign, Paragraph return | Retour de paragraphe |
-| ↩ | | 21a9 | Soft return, Line break sign | Indication de retour de ligne |
-| ↵ | `&crarr;` | 21b5 | Return keyboard sign | Symbole du retour sur clavier |
+| & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) |
+| @ | | 0040 | Commercial at | Arobase |
+| © | `&copy;` | | Copyrights | Droits |
+| ® | `&reg;` | | Registered | _Enregistré_ |
+| / | | 002f | Forward slash mark | Barre oblique |
+| \ | `&#92;` | 005c | Backward slash, Escaping slash | |
+| | | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
 | ‖ | | | Double vertical line, Script operator | Doubles lignes verticales |
-| ⊕ | `&oplus;` | | Circled plus, tager sign | Cercle en plus, cicble |
-| ⊗ | `&otimes;` | | Circled times, close round sign | Cercle en X, Signe de fermeture rond |
-| † | `&dagger;` | | Dagger | Croix (simple) |
-| ‡ | `&Dagger;`| | Double dagger | Croix double |
-| ◊ | `&loz;`| | Lozenge | Losange |
+
+### Validation states & form actions
+
+| sign | html | hex | english description | description française |
+| :---: | :---: | :---: | --- | --- |
+| ✅ | | 2705 | White heavy check mark | Crochet _(icône graphique)_ |
+| ✔ | | 2714 | `state=True`, Successful status, Heavy check mark |
+| ❌ | | 274c | `state=False`, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs |
+| ❎ | | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative |
+| ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond |
+| ⊙ |  | 2299 | Circled dot | Point encerclé |
 
 ### Arrows
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
-| ↑ | `&uarr;`| | Arrow to Top | Flèche vers le Haut |
-| ↓ | `&darr;`| | Arrow to Bottom | Flèche vers le Bas |
-| → | `&rarr;` | | Arrow to Right | Flèche vers la Droite |
-| ← | `&larr;` | | Arrow to Left | Flèche vers la Gauche |
-| ↔ | `&harr;` | | Left Right arrow | Gauche Droite |
-| ↻ | | 21bb | Undo | |
-| ↺ | | 21ba | Redo | |
+| ↑ | `&uarr;` | 2191 | Arrow to Top | Flèche vers le Haut |
+| ↓ | `&darr;` | 2191 | Arrow to Bottom | Flèche vers le Bas |
+| → | `&rarr;` | 2193 | Arrow to Right | Flèche vers la Droite |
+| ← | `&larr;` | 2190 | Arrow to Left | Flèche vers la Gauche |
+| ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite |
+| ↕ | | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas |
+| ↶ | | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente |
+| ↷ | | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante |
+| ↩ | | 21a9 | Soft return, Line break sign | Indication de retour de ligne |
+| ↵ | `&crarr;` | 21b5 | Return keyboard sign | Symbole du retour sur clavier |
 | ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur |
 | ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur |
 | ↦ | | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite |
@@ -71,18 +93,30 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 ### Caractères mathématiques
 
-* `&permil;` 	= ‰	_Pour mille_	
-* `&lt;` 	= < 	_Inférieur à_
-* `&gt;` 	= > 	_Supérieur à_
-* `&infin;` 	= ∞ 	_Infini_
-* `&plusmn;` 	= ± 	_Plus ou moins_
-* `&times;` 	= × 	_Multiplication_
-* `&divide;` 	= ÷ 	_Division_
-* `&frac12;` 	= ½ 	_Fraction d'une demie, 1/2_
-* `&frac14;` 	= ¼ 	_Fraction d'un quart, 1/4_
-* `&frac34;` 	= ½ 	_Fraction de trois quarts, 3/4_
-* `&prime;` 	= ′ 	_Prime_
-* `&Prime;` 	= ″ 	_Seconde_	
+| sign | html | hex | english description | description française |
+| :---: | :---: | :---: | --- | --- |
+| % | `&#37;` | 0025 | Percent | Pourcent |
+| ‰ | `&permil;` | | Per thousand, Per mille, Permil | Pour mille |
+| ∠ | `&ang;` | 2220 | Angle | |
+| < | `&lt;` | 2264 | Less than, Lower than | Inférieur à |
+| > | `&gt;` | 003e | Greater than | Supérieur à |
+| ≤ | `&le;` | 2264 | Less than OR equal to | Inférieur OU égale à |
+| ≥ | `&ge;` | 2265 | Greater than OR equal to | Supérieur OU égale à |
+| ∞ | `&infin;` | 221e | Infinity | Infini |
+| ± | `&plusmn;` | 00b1 | More or less | Plus ou moins |
+| + | `&#43;` | 002b | Plus | Plus |
+| − | `&minus` | 2212 | Minus | Moins |
+| × | `&times;` | 00d7 | Multiplication | Multiplication |
+| ÷ | `&divide;` | 00f7 | Obelus, Literal division sign | Obélus, Symbole litéraire de division |
+| = |  | 003d | Equal | Égal |
+| ≅ | `&cong;` | 2245 | Approximately equal to | Aproximativement égale à |
+| ~ |  | 007e | Tilde dash | |
+| ⁄ | `&frasl;` | 2044 | Fraction slash | Barre oblique |
+| ½ | `&frac12;` | Fraction: An half | Fraction d’une demie, 1/2 |
+| ¼ | `&frac14;` | Fraction: A quarter | Fraction d’un quart, 1/4 |
+| ¾ | `&frac34;` | Fraction: Three quarter | Fraction de trois quarts, 3/4 |
+| ′ | `&prime;` | Prime | Prime |
+| ″ | `&Prime;` | Double prime | Seconde |
 
 ## Latin characters with accent
 
