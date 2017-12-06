@@ -1,6 +1,6 @@
 Liste des caractères HTML incluant les caractères latins utilisés pour le français
 
-### Punctuation
+## Punctuation
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
@@ -34,7 +34,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | 👍 | | 1f44d | Thumbs up sign, Facebook like | |
 | 👎 | | 1f44e | Thumbs down sign, Facebook dislike | |
 
-### Units
+## Units
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
@@ -48,7 +48,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ¥ | `&yen;` | 00a5 | Yen, Chinese currency | |
 | № | `&#8470;` | 2116 | Number sign | Numéro |
 
-### Utilities
+## Utilities
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
@@ -58,10 +58,10 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ® | `&reg;` | | Registered | _Enregistré_ |
 | / | | 002f | Forward slash mark | Barre oblique |
 | \ | `&#92;` | 005c | Backward slash, Escaping slash | |
-| `|` | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
+|  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
 | ‖ | | | Double vertical line, Script operator | Doubles lignes verticales |
 
-### Validation states & form actions
+## Validation states & form actions
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
@@ -72,7 +72,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond |
 | ⊙ |  | 2299 | Circled dot | Point encerclé |
 
-### Arrows
+## Arrows
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
@@ -91,7 +91,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ↦ | | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite |
 | ↤ | | 21a4 | Tab key, left indentation | Touche de tabulation vers la gauche |
 
-### Caractères mathématiques
+## Caractères mathématiques
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
@@ -112,13 +112,13 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ≅ | `&cong;` | 2245 | Approximately equal to | Aproximativement égale à |
 | ~ |  | 007e | Tilde dash | |
 | ⁄ | `&frasl;` | 2044 | Fraction slash | Barre oblique |
-| ½ | `&frac12;` | Fraction: An half | Fraction d’une demie, 1/2 |
-| ¼ | `&frac14;` | Fraction: A quarter | Fraction d’un quart, 1/4 |
-| ¾ | `&frac34;` | Fraction: Three quarter | Fraction de trois quarts, 3/4 |
-| ′ | `&prime;` | Prime | Prime |
-| ″ | `&Prime;` | Double prime | Seconde |
+| ½ | `&frac12;` | | Fraction: An half | Fraction d’une demie, 1/2 |
+| ¼ | `&frac14;` | | Fraction: A quarter | Fraction d’un quart, 1/4 |
+| ¾ | `&frac34;` | | Fraction: Three quarter | Fraction de trois quarts, 3/4 |
+| ′ | `&prime;` | | Prime | Prime |
+| ″ | `&Prime;` | | Double prime | Seconde |
 
-## Latin characters with accent
+# Latin characters with accent
 
 Lettres accentuées couramment utilisées en français
 
@@ -146,4 +146,10 @@ Lettres accentuées couramment utilisées en français
 * `&ugrave;` 	= ù
 * `&œ;` 	= œ
 
-_*How to render [HTML table in Markdown](https://help.github.com/articles/organizing-information-with-tables/)_
+## Character and Font References
+
+* (http://graphemica.com/)
+* (https://glyphsearch.com/)
+
+**Notes**
+* _How to render [HTML table in Markdown](https://help.github.com/articles/organizing-information-with-tables/)_
