@@ -1,3 +1,5 @@
+![Git logo](https://cdn.iconscout.com/public/images/icon/free/png-128/git-logo-brand-development-tools-322097ca78b51b0f-128x128.png)
+
 # Git app set-up for GitHub
 
 **Mac OS users**, first you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some king of obscure modification that will allow Git to work properly.
@@ -30,3 +32,12 @@ Chronological steps to manage files (when everything goes OK)
     $ git commit -m 'ton commentaire'
     $ git push -u origin master
     $ git log
+
+![Git For Windows logo](https://avatars2.githubusercontent.com/u/4571183?s=400&v=4)
+
+# Git Bash : Linux Terminal on Windows PC
+
+_**Git Bash**_ is a free application developped by GitHub as part of the [Git For Windows application](https://git-for-windows.github.io/). It is a BASH emulator that allow you to run Git from command lines just like the "git" command in LINUX and UNIX environments (Mac OS) Terminal. There for I'll use the term "_Bash Terminal_" when refering to Git Bash.
+
+Download: <https://git-for-windows.github.io/>
+
