@@ -4,8 +4,8 @@
 
 1. [NodeJS](https://nodejs.org/en/download/)
 2. [GulpJS](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
+3. [Git for GitHub](https://github.com/smartdub/wed-dev/wiki/app:-Git-for-GitHub)
 * [Python](https://www.python.org/download)
-* [Git for GitHub](https://github.com/smartdub/wed-dev/wiki/app:-Git-for-GitHub)
 
 ## Design tools
 
@@ -13,6 +13,7 @@
 * [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
 * [InkScape](http://www.inkscape.org/) : Vertorial drawing app. Great for SVG files.
 * [Pencil](http://pencil.evolus.vn/) : Free open sourced wireframing app (for Windows).
+* [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS free app.
 
 ## Content edition/integration
 
