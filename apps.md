@@ -26,6 +26,7 @@
 
 ### Design tools on Windows
 
+* [NexusFont](http://www.xiles.net/) : Font manager.
 * [Pencil](http://pencil.evolus.vn/) : Free open sourced wireframing app (for Windows).
 
 ### Content edition/integration on Windows
