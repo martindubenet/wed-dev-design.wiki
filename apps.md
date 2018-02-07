@@ -2,10 +2,13 @@
 
 ## Front-end development
 
+* [Git](https://git-scm.com/) or [Git for GitHub](https://github.com/smartdub/wed-dev/wiki/app:-Git-for-GitHub)
+* Depending on the project:
+  * [Python](https://www.python.org/download)
+  * [Java](https://www.java.com/en/download/manual.jsp)
+  * [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/en/)
 1. [NodeJS](https://nodejs.org/en/download/)
 2. [GulpJS](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
-3. [Git](https://git-scm.com/) or [Git for GitHub](https://github.com/smartdub/wed-dev/wiki/app:-Git-for-GitHub)
-* [Python](https://www.python.org/download)
 
 ## Design tools
 
