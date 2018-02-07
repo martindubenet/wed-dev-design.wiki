@@ -12,7 +12,6 @@
 * [Adobe Experience Design (_XD_)](https://www.adobe.com/ca/products/experience-design.html) : « _Experience Design_ » is Adobe's wireframing app aimed at competing Axure (and Sketch App). For now, **in BETA, it is Free** but this won't last.
 * [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
 * [InkScape](http://www.inkscape.org/) : Vertorial drawing app. Great for SVG files.
-* [Pencil](http://pencil.evolus.vn/) : Free open sourced wireframing app (for Windows).
 * [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS free app.
 
 ## Content edition/integration
@@ -21,6 +20,10 @@
 * [Visual Studio Code](https://github.com/smartdub/wed-dev/wiki/app:-Visual-Studio-Code) : Source code editor
 
 ## For Windows OS workstations
+
+### Design tools on Windows
+
+* [Pencil](http://pencil.evolus.vn/) : Free open sourced wireframing app (for Windows).
 
 ### Content edition/integration on Windows
 
