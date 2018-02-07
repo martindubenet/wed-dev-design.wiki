@@ -34,6 +34,7 @@
 
 ### Linux stuff on Windows
 
-* [cmder](http://cmder.net/) : Linux terminal imulator for Windows OS
+* [Git for Windows](https://gitforwindows.org/) : Bash emulator that emulate the UX of Linux Terminal.
+* [cmder](http://cmder.net/) : Bash emulator that emulate the UX of Linux Terminal.
 * [WinPython](https://winpython.github.io/) : Running Python on Windows OS (7, 8 and 10)
 * [Wox launcher](https://github.com/Wox-launcher/Wox) : Fast task launcher for Windows
