@@ -12,7 +12,7 @@
 
 ## Design tools
 
-* [Adobe Experience Design (_XD_)](https://www.adobe.com/ca/products/experience-design.html) : « _Experience Design_ » is Adobe's wireframing app aimed at competing Axure (and Sketch App). For now, **in BETA, it is Free** but this won't last.
+* [Adobe Experience Design (_XD_)](https://www.adobe.com/ca/products/experience-design.html) or [Axure](https://www.axure.com/) for live wireframed mockups.
 * [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
 * [InkScape](http://www.inkscape.org/) : Vertorial drawing app. Great for SVG files.
 * [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS free app.
@@ -21,6 +21,12 @@
 
 * [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
 * [Visual Studio Code](https://github.com/smartdub/wed-dev/wiki/app:-Visual-Studio-Code) : Source code editor
+
+## For Mac OS workstations
+
+### Design tools on OSX
+
+* [Sketch App](https://www.sketchapp.com/)
 
 ## For Windows OS workstations
 
