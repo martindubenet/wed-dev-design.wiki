@@ -47,5 +47,6 @@
 * Bash emulator that emulate the UX of Linux Terminal:
   * [cmder](http://cmder.net/)
   * [Git for Windows](https://gitforwindows.org/)
+* [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) : This Windows Subsystem for Linux lets developers run Linux environments (including most command-line tools, utilities, and applications) directly on Windows, unmodified, without the overhead of a virtual machine.
 * [WinPython](https://winpython.github.io/) : Running Python on Windows OS (7, 8 and 10)
 * [Wox launcher](https://github.com/Wox-launcher/Wox) : Fast task launcher for Windows
