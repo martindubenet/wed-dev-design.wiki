@@ -30,6 +30,8 @@
 
 ## For Windows OS workstations
 
+* [windirstat (_Windows Directory Statistics_)](https://windirstat.net/) : A disk usage statistics viewer and cleanup tool for various versions of Windows OS.
+
 ### Design tools on Windows
 
 * [NexusFont](http://www.xiles.net/) : Font manager.
