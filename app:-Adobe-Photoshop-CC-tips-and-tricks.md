@@ -1,4 +1,4 @@
-# Step-by-Step guide
+# Step-by-Step guide to solve irritants from predefined Preferences
 
 ## How to disable layer selection on click
 
