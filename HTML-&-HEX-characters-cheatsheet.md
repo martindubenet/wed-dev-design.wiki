@@ -12,22 +12,22 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ‥ | `&#8229;` | 2025 | Two dots. Often used in code | Deux points |
 | : | `&#58;` | 003a | Colon | Deux points |
 | ; | `&#59;` | 003b | Semicolon | Point virgule |
-| ‘ | `&lsquo;` | | Left single quotation mark | Apostrophe d’ouverture, Simple guillemet |
-| ’ | `&rsquo;` | | Right single quotation mark | Apostrophe d’ouverture, Simple guillemet |
+| ‘ | `&lsquo;` | 2018 | Left single quotation mark | Apostrophe d’ouverture, Simple guillemet |
+| ’ | `&rsquo;` | 2019 | Right single quotation mark | Apostrophe d’ouverture, Simple guillemet |
 | “ | `&ldquo;` | 201c | English opening double quotation mark | Doubles guillemets anglais d’ouverture |
 | ” | `&rdquo;` | 201d | French closing double quotation mark | Doubles guillemets anglais de fermeture |
 | « | `&laquo;` | 00ab | French opening (double) quotes | Guillemets français de d'ouverture |
 | » | `&raquo;`| 00bb | French closing (double) quotes | Guillemets français de fermeture |
 | • | `&bull;` | 2022 | Bullet | Boulet |
 | ‣ | `&#8227;` | 2023 | Triangle pointer, Mini play icon | |
-| † | `&dagger;` | | Dagger | Croix (simple) |
-| ‡ | `&Dagger;`| | Double dagger | Croix double |
+| † | `&dagger;` | 2020 | Dagger | Croix (simple) |
+| ‡ | `&Dagger;`| 2021 | Double dagger | Croix double |
 | & | `&amp;` | 0026 | Ampersand | Esperluette |
 | ¶ | `&para;` | 00b6 | Reversed pilcrow sign, Paragraph return | Retour de paragraphe `</p>` |
 | ¦ | `&brvbar;` | 00a6 | Broken bar | Barre verticale discontinue, barre déjointe |
-| – | `&ndash;` | | EN Dash (medium hyphen) | Trait d’union moyen |
-| — | `&mdash;` | | EM Dash (large hyphen) | Trait d’union large |
-| ◊ | `&loz;`| | Lozenge | Losange |
+| – | `&ndash;` | 2013 | EN Dash (medium hyphen) | Trait d’union moyen |
+| — | `&mdash;` | 2014 | EM Dash (large hyphen) | Trait d’union large |
+| ◊ | `&loz;`| 25ca | Lozenge | Losange |
 | ♦ | `&diams;` | 2662 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
 | ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
 | ♠ | `&spades;` | 2664 | $hex-spades | Black Spade Suit | Piques _(jeux de cartes)_ |
