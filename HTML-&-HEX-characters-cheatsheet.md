@@ -10,8 +10,8 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ? | `&quest;` | 003f | Question mark | Point d’interrogation |
 | … | `&hellip;` | 2026 | Horizontal ellipsis (three dots) | Trois points |
 | ‥ | `&#8229;` | 2025 | Two dots. Often used in code | Deux points |
-| : |  | 003a | Colon | Deux points |
-| ; |  | 003b | Semicolon | Point virgule |
+| : | `&#58;` | 003a | Colon | Deux points |
+| ; | `&#59;` | 003b | Semicolon | Point virgule |
 | ‘ | `&lsquo;` | | Left single quotation mark | Apostrophe d’ouverture, Simple guillemet |
 | ’ | `&rsquo;` | | Right single quotation mark | Apostrophe d’ouverture, Simple guillemet |
 | “ | `&ldquo;` | 201c | English opening double quotation mark | Doubles guillemets anglais d’ouverture |
@@ -32,8 +32,8 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
 | ♠ | `&spades;` | 2664 | $hex-spades | Black Spade Suit | Piques _(jeux de cartes)_ |
 | ♣ | `&clubs;` | 2667 | $hex-clubs | Black Club Suit	Trèfles (jeux de cartes)
-| 👍 | | 1f44d | Thumbs up sign, Facebook like | |
-| 👎 | | 1f44e | Thumbs down sign, Facebook dislike | |
+| 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | |
+| 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | |
 
 ## Units
 
@@ -54,7 +54,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
 | & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) |
-| @ | | 0040 | Commercial at | Arobase |
+| @ | `&#64;` | 0040 | Commercial at | Arobase |
 | © | `&copy;` | | Copyrights | Droits |
 | ® | `&reg;` | | Registered | _Enregistré_ |
 | / | | 002f | Forward slash mark | Barre oblique |
@@ -72,10 +72,10 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 | sign | html | hex | english description | description française |
 | :---: | :---: | :---: | --- | --- |
-| ✅ | | 2705 | White heavy check mark | Crochet _(icône graphique)_ |
-| ✔ | | 2714 | `state=True`, Successful status, Heavy check mark |
-| ❌ | | 274c | `state=False`, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs |
-| ❎ | | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative |
+| ✅ | `&#9989;` | 2705 | White heavy check mark | Crochet _(icône graphique)_ |
+| ✔ | `&#10004;` | 2714 | `state=True`, Successful status, Heavy check mark |
+| ❌ | `&#10060;` | 274c | `state=False`, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs |
+| ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative |
 | ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée |
 | ⊙ |  | 2299 | Circled dot | Point encerclé, Option non sélectionnée |
 | ⦿ | &#10687; | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée |
