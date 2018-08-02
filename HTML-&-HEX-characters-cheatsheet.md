@@ -8,7 +8,8 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon |
 | ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation |
 | ? | `&quest;` | 003f | Question mark | Point d’interrogation |
-| … | `&hellip;` | | Horizontal ellipsis (three dots) | Trois points |
+| … | `&hellip;` | 2026 | Horizontal ellipsis (three dots) | Trois points |
+| ‥ | `&#8229;` | 2025 | Two dots. Often used in code | Deux points |
 | : |  | 003a | Colon | Deux points |
 | ; |  | 003b | Semicolon | Point virgule |
 | ‘ | `&lsquo;` | | Left single quotation mark | Apostrophe d’ouverture, Simple guillemet |
@@ -28,7 +29,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | — | `&mdash;` | | EM Dash (large hyphen) | Trait d’union large |
 | ◊ | `&loz;`| | Lozenge | Losange |
 | ♦ | `&diams;` | 2662 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
-| ♥ | `&hearts; | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
+| ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
 | ♠ | `&spades;` | 2664 | $hex-spades | Black Spade Suit | Piques _(jeux de cartes)_ |
 | ♣ | `&clubs;` | 2667 | $hex-clubs | Black Club Suit	Trèfles (jeux de cartes)
 | 👍 | | 1f44d | Thumbs up sign, Facebook like | |
@@ -58,8 +59,14 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ® | `&reg;` | | Registered | _Enregistré_ |
 | / | | 002f | Forward slash mark | Barre oblique |
 | \ | `&#92;` | 005c | Backward slash, Escaping slash | |
-|  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
-| ‖ | | | Double vertical line, Script operator | Doubles lignes verticales |
+| pipe  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
+| ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales |
+| [ | `&#91;` | 005b | Left opening square bracket (left) | Crochet gauche d’ouverture |
+| ] | `&#93;` | 005d | Right closing square bracket | Crochet droit de fermeture |
+| { | `&#123;`| 007b | Left curly bracket, Opening brace | Accolade gauche d’ouverture |
+| } | `&#125;` | 007d | Right curly bracket, Closing brace | Accolade droite de fermeture |
+| < | `&#62;` | 003e | Left HTML bracket opening | Chevron gauche d’ouverture du code HTML |
+| > | `&#60;` | 003c | Right HTML code bracket closing | Chevron droite de fermeture du code HTML |
 
 ## Validation states & form actions
 
@@ -69,8 +76,10 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ✔ | | 2714 | `state=True`, Successful status, Heavy check mark |
 | ❌ | | 274c | `state=False`, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs |
 | ❎ | | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative |
-| ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond |
-| ⊙ |  | 2299 | Circled dot | Point encerclé |
+| ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée |
+| ⊙ |  | 2299 | Circled dot | Point encerclé, Option non sélectionnée |
+| ⦿ | &#10687; | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée |
+| ⃠  | &#8416; | 20e0 | Combining enclosing circle backslash | Backslash encerclé |
 
 ## Arrows
 
