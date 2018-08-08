@@ -2,7 +2,7 @@
 
 ## Front-end development
 
-* [Git](https://git-scm.com/) or [Git for GitHub](https://github.com/smartdub/wed-dev/wiki/app:-Git-for-GitHub)
+* [Git](https://git-scm.com/) and follow [Git for GitHub](https://github.com/smartdub/wed-dev/wiki/app:-Git-for-GitHub) instructions.
 * Depending on the project:
   * [Python](https://www.python.org/download)
   * [Java](https://www.java.com/en/download/manual.jsp)
