@@ -3,6 +3,8 @@
 ## Front-end development
 
 * [Git](https://git-scm.com/) and follow [Git for GitHub](https://github.com/smartdub/wed-dev/wiki/app:-Git-for-GitHub) instructions.
+* [BrowserSync](https://www.browsersync.io/)
+  * [VSCode Browser Sync](https://marketplace.visualstudio.com/items?itemName=jasonlhy.vscode-browser-sync) plugin for Microsoft Visual Studio Code.
 * Depending on the project:
   * [Python](https://www.python.org/download)
   * [Java](https://www.java.com/en/download/manual.jsp)
