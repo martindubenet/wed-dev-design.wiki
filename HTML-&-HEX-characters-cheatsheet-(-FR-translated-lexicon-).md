@@ -160,10 +160,16 @@ Lettres accentuées couramment utilisées en français
 * `&ugrave;` 	= ù
 * `&œ;` 	= œ
 
-## Character and Font References
+## Find more unicode characters
+
+* W3Schools.com offers complete [list of all available Symbols encoded in UTF-8 and Hex](https://www.w3schools.com/charsets/ref_utf_punctuation.asp) that are very useful.
+* (http://www.fileformat.info)
+
+### References
 
 * (http://graphemica.com/)
 * (https://glyphsearch.com/)
+* (https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
 **Notes**
 * _How to render [HTML table in Markdown](https://help.github.com/articles/organizing-information-with-tables/)_
