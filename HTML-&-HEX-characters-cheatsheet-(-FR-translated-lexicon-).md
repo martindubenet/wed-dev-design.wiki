@@ -1,5 +1,5 @@
-* **EN:** Listing of HTML characters, including some latin characters commonly used in French.
-* **FR:** _Liste des caractères HTML incluant les caractères latins communément utilisés en français._
+* **EN:** Lexicon of HTML characters, including some latin characters commonly used in French.
+* **FR:** _Lexique des caractères HTML incluant les caractères latins communément utilisés en français._
 
 ### Different quotation marks (_différents guillemets_)
 | WYSIWYG string | Coding quotes | English quotes | French quotes |  Ellipse within HTML `<`braquets`>` |
