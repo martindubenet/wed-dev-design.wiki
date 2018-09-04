@@ -163,13 +163,23 @@ Lettres accentuées couramment utilisées en français
 ## Find more unicode characters
 
 * W3Schools.com offers complete [list of all available Symbols encoded in UTF-8 and Hex](https://www.w3schools.com/charsets/ref_utf_punctuation.asp) that are very useful.
-* (http://www.fileformat.info)
+* [FileFormat.info](http://www.fileformat.info) offers an exhaustive list of characters that you probably did not know about.
+
+# Characters used as icons
+
+There are a lot of icon libraries out there that allow the integrations of graphic icons using CSS's `font-face` property. 
+
+**Bootstrap** use to embed Glyphicons (in version 3) but since more mature libraries are now available, starting from version 4, they removed any dependencies to icons so we don't load unused libraries. In the mean time Font Awesome version 5 came out in 2017 with the [option of extending it's SASS variables](https://fontawesome.com/how-to-use/on-the-web/using-with/sass) within Bootstrap 4. There for becoming _de facto_ my preferred icon library when starting a new Bootstrap project.
+
+* Font Awesome : http://fontawesome.io/icons/
+* Glyphicons : http://glyphicons.com/
+* Google Material Icons : https://material.io/icons/
 
 ### References
 
-* (http://graphemica.com/)
-* (https://glyphsearch.com/)
-* (https://en.wikipedia.org/wiki/List_of_Unicode_characters)
+* http://graphemica.com/
+* https://glyphsearch.com/
+* https://en.wikipedia.org/wiki/List_of_Unicode_characters
 
 **Notes**
 * _How to render [HTML table in Markdown](https://help.github.com/articles/organizing-information-with-tables/)_
