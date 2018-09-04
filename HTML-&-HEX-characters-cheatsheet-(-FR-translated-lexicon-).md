@@ -8,6 +8,8 @@
 | :---: | :---: | :---: | :---: | :---: |
 | `<q>&hellip;</q>` | `'…'` | “…” | « … » | `&lt;&hellip;&gt;` |
 
+Read more regarding [styling `<q>` quotation marks for multi-languages websites](http://www.martindube.net/web-user-interface/styling-quote-from-quotation-marks-to-guillemets-comillas/) on my blog.
+
 ### How to use HEX characters within CSS
 
 Simple use the CSS `content` property and precede the HEX character string by a backslash. The following example will add the ellipse (_3 dots_) character at the end of a paragraph.
@@ -177,6 +179,12 @@ Lettres accentuées couramment utilisées en français
 * W3Schools.com offers complete [list of all available Symbols encoded in UTF-8 and Hex](https://www.w3schools.com/charsets/ref_utf_punctuation.asp) that are very useful.
 * [FileFormat.info](http://www.fileformat.info) offers an exhaustive list of characters that you probably did not know about.
 
+### References
+
+* http://graphemica.com/
+* https://glyphsearch.com/
+* https://en.wikipedia.org/wiki/List_of_Unicode_characters
+
 # Characters used as icons
 
 There are a lot of icon libraries out there that allow the integrations of graphic icons using CSS's `font-face` property. 
@@ -187,11 +195,6 @@ There are a lot of icon libraries out there that allow the integrations of graph
 * Glyphicons : http://glyphicons.com/
 * Google Material Icons : https://material.io/icons/
 
-### References
-
-* http://graphemica.com/
-* https://glyphsearch.com/
-* https://en.wikipedia.org/wiki/List_of_Unicode_characters
 
 **Notes**
 * _How to render [HTML table in Markdown](https://help.github.com/articles/organizing-information-with-tables/)_
