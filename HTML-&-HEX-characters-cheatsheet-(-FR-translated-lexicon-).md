@@ -1,10 +1,22 @@
 * **EN:** Lexicon of HTML characters, including some latin characters commonly used in French.
 * **FR:** _Lexique des caractères HTML incluant les caractères latins communément utilisés en français._
 
+## Tips and Tricks
+
 ### Different quotation marks (_différents guillemets_)
 | WYSIWYG string | Coding quotes | English quotes | French quotes |  Ellipse within HTML `<`braquets`>` |
 | :---: | :---: | :---: | :---: | :---: |
 | `<q>&hellip;</q>` | `'…'` | “…” | « … » | `&lt;&hellip;&gt;` |
+
+### How to use HEX characters within CSS
+
+Simple use the CSS `content` property and precede the HEX character string by a backslash. The following example will add the ellipse (_3 dots_) character at the end of a paragraph.
+
+1. HTML: `<p class="example">`_Lorem ipsum_`</p>`
+2. CSS: `.example:after { content: "\2026"; }`
+3. Result: _Lorem ipsum…_
+
+# LEXICON
 
 ## Punctuation
 
