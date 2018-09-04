@@ -60,10 +60,10 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | :---: | :---: | :---: | --- | --- |
 | & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) |
 | @ | `&#64;` | 0040 | Commercial at | Arobase |
-| © | `&copy;` | | Copyrights | Droits |
+| © | `&copy;` | 00a9 | Copyrights | Droits |
 | ® | `&reg;` | | Registered | _Enregistré_ |
-| / | | 002f | Forward slash mark | Barre oblique |
-| \ | `&#92;` | 005c | Backward slash, Escaping slash | |
+| / | `&#47;` | 002f | Forward slash mark, Solidus | Barre oblique |
+| \ | `&#92;` | 005c | Backward slash, Escaping slash, Reversed solidus | |
 | pipe  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
 | ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales |
 | [ | `&#91;` | 005b | Left opening square bracket (left) | Crochet gauche d’ouverture |
