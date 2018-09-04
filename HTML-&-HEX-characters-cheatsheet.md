@@ -1,9 +1,9 @@
 Liste des caractères HTML incluant les caractères latins utilisés pour le français
 
 ### Quotation marks
-| WYSIWYG string |  `<`HTML braquets`>` | Code | English | French |
-| :---: | --- | --- | --- | --- |
-| `<q>&hellip;</q>` | `&lt;&hellip;&gt;` | `'…'` | “…” | « … » |
+| WYSIWYG string | Coding quotes | English quotes | French quotes |  Ellipse within HTML `<`braquets`>` |
+| :---: | :---: | :---: | :---: | :---: |
+| `<q>&hellip;</q>` | `'…'` | “…” | « … » | `&lt;&hellip;&gt;` |
 
 ## Punctuation
 
@@ -35,8 +35,8 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | ◊ | `&loz;`| 25ca | Lozenge | Losange |
 | ♦ | `&diams;` | 2662 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
 | ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
-| ♠ | `&spades;` | 2664 | $hex-spades | Black Spade Suit | Piques _(jeux de cartes)_ |
-| ♣ | `&clubs;` | 2667 | $hex-clubs | Black Club Suit	Trèfles (jeux de cartes)
+| ♠ | `&spades;` | 2664 | Black Spade Suit | Piques _(jeux de cartes)_ |
+| ♣ | `&clubs;` | 2667 | Black Club Suit | Trèfles (jeux de cartes)
 | 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | |
 | 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | |
 
@@ -62,9 +62,9 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 | @ | `&#64;` | 0040 | Commercial at | Arobase |
 | © | `&copy;` | 00a9 | Copyrights | Droits |
 | ® | `&reg;` | | Registered | _Enregistré_ |
-| / | `&#47;` | 002f | Forward slash mark, Solidus | Barre oblique |
-| \ | `&#92;` | 005c | Backward slash, Escaping slash, Reversed solidus | |
-| pipe  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
+| / | `&#47;` | 002f | Slash, Forward slash mark, Solidus | Barre oblique |
+| \ | `&#92;` | 005c | Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée |
+| _pipe_  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
 | ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales |
 | [ | `&#91;` | 005b | Left opening square bracket (left) | Crochet gauche d’ouverture |
 | ] | `&#93;` | 005d | Right closing square bracket | Crochet droit de fermeture |
@@ -77,9 +77,9 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 | Sign | HTML | HEX | English description | Description française |
 | :---: | :---: | :---: | --- | --- |
-| ✅ | `&#9989;` | 2705 | White heavy check mark | Crochet _(icône graphique)_ |
-| ✔ | `&#10004;` | 2714 | `state=True`, Successful status, Heavy check mark |
-| ❌ | `&#10060;` | 274c | `state=False`, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs |
+| ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait |
+| ✔ | `&#10004;` | 2714 | `state=True`, Approved, Successful status, Done, Heavy check mark | Crochet, Approuvé, Statut positif, Fait |
+| ❌ | `&#10060;` | 274c | `state=False`, Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs |
 | ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative |
 | ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée |
 | ⊙ |  | 2299 | Circled dot | Point encerclé, Option non sélectionnée |
