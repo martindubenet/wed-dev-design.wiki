@@ -19,5 +19,5 @@ It is **MANDATORY** to follow whatever preference the lead of a project goes for
 
 # Réferences
 
-- <http://codeguide.co/>
-- [18F](https://18f.gsa.gov/) : <https://pages.18f.gov/frontend/>
+* <http://codeguide.co/>
+* [18F](https://18f.gsa.gov/) is an office within the General Services Administration (GSA) that collaborates with other agencies to fix technical problems, build products, and improve how (United States) government serves the public through technology. This office publish a very useful and reliable guidelines for "front end" design and development : https://frontend.18f.gov/
