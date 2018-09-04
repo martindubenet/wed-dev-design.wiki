@@ -1,6 +1,6 @@
 Liste des caractères HTML incluant les caractères latins utilisés pour le français
 
-### Quotation martks
+### Quotation marks
 | WYSIWYG string |  `<`HTML braquets`>` | Code | English | French |
 | :---: | --- | --- | --- | --- |
 | `<q>&hellip;</q>` | `&lt;&hellip;&gt;` | `'…'` | “…” | « … » |
