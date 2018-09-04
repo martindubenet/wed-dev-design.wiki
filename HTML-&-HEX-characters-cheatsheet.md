@@ -1,8 +1,13 @@
 Liste des caractères HTML incluant les caractères latins utilisés pour le français
 
+### Quotation martks
+| WYSIWYG editors | Code | French | English | HTML |
+| :---: | --- | --- | --- | --- |
+| <q>&hellip;</q> | '…' | « … » | “…” | &lt;&hellip;&gt; |
+
 ## Punctuation
 
-| sign | html | hex | english description | description française |
+| Sign | HTML | HEX | English description | Description française |
 | :---: | :---: | :---: | --- | --- |
 | ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc |
 | # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon |
@@ -37,7 +42,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 ## Units
 
-| sign | html | hex | english description | description française |
+| Sign | HTML | HEX | English description | Description française |
 | :---: | :---: | :---: | --- | --- |
 | ° | `&deg;` | 00b0 | Degree sign | Degré |
 | ℃ | `&deg;C` | 2103 | Celsius degree | Degré Celsius |
@@ -51,7 +56,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 ## Utilities
 
-| sign | html | hex | english description | description française |
+| Sign | HTML | HEX | English description | Description française |
 | :---: | :---: | :---: | --- | --- |
 | & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) |
 | @ | `&#64;` | 0040 | Commercial at | Arobase |
@@ -70,7 +75,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 ## Validation states & form actions
 
-| sign | html | hex | english description | description française |
+| Sign | HTML | HEX | English description | Description française |
 | :---: | :---: | :---: | --- | --- |
 | ✅ | `&#9989;` | 2705 | White heavy check mark | Crochet _(icône graphique)_ |
 | ✔ | `&#10004;` | 2714 | `state=True`, Successful status, Heavy check mark |
@@ -83,7 +88,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 ## Arrows
 
-| sign | html | hex | english description | description française |
+| Sign | HTML | HEX | English description | Description française |
 | :---: | :---: | :---: | --- | --- |
 | ↑ | `&uarr;` | 2191 | Arrow to Top | Flèche vers le Haut |
 | ↓ | `&darr;` | 2191 | Arrow to Bottom | Flèche vers le Bas |
@@ -101,7 +106,7 @@ Liste des caractères HTML incluant les caractères latins utilisés pour le fra
 
 ## Caractères mathématiques
 
-| sign | html | hex | english description | description française |
+| Sign | HTML | HEX | English description | Description française |
 | :---: | :---: | :---: | --- | --- |
 | % | `&#37;` | 0025 | Percent | Pourcent |
 | ‰ | `&permil;` | | Per thousand, Per mille, Permil | Pour mille |
