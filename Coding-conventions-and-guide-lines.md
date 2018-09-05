@@ -2,7 +2,7 @@
 
 [18F](https://18f.gsa.gov/) is an office within the General Services Administration (GSA) that collaborates with other agencies to fix technical problems, build products, and improve how (United States) government serves the public through technology. This office publish a very useful and reliable [guidelines for "front end"](https://frontend.18f.gov/) design and development. 
 
-## Indentation & Tabs VS spaces
+## Indentation: Tabs VS Spaces dilemma
 
 * <https://pages.18f.gov/frontend/#css-formatting>
 
