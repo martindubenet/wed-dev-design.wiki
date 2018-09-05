@@ -1,8 +1,10 @@
 # Syntax
 
+[18F](https://18f.gsa.gov/) is an office within the General Services Administration (GSA) that collaborates with other agencies to fix technical problems, build products, and improve how (United States) government serves the public through technology. This office publish a very useful and reliable [guidelines for "front end"](https://frontend.18f.gov/) design and development. 
+
 ## Indentation & Tabs VS spaces
 
-- <https://pages.18f.gov/frontend/#css-formatting>
+* <https://pages.18f.gov/frontend/#css-formatting>
 
 I recommended using everything in the above link **EXCEPT** for the 2 spaces indentation. I prefer setting my **indentation preferences to 1 tab character equivalent to 4 spaces** but, this is a personal preference that I apply when I'm creating a new project.
 
@@ -19,5 +21,5 @@ It is **MANDATORY** to follow whatever preference the lead of a project goes for
 
 # Réferences
 
-* <http://codeguide.co/>
-* [18F](https://18f.gsa.gov/) is an office within the General Services Administration (GSA) that collaborates with other agencies to fix technical problems, build products, and improve how (United States) government serves the public through technology. This office publish a very useful and reliable guidelines for "front end" design and development : https://frontend.18f.gov/
+* http://codeguide.co/
+* https://frontend.18f.gov/
