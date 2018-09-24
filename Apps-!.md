@@ -41,6 +41,7 @@
 
 ### Content edition/integration on Windows
 
+* [7-zip](https://www.7-zip.org/) : Compressing and uncompressing files.
 * [Ant Renamer](http://www.antp.be/software/renamer) : Batch renaming files.
 * [Color Picker](http://www.colorschemer.com/colorpix_info.php) : Floating color picker with magnafier.
 * [Greenshot](http://getgreenshot.org/) : Screenshot capture and edit tool.
