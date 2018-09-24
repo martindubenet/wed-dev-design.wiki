@@ -20,7 +20,7 @@ Launch Greenshot app. From the main toolbar, go to "_Edit_" then select "_Prefer
 ### 3rd tab « _Output_ »
 
 * Storage location : `C:\Users\**USERNAME**\Pictures\Screenshots`
-* Filename pattern : `${capturetime:d"yyyyMMdd_HH"h"mm"} ${title}`
+* Filename pattern : `${YYYY}${MM}${DD}_${hh}h${mm} - ${title}.${ss}`
 
 ### 4th tab « _Destination_ »
 
