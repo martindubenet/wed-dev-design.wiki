@@ -198,6 +198,9 @@ There are a lot of icon libraries out there that allow the integrations of graph
 * Glyphicons : http://glyphicons.com/
 * Google Material Icons : https://material.io/icons/
 
+# Useful combinations
+
+| ‥➥ | « » | “” |
 
 **Notes**
 * _How to render [HTML table in Markdown](https://help.github.com/articles/organizing-information-with-tables/)_
