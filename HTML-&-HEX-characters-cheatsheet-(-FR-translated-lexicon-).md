@@ -110,14 +110,16 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | → | `&rarr;` | 2193 | Arrow to Right | Flèche vers la Droite |
 | ← | `&larr;` | 2190 | Arrow to Left | Flèche vers la Gauche |
 | ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite |
-| ↕ | | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas |
-| ↶ | | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente |
-| ↷ | | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante |
+| ↕ | - | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas |
+| ↳ | `&#8627;` | 21b3 | Useful sign to illustrate a child-to-parent (sub-list) relation in plane text document | Symbole utile pour illustré le lien de parenté d'une sous-liste dans un document texte |
+| ↴ | `&#8628;` | 21b4 | - | - |
 | ↵ | `&crarr;` | 21b5 | Return sign as illustrated in hidden caracters; Arrow with square corner leftwards; HTML break line icon | Symbole utilisé pour identifier un retour de ligne |
+| ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente |
+| ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante |
 | ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur |
 | ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur |
-| ↦ | | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite |
-| ↤ | | 21a4 | Tab key, left indentation | Touche de tabulation vers la gauche |
+| ↦ | `&#8614;` | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite |
+| ↤ | `&#8612;` | 21a4 | Tab key, left indentation | Touche de tabulation vers la gauche |
 
 ## Caractères mathématiques
 
