@@ -48,7 +48,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | – | `&ndash;` | 2013 | EN Dash (medium hyphen) | Trait d’union moyen |
 | — | `&mdash;` | 2014 | EM Dash (large hyphen) | Trait d’union large |
 | ◊ | `&loz;`| 25ca | Lozenge | Losange |
-| ♦ | `&diams;` | 2662 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
+| ♦ | `&diams;` | 2662 | Black Heart Suit | Carreaux _(jeux de cartes)_ |
 | ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
 | ♠ | `&spades;` | 2664 | Black Spade Suit | Piques _(jeux de cartes)_ |
 | ♣ | `&clubs;` | 2667 | Black Club Suit | Trèfles (jeux de cartes)
