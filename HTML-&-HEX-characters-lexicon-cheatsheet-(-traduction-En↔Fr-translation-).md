@@ -200,6 +200,8 @@ There are a lot of icon libraries out there that allow the integrations of graph
 
 # Useful combinations
 
+| 1 | 2 | 3 |
+| :---: | :---: | :---: |
 | ‥➥ | « » | “” |
 
 **Notes**
