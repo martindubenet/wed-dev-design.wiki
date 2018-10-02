@@ -200,9 +200,9 @@ There are a lot of icon libraries out there that allow the integrations of graph
 
 # Useful combinations
 
-| 1 | 2 | 3 |
-| :---: | :---: | :---: |
-| ‥➥ | « » | “” |
+| 1 | 2 | 3 | 4 |
+| :---: | :---: | :---: | :---: |
+| … | ‥➥ | « » | “” |
 
 **Notes**
 * _How to render [HTML table in Markdown](https://help.github.com/articles/organizing-information-with-tables/)_
