@@ -39,8 +39,14 @@ It only covers the most common items, and tries to guess sensible defaults.
 
 The trailing `-D` at the end of command lines is to identify it as part of "devDependency"
 
+#### On at a time
+
     $ npm install autoprefixer -D
     $ npm install clean-css -D
     $ npm install node-sass -D
     $ npm install postcss -D
     $ npm install stylelint -D
+
+#### Or all at once
+
+    npm install node-sass clean-css-cli autoprefixer postcss-cli stylelint stylelint-scss stylelint-order stylelint-config-standard stylelint-config-recommended-scss watch -D && npm install bootstrap@4.1.3
