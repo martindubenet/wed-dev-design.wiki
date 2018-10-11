@@ -8,6 +8,7 @@
             "fancy-log": "latest",
             "gulp-concat": "latest",
             "gulp-connect": "latest",
+            "gulp-sourcemaps": "lastest",
             "gulp-sass": "latest",
             "gulp-uglify": "latest"
         }
