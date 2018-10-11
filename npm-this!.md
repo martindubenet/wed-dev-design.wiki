@@ -119,8 +119,27 @@ Now the tools are configured and we can run some scripts… but first we need so
     $ cd style
     $ mkdir src
     $ cd src
-    $ touch main.scss
+    $ touch import.scss
     $ touch _bootstrap4.variables.scss
-    $ touch _site.colors.scss
-    $ touch _site.grid.scss
+    $ touch _main.variables.scss
+    $ touch _main.layout.scss
+    $ mkdir layout
+    $ cd layout
+    $ touch _main-header.scss
+    $ touch _main-footer.scss
+
+# Set-up stylesheets
+
+## Edit `import.scss`
+
+    /*
+     * IMPORT
+     * Load
+     */
+
+    @import '_main.variables';
+    @import '_bootstrap4.variables'; // load bootstrap sources within the project
+    @import '_main.layout';
+    @import 'layout/_main-header';
+    @import 'layout/_main-footer';
 
