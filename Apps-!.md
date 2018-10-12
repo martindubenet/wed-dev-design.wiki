@@ -50,7 +50,7 @@
 ### Linux stuff on Windows
 
 * Bash emulator that emulate the UX of Linux Terminal:
-  * [MINGW64](https://mingw-w64.org/) _included by default within the installer if [Git for Windows](https://git-scm.com/download/win).
+  * [Git Bash (MINGW64)](https://mingw-w64.org/) _included by default within the installer if [Git for Windows](https://git-scm.com/download/win)_.
   * Optionals emulator
     * [cmder](http://cmder.net/)
     * [Git for Windows](https://gitforwindows.org/)
