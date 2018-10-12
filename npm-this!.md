@@ -1,4 +1,4 @@
-> This is a simple tutorial to refer as a vanilla set-up guide for a new bootstrap (v.4) project.
+> This is a simple tutorial to refer as a vanilla set-up guide for a new bootstrap (v.4) project.  
 > Tutorial reference: [How to customize Bootstrap v4 using node packages](https://medium.com/afosto/how-to-setup-a-bootstrap-project-like-bootstrap-does-it-3825a726b09a)
 
 # $ command lines
@@ -36,12 +36,12 @@ It only covers the most common items, and tries to guess sensible defaults.
 
 `$ npm install <package_name> -D`.
 
-The trailing `-D` at the end of command lines is to identify it as part of "devDependency"
+> _Note: The trailing `-D` at the end of command lines is to identify it as part of `devDependency` set_
 
 #### On at a time
 
+    $ npm install bootstrap@4.1.3
     $ npm install autoprefixer -D
-    $ npm install bootstrap -D
     $ npm install clean-css -D
     $ npm install node-sass -D
     $ npm install postcss -D
