@@ -111,7 +111,7 @@ Copy/Paste this code:
         }
     })
 
-Now the tools are configured and we can run some scripts… but first we need some scss files. Easiest way, simply add a directory for the scss files and create `main.scss` where you will import all stylesheets, including Bootstrap from _node_modules_, and other project related stylesheet files. In that file import the bootstrap source files from the :
+Now the tools are configured and we can run some scripts… but first we need some scss files. Easiest way, simply add a directory for the scss files and create `import.scss` where you will import all stylesheets, including Bootstrap from _node_modules_, and other project related stylesheet files. In that file import the bootstrap source files from the :
 
     $ mkdir assets
     $ cd assets
@@ -119,14 +119,10 @@ Now the tools are configured and we can run some scripts… but first we need so
     $ cd style
     $ mkdir src
     $ cd src
-    $ touch import.scss
-    $ touch _bootstrap4.variables.scss
-    $ touch _main.variables.scss
-    $ touch _main.layout.scss
+    $ touch import.scss _bootstrap4.variables.scss _main.variables.scss _main.layout.scss
     $ mkdir layout
     $ cd layout
-    $ touch _main-header.scss
-    $ touch _main-footer.scss
+    $ touch _main-header.scss _main-footer.scss
 
 # Set-up stylesheets
 
