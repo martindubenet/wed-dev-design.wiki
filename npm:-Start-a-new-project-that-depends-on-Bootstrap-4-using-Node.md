@@ -1,5 +1,5 @@
 > This is a simple tutorial to refer as a vanilla set-up guide for a new bootstrap (v.4) project.  
-> Tutorial reference: [How to customize Bootstrap v4 using node packages](https://medium.com/afosto/how-to-setup-a-bootstrap-project-like-bootstrap-does-it-3825a726b09a)
+> Tutorial references: [_How to customize Bootstrap v4 using node packages_](https://medium.com/afosto/how-to-setup-a-bootstrap-project-like-bootstrap-does-it-3825a726b09a) and [_Installing Bootstrap 4 Tutorial_](https://coursetro.com/posts/design/72/Installing-Bootstrap-4-Tutorial)
 
 # $ command lines
 
