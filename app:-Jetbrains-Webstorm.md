@@ -7,6 +7,18 @@
 | Settings _(preferences)_ | `[Ctrl]`+`[Alt]`+`[S]` |
 | Terminal window | `[Alt]`+`[F12]` |
 
+## Customized shortcuts
+
+1. Open the Settings window `[Ctrl]+[Alt]+[S]` and go to `Keymap` (2nd from the left meanu).
+2. Search for an available action from the list.
+3. Click it and chose `Edit` from the contextual menu.
+4. Then do your desired _key combination_ on the keyboard.
+4. Click `Apply`and `Save`.
+
+| Keymap | Key combination | Description |
+| --- | --- | --- |
+| Select in Project View | `[Alt]+[V]` | Show the active file in the _Project_ view |
+
 ***
 
 # Webstorms's required settings for projects
