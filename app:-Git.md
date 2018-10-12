@@ -1,13 +1,48 @@
+# Download and install Git: 
+
+* https://git-scm.com/downloads
+
+### Add custom Alias for my Git commands
+
+**Via Bash Terminal**
+
+    $ git config --global alias.chc checkout
+    $ git config --global alias.get pull
+    $ git config --global alias.ss status
+    $ git config --global alias.sth stash
+    $ git config --global alias.stc stash clear
+    $ git config --global alias.stp stash pop
+    $ git config --global alias.lg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"
+    $ git config --global alias.type 'cat-file -t'
+    $ git config --global alias.dump 'cat-file -p'
+
+**Or by editing the global _git config_ file on workstation located at the root of my User profil**
+
+* `~/.gitconfig`
+* Windows: `/c/Users/<UserName>/.gitconfig`
+
+![Git For Windows logo](https://avatars2.githubusercontent.com/u/4571183?s=400&v=4)
+
+# Git Bash (MINGW64) : Linux Terminal on Windows PC
+
+_**Git Bash**_ is a free application developped by GitHub as part of the [Git For Windows application](https://git-for-windows.github.io/). It is a BASH emulator that allow you to run Git from command lines just like the "git" command in LINUX and UNIX environments (Mac OS) Terminal. There for I'll use the term "_Bash Terminal_" when refering to Git Bash.
+
+* https://mingw-w64.org/
+
+Both of those Git solutions will install *Git Bash* by default:
+* https://git-scm.com/download/win
+* https://git-for-windows.github.io/
+
+
+***
+
+
 ![Git logo](https://cdn.iconscout.com/public/images/icon/free/png-128/git-logo-brand-development-tools-322097ca78b51b0f-128x128.png)
 
 # Git app set-up for GitHub
 
 **Mac OS users**, first you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some king of obscure modification that will allow Git to work properly.
 <https://developer.apple.com/xcode/>
-
-### Download and install Git: 
-
-* <https://git-scm.com/downloads>
 
 ### Config your Git using Terminal
 
@@ -32,16 +67,3 @@ Chronological steps to manage files (when everything goes OK)
     $ git commit -m 'ton commentaire'
     $ git push -u origin master
     $ git log
-
-![Git For Windows logo](https://avatars2.githubusercontent.com/u/4571183?s=400&v=4)
-
-# Git Bash (MINGW64) : Linux Terminal on Windows PC
-
-_**Git Bash**_ is a free application developped by GitHub as part of the [Git For Windows application](https://git-for-windows.github.io/). It is a BASH emulator that allow you to run Git from command lines just like the "git" command in LINUX and UNIX environments (Mac OS) Terminal. There for I'll use the term "_Bash Terminal_" when refering to Git Bash.
-
-* https://mingw-w64.org/
-
-Both of those Git solutions will install *Git Bash* by default:
-* https://git-scm.com/download/win
-* https://git-for-windows.github.io/
-
