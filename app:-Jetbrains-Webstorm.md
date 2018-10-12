@@ -1,3 +1,12 @@
+# Webstorms's useful shorcuts
+
+| Description | Key combination |
+| --- | --- |
+| Comment the line | *[Ctrl]+[/]*
+| Comment the (multi-line) selection | *[Ctrl]+[/]+[Shift]* |
+
+***
+
 > The following settings for _Webstorm 2017.1.4_ are based on workstation requirements by Videotron.com TI Web front-end dev team.
 
 # Webstorms's required settings for any projects
