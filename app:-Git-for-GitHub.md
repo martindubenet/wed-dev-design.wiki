@@ -35,9 +35,13 @@ Chronological steps to manage files (when everything goes OK)
 
 ![Git For Windows logo](https://avatars2.githubusercontent.com/u/4571183?s=400&v=4)
 
-# Git Bash : Linux Terminal on Windows PC
+# Git Bash (MINGW64) : Linux Terminal on Windows PC
 
 _**Git Bash**_ is a free application developped by GitHub as part of the [Git For Windows application](https://git-for-windows.github.io/). It is a BASH emulator that allow you to run Git from command lines just like the "git" command in LINUX and UNIX environments (Mac OS) Terminal. There for I'll use the term "_Bash Terminal_" when refering to Git Bash.
 
-Download: <https://git-for-windows.github.io/>
+* https://mingw-w64.org/
+
+Both of those Git solutions will install *Git Bash* by default:
+* https://git-scm.com/download/win
+* https://git-for-windows.github.io/
 
