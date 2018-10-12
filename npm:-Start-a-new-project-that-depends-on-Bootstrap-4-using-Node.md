@@ -59,7 +59,8 @@ Since jQuery is required by Bootstrap but is available via [Google's Developpers
 
 Load it as you want it:
 
-* https://developers.google.com/speed/libraries/#jquery : `<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>`
+* https://developers.google.com/speed/libraries/#jquery :  
+`<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>`
 * Or using *npm* : `$ npm install jquery -D`
 
 # Configuring the tools
