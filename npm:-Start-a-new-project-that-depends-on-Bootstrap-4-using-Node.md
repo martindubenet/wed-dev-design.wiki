@@ -51,6 +51,8 @@ It only covers the most common items, and tries to guess sensible defaults.
 
     npm install node-sass clean-css-cli autoprefixer postcss-cli stylelint stylelint-scss stylelint-order stylelint-config-standard stylelint-config-recommended-scss watch -D && npm install bootstrap@4.1.3
 
+> Note: This [browser-sync](https://www.npmjs.com/package/browser-sync) paclkage will setup a static server and allow us to designate when the browser reloads as we save files. Since it was not part of the initial tutorial I'll need to test if it conflicts with the other packages listed above.
+
 ### jQuery required
 
 Since jQuery is required by Bootstrap but is available via [Google's Developpers Library CDN](https://developers.google.com/speed/libraries/#jquery) it is usualy a good practice to load in the the `<head>` on the HTML templates instead of loading it as an npm dependency.
