@@ -1,7 +1,5 @@
-This is a simple tutorial to refer as a vanilla set-up guide for a new bootstrap (v.4) project.
-Tutorial reference:
-
-* medium.com/afosto/how-to-setup-a-bootstrap-project-like-bootstrap-does-it-3825a726b09aReference
+> This is a simple tutorial to refer as a vanilla set-up guide for a new bootstrap (v.4) project.
+> Tutorial reference: [How to customize Bootstrap v4 using node packages](https://medium.com/afosto/how-to-setup-a-bootstrap-project-like-bootstrap-does-it-3825a726b09a)
 
 # $ command lines
 
@@ -30,10 +28,11 @@ It only covers the most common items, and tries to guess sensible defaults.
 ## Add npm dependencies
 
 1. [autoprefixer](https://www.npmjs.com/package/autoprefixer) to add prefixes where needed.
-2. [clean-css](https://www.npmjs.com/package/clean-css) to create minified versions.
-3. [node-sass](https://www.npmjs.com/package/node-sass) to compile scss/Sass to css.
-4. [postcss](https://www.npmjs.com/package/postcss) to actually use autoprefixer.
-5. [stylelint](https://www.npmjs.com/package/stylelint) to check the code for mistakes.
+2. [Bootstrap](https://www.npmjs.com/package/bootstrap) the latest version 4.x.
+3. [clean-css](https://www.npmjs.com/package/clean-css) to create minified versions.
+4. [node-sass](https://www.npmjs.com/package/node-sass) to compile scss/Sass to css.
+5. [postcss](https://www.npmjs.com/package/postcss) to actually use autoprefixer.
+6. [stylelint](https://www.npmjs.com/package/stylelint) to check the code for mistakes.
 
 `$ npm install <package_name> -D`.
 
@@ -42,6 +41,7 @@ The trailing `-D` at the end of command lines is to identify it as part of "devD
 #### On at a time
 
     $ npm install autoprefixer -D
+    $ npm install bootstrap -D
     $ npm install clean-css -D
     $ npm install node-sass -D
     $ npm install postcss -D
