@@ -1,0 +1,13 @@
+The following settings for _Webstorm 2017.1.4_ are based on workstation requirements by Videotron.com TI Web front-end dev team.
+
+# Webstorms's required settings for any projects
+
+## [_Specifying path to ESLint package correctly_](https://www.jetbrains.com/help/webstorm/eslint.html)
+
+1. Open Webstorms's **Terminal window** `[Alt]+[F12]`.
+> *Note: No need to change directory, it should open within you project's root directory.*
+2. Type command line `npm install eslint --save-dev`
+3. Open the **Settings window** `[Ctrl]+[Alt]+[S]`, Extend the *Languages and Frameworks ➥ JavaScript ➥ Code Quality ➥ ESLint*
+5. From the ESLint setting window;
+5.1. Check the **_Enable_** option
+5.2. Specify the path to the `node_modules/eslint` that you just installed in the project with the command line (step 2 above).
