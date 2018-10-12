@@ -2,8 +2,8 @@
 
 | Description | Key combination |
 | --- | --- |
-| Comment the line | *[Ctrl]+[/]*
-| Comment the (multi-line) selection | *[Ctrl]+[/]+[Shift]* |
+| Comment the line | `[Ctrl]`+`[/]` |
+| Comment the (multi-line) selection | `[Ctrl]`+`[/]`+`[Shift]` |
 
 ***
 
