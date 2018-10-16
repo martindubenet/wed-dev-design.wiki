@@ -29,7 +29,7 @@
 
 ### Design tools on OSX
 
-* [Sketch App](https://www.sketchapp.com/)
+* [Sketch App](https://www.sketchapp.com/) or [Affinity Dersigner](https://affinity.serif.com/en-us/designer/desktop/) for desktop.
 
 ## For Windows OS workstations
 
