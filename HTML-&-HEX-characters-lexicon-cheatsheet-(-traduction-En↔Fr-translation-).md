@@ -25,6 +25,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | Sign | HTML | HEX | English description | Description française |
 | :---: | :---: | :---: | --- | --- |
 | ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc |
+| * | `&ast;` | 002a | Asterisk, Star | Astérisque |
 | # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon |
 | ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation |
 | ? | `&quest;` | 003f | Question mark | Point d’interrogation |
@@ -184,6 +185,7 @@ Lettres accentuées couramment utilisées en français
 
 ### References
 
+* https://www.toptal.com/designers/htmlarrows/punctuation/
 * http://graphemica.com/
 * https://glyphsearch.com/
 * https://en.wikipedia.org/wiki/List_of_Unicode_characters
