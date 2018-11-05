@@ -7,7 +7,7 @@
 | ? | - | **Affichage des enfants** | Répertorier tous les enfants d'une page (et peut-être leurs enfants). |
 | ? | - | **Arborescence de page** | Affiche l'arborescence des pages. |
 | ? | - | **Sommaire** | Crée une table des matières pour la page en cours en fonction des en-têtes de la page. |
-| **Embed** | - | **Extrait** | Marquer une section d'une page en tant qu'extrait des résumés des pages. |
+| **Excerpt** | - | **Extrait** | Marquer une section d'une page en tant qu'extrait des résumés des pages. |
 | **Embed Excerpt** | - | **Inclusion d'extrait** | Inclure l'extrait d'une page dans une autre page. |
 
 ### Alert containers
