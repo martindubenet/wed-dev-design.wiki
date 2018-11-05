@@ -1,5 +1,3 @@
-# Confluence Cloud
-
 ## Macros 
 
 ### Useful for template layouts
