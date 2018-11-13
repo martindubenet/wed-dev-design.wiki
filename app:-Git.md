@@ -36,7 +36,7 @@ Both of those Git solutions will install *Git Bash* by default:
 ### Group multiple terminal windows as TABs within a single app
 
 * https://conemu.github.io/
-** [https://conemu.github.io/en/SplitScreen.html](SplitScreen options in « _Create new console_ » dialog)
+* [SplitScreen options in « _Create new console_ » dialog](https://conemu.github.io/en/SplitScreen.html)
 
 
 ***
