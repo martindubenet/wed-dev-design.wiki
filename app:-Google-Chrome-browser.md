@@ -15,9 +15,9 @@
 
 ### Screenshot extensions
 
-- [Awesome Screenshot](https://chrome.google.com/webstore/detail/awesome-screenshot-screen/nlipoenfbbikpbjkfpfillcgkoblgpmj?hl=en-US&utm_source=chrome-ntp-launcher)
-- [Fireshot](https://chrome.google.com/webstore/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg?hl=en)
-- [Page Screenshot](https://chrome.google.com/webstore/detail/page-screenshot/aoifpkjpdcfpdphnncjhgljdhpolajii?hl=en-US&utm_source=chrome-ntp-launcher)
+* [Awesome Screenshot](https://chrome.google.com/webstore/detail/awesome-screenshot-screen/nlipoenfbbikpbjkfpfillcgkoblgpmj?hl=en-US&utm_source=chrome-ntp-launcher)
+* [Fireshot](https://chrome.google.com/webstore/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg?hl=en)
+  * Nomenclature model: `%y%m%d_%Hh%M • %t.%S`
 
 ### Rulers
 
