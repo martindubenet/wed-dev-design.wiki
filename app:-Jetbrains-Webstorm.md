@@ -6,6 +6,9 @@
 | Comment the (multi-line) selection | `[Ctrl]`+`[/]`+`[Shift]` |
 | Settings _(preferences)_ | `[Ctrl]`+`[Alt]`+`[S]` |
 | Terminal window | `[Alt]`+`[F12]` |
+| VCS: git Pull | `[Ctrl]`+`[T]` |
+| VCS: git Commit | `[Ctrl]`+`[K]` |
+| VCS: git Compare | `[Ctrl]`+`[D]` |
 
 ## Customized shortcuts
 
