@@ -118,7 +118,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ↵ | `&crarr;` | 21b5 | Return sign as illustrated in hidden caracters; Arrow with square corner leftwards; HTML break line icon | Symbole utilisé pour identifier un retour de ligne |
 | ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente |
 | ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante |
-| ➥ | `&#10149;` | 27a5 | Heavy black down right arrow | Grosse flèche grasse pointant en bas à droite |
+| ➥ | `&#10149;` | 27a5 | Heavy black down right arrow. Sub list | Grosse flèche grasse pointant en bas à droite. Sous liste |
 | ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur |
 | ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur |
 | ↦ | `&#8614;` | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite |
