@@ -10,7 +10,7 @@ How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SAS
         <p class="main-style__child-style">Child within main style example</p>
     </div>
 
-### How does it traduce in SASS.scss
+### How does it translate in SASS.scss
 
     .main-style {
         color: gray;
