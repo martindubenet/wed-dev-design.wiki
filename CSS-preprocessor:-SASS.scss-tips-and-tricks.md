@@ -1,5 +1,30 @@
 # Tips and Tricks
 
+## `BEM my SCSS`
+
+How to style BEM type of class
+
+### HTML
+
+    <p class="main-style">Main style example</p>
+    <p class="main-style--variant-style">Variant style example</p>
+    <div class="main-style">
+        <p class="main-style__child-style">Child within main style example</p>
+    </div>
+
+### How does it traduce in SASS.scss
+
+    .main-style {
+        color: gray;
+        //
+        &--variant-style {
+            color: orange;
+        }
+        &__child-style {
+            color: blue;
+        }
+    }
+
 ## `At Root`
 
 « @at-root » to combine a unique class to different HTML tags at the same time.
