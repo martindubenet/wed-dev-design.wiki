@@ -1,6 +1,4 @@
-# Tips and Tricks
-
-## `BEM my SCSS`
+# `BEM my SCSS`
 
 How to style BEM type of class
 
@@ -25,7 +23,7 @@ How to style BEM type of class
         }
     }
 
-## `At Root`
+# `At Root`
 
 « @at-root » to combine a unique class to different HTML tags at the same time.
 
