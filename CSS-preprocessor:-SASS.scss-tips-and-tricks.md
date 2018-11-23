@@ -23,7 +23,7 @@ How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SAS
         }
     }
 
-# `At Root`
+# At Root
 
 « @at-root » to combine a unique class to different HTML tags at the same time.
 
