@@ -1,6 +1,6 @@
-# `BEM my SCSS`
+# BEM my SCSS
 
-How to style BEM type of class
+How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SASS preprocessor stylesheets
 
 ### HTML
 
