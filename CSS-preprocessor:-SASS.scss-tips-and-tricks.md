@@ -56,7 +56,7 @@ How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SAS
         }                                 }
     }
 
-# Looping through with @each
+# Looping through an array with `@each`
 
 This loop is to assign any color from Bootstrap Theme to a custom call
 
