@@ -84,7 +84,7 @@ This loop is to assign any color from Bootstrap Theme to a custom call
     //
     .icon {
       // <i.icon-arrow-to-right>,
-      // <iicon-arrow-to-left>
+      // <i.icon-arrow-to-left>
       &-arrow-to {
         &-right {
           @include arrow-setup(5px, 2px);
