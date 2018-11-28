@@ -73,8 +73,9 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 ## CSS arrows
 
     @mixin arrow-setup($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
-      @include size($size);
       display: inline-block;
+      width: $size;
+      height: $size;
       padding: $padding;
       border: solid blue;
       border-width: 0 $borderWidth $borderWidth 0;
