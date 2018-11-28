@@ -55,3 +55,15 @@ How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SAS
             text-decoration: none;            text-decoration: none;
         }                                 }
     }
+
+# Looping through with @each
+
+This loop is to assign any color from Bootstrap Theme to a custom call
+
+    @each $themeColor, $value in $theme-colors {
+      .link-hover--#{$themeColor} {
+        @include hover-focus(){
+          color: $value !important;
+        }
+      }
+    }
