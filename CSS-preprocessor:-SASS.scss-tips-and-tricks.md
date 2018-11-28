@@ -67,3 +67,31 @@ This loop is to assign any color from Bootstrap Theme to a custom call
         }
       }
     }
+
+# Useful mixins
+
+## CSS arrows
+
+    @mixin arrow-setup($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
+      @include size($size);
+      display: inline-block;
+      padding: $padding;
+      border: solid blue;
+      border-width: 0 $borderWidth $borderWidth 0;
+      transform: rotate($rotation);
+    }
+    //
+    .icon {
+      // <i.icon-arrow-to-right>,
+      // <iicon-arrow-to-left>
+      &-arrow-to {
+        &-right {
+          @include arrow-setup(5px, 2px);
+          margin-left: 0.75rem;
+        }
+        &-left {
+          @include arrow-setup(5px, 2px, 135deg);
+          margin-right: 0.75rem;
+        }
+      }
+    }
