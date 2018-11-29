@@ -4,7 +4,7 @@
 
 ## Git configurations
 
-### « `LF` » vs « `CRLF` » message: Fix the line ending character `¶`
+### « `LF` » vs « `CRLF` » message: Fix the line ending character `¶` on Windows OS
 
     $ git config --global core.autocrlf false
 
