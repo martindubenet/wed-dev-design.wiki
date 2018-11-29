@@ -12,7 +12,7 @@
     $ git config --global alias.save stash
     $ git config --global alias.saved stash pop
     $ git config --global alias.csaved stash clear
-    $ git config --global alias.lg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"
+    $ git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"
     $ git config --global alias.type 'cat-file -t'
     $ git config --global alias.dump 'cat-file -p'
 
