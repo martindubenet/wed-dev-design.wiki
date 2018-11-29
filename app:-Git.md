@@ -2,6 +2,12 @@
 
 * https://git-scm.com/downloads
 
+## Git configurations
+
+### « `LF` » vs « `CRLF` » message: Fix the line ending character `¶`
+
+    $ git config --global core.autocrlf false
+
 ### Add custom Alias for my Git commands
 
 **Via Bash Terminal**
