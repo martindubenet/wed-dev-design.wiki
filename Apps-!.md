@@ -10,8 +10,9 @@
   * [Java](https://www.java.com/en/download/manual.jsp)
   * [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/en/)
 1. [NodeJS](https://nodejs.org/en/download/)
-  * To update to latest **npm** version : `npm install npm@latest -g`
 2. [GulpJS](/gulpjs/gulp/blob/master/docs/getting-started/1-quick-start.md)
+
+> To update to latest **npm** version : `npm install npm@latest -g`
 
 ## Design tools
 
