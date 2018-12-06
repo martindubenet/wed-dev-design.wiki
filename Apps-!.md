@@ -48,7 +48,7 @@
 * [Ant Renamer](http://www.antp.be/software/renamer) : Batch renaming files.
 * [Color Picker](http://www.colorschemer.com/colorpix_info.php) : Floating color picker with magnafier.
 * [Greenshot](http://getgreenshot.org/) : Screenshot capture and edit tool.
-* [Pure Text](https://stevemiller.net/puretext/) : Clean text formating from clipboard copied text contents.
+* [Pure Text](https://www.microsoft.com/en-ca/p/puretext/9pkjv6319qtl?ocid=badge&rtc=1&activetab=pivot:overviewtab) : Clean text formating from clipboard copied text contents.
 
 ### Linux stuff on Windows
 
