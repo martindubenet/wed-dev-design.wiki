@@ -44,6 +44,12 @@ Both of those Git solutions will install *Git Bash* by default:
 * https://conemu.github.io/
   * [SplitScreen options in « _Create new console_ » dialog](https://conemu.github.io/en/SplitScreen.html)
 
+## Where is my Git
+
+To know where your `git.exe` is located on your workstation type this:
+
+    cd / && pwd -W
+
 
 ***
 
