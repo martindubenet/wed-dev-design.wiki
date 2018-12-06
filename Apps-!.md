@@ -12,7 +12,7 @@
 1. [NodeJS](https://nodejs.org/en/download/)
 2. [GulpJS](/gulpjs/gulp/blob/master/docs/getting-started/1-quick-start.md)
 
-> To update to latest **npm** version : `npm install npm@latest -g`
+> To update to latest [npm](https://www.npmjs.com/get-npm) version : `npm install npm@latest -g`
 
 ## Design tools
 
