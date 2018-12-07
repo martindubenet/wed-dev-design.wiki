@@ -39,7 +39,6 @@ From top menu bar: File > Preferences > Settings
 * [Class autocomplete for HTML](https://marketplace.visualstudio.com/items?itemName=AESSoft.aessoft-class-autocomplete)
 * [Color Info](https://marketplace.visualstudio.com/items?itemName=bierner.color-info)
 * [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple)
-* [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 * [HTML Boilerplate](https://marketplace.visualstudio.com/items?itemName=sidthesloth.html5-boilerplate)
 * [HTML CSS Support](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css)
 * [HTMLHint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint)
@@ -48,10 +47,7 @@ From top menu bar: File > Preferences > Settings
 * [Output Colorizer](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer)
 * [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
 * [Placeholder Images](https://marketplace.visualstudio.com/items?itemName=JakeWilson.vscode-placeholder-images)
-* [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
 * [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server)
-* [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
-* [Sass Variables Helper](https://marketplace.visualstudio.com/items?itemName=Nkzq.sass-variables-helper)
 * [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
 * [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
 
@@ -60,6 +56,7 @@ From top menu bar: File > Preferences > Settings
 * [Less IntelliSense](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-less)
 * [Live SASS Compiler](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass)
 * [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
+* [Sass Variables Helper](https://marketplace.visualstudio.com/items?itemName=Nkzq.sass-variables-helper)
 
 ## Source control
 
@@ -72,6 +69,11 @@ From top menu bar: File > Preferences > Settings
 ### Java
 
 * [Language Support for Java™ by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.java)
+
+### PHP
+
+* [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
+* [Twig](https://marketplace.visualstudio.com/items?itemName=whatwedo.twig)
 
 ### TFS
 
