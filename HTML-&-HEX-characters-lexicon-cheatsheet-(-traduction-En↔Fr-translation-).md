@@ -7,9 +7,9 @@
 
 ##### Common coding brackets as HTML characters
 
-| ( ) | < > | { } | [ ] |
-| :---: | :---: | :---: | :---: |
-| `&#40; &#41;` | `&lt; &gt;` | `&#123; &#125;` | `&#91; &#93;` |
+| ( ) | < > | { } | [ ] | `<`div class=""`><`/div`>` |
+| :---: | :---: | :---: | :---: | :---: |
+| `&#40; &#41;` | `&lt; &gt;` | `&#123; &#125;` | `&#91; &#93;` | `&lt;div class=""&gt;&lt;/div&gt;` |
 
 ##### Quotation marks (_différents guillemets_)
 
