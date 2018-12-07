@@ -7,9 +7,9 @@
 
 ##### Common coding brackets as HTML characters
 
-| < > | { } | [ ] |
-| :---: | :---: | :---: |
-| `&lt; &gt;` | `&#123; &#125;` | `&#91; &#93;` |
+| ( ) | < > | { } | [ ] |
+| :---: | :---: | :---: | :---: |
+| `&#40; &#41;` | `&lt; &gt;` | `&#123; &#125;` | `&#91; &#93;` |
 
 ##### Quotation marks (_différents guillemets_)
 
@@ -91,7 +91,9 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | \ | `&#92;` | 005c | Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée |
 | _pipe_  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
 | ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales |
-| [ | `&#91;` | 005b | Left opening square bracket (left) | Crochet gauche d’ouverture |
+| ( | `&#40;` | 0028 | Left opening parenthesis | Parenthése gauche d’ouverture |
+| ) | `&#41;` | 0029 | Right closing parenthesis | Parenthése droite de fermeture |
+| [ | `&#91;` | 005b | Left opening square bracket | Crochet gauche d’ouverture |
 | ] | `&#93;` | 005d | Right closing square bracket | Crochet droit de fermeture |
 | { | `&#123;`| 007b | Left curly bracket, Opening brace | Accolade gauche d’ouverture |
 | } | `&#125;` | 007d | Right curly bracket, Closing brace | Accolade droite de fermeture |
