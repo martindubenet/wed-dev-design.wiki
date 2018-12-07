@@ -5,17 +5,17 @@
 
 ### Common sets of characters
 
-#### Quotation marks (_différents guillemets_)
+##### Common coding brackets as HTML characters
+
+| < > | { } | [ ] |
+| :---: | :---: | :---: |
+| `&lt; &gt;` | `&#123; &#125;` | `&#91; &#93;` |
+
+##### Quotation marks (_différents guillemets_)
 
 | WYSIWYG string | Coding quotes | English quotes | French quotes |
 | :---: | :---: | :---: | :---: |
 |  `<q>&hellip;</q>` | `'…'` | “…” | « … » |
-
-#### Common coding brackets
-
-| `<` `>` | `{` `}` | `[` `]` |
-| :---: | :---: | :---: |
-| `&lt; &gt;` | `&#123; &#125;` | `&#91; &#93;` |
 
 Read more regarding [styling `<q>` quotation marks for multi-languages websites](http://www.martindube.net/web-user-interface/styling-quote-from-quotation-marks-to-guillemets-comillas/) on my blog.
 
