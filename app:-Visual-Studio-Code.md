@@ -15,6 +15,8 @@ From top menu bar: File > Preferences > Settings
         "editor.wordWrap": "on",
         "html.format.wrapLineLength": 0,
         "window.zoomLevel": 1,
+        "git.autofetch": true,
+        "git.fetchOnPull": true,
         "workbench.welcome.enabled": "newUntitledFile"
     }
 
@@ -37,6 +39,7 @@ From top menu bar: File > Preferences > Settings
 * [Class autocomplete for HTML](https://marketplace.visualstudio.com/items?itemName=AESSoft.aessoft-class-autocomplete)
 * [Color Info](https://marketplace.visualstudio.com/items?itemName=bierner.color-info)
 * [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple)
+* [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 * [HTML Boilerplate](https://marketplace.visualstudio.com/items?itemName=sidthesloth.html5-boilerplate)
 * [HTML CSS Support](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css)
 * [HTMLHint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint)
