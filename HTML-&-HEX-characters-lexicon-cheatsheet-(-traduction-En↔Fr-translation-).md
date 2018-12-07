@@ -3,10 +3,19 @@
 
 ## Tips and Tricks
 
-### Different quotation marks (_différents guillemets_)
-| WYSIWYG string | Coding quotes | English quotes | French quotes |  Ellipse within HTML `<`braquets`>` |
-| :---: | :---: | :---: | :---: | :---: |
-| `<q>&hellip;</q>` | `'…'` | “…” | « … » | `&lt;&hellip;&gt;` |
+### Common sets of characters
+
+#### Quotation marks (_différents guillemets_)
+
+| WYSIWYG string | Coding quotes | English quotes | French quotes |
+| :---: | :---: | :---: | :---: |
+|  `<q>&hellip;</q>` | `'…'` | “…” | « … » |
+
+#### Common coding brackets
+
+| `<` `>` | `{` `}` | `[` `]` |
+| :---: | :---: | :---: |
+| `&lt; &gt;` | `&#123; &#125;` | `&#91; &#93;` |
 
 Read more regarding [styling `<q>` quotation marks for multi-languages websites](http://www.martindube.net/web-user-interface/styling-quote-from-quotation-marks-to-guillemets-comillas/) on my blog.
 
