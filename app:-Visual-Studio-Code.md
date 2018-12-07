@@ -61,6 +61,10 @@ From top menu bar: File > Preferences > Settings
 * [Git Project Manager](https://marketplace.visualstudio.com/items?itemName=felipecaputo.git-project-manager)
 * [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 
+### Java
+
+* [Language Support for Java™ by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.java)
+
 ### TFS
 
 * [Visual Studio Team Services](https://marketplace.visualstudio.com/items?itemName=ms-vsts.team)
