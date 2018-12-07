@@ -14,8 +14,8 @@ From top menu bar: File > Preferences > Settings
         "editor.renderWhitespace": "boundary",
         "editor.wordWrap": "on",
         "html.format.wrapLineLength": 0,
-        "window.zoomLevel": -1,
-        "workbench.welcome.enabled": false
+        "window.zoomLevel": 1,
+        "workbench.welcome.enabled": "newUntitledFile"
     }
 
 # Shortcuts
