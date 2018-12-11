@@ -24,6 +24,11 @@
 
 ***
 
+# Plugins
+
+* [Autoscroll Save](https://plugins.jetbrains.com/plugin/7575-autoscroll-save)
+* [Markdown](https://plugins.jetbrains.com/plugin/7896-markdown-navigator)
+
 # Webstorms's required settings for projects
 
 The following settings for _Webstorm 2017.1.4_ are based on workstation requirements by Videotron.com TI Web front-end dev team.
