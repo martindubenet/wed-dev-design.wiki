@@ -26,8 +26,8 @@
 
 * [Typora.io](https://typora.io) : Markdown`.md` file editor FREE for all OS (Windows, Linux & _BETA MacOS_)
 * [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
-* [Visual Studio Code](/smartdub/wed-dev/wiki/app:-Visual-Studio-Code) : Source code editor from Microsoft.
-* [Webstorm](/smartdub/wed-dev/wiki/app:-Jetbrains-Webstorm) : Source code editor from jetBrains.
+* [Visual Studio Code](/smartdub/wed-dev/wiki/app:-Visual-Studio-Code) : FREE source code editor from Microsoft.
+* [Webstorm](/smartdub/wed-dev/wiki/app:-Jetbrains-Webstorm) : 120$/year (USD) source code editor from jetBrains.
 
 ## For Mac OS workstations
 
