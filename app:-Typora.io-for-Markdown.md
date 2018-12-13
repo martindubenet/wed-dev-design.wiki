@@ -6,7 +6,8 @@ This is a free Open Source, multi OS (Linux, Mac, Windows), BETA application tha
 
 ## Tips and Tricks
 
-1. Typora menu ➥ View ➥ **Show Status Bar** _(left side bar)_
-2. Typora menu ➥ File ➥ Preference `[Ctrl]+[,]` ➥ #Editor / ##**Spell Check**
-3. Typora menu ➥ File ➥ Preference `[Ctrl]+[,]` ➥ #System / ##**Language**
-4. Typora menu ➥ File ➥ Preference `[Ctrl]+[,]` ➥ #System / ##Update ☑ **Check updates automatically**
+* Typora menu ➥ View ➥ **Show Status Bar** _(left side bar)_
+* Typora menu ➥ File ➥ Preference `[Ctrl]+[,]` ➥ 
+  * Editor ➥ **Spell Check**
+  * System ➥ **Language**
+  * System ➥ Update ➥ ☑ **Check updates automatically**
