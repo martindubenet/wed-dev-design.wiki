@@ -89,7 +89,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ® | `&reg;` | | Registered | _Enregistré_ |
 | / | `&#47;` | 002f | Slash, Forward slash mark, Solidus | Barre oblique |
 | \ | `&#92;` | 005c | Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée |
-| _pipe_  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
+| \|  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
 | ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales |
 | ( | `&#40;` | 0028 | Left opening parenthesis | Parenthése gauche d’ouverture |
 | ) | `&#41;` | 0029 | Right closing parenthesis | Parenthése droite de fermeture |
