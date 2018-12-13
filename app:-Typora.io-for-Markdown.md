@@ -6,8 +6,13 @@ This is a free Open Source, multi OS (Linux, Mac, Windows), BETA application tha
 
 ## Tips and Tricks
 
-* Typora menu ➥ View ➥ **Show Status Bar** _(left side bar)_
-* Typora menu ➥ File ➥ Preference `[Ctrl]+[,]` ➥ 
-  * Editor ➥ **Spell Check**
-  * System ➥ **Language**
-  * System ➥ Update ➥ ☑ **Check updates automatically**
+* Typora menu ➥
+  * View ➥
+    * ☑ **Show Status Bar** _(left side bar)_
+  * File ➥
+    * Preference `[Ctrl]+[,]` ➥ 
+      * Editor ➥
+        * Spell Check ➥ ⦿ **English**
+      * System ➥ 
+        * Language ➥ ⦿ **English**
+        * Update ➥ ☑ **Check updates automatically**
