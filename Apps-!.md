@@ -2,19 +2,21 @@
 
 ## Front-end development
 
+* [NodeJS](https://nodejs.org/en/download/)
+
+> _To update to latest [npm](https://www.npmjs.com/get-npm) version :_ `npm install npm@latest -g`
+
+* [Cygwin](https://cygwin.com/install.html)
 * [Git](https://git-scm.com/) and follow [Git for GitHub](/smartdub/wed-dev/wiki/app:-Git-for-GitHub) instructions.
-* [BrowserSync](https://www.browsersync.io/)
-  * Use a plugin for Microsoft [Visual Studio Code](/smartdub/wed-dev/wiki/app:-Visual-Studio-Code).
+* [GulpJS](/gulpjs/gulp/blob/master/docs/getting-started/1-quick-start.md)
 * Depending on the project:
-  * [Cygwin](https://cygwin.com/install.html)
   * [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/en/)
   * [Python](https://www.python.org/download)
   * [Ruby](https://www.ruby-lang.org/en/downloads/)
   * [Java](https://www.java.com/en/download/manual.jsp)
-1. [NodeJS](https://nodejs.org/en/download/)
-2. [GulpJS](/gulpjs/gulp/blob/master/docs/getting-started/1-quick-start.md)
+* [BrowserSync](https://www.browsersync.io/)
+  * Use a plugin for Microsoft [Visual Studio Code](/smartdub/wed-dev/wiki/app:-Visual-Studio-Code).
 
-> To update to latest [npm](https://www.npmjs.com/get-npm) version : `npm install npm@latest -g`
 
 ## Design tools
 
