@@ -6,6 +6,6 @@ Jekyll is a templating system developped by GitHub that supports native « Markd
 
 ## For Windows station
 
-> No need to go through the installation of the GCC
+> Install [GCC via Gygwin](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) Packages.
 
 [Ruby with Devkit For Windows](https://rubyinstaller.org/downloads/)
