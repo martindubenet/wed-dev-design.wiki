@@ -161,6 +161,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ¾ | `&frac34;` | | Fraction: Three quarter | Fraction de trois quarts, 3/4 |
 | ′ | `&prime;` | | Prime | Prime |
 | ″ | `&Prime;` | | Double prime | Seconde |
+| ∅ | `&empty;` | 2205 | Empty set | Vide |
 
 # Latin characters with accent
 
