@@ -1,6 +1,8 @@
-# List of my default GulpJS plugins for any front-end project
+List of my default GulpJS plugins for any front-end project
 
-### `package.json`
+# Node modules for GulpJs
+
+`package.json`
 
     {
         "devDependencies": {
