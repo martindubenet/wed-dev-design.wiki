@@ -1,4 +1,4 @@
-Jekyll is a templating system developped by GitHub that supports native « Markdown.md » files to be compiled as HTML.
+Jekyll is a templating system developped by GitHub, based on Shopify's [Liquid templating architecture](https://shopify.github.io/liquid/), that supports native « Markdown.md » files to be compiled as HTML.
 
 # Requirements
 
