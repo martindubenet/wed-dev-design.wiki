@@ -13,6 +13,7 @@ From top menu bar: File > Preferences > Settings
         "editor.renderIndentGuides": true,
         "editor.renderWhitespace": "boundary",
         "editor.wordWrap": "on",
+        "emmet.triggerExpansionOnTab": true,
         "html.format.wrapLineLength": 0,
         "window.zoomLevel": 1,
         "git.autofetch": true,
