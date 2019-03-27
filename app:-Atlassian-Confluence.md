@@ -4,7 +4,7 @@
 
 | Macro name | Description (En) | French name | French description |
 | :---: | --- | :---: | --- |
-| ? | - | **Affichage des enfants** | Répertorier tous les enfants d'une page (et peut-être leurs enfants). |
+| ? | **Children Displa** | **Affichage des enfants** | Répertorier tous les enfants d'une page (et peut-être leurs enfants). |
 | ? | - | **Arborescence de page** | Affiche l'arborescence des pages. |
 | ? | - | **Sommaire** | Crée une table des matières pour la page en cours en fonction des en-têtes de la page. |
 | **Excerpt** | - | **Extrait** | Marquer une section d'une page en tant qu'extrait des résumés des pages. |
