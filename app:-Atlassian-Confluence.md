@@ -4,11 +4,11 @@
 
 | Macro name | Description (En) | French name | French description |
 | :---: | --- | :---: | --- |
-| ? | **Children Displa** | **Affichage des enfants** | Répertorier tous les enfants d'une page (et peut-être leurs enfants). |
-| ? | - | **Arborescence de page** | Affiche l'arborescence des pages. |
-| ? | - | **Sommaire** | Crée une table des matières pour la page en cours en fonction des en-têtes de la page. |
-| **Excerpt** | - | **Extrait** | Marquer une section d'une page en tant qu'extrait des résumés des pages. |
-| **Embed Excerpt** | - | **Inclusion d'extrait** | Inclure l'extrait d'une page dans une autre page. |
+| **Children Display** | Lists a page's children and their descendant pages. | **Affichage des enfants** | Répertorier tous les enfants d'une page (et peut-être leurs enfants). |
+| **Page Tree** | Renders a page tree. | **Arborescence de page** | Affiche l'arborescence des pages. |
+| **Table Of Contents** | Creates a Table of Contents for the current page based on headings in the page. | **Sommaire** | Crée une table des matières pour la page en cours en fonction des en-têtes de la page. |
+| **Excerpt** | Marks part of the page's content for use by other macros. | **Extrait** | Marquer une section d'une page en tant qu'extrait des résumés des pages. |
+| **Excerpt Include** | Displays the excerpted contents from another page within the same space. | **Inclusion d'extrait** | Inclure l'extrait d'une page dans une autre page. |
 
 ### Alert containers
 
