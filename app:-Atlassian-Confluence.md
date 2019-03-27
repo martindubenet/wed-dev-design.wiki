@@ -1,6 +1,8 @@
 ## Macros 
 
-### Useful for template layouts
+### Formatting
+
+Useful for template layouts
 
 | Macro name | Description (En) | French name | French description |
 | :---: | --- | :---: | --- |
@@ -26,7 +28,7 @@
 | **Code** | - | **Bloc de code** | Macro pour formater les blocs de code source ou XML. |
 | **HTML** | - | **HTML** | Permet l’utilisation du code HTML dans une page Confluence. |
 | ? | - | **Inclusion d’HTML** | Permet l’inclusion d’un fichier HTML externe dans une page Confluence. |
-| **Snippet** | - | **Snippet** | The Snippet macro allows you to easily embed code snippets from Bitbucket Server, Bitbucket Cloud and Github Gist into Confluence pages and blogposts. |
+| **Snippet** | The _Snippet_ macro allows you to easily embed code snippets from Bitbucket Server, Bitbucket Cloud and Github Gist into Confluence pages and blogposts. | **Snippet** | - |
 
 ### Inserting widgets
 
