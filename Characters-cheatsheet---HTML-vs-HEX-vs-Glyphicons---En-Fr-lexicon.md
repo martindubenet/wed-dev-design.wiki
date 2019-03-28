@@ -163,6 +163,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ′ | `&prime;` | | Prime | Prime | |
 | ″ | `&Prime;` | | Double prime | Seconde | |
 | ∅ | `&empty;` | 2205 | Empty set | Vide | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
+| ² | `&sup2;` | 00b2 | | Exposant 2 | |
+| ³ | `&sup3;` | 00b3 | | Exposant 3 | |
 
 # Latin characters with accent
 
