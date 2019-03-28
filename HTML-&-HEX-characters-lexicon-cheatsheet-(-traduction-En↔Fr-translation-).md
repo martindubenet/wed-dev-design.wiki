@@ -88,9 +88,9 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | © | `&copy;` | 00a9 | Copyrights | Droits | |
 | ® | `&reg;` | | Registered | _Enregistré_ | |
 | / | `&#47;` | 002f | Slash, Forward slash mark, Solidus | Barre oblique | |
-| \ | `&#92;` | 005c | Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée | |
+| \ | `&#92;` | 005c | Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée | [fa](https://fontawesome.com/icons?d=gallery&q=Slash) |
 | \|  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube | |
-| ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales | |
+| ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales | [fa](https://fontawesome.com/icons?d=gallery&q=Grip-lines) |
 | ( | `&#40;` | 0028 | Left opening parenthesis | Parenthése gauche d’ouverture | |
 | ) | `&#41;` | 0029 | Right closing parenthesis | Parenthése droite de fermeture | |
 | [ | `&#91;` | 005b | Left opening square bracket | Crochet gauche d’ouverture | |
@@ -139,20 +139,21 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| % | `&#37;` | 0025 | Percent | Pourcent | |
+| % | `&#37;` | 0025 | Percent | Pourcent | [fa](https://fontawesome.com/icons?d=gallery&q=Percentage) |
 | ‰ | `&permil;` | | Per thousand, Per mille, Permil | Pour mille | |
 | ∠ | `&ang;` | 2220 | Angle | | |
-| < | `&lt;` | 2264 | Less than, Lower than | Inférieur à | |
-| > | `&gt;` | 003e | Greater than | Supérieur à | |
-| ≤ | `&le;` | 2264 | Less than OR equal to | Inférieur OU égale à | |
-| ≥ | `&ge;` | 2265 | Greater than OR equal to | Supérieur OU égale à | |
-| ∞ | `&infin;` | 221e | Infinity | Infini | |
+| < | `&lt;` | 2264 | Less than, Lower than | Inférieur à | [fa](https://fontawesome.com/icons?d=gallery&q=Greater-than&c=mathematics) |
+| > | `&gt;` | 003e | Greater than | Supérieur à | [fa](https://fontawesome.com/icons?d=gallery&q=Less-than&c=mathematics) |
+| ≤ | `&le;` | 2264 | Less than OR equal to | Inférieur OU égale à | [fa](https://fontawesome.com/icons?d=gallery&q=Greater-than-equal&c=mathematics) |
+| ≥ | `&ge;` | 2265 | Greater than OR equal to | Supérieur OU égale à | [fa](https://fontawesome.com/icons?d=gallery&q=Less-than-equal&c=mathematics) |
+| ∞ | `&infin;` | 221e | Infinity | Infini | [fa](https://fontawesome.com/icons?d=gallery&q=Infinity&c=mathematics) |
 | ± | `&plusmn;` | 00b1 | More or less | Plus ou moins | |
 | + | `&#43;` | 002b | Plus | Plus | |
-| − | `&minus` | 2212 | Minus | Moins | |
+| − | `&minus` | 2212 | Minus | Moins | [fa](https://fontawesome.com/icons?d=gallery&q=Minus&c=mathematics) |
 | × | `&times;` | 00d7 | Multiplication | Multiplication | |
-| ÷ | `&divide;` | 00f7 | Obelus, Literal division sign | Obélus, Symbole litéraire de division | |
-| = |  | 003d | Equal | Égal | |
+| ÷ | `&divide;` | 00f7 | Obelus, Literal division sign | Obélus, Symbole litéraire de division | [fa](https://fontawesome.com/icons?d=gallery&q=Divide) |
+| √ | `&radic;` | 221A | Square root | Racine carrée | [fa](https://fontawesome.com/icons?d=gallery&q=Square-root) |
+| = | `&#61;` | 003d | Equal | Égal | [fa](https://fontawesome.com/icons?d=gallery&q=Equals) |
 | ≅ | `&cong;` | 2245 | Approximately equal to | Aproximativement égale à | |
 | ~ |  | 007e | Tilde dash | | |
 | ⁄ | `&frasl;` | 2044 | Fraction slash | Barre oblique | |
@@ -161,7 +162,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ¾ | `&frac34;` | | Fraction: Three quarter | Fraction de trois quarts, 3/4 | |
 | ′ | `&prime;` | | Prime | Prime | |
 | ″ | `&Prime;` | | Double prime | Seconde | |
-| ∅ | `&empty;` | 2205 | Empty set | Vide | |
+| ∅ | `&empty;` | 2205 | Empty set | Vide | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
 
 # Latin characters with accent
 
