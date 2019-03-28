@@ -67,101 +67,101 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 ## Units
 
-| Sign | HTML | HEX | English description | Description française |
-| :---: | :---: | :---: | --- | --- |
-| ° | `&deg;` | 00b0 | Degree sign | Degré |
-| ℃ | `&deg;C` | 2103 | Celsius degree | Degré Celsius |
-| ℉ | `&deg;F` | 2109 | Fahrenheight degree | Degré Fahrenheight |
-| $ | `&dollar;` | 0024 | CDN & USD currency | Monnaie américaine |
-| ¢ | `&cent;` | 00a2 | Cent currency | Centime de dollar, pièce de monnaie |
-| € | `&euro;` | 20ac | Europeen currency | Euro |
-| £ | `&pound;` | 00a3 | Pound sterling, England currency | Livre sterling |
-| ¥ | `&yen;` | 00a5 | Yen, Chinese currency | |
-| № | `&#8470;` | 2116 | Number sign | Numéro |
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| ° | `&deg;` | 00b0 | Degree sign | Degré | |
+| ℃ | `&deg;C` | 2103 | Celsius degree | Degré Celsius | |
+| ℉ | `&deg;F` | 2109 | Fahrenheight degree | Degré Fahrenheight | |
+| $ | `&dollar;` | 0024 | CDN & USD currency | Monnaie américaine | |
+| ¢ | `&cent;` | 00a2 | Cent currency | Centime de dollar, pièce de monnaie | |
+| € | `&euro;` | 20ac | Europeen currency | Euro, Europe | |
+| £ | `&pound;` | 00a3 | Pound sterling, England currency | Livre sterling, Angleterre | |
+| ¥ | `&yen;` | 00a5 | Yen, Chinese currency | Chinois | |
+| № | `&#8470;` | 2116 | Number sign | Numéro | |
 
 ## Utilities
 
-| Sign | HTML | HEX | English description | Description française |
-| :---: | :---: | :---: | --- | --- |
-| & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) |
-| @ | `&#64;` | 0040 | Commercial at | Arobase |
-| © | `&copy;` | 00a9 | Copyrights | Droits |
-| ® | `&reg;` | | Registered | _Enregistré_ |
-| / | `&#47;` | 002f | Slash, Forward slash mark, Solidus | Barre oblique |
-| \ | `&#92;` | 005c | Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée |
-| \|  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube |
-| ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales |
-| ( | `&#40;` | 0028 | Left opening parenthesis | Parenthése gauche d’ouverture |
-| ) | `&#41;` | 0029 | Right closing parenthesis | Parenthése droite de fermeture |
-| [ | `&#91;` | 005b | Left opening square bracket | Crochet gauche d’ouverture |
-| ] | `&#93;` | 005d | Right closing square bracket | Crochet droit de fermeture |
-| { | `&#123;`| 007b | Left curly bracket, Opening brace | Accolade gauche d’ouverture |
-| } | `&#125;` | 007d | Right curly bracket, Closing brace | Accolade droite de fermeture |
-| < | `&#62;` | 003e | Left HTML bracket opening | Chevron gauche d’ouverture du code HTML |
-| > | `&#60;` | 003c | Right HTML code bracket closing | Chevron droite de fermeture du code HTML |
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) | |
+| @ | `&#64;` | 0040 | Commercial at | Arobase | |
+| © | `&copy;` | 00a9 | Copyrights | Droits | |
+| ® | `&reg;` | | Registered | _Enregistré_ | |
+| / | `&#47;` | 002f | Slash, Forward slash mark, Solidus | Barre oblique | |
+| \ | `&#92;` | 005c | Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée | |
+| \|  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube | |
+| ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales | |
+| ( | `&#40;` | 0028 | Left opening parenthesis | Parenthése gauche d’ouverture | |
+| ) | `&#41;` | 0029 | Right closing parenthesis | Parenthése droite de fermeture | |
+| [ | `&#91;` | 005b | Left opening square bracket | Crochet gauche d’ouverture | |
+| ] | `&#93;` | 005d | Right closing square bracket | Crochet droit de fermeture | |
+| { | `&#123;`| 007b | Left curly bracket, Opening brace | Accolade gauche d’ouverture | |
+| } | `&#125;` | 007d | Right curly bracket, Closing brace | Accolade droite de fermeture | |
+| < | `&#62;` | 003e | Left HTML bracket opening | Chevron gauche d’ouverture du code HTML | |
+| > | `&#60;` | 003c | Right HTML code bracket closing | Chevron droite de fermeture du code HTML | |
 
 ## Validation states & form actions
 
-| Sign | HTML | HEX | English description | Description française |
-| :---: | :---: | :---: | --- | --- |
-| ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait |
-| ✔ | `&#10004;` | 2714 | `state=True`, Approved, Successful status, Done, Heavy check mark | Crochet, Approuvé, Statut positif, Fait |
-| ☑ | `&#9745;` | 2611 | Checked check mark | Case côchée |
-| ❌ | `&#10060;` | 274c | `state=False`, Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs |
-| ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative |
-| ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée |
-| ⊙ |  | 2299 | Circled dot | Point encerclé, Option non sélectionnée |
-| ⦿ | `&#10687;` | | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée |
-| ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé |
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait | |
+| ✔ | `&#10004;` | 2714 | `state=True`, Approved, Successful status, Done, Heavy check mark | Crochet, Approuvé, Statut positif, Fait | |
+| ☑ | `&#9745;` | 2611 | Checked check mark | Case côchée | |
+| ❌ | `&#10060;` | 274c | `state=False`, Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs | |
+| ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | |
+| ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée | |
+| ⊙ |  | 2299 | Circled dot | Point encerclé, Option non sélectionnée | |
+| ⦿ | `&#10687;` | | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée | |
+| ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé | |
 
 ## Arrows
 
-| Sign | HTML | HEX | English description | Description française |
-| :---: | :---: | :---: | --- | --- |
-| ↑ | `&uarr;` | 2191 | Arrow to Top | Flèche vers le Haut |
-| ↓ | `&darr;` | 2191 | Arrow to Bottom | Flèche vers le Bas |
-| → | `&rarr;` | 2193 | Arrow to Right | Flèche vers la Droite |
-| ← | `&larr;` | 2190 | Arrow to Left | Flèche vers la Gauche |
-| ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite |
-| ↕ | - | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas |
-| ↳ | `&#8627;` | 21b3 | Useful sign to illustrate a child-to-parent (sub-list) relation in plane text document | Symbole utile pour illustré le lien de parenté d'une sous-liste dans un document texte |
-| ↴ | `&#8628;` | 21b4 | - | - |
-| ↵ | `&crarr;` | 21b5 | Return sign as illustrated in hidden caracters; Arrow with square corner leftwards; HTML break line icon | Symbole utilisé pour identifier un retour de ligne |
-| ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente |
-| ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante |
-| ➥ | `&#10149;` | 27a5 | Heavy black down right arrow. Sub list | Grosse flèche grasse pointant en bas à droite. Sous liste |
-| ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur |
-| ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur |
-| ↦ | `&#8614;` | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite |
-| ↤ | `&#8612;` | 21a4 | Tab key, left indentation | Touche de tabulation vers la gauche |
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| ↑ | `&uarr;` | 2191 | Arrow to Top | Flèche vers le Haut | |
+| ↓ | `&darr;` | 2191 | Arrow to Bottom | Flèche vers le Bas | |
+| → | `&rarr;` | 2193 | Arrow to Right | Flèche vers la Droite | |
+| ← | `&larr;` | 2190 | Arrow to Left | Flèche vers la Gauche | |
+| ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | |
+| ↕ | - | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas | |
+| ↳ | `&#8627;` | 21b3 | Useful sign to illustrate a child-to-parent (sub-list) relation in plane text document | Symbole utile pour illustré le lien de parenté d'une sous-liste dans un document texte | |
+| ↴ | `&#8628;` | 21b4 | - | - | |
+| ↵ | `&crarr;` | 21b5 | Return sign as illustrated in hidden caracters; Arrow with square corner leftwards; HTML break line icon | Symbole utilisé pour identifier un retour de ligne | |
+| ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente | |
+| ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | |
+| ➥ | `&#10149;` | 27a5 | Heavy black down right arrow. Sub list | Grosse flèche grasse pointant en bas à droite. Sous liste | |
+| ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur | |
+| ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur | |
+| ↦ | `&#8614;` | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite | |
+| ↤ | `&#8612;` | 21a4 | Tab key, left indentation | Touche de tabulation vers la gauche | |
 
 ## Caractères mathématiques
 
-| Sign | HTML | HEX | English description | Description française |
-| :---: | :---: | :---: | --- | --- |
-| % | `&#37;` | 0025 | Percent | Pourcent |
-| ‰ | `&permil;` | | Per thousand, Per mille, Permil | Pour mille |
-| ∠ | `&ang;` | 2220 | Angle | |
-| < | `&lt;` | 2264 | Less than, Lower than | Inférieur à |
-| > | `&gt;` | 003e | Greater than | Supérieur à |
-| ≤ | `&le;` | 2264 | Less than OR equal to | Inférieur OU égale à |
-| ≥ | `&ge;` | 2265 | Greater than OR equal to | Supérieur OU égale à |
-| ∞ | `&infin;` | 221e | Infinity | Infini |
-| ± | `&plusmn;` | 00b1 | More or less | Plus ou moins |
-| + | `&#43;` | 002b | Plus | Plus |
-| − | `&minus` | 2212 | Minus | Moins |
-| × | `&times;` | 00d7 | Multiplication | Multiplication |
-| ÷ | `&divide;` | 00f7 | Obelus, Literal division sign | Obélus, Symbole litéraire de division |
-| = |  | 003d | Equal | Égal |
-| ≅ | `&cong;` | 2245 | Approximately equal to | Aproximativement égale à |
-| ~ |  | 007e | Tilde dash | |
-| ⁄ | `&frasl;` | 2044 | Fraction slash | Barre oblique |
-| ½ | `&frac12;` | | Fraction: An half | Fraction d’une demie, 1/2 |
-| ¼ | `&frac14;` | | Fraction: A quarter | Fraction d’un quart, 1/4 |
-| ¾ | `&frac34;` | | Fraction: Three quarter | Fraction de trois quarts, 3/4 |
-| ′ | `&prime;` | | Prime | Prime |
-| ″ | `&Prime;` | | Double prime | Seconde |
-| ∅ | `&empty;` | 2205 | Empty set | Vide |
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| % | `&#37;` | 0025 | Percent | Pourcent | |
+| ‰ | `&permil;` | | Per thousand, Per mille, Permil | Pour mille | |
+| ∠ | `&ang;` | 2220 | Angle | | |
+| < | `&lt;` | 2264 | Less than, Lower than | Inférieur à | |
+| > | `&gt;` | 003e | Greater than | Supérieur à | |
+| ≤ | `&le;` | 2264 | Less than OR equal to | Inférieur OU égale à | |
+| ≥ | `&ge;` | 2265 | Greater than OR equal to | Supérieur OU égale à | |
+| ∞ | `&infin;` | 221e | Infinity | Infini | |
+| ± | `&plusmn;` | 00b1 | More or less | Plus ou moins | |
+| + | `&#43;` | 002b | Plus | Plus | |
+| − | `&minus` | 2212 | Minus | Moins | |
+| × | `&times;` | 00d7 | Multiplication | Multiplication | |
+| ÷ | `&divide;` | 00f7 | Obelus, Literal division sign | Obélus, Symbole litéraire de division | |
+| = |  | 003d | Equal | Égal | |
+| ≅ | `&cong;` | 2245 | Approximately equal to | Aproximativement égale à | |
+| ~ |  | 007e | Tilde dash | | |
+| ⁄ | `&frasl;` | 2044 | Fraction slash | Barre oblique | |
+| ½ | `&frac12;` | | Fraction: An half | Fraction d’une demie, 1/2 | |
+| ¼ | `&frac14;` | | Fraction: A quarter | Fraction d’un quart, 1/4 | |
+| ¾ | `&frac34;` | | Fraction: Three quarter | Fraction de trois quarts, 3/4 | |
+| ′ | `&prime;` | | Prime | Prime | |
+| ″ | `&Prime;` | | Double prime | Seconde | |
+| ∅ | `&empty;` | 2205 | Empty set | Vide | |
 
 # Latin characters with accent
 
