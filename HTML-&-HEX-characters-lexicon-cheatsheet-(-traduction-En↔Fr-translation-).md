@@ -118,17 +118,17 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| ↑ | `&uarr;` | 2191 | Arrow to Top | Flèche vers le Haut | |
-| ↓ | `&darr;` | 2191 | Arrow to Bottom | Flèche vers le Bas | |
-| → | `&rarr;` | 2193 | Arrow to Right | Flèche vers la Droite | |
-| ← | `&larr;` | 2190 | Arrow to Left | Flèche vers la Gauche | |
-| ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | |
-| ↕ | - | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas | |
+| ↑ | `&uarr;` | 2191 | Arrow to Top | Flèche vers le Haut | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-up&c=arrows) |
+| ↓ | `&darr;` | 2191 | Arrow to Bottom | Flèche vers le Bas | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-down&c=arrows) |
+| → | `&rarr;` | 2193 | Arrow to Right | Flèche vers la Droite | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-right&c=arrows) |
+| ← | `&larr;` | 2190 | Arrow to Left | Flèche vers la Gauche | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-left&c=arrows) |
+| ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-alt-h&c=arrows) |
+| ↕ | - | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas | [fa.1](https://fontawesome.com/icons?d=gallery&q=Arrow-alt-v&c=arrows) [fa.2](https://fontawesome.com/icons?d=gallery&q=Sort&c=arrows) |
 | ↳ | `&#8627;` | 21b3 | Useful sign to illustrate a child-to-parent (sub-list) relation in plane text document | Symbole utile pour illustré le lien de parenté d'une sous-liste dans un document texte | |
-| ↴ | `&#8628;` | 21b4 | - | - | |
+| ↴ | `&#8628;` | 21b4 | - | - | [fa](https://fontawesome.com/icons?d=gallery&q=Level-down&c=arrows) |
 | ↵ | `&crarr;` | 21b5 | Return sign as illustrated in hidden caracters; Arrow with square corner leftwards; HTML break line icon | Symbole utilisé pour identifier un retour de ligne | |
-| ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente | |
-| ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | |
+| ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente | [fa](https://fontawesome.com/icons?d=gallery&q=Undo&c=arrows) |
+| ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | [fa](https://fontawesome.com/icons?d=gallery&q=Undo&c=arrows) |
 | ➥ | `&#10149;` | 27a5 | Heavy black down right arrow. Sub list | Grosse flèche grasse pointant en bas à droite. Sous liste | |
 | ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur | |
 | ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur | |
