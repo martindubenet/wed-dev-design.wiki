@@ -72,11 +72,11 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ° | `&deg;` | 00b0 | Degree sign | Degré | |
 | ℃ | `&deg;C` | 2103 | Celsius degree | Degré Celsius | |
 | ℉ | `&deg;F` | 2109 | Fahrenheight degree | Degré Fahrenheight | |
-| $ | `&dollar;` | 0024 | CDN & USD currency | Monnaie américaine | |
+| $ | `&dollar;` | 0024 | CDN & USD currency | Monnaie américaine | [fa.1](https://fontawesome.com/icons?d=gallery&q=Dollar&c=currency) [fa.2](https://fontawesome.com/icons?d=gallery&q=USD&c=currency) |
 | ¢ | `&cent;` | 00a2 | Cent currency | Centime de dollar, pièce de monnaie | |
-| € | `&euro;` | 20ac | Europeen currency | Euro, Europe | |
-| £ | `&pound;` | 00a3 | Pound sterling, England currency | Livre sterling, Angleterre | |
-| ¥ | `&yen;` | 00a5 | Yen, Chinese currency | Chinois | |
+| € | `&euro;` | 20ac | Europeen currency | Euro, Europe | [fa.2](https://fontawesome.com/icons?d=gallery&q=Euro&c=currency) |
+| £ | `&pound;` | 00a3 | Pound sterling, England currency | Livre sterling, Angleterre | [fa](https://fontawesome.com/icons?d=gallery&q=Pound&c=currency) |
+| ¥ | `&yen;` | 00a5 | Yen, Chinese currency | Chinois | [fa](https://fontawesome.com/icons?d=gallery&q=Yen&c=currency) |
 | № | `&#8470;` | 2116 | Number sign | Numéro | |
 
 ## Utilities
