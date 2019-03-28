@@ -42,8 +42,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ‥ | `&#8229;` | 2025 | Two dots. Often used in code | Deux points | |
 | : | `&#58;` | 003a | Colon | Deux points | |
 | ; | `&#59;` | 003b | Semicolon | Point virgule | |
-| ‘ | `&lsquo;` | 2018 | Left single quotation mark | Apostrophe d’ouverture, Simple guillemet | [fa](https://fontawesome.com/icons?d=gallery&q=______) |
-| ’ | `&rsquo;` | 2019 | Right single quotation mark | Apostrophe d’ouverture, Simple guillemet | [fa](https://fontawesome.com/icons?d=gallery&q=______) |
+| ‘ | `&lsquo;` | 2018 | Left single quotation mark | Apostrophe d’ouverture, Simple guillemet | |
+| ’ | `&rsquo;` | 2019 | Right single quotation mark | Apostrophe d’ouverture, Simple guillemet | |
 | “ | `&ldquo;` | 201c | English opening double quotation mark | Doubles guillemets anglais d’ouverture | [fa](https://fontawesome.com/icons?d=gallery&q=Quote-left) |
 | ” | `&rdquo;` | 201d | French closing double quotation mark | Doubles guillemets anglais de fermeture | [fa](https://fontawesome.com/icons?d=gallery&q=Quote-right) |
 | « | `&laquo;` | 00ab | French opening (double) quotes | Guillemets français de d'ouverture | [fa](https://fontawesome.com/icons?d=gallery&q=angle-double-left) |
