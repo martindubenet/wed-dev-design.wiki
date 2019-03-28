@@ -204,15 +204,19 @@ Lettres accentuées couramment utilisées en français
 * https://glyphsearch.com/
 * https://en.wikipedia.org/wiki/List_of_Unicode_characters
 
-# Characters used as icons
+# What is a Glyphicons!?
 
-There are a lot of icon libraries out there that allow the integrations of graphic icons using CSS's `font-face` property. 
+Characters used as icons. There are a lot of icon libraries out there that allow the integrations of graphic icons using CSS's `@font-face` property. 
 
-**Bootstrap** use to embed Glyphicons (in version 3) but since more mature libraries are now available, starting from version 4, they removed any dependencies to icons so we don't load unused libraries. In the mean time Font Awesome version 5 came out in 2017 with the [option of extending it's SASS variables](https://fontawesome.com/how-to-use/on-the-web/using-with/sass) within Bootstrap 4. There for becoming _de facto_ my preferred icon library when starting a new Bootstrap project.
+> **Bootstrap** used to embed Glyphicons (in version 3) but since more mature libraries are now available, starting from version 4, they removed any dependencies to icons so we don't load unused libraries. In the mean time Font Awesome version 5 came out in 2017 with the [option of extending it's SASS variables](https://fontawesome.com/how-to-use/on-the-web/using-with/sass) within Bootstrap 4. There for becoming _de facto_ my preferred icon library when starting a new Bootstrap project.
 
-* Font Awesome : http://fontawesome.io/icons/
-* Glyphicons : http://glyphicons.com/
-* Google Material Icons : https://material.io/icons/
+## Glyphicon libraries
+
+These are the more stable options available sorted by popularity:
+
+1. [Font Awesome](http://fontawesome.io/icons/)
+2. [Google Material Icons](https://material.io/icons/)
+3. [Glyphicons](http://glyphicons.com/)
 
 # Useful combinations
 
