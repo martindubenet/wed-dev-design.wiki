@@ -31,39 +31,39 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 ## Punctuation
 
-| Sign | HTML | HEX | English description | Description française |
-| :---: | :---: | :---: | --- | --- |
-| ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc |
-| * | `&ast;` | 002a | Asterisk, Star | Astérisque |
-| # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon |
-| ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation |
-| ? | `&quest;` | 003f | Question mark | Point d’interrogation |
-| … | `&hellip;` | 2026 | Horizontal ellipsis (three dots) | Trois points |
-| ‥ | `&#8229;` | 2025 | Two dots. Often used in code | Deux points |
-| : | `&#58;` | 003a | Colon | Deux points |
-| ; | `&#59;` | 003b | Semicolon | Point virgule |
-| ‘ | `&lsquo;` | 2018 | Left single quotation mark | Apostrophe d’ouverture, Simple guillemet |
-| ’ | `&rsquo;` | 2019 | Right single quotation mark | Apostrophe d’ouverture, Simple guillemet |
-| “ | `&ldquo;` | 201c | English opening double quotation mark | Doubles guillemets anglais d’ouverture |
-| ” | `&rdquo;` | 201d | French closing double quotation mark | Doubles guillemets anglais de fermeture |
-| « | `&laquo;` | 00ab | French opening (double) quotes | Guillemets français de d'ouverture |
-| » | `&raquo;`| 00bb | French closing (double) quotes | Guillemets français de fermeture |
-| • | `&bull;` | 2022 | Bullet | Boulet |
-| ‣ | `&#8227;` | 2023 | Triangle pointer, Mini play icon | |
-| † | `&dagger;` | 2020 | Dagger | Croix (simple) |
-| ‡ | `&Dagger;`| 2021 | Double dagger | Croix double |
-| & | `&amp;` | 0026 | Ampersand | Esperluette |
-| ¶ | `&para;` | 00b6 | Reversed pilcrow sign, Paragraph return | Retour de paragraphe `</p>` |
-| ¦ | `&brvbar;` | 00a6 | Broken bar | Barre verticale discontinue, barre déjointe |
-| – | `&ndash;` | 2013 | EN Dash (medium hyphen) | Trait d’union moyen |
-| — | `&mdash;` | 2014 | EM Dash (large hyphen) | Trait d’union large |
-| ◊ | `&loz;`| 25ca | Lozenge | Losange |
-| ♦ | `&diams;` | 2662 | Black Heart Suit | Carreaux _(jeux de cartes)_ |
-| ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ |
-| ♠ | `&spades;` | 2664 | Black Spade Suit | Piques _(jeux de cartes)_ |
-| ♣ | `&clubs;` | 2667 | Black Club Suit | Trèfles (jeux de cartes)
-| 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | |
-| 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | |
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc | |
+| * | `&ast;` | 002a | Asterisk, Star | Astérisque | [fa](https://fontawesome.com/icons?d=gallery&q=Asterisk) |
+| # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon | [fa](https://fontawesome.com/icons?d=gallery&q=Hashtag) |
+| ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation | [fa](https://fontawesome.com/icons?d=gallery&q=Exclamation) |
+| ? | `&quest;` | 003f | Question mark | Point d’interrogation | [fa](https://fontawesome.com/icons?d=gallery&q=Question) |
+| … | `&hellip;` | 2026 | Horizontal ellipsis (three dots) | Trois points | [fa](https://fontawesome.com/icons?d=gallery&q=Ellipsis) |
+| ‥ | `&#8229;` | 2025 | Two dots. Often used in code | Deux points | |
+| : | `&#58;` | 003a | Colon | Deux points | |
+| ; | `&#59;` | 003b | Semicolon | Point virgule | |
+| ‘ | `&lsquo;` | 2018 | Left single quotation mark | Apostrophe d’ouverture, Simple guillemet | [fa](https://fontawesome.com/icons?d=gallery&q=______) |
+| ’ | `&rsquo;` | 2019 | Right single quotation mark | Apostrophe d’ouverture, Simple guillemet | [fa](https://fontawesome.com/icons?d=gallery&q=______) |
+| “ | `&ldquo;` | 201c | English opening double quotation mark | Doubles guillemets anglais d’ouverture | [fa](https://fontawesome.com/icons?d=gallery&q=Quote-left) |
+| ” | `&rdquo;` | 201d | French closing double quotation mark | Doubles guillemets anglais de fermeture | [fa](https://fontawesome.com/icons?d=gallery&q=Quote-right) |
+| « | `&laquo;` | 00ab | French opening (double) quotes | Guillemets français de d'ouverture | [fa](https://fontawesome.com/icons?d=gallery&q=angle-double-left) |
+| » | `&raquo;`| 00bb | French closing (double) quotes | Guillemets français de fermeture | [fa](https://fontawesome.com/icons?d=gallery&q=angle-double-right) |
+| • | `&bull;` | 2022 | Bullet | Boulet | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video) |
+| ‣ | `&#8227;` | 2023 | Triangle pointer, Mini play icon, Right caret | | [fa](https://fontawesome.com/icons?d=gallery&q=Play&c=audio-video) |
+| † | `&dagger;` | 2020 | Dagger | Croix (simple) | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
+| ‡ | `&Dagger;`| 2021 | Double dagger | Croix double | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
+| & | `&amp;` | 0026 | Ampersand | Esperluette | |
+| ¶ | `&para;` | 00b6 | Reversed pilcrow sign, Paragraph return | Retour de paragraphe `</p>` | [fa](https://fontawesome.com/icons?d=gallery&q=Paragraph&c=writing) |
+| ¦ | `&brvbar;` | 00a6 | Broken bar | Barre verticale discontinue, barre déjointe | [fa](https://fontawesome.com/icons?d=gallery&q=Line) |
+| – | `&ndash;` | 2013 | EN Dash (medium hyphen) | Trait d’union moyen | [fa](https://fontawesome.com/icons?d=gallery&q=Minus) |
+| — | `&mdash;` | 2014 | EM Dash (large hyphen) | Trait d’union large | [fa](https://fontawesome.com/icons?d=gallery&q=Minus) |
+| ◊ | `&loz;`| 25ca | Diamond, Lozenge | Losange | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
+| ♦ | `&diams;` | 2662 | Black Heart Suit | Carreaux _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
+| ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Heart&c=shapes) |
+| ♠ | `&spades;` | 2664 | Black Spade Suit | Piques _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Spade&c=shapes) |
+| ♣ | `&clubs;` | 2667 | Black Club Suit | Trèfles (jeux de cartes) |[fa](https://fontawesome.com/icons?d=gallery&q=Club&c=shapes) |
+| 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-up) |
+| 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-down) |
 
 ## Units
 
