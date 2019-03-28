@@ -111,8 +111,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative |
 | ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée |
 | ⊙ |  | 2299 | Circled dot | Point encerclé, Option non sélectionnée |
-| ⦿ | &#10687; | | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée |
-| ⃠  | &#8416; | 20e0 | Combining enclosing circle backslash | Backslash encerclé |
+| ⦿ | `&#10687;` | | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée |
+| ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé |
 
 ## Arrows
 
