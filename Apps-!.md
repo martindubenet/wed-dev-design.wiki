@@ -41,6 +41,7 @@
 
 ## For Windows OS workstations
 
+* [WAMP server](http://www.wampserver.com/en/) : PHP & MySQL environment for local development on Windows.
 * [windirstat (_Windows Directory Statistics_)](https://windirstat.net/) : A disk usage statistics viewer and cleanup tool for various versions of Windows OS.
 
 ### Design tools on Windows
