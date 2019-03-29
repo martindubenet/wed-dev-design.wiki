@@ -10,7 +10,7 @@
 * [Git](https://git-scm.com/) and follow [Git for GitHub](/smartdub/wed-dev/wiki/app:-Git-for-GitHub) instructions.
 * [GulpJS](/gulpjs/gulp/blob/master/docs/getting-started/1-quick-start.md)
 * Depending on the project:
-  * [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/en/)
+  * [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/en/) for PHP & MySQL on localhost.
   * [Python](https://www.python.org/download)
   * [Ruby](https://www.ruby-lang.org/en/downloads/)
   * [Java](https://www.java.com/en/download/manual.jsp)
@@ -41,7 +41,6 @@
 
 ## For Windows OS workstations
 
-* [WAMP server](http://www.wampserver.com/en/) : PHP & MySQL environment for local development on Windows.
 * [windirstat (_Windows Directory Statistics_)](https://windirstat.net/) : A disk usage statistics viewer and cleanup tool for various versions of Windows OS.
 
 ### Design tools on Windows
