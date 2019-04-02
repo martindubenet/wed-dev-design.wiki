@@ -118,10 +118,10 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| ↑ | `&uarr;` | 2191 | Arrow to Top | Flèche vers le Haut | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-up&c=arrows) |
-| ↓ | `&darr;` | 2191 | Arrow to Bottom | Flèche vers le Bas | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-down&c=arrows) |
-| → | `&rarr;` | 2193 | Arrow to Right | Flèche vers la Droite | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-right&c=arrows) |
-| ← | `&larr;` | 2190 | Arrow to Left | Flèche vers la Gauche | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-left&c=arrows) |
+| ↑ | `&uarr;` | 2191 | Arrow to Top, Top-pointing | Flèche vers le Haut | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-up&c=arrows) |
+| ↓ | `&darr;` | 2191 | Arrow to Bottom, Bottom-pointing | Flèche vers le Bas | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-down&c=arrows) |
+| → | `&rarr;` | 2193 | Arrow to Right, Right-pointing | Flèche vers la Droite | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-right&c=arrows) |
+| ← | `&larr;` | 2190 | Arrow to Left, Left-pointing | Flèche vers la Gauche | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-left&c=arrows) |
 | ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-alt-h&c=arrows) |
 | ↕ | - | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas | [fa.1](https://fontawesome.com/icons?d=gallery&q=Arrow-alt-v&c=arrows) [fa.2](https://fontawesome.com/icons?d=gallery&q=Sort&c=arrows) |
 | ↳ | `&#8627;` | 21b3 | Useful sign to illustrate a child-to-parent (sub-list) relation in plane text document | Symbole utile pour illustré le lien de parenté d'une sous-liste dans un document texte | |
@@ -134,6 +134,10 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur | |
 | ↦ | `&#8614;` | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite | |
 | ↤ | `&#8612;` | 21a4 | Tab key, left indentation | Touche de tabulation vers la gauche | |
+| ▲ | `&#9660;` | 25b2 | Carret Up, Black Up-pointing triangle | Pointe vers le bas | |
+| ▼ | `&#9660;` | 25bc | Carret Down, Black Down-pointing triangle | Pointe vers le bas | |
+| ▶ | `&#9654;` | 25b6 | Carret to Right, Black Right-pointing triangle | Pointe vers le bas | |
+| ◀ | `&#9664;` | 25b0 | Carret to Left, Black Left-pointing triangle | Pointe vers le bas | |
 
 ## Caractères mathématiques
 
