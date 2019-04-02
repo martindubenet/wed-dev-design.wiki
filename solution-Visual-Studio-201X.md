@@ -1,3 +1,15 @@
+# Installation
+
+## Language
+
+1. Use the app **Visual Studio Installer**
+2. Look for the `More▼` dropdown menu on the right of your _Installed_ product.
+3. Click on `Modify` from that `More▼` dropdown.
+4. Go to the 3rd tab: **Language packs**.
+5. Check the language you wish to add.
+6. **DO NOT finish there!** Before cclicking on the **`Modify*`` button, select _Download all, then install_ option from the dropdown menu next to the button.
+7. Now click on the **`Modify*`` button. 
+
 # Coding Tips
 
 ## Shortcuts
