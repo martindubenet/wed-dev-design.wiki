@@ -9,3 +9,7 @@
 ## Add Apps to run at Start-up
 
 * [Change which apps run automatically at startup in Windows 10](https://support.microsoft.com/en-us/help/4026268/windows-10-change-startup-apps)
+
+```
+C:\Users\YOUR_USER_NAME\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+```
