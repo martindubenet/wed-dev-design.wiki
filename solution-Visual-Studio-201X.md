@@ -30,6 +30,7 @@ Formating and/or Tab indexing files automatically
 
 Search & Replace
 
+* `Ctrl` + `,` = Quick search
 * `Ctrl` + `F` = Search within file,
 * `Ctrl` + `shift` + `F` = Search in the entire solution.
 
