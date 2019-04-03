@@ -8,7 +8,13 @@
 4. Go to the 3rd tab: **Language packs**.
 5. Check the language you wish to add.
 6. **DO NOT finish there!** Before cclicking on the ``Modify`` button, select « ``Download all, then install`` » option from the dropdown menu next to the button.
-7. Now click on the ``Modify`` button. 
+7. Now click on the ``Modify`` button.
+
+## Extensions for Front-end development
+
+1. [Browser Sync](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.BrowserSync)
+2. [Whack Whack Terminal](https://marketplace.visualstudio.com/items?itemName=DanielGriffen.WhackWhackTerminalerminal)
+3. [Web Comnpiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler)
 
 # Coding Tips
 
