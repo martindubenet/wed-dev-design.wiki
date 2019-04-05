@@ -12,14 +12,14 @@ http://www.inkscape.org/
 
 **SVG Optimizer** is a Nodejs-based tool for optimizing SVG vector graphics files.
 
-* **Useful parameters** : https://github.com/svg/svgo#what-it-can-do
-    * cleanupAttrs
-    * removeComments
-    * removeUselessDefs
-    * removeEmptyContainers
-    * removeViewBox --OR-- ~removeDimensions~
-    * convertColors
-    * prefixIds
-    * removeDimensions --OR-- ~removeViewBox~
-    * addClassesToSVGElement
-    * removeOffCanvasPaths
+**Useful parameters** : https://github.com/svg/svgo#what-it-can-do
+* cleanupAttrs
+* removeComments
+* removeUselessDefs
+* removeEmptyContainers
+* removeViewBox --OR-- ~removeDimensions~
+* convertColors
+* prefixIds
+* removeDimensions --OR-- ~removeViewBox~
+* addClassesToSVGElement
+* removeOffCanvasPaths
