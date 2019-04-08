@@ -5,6 +5,8 @@
 
 ### Common sets of characters
 
+* Apostrophe (single cote): `’`
+
 ##### Common coding brackets as HTML characters
 
 | ( ) | < > | { } | [ ] | `<`div class=""`><`/div`>` |
