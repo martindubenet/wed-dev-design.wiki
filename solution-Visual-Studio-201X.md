@@ -30,6 +30,11 @@ Box Selection & Multiline Text Editing
 * `shift` + `alt` = Box selection
 * `shift`+ `alt` + `arrow down/up` = multi-line box selection
 
+Uppercase to Lowercase (majuscules VS minuscules)
+
+* `Ctrl` + `U`
+* `Ctrl` + `shift` + `U`
+
 Formating and/or Tab indexing files automatically
 
 * Combination of `Ctrl` + `K` then `D`.
