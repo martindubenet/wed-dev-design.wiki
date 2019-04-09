@@ -20,6 +20,8 @@
 
 ## Shortcuts
 
+> Cheatsheet of ALL shorcuts http://visualstudioshortcuts.com/2017/
+
 Tab navigation within Main Menu Bar
 
 1. `alt` : Turn hotkeys visible for easy navigation,
