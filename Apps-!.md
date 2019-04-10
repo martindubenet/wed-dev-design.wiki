@@ -25,6 +25,7 @@
 * [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
 * [InkScape](/martindubenet/wed-dev/wiki/app:-InkScape) : Vertorial drawing app. Great for SVG files.
 * [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS free app.
+* [MDN’s Color Picker Tool](https://codepen.io/martindubenet/full/ZZLMMa) : Open-sourced Webapp from [_Mozilla Developer Network_](https://developer.mozilla.org/fr/docs/Web/CSS/Couleurs_CSS/S%C3%A9lecteur_de_couleurs)
 
 ## Content edition/integration
 
