@@ -13,8 +13,9 @@
 ## Extensions for Front-end development
 
 1. [Browser Sync](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.BrowserSync)
-2. [Whack Whack Terminal](https://marketplace.visualstudio.com/items?itemName=DanielGriffen.WhackWhackTerminalerminal)
-3. [Web Comnpiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler)
+2. [ColorPicker](https://marketplace.visualstudio.com/items?itemName=ShemeerNS.ColorPicker)
+3. [Whack Whack Terminal](https://marketplace.visualstudio.com/items?itemName=DanielGriffen.WhackWhackTerminalerminal)
+4. [Web Comnpiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler)
 
 # Coding Tips
 
