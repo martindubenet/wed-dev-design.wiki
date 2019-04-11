@@ -16,10 +16,15 @@
 
 ## Extensions for Front-end development
 
-1. [Browser Sync](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.BrowserSync)
-2. [ColorPicker](https://marketplace.visualstudio.com/items?itemName=ShemeerNS.ColorPicker)
-3. [Whack Whack Terminal](https://marketplace.visualstudio.com/items?itemName=DanielGriffen.WhackWhackTerminalerminal)
-4. [Web Comnpiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler)
+An excellent source of reference is the obsolete plugin [Web Essentials 2017](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebExtensionPack2017) that as been broken down to smaller child plugins.
+
+* [Bundler & Minifier](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.BundlerMinifier)
+* [Browser Reload on Save](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.BrowserReloadonSave)
+* [Browser Sync](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.BrowserSync)
+* [ColorPicker](https://marketplace.visualstudio.com/items?itemName=ShemeerNS.ColorPicker)
+* [HTML Tools](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.HtmlTools)
+* [Open Command Line](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.OpenCommandLine) --or-- [Whack Whack Terminal](https://marketplace.visualstudio.com/items?itemName=DanielGriffen.WhackWhackTerminalerminal)
+* [Web Comnpiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler)
 
 # Coding Tips
 
