@@ -48,6 +48,7 @@
 
 * [NexusFont](http://www.xiles.net/) : Font manager.
 * [Pencil](http://pencil.evolus.vn/) : Free open sourced wireframing app (for Windows).
+* [System Color Picker](https://www.microsoft.com/en-ca/p/system-color-picker/9pdncssk83f1) : Stand alone color picker.
 
 ### Content edition/integration on Windows
 
