@@ -1,5 +1,9 @@
 # Installation
 
+## Options
+
+1. [How to set WORD WRAP in preferences](https://docs.microsoft.com/en-us/visualstudio/ide/reference/how-to-manage-word-wrap-in-the-editor?view=vs-2019#to-set-word-wrap-preferences)
+
 ## Language
 
 1. Use the app **Visual Studio Installer**
