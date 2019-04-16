@@ -13,3 +13,17 @@
 ```
 C:\Users\YOUR_USER_NAME\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
 ```
+
+# Advance Settings
+
+## Change _Input Language_ or _Keyboard Layout_ using keyboard shortcut in Windows 10
+
+1. Windows **Start**.
+2. **Time & Language**.
+3. In the left sidebar, go to **Language**.
+4. In the upper right _Related setting_, choose **Spelling, typing & keyboard settings**.
+5. Scroll down to _More Keyboard settings_ and click on the link **Advanced keyboard settings**.
+6. Clink on the link **Language bar options**.
+7. In the (2nd) **tab _Advanced Ket Settings_**,
+8. Click the button **Change Key Sequence**.
+9. Choose your preferred shortcut sequence.
