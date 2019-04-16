@@ -11,7 +11,7 @@ Remembering what I once knew ;)
 
 ### IF inline
 
-`class="@(varName ? "ifTrue_thisClass" : "orElse_thatClass" )"`
+`@(varName ? "ifTrue_thisString" : "orElse_thatString" )`
 
 ### IF + ELSE block
 
