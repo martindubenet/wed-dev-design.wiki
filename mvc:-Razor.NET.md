@@ -13,6 +13,8 @@ Remembering what I once knew ;)
 
 `@(varName ? "ifTrue_thisString" : "orElse_thatString" )`
 
+`@Html.Raw(varName ? "<strong>Text</strong>" : "<i class="fab font-awesome"></i>")`
+
 ### IF + ELSE block
 
     @if (varName) {
