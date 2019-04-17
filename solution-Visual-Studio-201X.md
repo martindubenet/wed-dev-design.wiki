@@ -1,10 +1,20 @@
 # Installation
 
-## Options
+## TOOLS OPTIONS
 
-1. [How to set WORD WRAP in preferences](https://docs.microsoft.com/en-us/visualstudio/ide/reference/how-to-manage-word-wrap-in-the-editor?view=vs-2019#to-set-word-wrap-preferences)
+### Word wrap code lines
 
-## Language
+* [How to set WORD WRAP in preferences](https://docs.microsoft.com/en-us/visualstudio/ide/reference/how-to-manage-word-wrap-in-the-editor?view=vs-2019#to-set-word-wrap-preferences)
+
+### Track active item
+
+Track active file in Solution Explorer Window
+
+1. Main menu > `Tools` > `Options`
+2. From `Options` window > `Projects and Solutions`
+3. Check **`Track Active Item…`**
+
+## LANGUAGE
 
 1. Use the app **Visual Studio Installer**
 2. Look for the `More▼` dropdown menu on the right of your _Installed_ product.
@@ -14,7 +24,7 @@
 6. **DO NOT finish there!** Before cclicking on the ``Modify`` button, select « ``Download all, then install`` » option from the dropdown menu next to the button.
 7. Now click on the ``Modify`` button.
 
-## Extensions for Front-end development
+## EXTENSIONS for Front-end development
 
 An excellent source of reference is the obsolete plugin [Web Essentials 2017](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebExtensionPack2017) that as been broken down to smaller child plugins.
 
@@ -26,9 +36,9 @@ An excellent source of reference is the obsolete plugin [Web Essentials 2017](ht
 * [Open Command Line](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.OpenCommandLine) --or-- [Whack Whack Terminal](https://marketplace.visualstudio.com/items?itemName=DanielGriffen.WhackWhackTerminalerminal)
 * [Web Compiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler)
 
-# Coding Tips
+# CODING TIPS
 
-## Shortcuts
+## SHORTCUTS
 
 > Cheatsheet of ALL shorcuts http://visualstudioshortcuts.com/2017/
 
@@ -57,7 +67,7 @@ Search & Replace
 * `Ctrl` + `F` = Search within file,
 * `Ctrl` + `shift` + `F` = Search in the entire solution.
 
-# Preferences
+# OPTIONS (Preferences)
 
 ## Launch PoEdit app when opening a `.po` file
 
@@ -70,11 +80,3 @@ To force Visual Studio 2015 to launch PoEdit when clicking on a “.po” files 
 2) Set PoEdit as default editor for .po files within Visual Studio 2015
 
 ![Set PoEdit app as default editor for po files within Visual Studio 2015](http://i.imgur.com/FHpxArK.jpg)
-
-## Solution Explorer Window
-
-Track active file in Solution Explorer Window
-
-1. Main menu > Tools > Options
-2. From `Options` window > Projects and Solutions
-3. Check “Track Active Item…”
