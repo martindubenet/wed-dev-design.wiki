@@ -4,7 +4,13 @@
 
 ### Word wrap code lines
 
-* [How to set WORD WRAP in preferences](https://docs.microsoft.com/en-us/visualstudio/ide/reference/how-to-manage-word-wrap-in-the-editor?view=vs-2019#to-set-word-wrap-preferences)
+1. Main menu > `Tools` > `Options`
+2. From `Options` window<
+3. `Text Editor`
+4. `All Languages`
+5. Under _`Setting`_, check `Word wrap` + `Show visual glyphs for word wrap`.
+
+> _Reference: [How to set WORD WRAP in preferences](https://docs.microsoft.com/en-us/visualstudio/ide/reference/how-to-manage-word-wrap-in-the-editor?view=vs-2019#to-set-word-wrap-preferences)_
 
 ### Track active item
 
