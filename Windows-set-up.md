@@ -27,3 +27,7 @@ C:\Users\YOUR_USER_NAME\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\St
 7. In the (2nd) **tab _Advanced Ket Settings_**,
 8. Click the button **Change Key Sequence**.
 9. Choose your preferred shortcut sequence.
+
+# Microsoft Store
+
+1. [Mouse Locator](https://www.microsoft.com/en-ca/p/mouse-locator/9n09pqjf082q)
