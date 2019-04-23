@@ -2,13 +2,28 @@
 
 ## TOOLS OPTIONS
 
+### Font size for code lines
+
+1. Main menu > `Tools` > `Options`. From `Options` window:
+2. `Environment`
+3. `Fonts and Colors`
+4. Look for the `Size` dropdown options.
+5. I prefer **size 12**.
+
+### Changing _foreground_ and _background_ colors for Search results
+
+1. Main menu > `Tools` > `Options`. From `Options` window:
+2. `Environment`
+3. `Fonts and Colors`
+4. Sroll down the `Display items`list to **Find Match Highlight**
+5. Choose a very **flashy color that contrast** with whitesmoke text color. Like _Jaunâtre_ or pure _Yellow_.
+
 ### Word wrap code lines
 
-1. Main menu > `Tools` > `Options`
-2. From `Options` window<
-3. `Text Editor`
-4. `All Languages`
-5. Under _`Setting`_, check **`Word wrap`** + **`Show visual glyphs for word wrap`**.
+1. Main menu > `Tools` > `Options`. From `Options` window:
+2. `Text Editor`
+3. `All Languages`
+4. Under _`Setting`_, check **`Word wrap`** + **`Show visual glyphs for word wrap`**.
 
 > _Reference: [How to set WORD WRAP in preferences](https://docs.microsoft.com/en-us/visualstudio/ide/reference/how-to-manage-word-wrap-in-the-editor?view=vs-2019#to-set-word-wrap-preferences)_
 
@@ -16,8 +31,8 @@
 
 Track active file in Solution Explorer Window
 
-1. Main menu > `Tools` > `Options`
-2. From `Options` window > `Projects and Solutions`
+1. Main menu > `Tools` > `Options`. From `Options` window:
+2. `Projects and Solutions`
 3. Check **`Track Active Item…`**
 
 ## LANGUAGE
