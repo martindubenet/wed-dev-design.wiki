@@ -38,6 +38,12 @@ C:\Users\YOUR_USER_NAME\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\St
 6. ❌ Uncheck _**Hide extensions for known file types**_
 7. ✅ Check _**Expand to open folder**_
 
+# Win10 issues
+
+* [Update drivers in Windows 10](https://support.microsoft.com/en-us/help/4028443/windows-10-update-drivers)
+
 # Microsoft Store
 
 1. [Mouse Locator](https://www.microsoft.com/en-ca/p/mouse-locator/9n09pqjf082q)
+2. [Pure Text](https://www.microsoft.com/en-ca/p/puretext/9pkjv6319qtl)
+3. [Wox launcher](https://github.com/Wox-launcher/Wox) : Fast task launcher (like Alfred) for Windows
