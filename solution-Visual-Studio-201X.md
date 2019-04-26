@@ -55,6 +55,7 @@ An excellent source of reference is the obsolete plugin [Web Essentials 2017](ht
 * [Color Picker](https://marketplace.visualstudio.com/items?itemName=ShemeerNS.ColorPicker)
 * [HTML Tools](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.HtmlTools)
 * [Open Command Line](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.OpenCommandLine) --or-- [Whack Whack Terminal](https://marketplace.visualstudio.com/items?itemName=DanielGriffen.WhackWhackTerminalerminal)
+* [Multiline Search and Replace](https://marketplace.visualstudio.com/items?itemName=PeterMacej.MultilineSearchandReplace)
 * [Web Compiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler)
 
 # CODING TIPS
