@@ -59,6 +59,14 @@ An excellent source of reference is the obsolete plugin [Web Essentials 2017](ht
 
 # CODING TIPS
 
+## Using Web Compiler
+
+For an obscure reason one of the project that I'm working on requires to **run Visual Studio As Administrator** for the extension to be enable.
+
+BUILD short cut is `shift` + `alt` + `Y`
+
+![Build menu](https://raw.githubusercontent.com/madskristensen/WebCompiler/master/art/build-menu.png)
+
 ## SHORTCUTS
 
 > Cheatsheet of ALL shorcuts http://visualstudioshortcuts.com/2017/
