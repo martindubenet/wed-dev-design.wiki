@@ -27,7 +27,7 @@
 * `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
 
-![Git For Windows logo](https://avatars2.githubusercontent.com/u/4571183?s=400&v=4)
+![Git For Windows logo](https://gitforwindows.org/img/gwindows_logo.png)
 
 # Git Bash (MINGW64) : Linux Terminal on Windows PC
 
@@ -53,8 +53,7 @@ To know where your `git.exe` is located on your workstation type this:
 
 ***
 
-
-![Git logo](https://cdn.iconscout.com/public/images/icon/free/png-128/git-logo-brand-development-tools-322097ca78b51b0f-128x128.png)
+![Git logo](https://gitforwindows.org/img/git_logo.png)
 
 # Git app set-up for GitHub
 
