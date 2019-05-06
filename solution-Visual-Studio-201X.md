@@ -53,6 +53,7 @@ An excellent source of reference is the obsolete plugin [Web Essentials 2017](ht
 * [Browser Reload on Save](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.BrowserReloadonSave)
 * [Browser Sync](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.BrowserSync)
 * [Color Picker](https://marketplace.visualstudio.com/items?itemName=ShemeerNS.ColorPicker)
+* [File Differ](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.FileDiffer)
 * [Git Diff Margin](https://marketplace.visualstudio.com/items?itemName=LaurentKempe.GitDiffMargin)
 * [Git Web Links](https://marketplace.visualstudio.com/items?itemName=reduckted.GitWebLinks)
 * [HTML Tools](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.HtmlTools)
