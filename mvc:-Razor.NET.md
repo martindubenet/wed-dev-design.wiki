@@ -15,6 +15,8 @@ Remembering what I once knew ;)
 
 `@Html.Raw(varName ? "<i class="fas thumbs-up"></i>" : "<i class="fas thumbs-down"></i>")`
 
+`<* class="@(ViewBag.Theme == null ? "ourTheme" : "sponsoredTheme")">`...`</*>`
+
 ### IF + ELSE block
 
     @if (varName) {
