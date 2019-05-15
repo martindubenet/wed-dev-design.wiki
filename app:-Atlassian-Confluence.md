@@ -1,3 +1,7 @@
+## Stand alone app for Windows
+
+* https://companion-release-server.us-west-1.prod.public.atl-paas.net/releases/stable
+
 ## Macros 
 
 ### Formatting
