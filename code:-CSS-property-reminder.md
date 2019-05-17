@@ -23,11 +23,17 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 * https://css-tricks.com/snippets/css/media-queries-for-standard-devices/
 * https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width/
 
-#### At media Speech
+#### Media Speech
+
+1. [Web Speech API Specification](https://w3c.github.io/speech-api/speechapi.html)
+2. [The SpeechRecognition Interface](https://w3c.github.io/speech-api/speechapi.html#speechreco-section)
+3. [The SpeechSynthesis Interface](https://w3c.github.io/speech-api/speechapi.html#tts-section)
+4. [Voice Driven Web Apps: Introduction to the Web Speech API](https://developers.google.com/web/updates/2013/01/Voice-Driven-Web-Apps-Introduction-to-the-Web-Speech-API)
 
 * https://css-tricks.com/lets-talk-speech-css/
 * https://developers.google.com/web/updates/2014/01/Web-apps-that-talk-Introduction-to-the-Speech-Synthesis-API
 * https://cloud.google.com/speech-to-text/docs/best-practices
+* http://www.moreawesomeweb.com/demos/speech_translate.html
 
 ### At root
 
