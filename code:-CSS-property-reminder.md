@@ -11,13 +11,19 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 * https://css-tricks.com/snippets/css/media-queries-for-standard-devices/
 * https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width/
 
+### At root
+
+```
+@at-root #{&} { … }
+```
+* https://sass-lang.com/documentation/at-rules/at-root
+
 ### Shadow
 
 * https://css-tricks.com/snippets/css/css-box-shadow/
 
 ### Shapes
 
-* https://css-tricks.com/the-shapes-of-css/
 ```
 .css-triangle-up {
     width: 0;
@@ -29,14 +35,5 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
     border-bottom-color: red;
 }
 ```
-
-# SASS.scss useful links
-
-### At root
-
-```
-@at-root #{&} { … }
-```
-
-* https://sass-lang.com/documentation/at-rules/at-root
+* https://css-tricks.com/the-shapes-of-css/
 
