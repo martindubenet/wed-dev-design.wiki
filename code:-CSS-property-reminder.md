@@ -2,6 +2,15 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 
 ## CSS usefull links
 
+### At media queries
+
+```
+@media only screen and (max-width: 575px) { … }
+@media (min-width: 576px) { … }
+```
+* https://css-tricks.com/snippets/css/media-queries-for-standard-devices/
+* https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width/
+
 ### Shadow
 
 * https://css-tricks.com/snippets/css/css-box-shadow/
