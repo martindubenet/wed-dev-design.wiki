@@ -23,6 +23,12 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 * https://css-tricks.com/snippets/css/media-queries-for-standard-devices/
 * https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width/
 
+#### At media Speech
+
+* https://css-tricks.com/lets-talk-speech-css/
+* https://developers.google.com/web/updates/2014/01/Web-apps-that-talk-Introduction-to-the-Speech-Synthesis-API
+* https://cloud.google.com/speech-to-text/docs/best-practices
+
 ### At root
 
 ```
