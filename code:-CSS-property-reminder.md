@@ -7,8 +7,18 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 ```
 @media only screen and (max-width: 575px) { … }
 @media screen (min-width: 576px) { … }
-@media print { … }
+// 
+@media speech { … }
+@media screen { 
+    .media-screen { display: block; }
+    .media-print { display: none; }
+}
+@media print { 
+    .media-screen { display: none; }
+    .media-print { display: block; }
+}
 ```
+* https://developer.mozilla.org/fr/docs/Web/CSS/@media
 * https://www.w3schools.com/cssref/css3_pr_mediaquery.asp
 * https://css-tricks.com/snippets/css/media-queries-for-standard-devices/
 * https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width/
