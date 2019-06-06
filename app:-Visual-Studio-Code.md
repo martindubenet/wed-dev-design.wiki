@@ -97,10 +97,3 @@ From top menu bar: File > Preferences > Settings
 
 * [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 * [IIS Express](https://marketplace.visualstudio.com/items?itemName=warren-buckley.iis-express)
-
-# Cool Regular Expression
-
-## Replace line breaks `\r` and new line `\n` by a comma character
-
-1. Find: `(\r\n|\n|\r)` or more simply `\n`
-2. Replace by: `,`
