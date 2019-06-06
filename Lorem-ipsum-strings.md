@@ -1,45 +1,8 @@
-Strings of _lorem ipsum_ text with **character count (bytes)**
+# PHP Strings of _lorem ipsum_ text with **character count (bytes)**
 
-# Plain text strings
+![Lorem ipsum icon](https://i.imgur.com/mVDxgP7.png)
 
-The same strings displayed as pure text (within `<li>` tags):
-
-- 010 bytes
-- 015 bytes lôrem
-- 020 bytes lôrem ïpsu
-- 022 bytes lôrem à deux
-- 023 bytes lôrem triotxt
-- 024 bytes lôrem et katre
-- 025 bytes lôrem vingtcinq
-- 026 bytes lôrem twenty six
-- 027 bytes lôrem twenty sept
-- 028 bytes lôrem wenty height
-- 029 bytes lôrem vingt et neuf
-- 030 bytes lôrem ïpsum dolor ça
-- 034 bytes lôrem ïpsum du caractère
-- 035 bytes lôrem no Lady Gaga is out
-- 036 bytes lôrem ïpsum des caractères
-- 038 bytes lôrem Madonna is old as mamy
-- 040 bytes lôrem ïpsum dolor çaga posuère
-- 044 bytes lôrem ïpsum dolor çaga pour quatre
-- 050 bytes lôrem ïpsum dolor encore cinquante bytes
-- 060 bytes lôrem ïpsum dolor sit àmety consectetur ça au âmet
-- 064 bytes lôrem ïpsum dolor sit àmety consectetur adipis sixfour
-- 066 bytes lôrem ïpsum dolor sit àmety consectetur adipis sixty-six
-- 068 bytes bytes lôrem ïpsum dolor sit àmety consectetur adipis sixtyheight
-- 070 bytes lôrem ïpsum dolor sit àmety consectetur adipicing dè seventy
-- 075 bytes lôrem ïpsum dolor sit àmet au consectetur adipiscing elit atesque
-- 080 bytes lôrem ïpsum dolor sit àmet au consectetur adipiscing elit pellentesque
-- 085 bytes lôrem ïpsum dolor sit àmety consectetur adipiscing elity pellentesque raçàé
-- 090 bytes lôrem ïpsum dolor sit àmety consectetur adipiscing elity pellentesque çras àmets
-- 100 bytes lôrem ïpsum dolor sit àmety consectetur adipiscing elit étiam suscipit velit vel venenatis
-- 120 bytes lôrem ïpsum dolor sit àmety consectetur adipiscing elit. Étiam suscipit velit velà venenatis accumsan volutpat
-- 200 bytes lôrem ïpsum dolor sit àmet, consectetur adipiscing elit. Nam nec pretium nulla. Étiam sollicitudin, turpis ac rhoncus fermentum, ante justo iaculis ïpsum, ac elementum Ôdio arcu nec posueres
-- 300 bytes lôrem ïpsum dolor sit àmet, consectetur adipiscing elit. Donec vel sagittis mi. Pellentesque mollis mauris in Ôdio congue dictum. Aenean ultricies ligula at dui condimentum aliquet. Donec adipiscing, magna eu vulputate mattis, risus erat fringilla leo, non malesuada elit libero ac posuere.
-- 500 bytes lôrem ïpsum dolor sit àmet, consectetur adipiscing elit. Sed ut ornare enim, ac tempor velit. Pellentesque id Ôdio scelerisque, feugiat lectus non, tristique leo. Aenean tincidunt vel risus at imperdiet. Donec rutrum malesuada urna at lacinia. Praesent pharetra porttitor elit vitae varius. çras commodo magna quis erat ultrices, et ultrices erat cursus. Maecenas eget orci lôrem. Suspendisse at arcu ac nisl blandit pretium quis et elit. Quisque ultrices dolor rhoncus, feugiat nulla àmet.
-- 900 bytes lôrem ïpsum plain text example dolor sit àmet, consectetur adipiscing elit. Ut lobortis malesuada quam ut pellentesque. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nunc ultricies egestas mauris quis ornare. Vestibulum non risus adipiscing, accumsan libero ac, vestibulum neque. Nam at nunc sed nulla varius pulvinar. Sed posuere metus velit. çras sodales nulla sit àmet feugiat dignissim. Aenean elementum dictum sapien, a iaculis augue euismod quis. Ut neque elit, pulvinar ut lectus id, adipiscing lobortis sapien. Nunc in massa elementum, dapibus dolor nec, luctus justo. Morbi eget lectus sed tortor consectetur condimentum vel quis neque. Morbi feugiat et nisl sed pretium. In bibendum vel eros id pulvinar. Nam vitae diam non lôrem sodales facilisis. Nam nunc augue, ullamcorper id eros vitae, aliquet ultricies ligula. Fusce sit àmet sem enim, nullamsed.
-
-#Strings as PHP variables
+> Note: _The same strings displayed as pure text within `<li>` tags is [available here](/martindubenet/contents/wiki/Lorem-ipsum-strings-by-bytes)_
 
     <?php
     /*
