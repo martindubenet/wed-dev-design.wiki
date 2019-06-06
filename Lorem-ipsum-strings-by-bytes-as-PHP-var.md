@@ -1,6 +1,6 @@
 ![Lorem ipsum icon](https://i.imgur.com/mVDxgP7.png)
 
-> Note: _The same strings displayed as pure text within `<li>` tags is [available here](/martindubenet/contents/wiki/Lorem-ipsum-strings-by-bytes)_
+> Note: _The same strings displayed as pure text within `<li>` tags is [available here](https://github.com/martindubenet/contents/wiki/Lorem-ipsum-strings-by-bytes)_
 
     <?php
     /*
