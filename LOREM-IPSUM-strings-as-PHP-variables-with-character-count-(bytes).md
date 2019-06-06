@@ -1,5 +1,3 @@
-# PHP Strings of _lorem ipsum_ text with **character count (bytes)**
-
 ![Lorem ipsum icon](https://i.imgur.com/mVDxgP7.png)
 
 > Note: _The same strings displayed as pure text within `<li>` tags is [available here](/martindubenet/contents/wiki/Lorem-ipsum-strings-by-bytes)_
