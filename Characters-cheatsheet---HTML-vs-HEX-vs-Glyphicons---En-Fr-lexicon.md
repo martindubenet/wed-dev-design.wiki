@@ -56,6 +56,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ○ | `&#9675;` | 25cb | Medium white circle, Medium empty bullet | | [fa](https://fontawesome.com/icons/circle?style=regular) |
 | ⬤ | `&#11044;` | 2b24 | Large black circle, Largeblack  bullet | Boulet noir large | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video) |
 | ‣ | `&#8227;` | 2023 | Triangle pointer, Mini play icon, Right caret | | [fa](https://fontawesome.com/icons?d=gallery&q=Play&c=audio-video) |
+| ▶ | `&#9654;` | 25b6 | Black triangle pointer, Play audio video media button | Bouton Play noir pour médias audio et vidéo | [fa](https://fontawesome.com/icons?d=gallery&q=Play&c=audio-video) |
+| ▷ | `&#9655;` | 25b7 | White triangle pointer, Play audio video media button | Bouton Play blanc pour médias audio et vidéo | [fa](https://fontawesome.com/icons?d=gallery&q=Play&c=audio-video) |
 | † | `&dagger;` | 2020 | Dagger | Croix (simple) | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
 | ‡ | `&Dagger;`| 2021 | Double dagger | Croix double | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
 | & | `&amp;` | 0026 | Ampersand | Esperluette | |
