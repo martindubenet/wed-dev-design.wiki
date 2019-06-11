@@ -51,8 +51,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | « | `&laquo;` | 00ab | French opening (double) quotes | Guillemets français de d'ouverture | [fa](https://fontawesome.com/icons?d=gallery&q=angle-double-left) |
 | » | `&raquo;`| 00bb | French closing (double) quotes | Guillemets français de fermeture | [fa](https://fontawesome.com/icons?d=gallery&q=angle-double-right) |
 | • | `&bull;` | 2022 | Bullet | Boulet | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video) |
-| ● | `&#9679;` | 25cf | Black medium bullet | Boulet medium | | |
-| • | | | | 
+| ● | `&#9679;` | 25cf | Medium black circle, Medium bullet | Boulet noir medium | |
+| ⬤ | `&#11044;` | 2b24 | Large black circle, Large bullet | Boulet noir large | |
 | ‣ | `&#8227;` | 2023 | Triangle pointer, Mini play icon, Right caret | | [fa](https://fontawesome.com/icons?d=gallery&q=Play&c=audio-video) |
 | † | `&dagger;` | 2020 | Dagger | Croix (simple) | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
 | ‡ | `&Dagger;`| 2021 | Double dagger | Croix double | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
