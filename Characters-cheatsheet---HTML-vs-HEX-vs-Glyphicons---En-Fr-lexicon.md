@@ -55,7 +55,6 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ● | `&#9679;` | 25cf | Medium black circle, Medium black bullet | Boulet noir medium | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video) |
 | ○ | `&#9675;` | 25cb | Medium white circle, Medium empty bullet | | [fa](https://fontawesome.com/icons/circle?style=regular) |
 | ⬤ | `&#11044;` | 2b24 | Large black circle, Largeblack  bullet | Boulet noir large | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video) |
-| ◯ | `&#9711;` | 25ef | Large white circle, Large empty bullet | Boulet vide large | [fa](https://fontawesome.com/icons/circle?style=regular) |
 | ‣ | `&#8227;` | 2023 | Triangle pointer, Mini play icon, Right caret | | [fa](https://fontawesome.com/icons?d=gallery&q=Play&c=audio-video) |
 | † | `&dagger;` | 2020 | Dagger | Croix (simple) | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
 | ‡ | `&Dagger;`| 2021 | Double dagger | Croix double | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
