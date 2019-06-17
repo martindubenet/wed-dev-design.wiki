@@ -65,6 +65,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ¦ | `&brvbar;` | 00a6 | Broken bar | Barre verticale discontinue, barre déjointe | [fa](https://fontawesome.com/icons?d=gallery&q=Line) |
 | – | `&ndash;` | 2013 | EN Dash (medium hyphen) | Trait d’union moyen | [fa](https://fontawesome.com/icons?d=gallery&q=Minus) |
 | — | `&mdash;` | 2014 | EM Dash (large hyphen) | Trait d’union large | [fa](https://fontawesome.com/icons?d=gallery&q=Minus) |
+| ⯁ | `&#11201;` | 2bc1 | Diamond, Lozenge | Losange | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
 | ◊ | `&loz;`| 25ca | Diamond, Lozenge | Losange | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
 | ♦ | `&diams;` | 2662 | Black Heart Suit | Carreaux _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
 | ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Heart&c=shapes) |
