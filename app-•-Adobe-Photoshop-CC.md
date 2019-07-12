@@ -1,6 +1,4 @@
-# Step-by-Step guide to solve irritants from predefined Preferences
-
-## My General Options
+# My General Options
 
 * ✅ Auto-Update Open Documents
 * ✅ Disable the Home Screen
@@ -13,6 +11,8 @@
 * ✅ Resize Image During Place
 * ✅ Always Create Smart Objects when Placing
 
+# Step-by-Step guide to solve irritants from predefined Preferences
+
 ## Stay with legacy settings
 
 ### How to disable layer selection on click
@@ -21,12 +21,6 @@
 
 1. Select a layer and press the _(shortcut)_ `[V]` on your keyboard to get the « **_Move_** » tool.
 2. From the « _Move_ » tool's Options Bar, above the artboard, [uncheck the "**_Auto-select_**" option](https://graphicdesign.stackexchange.com/questions/60570/how-to-select-a-layer-in-photoshop-by-clicking-on-layer-content).
-
-### How to revert to the legacy transform behavior
-
-1. Choose « Edit > Preferences > General ».
-2. Select « **Use Legacy Free Transform** ». 
-3. Restart Photoshop.
 
 ## Stop « _Save For Web_ » tool to rename the files by adding hyphen
 
