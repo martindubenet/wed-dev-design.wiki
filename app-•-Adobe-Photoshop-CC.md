@@ -1,4 +1,6 @@
-# My General Options
+# My Preferences
+
+## General Options
 
 * ✅ Auto-Update Open Documents
 * ✅ Disable the Home Screen
@@ -10,6 +12,14 @@
 * ✅ Export Clipboard
 * ✅ Resize Image During Place
 * ✅ Always Create Smart Objects when Placing
+
+## Transparency & Gamut
+
+* Choose a lighter grid color
+
+## Units & Rulers
+
+* Rulers + Types : Select **Pixels**
 
 # Step-by-Step guide to solve irritants from predefined Preferences
 
