@@ -1,5 +1,18 @@
 # Step-by-Step guide to solve irritants from predefined Preferences
 
+## My General Options
+
+* ✅ Auto-Update Open Documents
+* ✅ Disable the Home Screen
+* ✅ Use Legacy « New Document » Interface
+* ⬜ Skip TRansform when Placing
+* ✅ Use Legacy Free Transform
+
+* ⬜ Beep When Done
+* ✅ Export Clipboard
+* ✅ Resize Image During Place
+* ✅ Always Create Smart Objects when Placing
+
 ## Stay with legacy settings
 
 ### How to disable layer selection on click
