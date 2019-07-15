@@ -42,7 +42,7 @@ $ `ionic serve`
 * ion-range
 * ion-refresher, ion-refresher-content
 * ion-reorder, ion-reorder-group
-* [ion-ripple-effect](https://ionicframework.com/docs/api/ripple-effect) : How to « (code ripple effect without Javascript)[(https://codeburst.io/create-a-material-design-ripple-effect-without-js-9d3cbee25b3e)] ».
+* [ion-ripple-effect](https://ionicframework.com/docs/api/ripple-effect) : How to « (code ripple effect without Javascript)[(https://codeburst.io/create-a-material-design-ripple-effect-without-js-9d3cbee25b3e] ».
 * ion-route, ion-route-redirect
 * ion-router, ion-router-link, ion-router-outlet
 * ion-searchbar
