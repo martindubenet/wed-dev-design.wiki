@@ -6,9 +6,7 @@
 
 $ `ionic serve`
 
-# API Components
-
-* https://ionicframework.com/docs/api
+# [API Components](https://ionicframework.com/docs/api)
 
 * ion-action-sheet, ion-action-sheet-controller
 * ion-alert, ion-alert-controller
@@ -44,7 +42,7 @@ $ `ionic serve`
 * ion-range
 * ion-refresher, ion-refresher-content
 * ion-reorder, ion-reorder-group
-* [ion-ripple-effect](https://youtu.be/6TMy-iGDwds?t=338)
+* [ion-ripple-effect](https://ionicframework.com/docs/api/ripple-effect) : How to code _ripple effect_ without Javascript
 * ion-route, ion-route-redirect
 * ion-router, ion-router-link, ion-router-outlet
 * ion-searchbar
