@@ -2,7 +2,7 @@
 
 * https://ionicframework.com/docs/installation/cli#start-an-app
 
-## Running ionic on localhost
+### Running ionic on localhost
 
 $ `ionic serve`
 
