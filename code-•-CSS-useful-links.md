@@ -5,6 +5,7 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 ### At media queries
 
 ```
+// Responsive breakpoint values based on Bootstrap Grid
 @media screen (min-width: 320px) { … } // mobile phone first but including ALL other screen devices
 @media only screen and (max-width: 575px) { … } // mobile phone only (excluding giant phones in landscape orientation)
 @media screen (min-width: 576px) { … } // mobile tablets and others
