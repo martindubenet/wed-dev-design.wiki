@@ -51,13 +51,15 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 ### Shapes
 
 ```
+$cssTriangleDimension: 100px;
+
 .css-triangle-up {
     width: 0;
     height: 0;
     border: 0 solid transparent;
-    border-left-width: 50px;
-    border-right-width: 50px;
-    border-bottom-width: 100px;
+    border-left-width: ($cssTriangleDimension /2);
+    border-right-width: ($cssTriangleDimension /2);
+    border-bottom-width: $cssTriangleDimension;
     border-bottom-color: red;
 }
 ```
