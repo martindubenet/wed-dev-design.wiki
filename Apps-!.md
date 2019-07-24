@@ -43,6 +43,7 @@
 ## For Windows OS workstations
 
 * [windirstat (_Windows Directory Statistics_)](https://windirstat.net/) : A disk usage statistics viewer and cleanup tool for various versions of Windows OS.
+* [WinMerge](http://winmerge.org/) : Compare and merge ANY files, regardless of their origins.
 
 ### Design tools on Windows
 
