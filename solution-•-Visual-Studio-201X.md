@@ -18,6 +18,10 @@
 4. Sroll down the `Display items`list to **Find Match Highlight**
 5. Choose a very **flashy color that contrast** with whitesmoke text color. Like _Jaunâtre_ or pure _Yellow_.
 
+### View Whitespace
+
+1. Main menu > `Edit` > `Advanced` > **`View White Space`**
+
 ### Word wrap code lines
 
 1. Main menu > `Tools` > `Options`. From `Options` window:
