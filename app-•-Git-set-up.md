@@ -76,6 +76,7 @@ Sync with one of our existing repositories, or go and create a new one (online f
 
 Chronological steps to manage files (when everything goes OK)
 
+    $ git stash
     $ git pull -r origin master
     $ git stash pop
     $ git status
