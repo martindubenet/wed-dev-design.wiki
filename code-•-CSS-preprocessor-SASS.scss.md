@@ -96,3 +96,55 @@ This loop is to assign any color from Bootstrap Theme to a custom call
         }
       }
     }
+
+## Background « Barber style » stripped gradient
+
+    @mixin backgroundStriped($color1: transparent, $color2: rgba(255, 255, 255, 0.25)) {
+        background-image: repeating-linear-gradient(-45deg, $color1 0rem, $color1 1.5rem, $color2 1.5rem, $color2 3rem);
+    }
+
+## CSS variable fallback for IE (previous to Edge) browsers
+
+Kendo script adds a class to identify the browsers on the html tag : `<html class="k-ie k-ie11">`. This mixins rely on that browser detection script.
+
+    @mixin cssVar_ie_fallback($css_property, $default_value, $ie_value: $default_value) {
+        #{$css_property}: $default_value;
+        html.k-ie & {
+            #{$css_property}: $ie_value;
+        }
+    }
+
+## Placeholder font-style and color
+
+Style input's placeholders to make it look different when not filled. Expending Bootstrap4 `$input-color-placeholder` to more browsers.
+
+> Author: www.stackoverflow.com/questions/20773665/fail-to-change-placeholder-color-with-bootstrap-3
+
+    @mixin placeholder_fontStyleColor ($style: normal, $color: #ccc) {
+        // Old Safari and Chrome
+        &::-webkit-input-placeholder {
+            font-style: $style;
+            color: $color;
+        }
+        // Old Firefox
+        &::-moz-placeholder {
+            font-style: $style;
+            color: $color;
+            opacity: 1; // Override Firefox's unusual default opacity; See //github.com/twbs/bootstrap/pull/11526
+        }
+        // Microsoft IE 10-11
+        &:-ms-input-placeholder {
+            font-style: $style;
+            color: $color;
+        }
+        // Microsoft Edge
+        &::-ms-input-placeholder {
+            font-style: $style;
+            color: $color;
+        }
+        // w3c
+        &::placeholder {
+            font-style: $style;
+            color: $color;
+        }
+    }
