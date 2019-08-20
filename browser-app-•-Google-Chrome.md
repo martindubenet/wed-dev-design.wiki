@@ -26,6 +26,10 @@
 
 * [Page Ruler](https://chrome.google.com/webstore/detail/page-ruler/emliamioobfffbgcfdchabfibonehkme)
 
+## Chrome Web Inspector tips
+
+* [Run commands with Chrome DevTools Command Menu](https://developers.google.com/web/tools/chrome-devtools/command-menu/) : [Ctrl]+[Shift]+[p]
+
 ## Chrome Canary
 
 If you want to use 2 second browser for whatever purpose and your a fan of **Google Chrome** why not adding a second Chrome browser on your station!? ;)
