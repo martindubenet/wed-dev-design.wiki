@@ -184,6 +184,7 @@ Style input's placeholders to make it look different when not filled. Expending 
 * Default ratio is 16:9 but can be set to whatever required.
 * Requirement: Can only contain ONE of either <img>, <iframe>, <object> or <video> tags and nothing else.
 
+```
     @mixin fixedRatio_toChild ( $ratioX: 16, $ratioY: 9, $framePadding: 0 ) {
         position: relative;
         display: flex;
@@ -223,6 +224,7 @@ Style input's placeholders to make it look different when not filled. Expending 
             padding: $framePadding;
         }
     }
+```
 
 ### Text-shadow as border
 
