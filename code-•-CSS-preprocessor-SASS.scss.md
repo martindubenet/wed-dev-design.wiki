@@ -70,7 +70,7 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 
 # Useful mixins
 
-## CSS arrows
+### CSS arrows
 
     @mixin arrow-setup($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
       display: inline-block;
@@ -97,13 +97,42 @@ This loop is to assign any color from Bootstrap Theme to a custom call
       }
     }
 
-## Background « Barber style » stripped gradient
+### Background « Barber style » stripped gradient
 
     @mixin backgroundStriped($color1: transparent, $color2: rgba(255, 255, 255, 0.25)) {
         background-image: repeating-linear-gradient(-45deg, $color1 0rem, $color1 1.5rem, $color2 1.5rem, $color2 3rem);
     }
 
-## CSS variable fallback for IE (previous to Edge) browsers
+### Background-image size
+
+    @mixin bgSize ($scale_X: 100%, $scale_Y: auto) {
+        -webkit-background-size: $scale_X $scale_Y;
+        -moz-background-size: $scale_X $scale_Y;
+        -o-background-size: $scale_X $scale_Y;
+        background-size: $scale_X $scale_Y;
+    }
+
+### FontAwesome icon dimensions
+
+    @mixin dimensions ($width: 1px, $height: 1px ) {
+        width: $width;
+        height: $height;
+    }
+
+### Heading tags looping
+
+    @function headingTags ($from: 1, $to: 6) {
+        @if $from == $to {
+            @return 'h#{$from}';
+        }
+        @else {
+            @return 'h#{$from},' + headingTags($from+1, $to);
+        }
+    }
+
+### IE fallback for CSS variable 
+
+Clean fallback (not a hack) for IE (previous to Edge) browsers
 
 Kendo script adds a class to identify the browsers on the html tag : `<html class="k-ie k-ie11">`. This mixins rely on that browser detection script.
 
@@ -114,7 +143,7 @@ Kendo script adds a class to identify the browsers on the html tag : `<html clas
         }
     }
 
-## Placeholder font-style and color
+### Placeholder font-style and color
 
 Style input's placeholders to make it look different when not filled. Expending Bootstrap4 `$input-color-placeholder` to more browsers.
 
@@ -147,4 +176,58 @@ Style input's placeholders to make it look different when not filled. Expending 
             font-style: $style;
             color: $color;
         }
+    }
+
+### Prefixid Container Ratio To Child Contents
+
+* Control aspect ratio to center align child tag. The logic is based on Bootstrap3.
+* Default ratio is 16:9 but can be set to whatever required.
+* Requirement: Can only contain ONE of either <img>, <iframe>, <object> or <video> tags and nothing else.
+
+    @mixin fixedRatio_toChild ( $ratioX: 16, $ratioY: 9, $framePadding: 0 ) {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        padding: 0;
+        //
+        &:before {
+            content: '';
+            display: block;
+            padding-top: ($ratioY / $ratioX) * 100%;
+        }
+        // child containers
+        > iframe,
+        > object,
+        > video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+        }
+        // child images
+        > img {
+            flex: 0 0 auto;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            max-width: 100%;
+            width: auto;
+            height: auto;
+            max-height: 100%;
+            padding: $framePadding;
+        }
+    }
+
+### Text-shadow as border
+
+Use Text Shadow as wrapping border around text
+
+    @mixin textShadow_asBorder ($borderCorlor: black ) {
+        text-shadow: -1px -1px 0 $borderCorlor, 1px -1px 0 $borderCorlor, -1px 1px 0 $borderCorlor, 1px 1px 0 $borderCorlor;
     }
