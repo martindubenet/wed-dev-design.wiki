@@ -139,7 +139,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-alt-h&c=arrows) |
 | ↕ | - | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas | [fa.1](https://fontawesome.com/icons?d=gallery&q=Arrow-alt-v&c=arrows) [fa.2](https://fontawesome.com/icons?d=gallery&q=Sort&c=arrows) |
 | ↳ | `&#8627;` | 21b3 | Useful sign to illustrate a child-to-parent (sub-list) relation in plane text document | Symbole utile pour illustré le lien de parenté d'une sous-liste dans un document texte | |
-| ↴ | `&#8628;` | 21b4 | - | - | [fa](https://fontawesome.com/icons?d=gallery&q=Level-down&c=arrows) |
+| ↴ | `&#8628;` | 21b4 | Rightwards down arrow | À droite en bas | [fa](https://fontawesome.com/icons?d=gallery&q=Level-down&c=arrows) |
 | ↵ | `&crarr;` | 21b5 | Return sign as illustrated in hidden caracters; Arrow with square corner leftwards; HTML break line icon | Symbole utilisé pour identifier un retour de ligne | |
 | ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente | [fa](https://fontawesome.com/icons?d=gallery&q=Undo&c=arrows) |
 | ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | [fa](https://fontawesome.com/icons?d=gallery&q=Undo&c=arrows) |
@@ -214,15 +214,13 @@ Lettres accentuées couramment utilisées en français
 
 ## Find more unicode characters
 
-* W3Schools.com offers complete [list of all available Symbols encoded in UTF-8 and Hex](https://www.w3schools.com/charsets/ref_utf_punctuation.asp) that are very useful.
-* [FileFormat.info](http://www.fileformat.info) offers an exhaustive list of characters that you probably did not know about.
+W3Schools.com offers complete [list of all available Symbols encoded in UTF-8 and Hex](https://www.w3schools.com/charsets/ref_utf_punctuation.asp) that are very useful.
 
-### References
-
-* https://www.toptal.com/designers/htmlarrows/punctuation/
-* http://graphemica.com/
-* https://glyphsearch.com/
-* https://en.wikipedia.org/wiki/List_of_Unicode_characters
+1. https://www.toptal.com/designers/htmlarrows/punctuation/
+2. http://graphemica.com/
+3. http://www.fileformat.info/
+4. https://glyphsearch.com/
+5. https://en.wikipedia.org/wiki/List_of_Unicode_characters
 
 # What is a Glyphicons!?
 
