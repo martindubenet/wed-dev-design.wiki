@@ -62,7 +62,7 @@ From top menu bar: File > Preferences > Settings
 
 ## Text editing
 
-* [Sublime Text Keymap and Settings Importer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings) : _an extension which ports the most popular Sublime Text keyboard shortcuts to Visual Studio Code, including _ `[Ctrl]+[K] + [Ctrl]+[U]` _for *Uppercase* and_ `[Ctrl]+[K] + [Ctrl]+[L]` _for *Lowercase*_.
+* [change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : `[Ctrl]+[K] + [Ctrl]+[U]` _for *Uppercase* and_ `[Ctrl]+[K] + [Ctrl]+[L]` _for *Lowercase*_.
 
 ## Source control
 
@@ -72,6 +72,12 @@ From top menu bar: File > Preferences > Settings
 * [Git Project Manager](https://marketplace.visualstudio.com/items?itemName=felipecaputo.git-project-manager)
 * [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 
+### TFS
+
+* [Visual Studio Team Services](https://marketplace.visualstudio.com/items?itemName=ms-vsts.team)
+
+## Programming languages
+
 ### Java
 
 * [Language Support for Java™ by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.java)
@@ -80,10 +86,6 @@ From top menu bar: File > Preferences > Settings
 
 * [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
 * [Twig](https://marketplace.visualstudio.com/items?itemName=whatwedo.twig)
-
-### TFS
-
-* [Visual Studio Team Services](https://marketplace.visualstudio.com/items?itemName=ms-vsts.team)
 
 ## To develop on local server
 
