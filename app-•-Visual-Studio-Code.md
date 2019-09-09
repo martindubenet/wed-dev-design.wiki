@@ -62,7 +62,7 @@ From top menu bar: File > Preferences > Settings
 
 ## Text editing
 
-* [change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : `[Ctrl]+[K] + [Ctrl]+[U]` _for *Uppercase* and_ `[Ctrl]+[K] + [Ctrl]+[L]` _for *Lowercase*_.
+* [change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : `[F1]` > `Change case` ... `Lower` (minuscules) _or_ `Upper` (majuscules).
 
 ## Source control
 
