@@ -60,6 +60,10 @@ From top menu bar: File > Preferences > Settings
 * [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
 * [Sass Variables Helper](https://marketplace.visualstudio.com/items?itemName=Nkzq.sass-variables-helper)
 
+## Text editing
+
+* [Sublime Text Keymap and Settings Importer](https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings) : _an extension which ports the most popular Sublime Text keyboard shortcuts to Visual Studio Code, including _ `[Ctrl]+[K] + [Ctrl]+[U]` _for *Uppercase* and_ `[Ctrl]+[K] + [Ctrl]+[L]` _for *Lowercase*_.
+
 ## Source control
 
 ### Git
