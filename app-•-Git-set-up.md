@@ -86,3 +86,30 @@ Chronological steps to manage files (when everything goes OK)
     $ git commit -m 'ton commentaire'
     $ git push -u origin master
     $ git log
+
+# Git tutorials
+
+1. Getting started
+    1. https://www.atlassian.com/git/tutorials/setting-up-a-repository
+    2. https://www.atlassian.com/git/tutorials/saving-changes
+    3. https://www.atlassian.com/git/tutorials/inspecting-a-repository
+    4. https://www.atlassian.com/git/tutorials/undoing-changes
+    5. https://www.atlassian.com/git/tutorials/rewriting-history
+2. Collaborating
+    1. https://www.atlassian.com/git/tutorials/syncing
+    2. https://www.atlassian.com/git/tutorials/making-a-pull-request
+    3. https://www.atlassian.com/git/tutorials/using-branches
+    4. https://www.atlassian.com/git/tutorials/comparing-workflows
+3. Migrating to Git
+4. Advanced Tips
+    1. https://www.atlassian.com/git/tutorials/merging-vs-rebasing
+    2. https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting
+    3. https://www.atlassian.com/git/tutorials/git-log
+    4. https://www.atlassian.com/git/tutorials/git-hooks
+    5. https://www.atlassian.com/git/tutorials/refs-and-the-reflog
+    6. https://www.atlassian.com/git/tutorials/git-lfs
+    7. https://www.atlassian.com/git/tutorials/git-gc
+    8. https://www.atlassian.com/git/tutorials/git-prune
+    9. https://www.atlassian.com/git/tutorials/git-bash
+    10. https://www.atlassian.com/git/tutorials/dotfiles
+    11. https://www.atlassian.com/git/tutorials/cherry-pick
