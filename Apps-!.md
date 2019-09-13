@@ -7,7 +7,7 @@
 > _To update to latest [npm](https://www.npmjs.com/get-npm) version :_ `npm install npm@latest -g`
 
 * [Cygwin](https://cygwin.com/install.html)
-* [Git](https://git-scm.com/) and follow [Git for GitHub](/smartdub/wed-dev/wiki/app:-Git-for-GitHub) instructions.
+* [Git](https://git-scm.com/) and follow [Git set-up](/smartdub/wed-dev/wiki/app-•-Git-set-up) instructions.
 * [GulpJS](/gulpjs/gulp/blob/master/docs/getting-started/1-quick-start.md)
 * Depending on the project:
   * [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/en/) for PHP & MySQL on localhost.
