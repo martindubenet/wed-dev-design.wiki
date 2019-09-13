@@ -1,6 +1,6 @@
 # Download and install Git: 
 
-* https://git-scm.com/downloads
+* https://git-scm.com/downloads (this includes the _Git Bash_ app)
 
 ## Git configurations
 
