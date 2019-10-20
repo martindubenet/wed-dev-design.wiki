@@ -23,6 +23,7 @@
 * [Adobe Experience Design (_XD_)](https://www.adobe.com/ca/products/experience-design.html) or [Axure](https://www.axure.com/) for live wireframed mockups.
 * [Affinity Dersigner](https://affinity.serif.com/en-us/designer/desktop/) for desktop. Sketch App for ALL OS.
 * [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
+* [SkyFonts](https://www.fonts.com/web-fonts/google) : To sync and manage Google Fonts on my work station.
 * [InkScape](/martindubenet/wed-dev/wiki/app:-InkScape) : Vertorial drawing app. Great for SVG files.
 * [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS free app.
 * [Color Declination Picker](https://codepen.io/martindubenet/full/ZZLMMa) : Online open-sourced Webapp from [_Mozilla Developer Network_](https://developer.mozilla.org/fr/docs/Web/CSS/Couleurs_CSS/S%C3%A9lecteur_de_couleurs)
