@@ -23,3 +23,11 @@ http://www.inkscape.org/
 * removeDimensions --OR-- ~removeViewBox~
 * addClassesToSVGElement
 * removeOffCanvasPaths
+
+## Other useful plugins
+
+https://inkscape.org/gallery/=extension/
+
+1. [Isometric projection converter](https://inkscape.org/~jdhoek/%E2%98%85isometric-projection-converter)
+2. [Barcode Extension](https://inkscape.org/~doctormo/%E2%98%85barcode-extension-from-inkscape-092)
+3. [Mirror](https://inkscape.org/~jeko/%E2%98%85mirror)
