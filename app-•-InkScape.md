@@ -4,7 +4,7 @@ http://www.inkscape.org/
 
 ## Warning!
 
-| On Windows PC, InkScape requires that new fonts (from **Google Fonts** or others) needs to be added FOR ALL USERS. |
+| On Windows PC, InkScape requires that new fonts (from **Google Fonts** or others) needs to be _INSTALL FOR ALL USERS_. |
 | --- |
 | ![Install Google FOnts for all users is required by InkScape](https://i.imgur.com/kRgePxw.png) |
 
