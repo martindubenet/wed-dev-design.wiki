@@ -2,6 +2,10 @@
 
 http://www.inkscape.org/
 
+On Windows PC, InkScape requires that new fonts (from **Google Fonts** or others) needs to be added FOR ALL USERS.
+
+![Install Google FOnts for all users is required by InkScape](https://i.imgur.com/kRgePxw.png)
+
 ## Required plugin
 
 ### [SVGO-inkscape](/juanfran/svgo-inkscape)
