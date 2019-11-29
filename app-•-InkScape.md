@@ -6,7 +6,14 @@ http://www.inkscape.org/
 
 | On Windows PC, InkScape requires that new fonts (from **Google Fonts** or others) needs to be _INSTALL FOR ALL USERS_. |
 | --- |
-| ![Install Google FOnts for all users is required by InkScape](https://i.imgur.com/kRgePxw.png) |
+| ![Install Google Fonts for all users is required by InkScape](https://i.imgur.com/kRgePxw.png) |
+
+### InkScape does NOT export as EPS
+
+Contrary to what the app's menu (_Save As EPS_) let you believe **InkScape does not export as real PostScript**. Instead it generates a compressed bitmap as a flatten layer that is saved with the extension ".eps" which is kinda dum if you ask me.
+
+> [If you want to EXPORT AS EPS follow this tutorial](https://blog.linuxgrrl.com/2013/08/12/how-to-produce-vector-eps-with-cmyk-color-using-free-software/).
+> _This will require you to install the [Scribus app](https://www.scribus.net/downloads/)._
 
 
 ## Required plugin
