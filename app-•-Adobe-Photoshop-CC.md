@@ -1,3 +1,7 @@
+# Plugins
+
+* http://telegraphics.com.au/sw/product/WebPFormat : For converting Google's `.webp` file format. This plugin is recommanded by Google.
+
 # My Preferences
 
 ## General Options
