@@ -14,7 +14,7 @@ Find in the sidebar menu a list of all my precious documents regarding stuff tha
 * [`#datavis` technologies](http://biovisualize.github.io/try-datavis-now/_book/chapter-2/web-technologies.html)
 * [D3 design philosophy](http://biovisualize.github.io/try-datavis-now/_book/chapter-3/)
 
-## Front-end design and development lexicon
+## Web design and development lexicon
 
 * **Atomic CSS** is a method of using multiple inline generic CSS class as value to render the element within a style `attribute`. This method offers a fast integration time and download performance at the cost of maintenance since each element needs to be edited one-by-one when change requests comes in.
 * **Atomic Design** consist of (1) _Atoms_, (2) _Molecules_, (3) _Organisms_, (4) _Templates_ and (5) _Pages_ concurrently working together to create effective interface design systems. Atomic design is not a linear process, but rather a mental model to help us think of our user interfaces as both a cohesive whole and a collection of parts at the same time.
