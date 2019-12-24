@@ -18,7 +18,7 @@ Find in the sidebar menu a list of all my precious documents regarding stuff tha
 
 * **Atomic CSS** is a method of coding CSS that uses multiple inline generic CSS class as values to render the element within an HTML `style` attribute. This method offers a fast integration time and the best page download performance at the cost of maintenance since each element needs to be edited one-by-one when change requests comes in.
 * **Atomic Design** consist of (1) _Atoms_, (2) _Molecules_, (3) _Organisms_, (4) _Templates_ and (5) _Pages_ concurrently working together to create effective interface design systems. Atomic design is not a linear process, but rather a mental model to help us think of our UIs (_User Interfaces_) as both a cohesive whole and a collection of parts at the same time.
-* **Design Sprint** is a creative methodology inspired by _Agile Scrum_ approach of breaking down big stories as small doable tasks, but adjusted toward solving big problems and testing new ideas within a limited time frame (usually five days). 
+* **Design Sprint** is a creative methodology inspired by the _Agile Scrum_ approach of breaking down big stories as small doable tasks where is _Design Sprint_ is oriented toward isolating the fondamental problem to solve using ideas that are developped and prototyped as a team within a limited time frame (usually five days). 
 * **Design System** is a collection of reusable components, guided by clear standards, that can be assembled together to build any number of applications.
 * **Pattern Library** (and/or Style Guide) is a collection of the assets and components you use to build a digital product.
 * **Slot** as a window within a content that contains a duplicated part of content or code (known as _partials_ in .NET).
