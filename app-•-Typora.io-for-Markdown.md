@@ -16,3 +16,7 @@ This is a free Open Source, multi OS (Linux, Mac, Windows), BETA application tha
       * System ➥ 
         * Language ➥ ⦿ **English**
         * Update ➥ ☑ **Check updates automatically**
+
+***
+
+Read my [_Markdown.md References_](/martindubenet/contents/wiki/Markdown.md-references) documentation for more tools.
