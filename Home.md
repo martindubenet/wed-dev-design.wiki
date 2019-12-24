@@ -16,7 +16,7 @@ Find in the sidebar menu a list of all my precious documents regarding stuff tha
 
 ## Web design and development lexicon
 
-* **Atomic CSS** is a method of coding CSS that uses multiple inline generic CSS class as values to render the element within an HTML `style` attribute. This method offers a fast integration time and download performance at the cost of maintenance since each element needs to be edited one-by-one when change requests comes in.
+* **Atomic CSS** is a method of coding CSS that uses multiple inline generic CSS class as values to render the element within an HTML `style` attribute. This method offers a fast integration time and the best page download performance at the cost of maintenance since each element needs to be edited one-by-one when change requests comes in.
 * **Atomic Design** consist of (1) _Atoms_, (2) _Molecules_, (3) _Organisms_, (4) _Templates_ and (5) _Pages_ concurrently working together to create effective interface design systems. Atomic design is not a linear process, but rather a mental model to help us think of our user interfaces as both a cohesive whole and a collection of parts at the same time.
 * **Design System** is a collection of reusable components, guided by clear standards, that can be assembled together to build any number of applications.
 * **Pattern Library** (and/or Style Guide) is a collection of the assets and components you use to build a digital product.
