@@ -22,6 +22,6 @@ Find in the sidebar menu a list of all my precious documents regarding stuff tha
 * **Pattern Library** (and/or Style Guide) is a collection of the assets and components you use to build a digital product.
 * **Slot** as a window within a content that contains a duplicated part of content or code (known as _partials_ in .NET).
 * **Template** is a reusable page layout. Not to be confused with the [&lt;template&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) HTML tag,
-* **UI** : User Interface is the graphical aspect of a digital product.
-* **UX** : User Experience is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_.
-* **MVC** : The _Modal Viewer Control_ model or "pattern" is commonly used for developing modern user interfaces. It provides the fundamental pieces for designing a program and/or a web application. It works well with object-oriented programming, since the different models, views, and controllers can be treated as objects and reused within an application.
+* **UI** is the accronyme of _**User Interface**_ which is the graphical aspect of a digital product.
+* **UX** is the accronyme of _**User Experience**_ which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_.
+* **MVC** is the accronyme of _**Modal Viewer Control**_. This model or "pattern" is commonly used for developing modern user interfaces. It provides the fundamental pieces for designing a program and/or a web application. It works well with object-oriented programming, since the different models, views, and controllers can be treated as objects and reused within an application.
