@@ -1,4 +1,4 @@
-## _Welcome to my wed-dev wiki!_
+## _Welcome to my Wed Dev & Design wiki!_
 
 Find in the sidebar menu a list of all my precious documents regarding stuff that I use for developing websites
 
