@@ -44,7 +44,7 @@
 ## For Windows OS workstations
 
 * [windirstat (_Windows Directory Statistics_)](https://windirstat.net/) : A disk usage statistics viewer and cleanup tool for various versions of Windows OS.
-* [Windows Defender Antivirus](https://www.microsoft.com/en-ca/windows/comprehensive-security) : Previously known as _Windows Security Essentials_ for older OS then Win10, this is on of the best (free and clean, without spam) antivirus available out there since at least mid 20tens.
+* [Windows Defender Antivirus](https://www.microsoft.com/en-ca/windows/comprehensive-security) : Previously known as _Windows Security Essentials_ for older OS then Win10, this is on of the best (free and clean, without spam) antivirus available out there since at least the mid 20tens.
 * [WinMerge](http://winmerge.org/) : Compare and merge ANY files, regardless of their origins.
 
 ### Design tools on Windows
