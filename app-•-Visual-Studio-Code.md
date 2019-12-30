@@ -55,9 +55,10 @@ From top menu bar: File > Preferences > Settings
 
 ## CSS preprocessors
 
+Visual Studio Code has built-in support for editing style sheets in CSS `.css`, SCSS `.scss` and Less `.less`. In addition, you can install an extension for greater functionality and/or [transpiling Sass and Less into CSS](https://code.visualstudio.com/docs/languages/css#_transpiling-sass-and-less-into-css).
+
 * [Less IntelliSense](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-less)
 * [Live SASS Compiler](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass)
-* [Sass](https://marketplace.visualstudio.com/items?itemName=robinbentley.sass-indented)
 * [Sass Variables Helper](https://marketplace.visualstudio.com/items?itemName=Nkzq.sass-variables-helper)
 
 ## Text editing
