@@ -57,7 +57,6 @@ From top menu bar: File > Preferences > Settings
 
 Visual Studio Code has built-in support for editing style sheets in CSS `.css`, SCSS `.scss` and Less `.less`. In addition, you can install an extension for greater functionality and/or [transpiling Sass and Less into CSS](https://code.visualstudio.com/docs/languages/css#_transpiling-sass-and-less-into-css).
 
-* [gulp-sass](https://www.npmjs.com/package/gulp-sass) requires Gulp to first be install globally (`-g`). Follow [instructions here](https://code.visualstudio.com/docs/languages/css#_automating-sassless-compilation).
 * [Less IntelliSense](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-less)
 * [Live SASS Compiler](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass)
 * [Sass Variables Helper](https://marketplace.visualstudio.com/items?itemName=Nkzq.sass-variables-helper)
