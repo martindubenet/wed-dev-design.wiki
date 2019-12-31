@@ -27,10 +27,12 @@ From top menu bar: File > Preferences > Settings
         }
     }
 
-### Workspace Settings (for Wordpress)
+### Workspace Settings
+
+#### Extension [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md)
 
     {
-        // plugin Live Sass Compiler
+        // vscode-live-sass-compiler
         "liveSassCompile.settings.formats": [
             {
                 "format": "expanded",
@@ -137,3 +139,5 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 
 * [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 * [IIS Express](https://marketplace.visualstudio.com/items?itemName=warren-buckley.iis-express)
+
+# Extensions Settings
