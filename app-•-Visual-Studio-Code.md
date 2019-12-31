@@ -29,7 +29,7 @@ From top menu bar: File > Preferences > Settings
 
 ### Workspace Settings
 
-#### Extension [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md)
+#### Extension [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md) for Wordpress Theme development
 
     {
         // vscode-live-sass-compiler
