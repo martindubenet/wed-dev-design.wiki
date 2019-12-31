@@ -35,12 +35,12 @@ From top menu bar: File > Preferences > Settings
             {
                 "format": "expanded",
                 "extensionName": ".css",
-                "savePath": "~/../../css/" // requires "/themes/XXX/css/sources/*.scss"
+                "savePath": "~/../../css/" // requires "/themes/XXX/css/sass/*.scss"
             },
             {
                 "format": "compressed",
                 "extensionName": ".min.css",
-                "savePath": "~/../../css/" // requires "/themes/XXX/css/sources/*.scss"
+                "savePath": "~/../../css/" // requires "/themes/XXX/css/sass/*.scss"
             }
         ],
         "liveSassCompile.settings.includeItems": [
