@@ -76,6 +76,7 @@ From top menu bar: File > Preferences > Settings
 * [browserSync plugin](https://marketplace.visualstudio.com/items?itemName=jeremyrajan.browsersync) requires [BrowserSync script](https://www.browsersync.io) installed globally.
 * [Class autocomplete for HTML](https://marketplace.visualstudio.com/items?itemName=AESSoft.aessoft-class-autocomplete)
 * [Color Info](https://marketplace.visualstudio.com/items?itemName=bierner.color-info)
+* [CSS in JS](https://marketplace.visualstudio.com/items?itemName=paulmolluzzo.convert-css-in-js)
 * [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple)
 * [Highlight Matching Tag](https://marketplace.visualstudio.com/items?itemName=vincaslt.highlight-matching-tag)
 * [HTML Boilerplate](https://marketplace.visualstudio.com/items?itemName=sidthesloth.html5-boilerplate)
