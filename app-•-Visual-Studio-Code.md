@@ -53,7 +53,6 @@ From top menu bar: File > Preferences > Settings
             ".vscode/**",
             "**/wp-admin/**",
             "**/wp-includes/**",
-            "**/wp-includes/**",
             "**/wp-content/themes/**/style.css",
             "**/wp-content/themes/twenty**/**"
         ]
