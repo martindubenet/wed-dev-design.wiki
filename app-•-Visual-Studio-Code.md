@@ -36,10 +36,13 @@ From top menu bar: File > Preferences > Settings
                 "savePath": "~/../../css/" // requires "/themes/XXX/css/sources/*.scss"
             }
         ],
+        "liveSassCompile.settings.includeItems": [
+            "**/wp-content/themes/**"
+        ],
         "liveSassCompile.settings.excludeList": [ 
             "**/node_modules/**",
             ".vscode/**",
-            "**/themes/twenty**/**"
+            "**/wp-content/themes/twenty**/**"
         ]
     }
 
