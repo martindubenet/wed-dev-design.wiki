@@ -18,7 +18,29 @@ From top menu bar: File > Preferences > Settings
         "window.zoomLevel": 1,
         "git.autofetch": true,
         "git.fetchOnPull": true,
-        "workbench.welcome.enabled": "newUntitledFile"
+        "workbench.welcome.enabled": "newUntitledFile",
+        // plugin Beautify
+        "beautify.language": {
+            "css": ["css", "scss"]
+        },
+        // plugin Live Sass Compiler
+        "liveSassCompile.settings.formats": [
+            {
+                "format": "expanded",
+                "extensionName": ".css",
+                "savePath": "~/../../css/" // requires "/themes/XXX/css/sources/*.scss"
+            },
+            {
+                "format": "compressed",
+                "extensionName": ".min.css",
+                "savePath": "~/../../css/" // requires "/themes/XXX/css/sources/*.scss"
+            }
+        ],
+        "liveSassCompile.settings.excludeList": [ 
+            "**/node_modules/**",
+            ".vscode/**",
+            "**/themes/twenty**/**"
+        ]
     }
 
 # Shortcuts
