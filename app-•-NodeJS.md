@@ -13,5 +13,5 @@
 
 # Tutorials
 
-* « [Using NPM script as a build tool](https://deliciousbrains.com/npm-build-script/) » from deliciousbrains.com.
+* « [_Using NPM script as a build tool_](https://deliciousbrains.com/npm-build-script/) » from deliciousbrains.com.
 * « [_How to use node-sass to compile Sass files in an npm script_](https://sunlightmedia.org/using-node-sass-to-compile-sass-files-in-an-npm-script/) » from sunlightmedia.org.
