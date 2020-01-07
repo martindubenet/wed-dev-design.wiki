@@ -2,6 +2,9 @@
 
 1. `cd /wp-content/theme/my-theme`
 2. `npm init`
+3. `npm install {-g} {PACKAGE_NAME}` : `{-g}` _= Globally installing a package is optional_.
+4. `npm install`
+
 
 # Options
 
