@@ -6,6 +6,8 @@
 
 > _To update to latest [npm](https://www.npmjs.com/get-npm) version :_ `npm install npm@latest -g`
 
+> _«_ [Using NPM script as a build tool](https://deliciousbrains.com/npm-build-script/) _» is a great tutorial for compiling your `.scss` and more.
+
 * [Cygwin](https://cygwin.com/install.html)
 * [Git](https://git-scm.com/) and follow [Git set-up](/smartdub/wed-dev/wiki/app-•-Git-set-up) instructions.
 * [GulpJS](/gulpjs/gulp/blob/master/docs/getting-started/1-quick-start.md)
