@@ -1,4 +1,4 @@
-Link to [submit my custom template to be part of Confluence Template Gallery](https://community.atlassian.com/t5/Confluence-discussions/Your-Name-Here-Submit-a-Confluence-Template/td-p/1255521)
+Link to « [_submit my custom template to be part of **Confluence Template Gallery**_](https://community.atlassian.com/t5/Confluence-discussions/Your-Name-Here-Submit-a-Confluence-Template/td-p/1255521) »
 
 ## Stand alone app for Windows
 
