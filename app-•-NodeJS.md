@@ -1,3 +1,7 @@
+Download [NodeJS](https://nodejs.org/en/download/)
+
+> _To update to latest [npm](https://www.npmjs.com/get-npm) version :_ `npm install npm@latest -g`
+
 # Start my project
 
 1. `cd /wp-content/theme/my-theme`
