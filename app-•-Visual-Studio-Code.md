@@ -29,20 +29,22 @@ From top menu bar: File > Preferences > Settings
 
 ### Workspace Settings
 
-#### Extension [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md) for Wordpress Theme development
+#### Extension [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md) for Wordpress Theme development.
+
+The following setup expect the SASS files to be located within a dedicated folder (ex: `css-sources`) located at the same level as the `/css` folder.
 
     {
-        // vscode-live-sass-compiler
+        // `Live Sass Compiler` plugin setup
         "liveSassCompile.settings.formats": [
             {
                 "format": "expanded",
                 "extensionName": ".css",
-                "savePath": "~/../../css/" // requires "/themes/XXX/css/sass/*.scss"
+                "savePath": "~/../css/"
             },
             {
                 "format": "compressed",
                 "extensionName": ".min.css",
-                "savePath": "~/../../css/" // requires "/themes/XXX/css/sass/*.scss"
+                "savePath": "~/../css/"
             }
         ],
         "liveSassCompile.settings.includeItems": [
