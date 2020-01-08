@@ -21,6 +21,10 @@ From top menu bar: File > Preferences > Settings
         "git.autofetch": true,
         "git.fetchOnPull": true,
         "workbench.welcome.enabled": "newUntitledFile",
+        // php in vs code (native)
+        "php.validate.enable": true,
+        "php.suggest.basic": true,
+        "php.validate.executablePath": "C:/wamp64/bin/php/php7.4.0/php.exe", //wampserver64 v.3.2.2.2
         // plugin Beautify
         "beautify.language": {
             "css": ["css", "scss"]
