@@ -9,12 +9,12 @@ Download [NodeJS](https://nodejs.org/en/download/)
 3. `npm install {-g} {PACKAGE_NAME}`
 4. `npm install`
 
-
 # Options
 
 ## Useful packages
 
 * `npm i bootstrap` : Install [bootstrap](https://www.npmjs.com/package/bootstrap) in my project.
+* `npm i concat` : Install [concat](https://www.npmjs.com/package/concat) in my project.
 * `npm install --save-dev @fortawesome/fontawesome-free`: Install [FontAwesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free) in my project.
 * `npm install -g node-sass` : Install [node-sass](https://www.npmjs.com/package/node-sass/v/4.11.0) globally
 
