@@ -22,10 +22,20 @@ Download [NodeJS](https://nodejs.org/en/download/)
 
 # Tutorials
 
-* « [_An Absolute Beginner's Guide to Using npm_](https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/) ».
+* « [_An Absolute Beginner's Guide to Using npm_](https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/) » from nodesource.com.
+* « [_11 Simple npm Tricks That Will Knock Your Wombat Socks Off_](https://nodesource.com/blog/eleven-npm-tricks-that-will-knock-your-wombat-socks-off) » from nodesource.com.
 * « [_Using NPM script as a build tool_](https://deliciousbrains.com/npm-build-script/) » from deliciousbrains.com.
 * « [_How to use node-sass to compile Sass files in an npm script_](https://sunlightmedia.org/using-node-sass-to-compile-sass-files-in-an-npm-script/) » from sunlightmedia.org.
 
 ## References
 
 * [Shorthands and Other CLI Niceties](https://docs.npmjs.com/misc/config#shorthands-and-other-cli-niceties) related to **npm-config**.
+
+### npm command lines reminder
+
+| Normal | Shorthand | Definition |
+| :--- | :---: | --- |
+| --global | -g | Global installation for all users of your workstation. **Requires `sudo`**. |
+| --save | | List the package within `dependencies` |
+| --save-dev | | List the package within `devDependencies` |
+| install | i | _Self explanary_ |
