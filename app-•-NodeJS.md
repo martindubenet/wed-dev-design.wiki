@@ -38,4 +38,4 @@ Download [NodeJS](https://nodejs.org/en/download/)
 | --global | -g | Global installation for all users of your workstation. **Requires `sudo`**. |
 | --save | | List the package within `dependencies` |
 | --save-dev | | List the package within `devDependencies` |
-| install | i | _Self explanary_ |
+| install | i | _Self explanatory_ |
