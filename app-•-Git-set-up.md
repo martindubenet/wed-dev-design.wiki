@@ -7,13 +7,9 @@
 
 ## Git configurations
 
-### « `LF` » vs « `CRLF` » message: Fix the line ending character `¶` on Windows OS
-
-    $ git config --global core.autocrlf false
-
 ### Add custom Alias for my Git commands
 
-**Via Bash Terminal**
+**Via [Bash Terminal](/martindubenet/wed-dev/wiki/app-•-Git-Bash)**
 
     $ git config --global alias.chc checkout
     $ git config --global alias.get pull
@@ -25,10 +21,12 @@
     $ git config --global alias.type 'cat-file -t'
     $ git config --global alias.dump 'cat-file -p'
 
-**Or by editing the global _git config_ file on workstation located at the root of my User profil**
+**-OR- by editing the global _git config_ file on workstation located at the root of my User profil**
 
 * `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
+
+***
 
 ![Git logo](https://gitforwindows.org/img/git_logo.png)
 
