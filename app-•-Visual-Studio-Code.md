@@ -84,6 +84,7 @@ The following setup expect the SASS files to be within a dedicated folder (ex: `
 * [Color Info](https://marketplace.visualstudio.com/items?itemName=bierner.color-info)
 * [CSS in JS](https://marketplace.visualstudio.com/items?itemName=paulmolluzzo.convert-css-in-js)
 * [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple)
+* [gettext](https://marketplace.visualstudio.com/items?itemName=mrorz.language-gettext) : Adds syntax highlight to `.po`, `.pot` and `.potx` files.
 * [Highlight Matching Tag](https://marketplace.visualstudio.com/items?itemName=vincaslt.highlight-matching-tag)
 * [HTML Boilerplate](https://marketplace.visualstudio.com/items?itemName=sidthesloth.html5-boilerplate)
 * [HTML CSS Support](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css)
