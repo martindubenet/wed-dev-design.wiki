@@ -26,11 +26,18 @@
 * `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
 
+## Where is my Git (on my workstation) ?
+
+To know where your `git.exe` is located on your workstation type this:
+
+    cd / && pwd -W
+
+
 ***
 
 ![Git logo](https://gitforwindows.org/img/git_logo.png)
 
-# Git set-up (_by GitHub_)
+## Git set-up (_by GitHub_)
 
 ### Config your Git using [Terminal](/martindubenet/wed-dev/wiki/app-•-Git-Bash)
 
@@ -57,7 +64,7 @@ Chronological steps to manage files (when everything goes OK)
     $ git push -u origin master
     $ git log
 
-# Git tutorials
+## Git tutorials (_by Atlassian_)
 
 1. Getting started
     1. https://www.atlassian.com/git/tutorials/setting-up-a-repository
@@ -83,3 +90,9 @@ Chronological steps to manage files (when everything goes OK)
     9. https://www.atlassian.com/git/tutorials/git-bash
     10. https://www.atlassian.com/git/tutorials/dotfiles
     11. https://www.atlassian.com/git/tutorials/cherry-pick
+
+***
+
+# Tips & Ticks
+
+* [How To Write Proper Git Commit Messages](https://medium.com/@steveamaza/how-to-write-a-proper-git-commit-message-e028865e5791)
