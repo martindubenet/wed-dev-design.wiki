@@ -74,16 +74,20 @@ The following setup expect the SASS files to be within a dedicated folder (ex: `
 
 # Extensions for front-end development
 
-* [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
+> _To install an extension use the shortcut_ **Ctrl**+**Shift**+**P**.
+
+* [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag) : You need to add this to Settings: `"auto-close-tag.SublimeText3Mode": true`.
 * [AutoFileName](https://marketplace.visualstudio.com/items?itemName=JerryHong.autofilename)
 * [beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
 * [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
 * [Bootstrap 3 Snippets](https://marketplace.visualstudio.com/items?itemName=wcwhitehead.bootstrap-3-snippets)
 * [browserSync plugin](https://marketplace.visualstudio.com/items?itemName=jeremyrajan.browsersync) requires [BrowserSync script](https://www.browsersync.io) installed globally.
 * [Class autocomplete for HTML](https://marketplace.visualstudio.com/items?itemName=AESSoft.aessoft-class-autocomplete)
+* [Change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : Switch to/from Lowercase, Uppercase, Chamelcase, etc.
 * [Color Info](https://marketplace.visualstudio.com/items?itemName=bierner.color-info)
 * [CSS in JS](https://marketplace.visualstudio.com/items?itemName=paulmolluzzo.convert-css-in-js)
-* [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple)
+* [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) : Debug your JavaScript code in the Google Chrome browser.
+* [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple) : Directly _Open_, _Edit_ and _Save_ files live on the server.
 * [gettext](https://marketplace.visualstudio.com/items?itemName=mrorz.language-gettext) : Adds syntax highlight to `.po`, `.pot` and `.potx` files.
 * [Highlight Matching Tag](https://marketplace.visualstudio.com/items?itemName=vincaslt.highlight-matching-tag)
 * [HTML Boilerplate](https://marketplace.visualstudio.com/items?itemName=sidthesloth.html5-boilerplate)
@@ -92,7 +96,6 @@ The following setup expect the SASS files to be within a dedicated folder (ex: `
 * [jQUery Code Snippets](https://marketplace.visualstudio.com/items?itemName=donjayamanne.jquerysnippets)
 * [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
 * [npm Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.npm-intellisense)
-* [Output Colorizer](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer)
 * [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
 * [Placeholder Images](https://marketplace.visualstudio.com/items?itemName=JakeWilson.vscode-placeholder-images)
 * [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server)
