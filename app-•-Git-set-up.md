@@ -2,6 +2,9 @@
 
 * https://git-scm.com/downloads (this includes the _Git Bash_ app)
 
+> _**Mac OS users**, first you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some kind of obscure modification that will allow Git to work properly._
+<https://developer.apple.com/xcode/>
+
 ## Git configurations
 
 ### « `LF` » vs « `CRLF` » message: Fix the line ending character `¶` on Windows OS
@@ -27,42 +30,11 @@
 * `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
 
-![Git For Windows logo](https://gitforwindows.org/img/gwindows_logo.png)
-
-# Git Bash (MINGW64) : Linux Terminal on Windows PC
-
-_**Git Bash**_ is a free application developped by GitHub as part of the [Git For Windows application](https://git-for-windows.github.io/). It is a BASH emulator that allow you to run Git from command lines just like the "git" command in LINUX and UNIX environments (Mac OS) Terminal. There for I'll use the term "_Bash Terminal_" when refering to Git Bash.
-
-* https://mingw-w64.org/
-
-Both of those Git solutions will install *Git Bash* by default:
-* https://git-scm.com/download/win
-* https://git-for-windows.github.io/
-
-### Group multiple terminal windows as TABs within a single app
-
-![ConEmu](https://pbs.twimg.com/profile_images/555161156306751488/Jn2TFnel_400x400.png)
-
-* https://conemu.github.io/
-  * [SplitScreen options in « _Create new console_ » dialog](https://conemu.github.io/en/SplitScreen.html)
-
-## Where is my Git
-
-To know where your `git.exe` is located on your workstation type this:
-
-    cd / && pwd -W
-
-
-***
-
 ![Git logo](https://gitforwindows.org/img/git_logo.png)
 
-# Git app set-up for GitHub
+# Git set-up (_by GitHub_)
 
-**Mac OS users**, first you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some king of obscure modification that will allow Git to work properly.
-<https://developer.apple.com/xcode/>
-
-### Config your Git using Terminal
+### Config your Git using [Terminal](/martindubenet/wed-dev/wiki/app-•-Git-Bash)
 
 1. [First time Git set-up](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 2. [Cache your GitHub password in Git](https://help.github.com/articles/caching-your-github-password-in-git/)
