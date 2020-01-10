@@ -26,7 +26,7 @@
 * `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
 
-## Where is my Git (on my workstation) ?
+### Where is located my Git.exe on my computer?
 
 To know where your `git.exe` is located on your workstation type this:
 
