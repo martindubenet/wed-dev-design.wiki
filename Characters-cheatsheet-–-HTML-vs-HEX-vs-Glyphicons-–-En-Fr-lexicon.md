@@ -119,8 +119,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | :---: | :---: | :---: | --- | --- | :---: |
 | ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
 | ✔ | `&#10004;` | 2714 | `state=True`, Approved, Successful status, Done, Heavy check mark | Crochet, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check) |
-| ☑ | `&#9745;` | 2611 | Checked check mark, input type="Checkbox" | Case côchée | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
-| ⬜ | `&#11036;` | 2b1c | Square, Empty square, Unchecked input | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
+| ☑ | `&#9745;` | 2611 | Checked check mark, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
+| ⬜ | `&#11036;` | 2b1c | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
 | ❌ | `&#10060;` | 274c | `state=False`, Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
 | ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | [fa](https://fontawesome.com/icons?d=gallery&q=Times-square) |
 | ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée | [fa](https://fontawesome.com/icons?d=gallery&q=Times-circle) |
