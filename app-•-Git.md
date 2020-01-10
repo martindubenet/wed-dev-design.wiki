@@ -5,6 +5,19 @@
 > _**Mac OS users**, first you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some kind of obscure modification that will allow Git to work properly._
 <https://developer.apple.com/xcode/>
 
+## Git flow (_reminder_)
+
+Chronological steps to manage files (_when everything goes OK_)
+
+    $ git stash
+    $ git pull -r origin master
+    $ git stash pop
+    $ git status
+    $ git add .
+    $ git commit -m 'my comment here'
+    $ git push -u origin master
+    $ git log
+
 ## Git configurations
 
 ### Add custom Alias for my Git commands
@@ -32,7 +45,6 @@ To know where your `git.exe` is located on your workstation type this:
 
     cd / && pwd -W
 
-
 ***
 
 ![Git logo](https://gitforwindows.org/img/git_logo.png)
@@ -50,19 +62,6 @@ Sync with one of our existing repositories, or go and create a new one (online f
 
 * If the project already exist on the server, [clone the GitHub repository using the command line](https://help.github.com/articles/cloning-a-repository/).
 * If you created the new project on your station, [add your project (directory) to the server using the command lines](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/).
-
-### Commit to GitHub
-
-Chronological steps to manage files (when everything goes OK)
-
-    $ git stash
-    $ git pull -r origin master
-    $ git stash pop
-    $ git status
-    $ git add .
-    $ git commit -m 'ton commentaire'
-    $ git push -u origin master
-    $ git log
 
 ## Git tutorials (_by Atlassian_)
 
