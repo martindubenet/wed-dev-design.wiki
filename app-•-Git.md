@@ -20,22 +20,6 @@ Chronological steps to manage files (_when everything goes OK_)
 
 ## Git configurations
 
-### Add custom Alias for my Git commands
-
-**Via [Bash Terminal](/martindubenet/wed-dev/wiki/app-•-Git-Bash)**
-
-    $ git config --global alias.chc checkout
-    $ git config --global alias.get pull
-    $ git config --global alias.ss status
-    $ git config --global alias.save stash
-    $ git config --global alias.saved stash pop
-    $ git config --global alias.csaved stash clear
-    $ git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"
-    $ git config --global alias.type 'cat-file -t'
-    $ git config --global alias.dump 'cat-file -p'
-
-**-OR- by editing the global _git config_ file on workstation located at the root of my User profil**
-
 * `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
 
