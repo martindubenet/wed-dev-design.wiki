@@ -13,21 +13,20 @@ Both of those Git solutions will install *Git Bash* by default:
 * https://git-scm.com/download/win
 * https://git-for-windows.github.io/
 
-### Group multiple Bash terminal windows as TABs within a single app
+## Git Bash configurations
+
+### « `LF` » vs « `CRLF` » message: Fix the line ending character `¶` on Windows OS
+
+    $ git config --global core.autocrlf false
+
+***
 
 ![ConEmu](https://pbs.twimg.com/profile_images/555161156306751488/Jn2TFnel_400x400.png)
+
+# ConEmu
+
+Group multiple Bash terminal windows as TABs within a single app
 
 * https://conemu.github.io/
   * [SplitScreen options in « _Create new console_ » dialog](https://conemu.github.io/en/SplitScreen.html)
 
-## Where is my Git
-
-To know where your `git.exe` is located on your workstation type this:
-
-    cd / && pwd -W
-
-***
-
-# Références
-
-* [How To Write Proper Git Commit Messages](https://medium.com/@steveamaza/how-to-write-a-proper-git-commit-message-e028865e5791)
