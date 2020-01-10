@@ -25,6 +25,8 @@ From top menu bar: File > Preferences > Settings
         "php.validate.enable": true,
         "php.suggest.basic": true,
         "php.validate.executablePath": "C:/wamp64/bin/php/php7.4.0/php.exe", //wampserver64 v.3.2.2.2
+        // plugin Auto Close Tag
+        "auto-close-tag.SublimeText3Mode": true,
         // plugin Beautify
         "beautify.language": {
             "css": ["css", "scss"]
