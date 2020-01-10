@@ -1,3 +1,5 @@
+![Git logo](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/320px-Git-logo.svg.png)
+
 # Download and install Git: 
 
 * https://git-scm.com/downloads (this includes the _Git Bash_ app)
@@ -30,8 +32,6 @@ To know where your `git.exe` is located on your workstation type this:
     cd / && pwd -W
 
 ***
-
-![Git logo](https://gitforwindows.org/img/git_logo.png)
 
 ## Git set-up (_by GitHub_)
 
