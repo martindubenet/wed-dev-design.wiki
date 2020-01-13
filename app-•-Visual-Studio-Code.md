@@ -2,71 +2,7 @@
 
 ### <https://code.visualstudio.com/>
 
-# Settings.json
-
-From top menu bar: File > Preferences > Settings
-
-### User Settings
-
-    {
-        "editor.codeLens": false,
-        "editor.fontSize": 16,
-        "editor.renderControlCharacters": true,
-        "editor.renderIndentGuides": true,
-        "editor.renderWhitespace": "boundary",
-        "editor.wordWrap": "on",
-        "emmet.triggerExpansionOnTab": true,
-        "html.format.wrapLineLength": 0,
-        "window.zoomLevel": 1,
-        "git.autofetch": true,
-        "git.fetchOnPull": true,
-        "workbench.welcome.enabled": "newUntitledFile",
-        // php in vs code (native)
-        "php.validate.enable": true,
-        "php.suggest.basic": true,
-        "php.validate.executablePath": "C:/wamp64/bin/php/php7.4.0/php.exe", //wampserver64 v.3.2.2.2
-        // plugin Auto Close Tag
-        "auto-close-tag.SublimeText3Mode": true,
-        // plugin Beautify
-        "beautify.language": {
-            "css": ["css", "scss"]
-        }
-    }
-
-### Workspace Settings
-
-#### Extension [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md) for Wordpress Theme development.
-
-The following setup expect the SASS files to be within a dedicated folder (ex: `/css-sources`) located at the same level as the `/css` folder.
-
-    {
-        // `Live Sass Compiler` plugin setup
-        "liveSassCompile.settings.formats": [
-            {
-                "format": "expanded",
-                "extensionName": ".css",
-                "savePath": "~/../css/"
-            },
-            {
-                "format": "compressed",
-                "extensionName": ".min.css",
-                "savePath": "~/../css/"
-            }
-        ],
-        "liveSassCompile.settings.includeItems": [
-            "**/wp-content/themes/**"
-        ],
-        "liveSassCompile.settings.excludeList": [ 
-            "**/node_modules/**",
-            ".vscode/**",
-            "**/wp-admin/**",
-            "**/wp-includes/**",
-            "**/wp-content/themes/twenty**/**",
-            "**/wp-content/themes/**/style.css"
-        ]
-    }
-
-# Shortcuts
+## Shortcuts
 
 [Keyboard Shortcuts Reference](https://code.visualstudio.com/docs/customization/keybindings#_keyboard-shortcuts-reference)
 
@@ -89,11 +25,32 @@ The following setup expect the SASS files to be within a dedicated folder (ex: `
 | `Alt`+`↓` _-or-_ `↑` | Move line Up _-or-_ Down |
 | `Shift`+`Alt`+`↓` _-or-_ `↑` | Copy line Up _-or-_ Down |
 
-# Extensions for front-end development
+## Settings.json
+
+From top menu bar: File > Preferences > Settings
+
+### User Settings
+
+    {
+        "editor.codeLens": false,
+        "editor.fontSize": 16,
+        "editor.renderControlCharacters": true,
+        "editor.renderIndentGuides": true,
+        "editor.renderWhitespace": "boundary",
+        "editor.wordWrap": "on",
+        "emmet.triggerExpansionOnTab": true,
+        "html.format.wrapLineLength": 0,
+        "window.zoomLevel": 1,
+        "git.autofetch": true,
+        "git.fetchOnPull": true,
+        "workbench.welcome.enabled": "newUntitledFile",
+    }
+
+## Extensions for front-end development
 
 > _To install an extension use the shortcut_ **Ctrl**+**Shift**+**P**.
 
-* [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag) : You need to add this to Settings: `"auto-close-tag.SublimeText3Mode": true`.
+* [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
 * [AutoFileName](https://marketplace.visualstudio.com/items?itemName=JerryHong.autofilename)
 * [beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
 * [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
@@ -119,7 +76,7 @@ The following setup expect the SASS files to be within a dedicated folder (ex: `
 * [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
 * [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
 
-## CSS preprocessors
+### CSS preprocessors
 
 Visual Studio Code has built-in support for editing style sheets in CSS `.css`, SCSS `.scss` and Less `.less`. In addition, you can install an extension for greater functionality and/or [transpiling Sass and Less into CSS](https://code.visualstudio.com/docs/languages/css#_transpiling-sass-and-less-into-css).
 
@@ -127,48 +84,112 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 * [Live SASS Compiler](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass) — _See the **Workspace Settings** above_.
 * [Sass Variables Helper](https://marketplace.visualstudio.com/items?itemName=Nkzq.sass-variables-helper)
 
-## Text editing
+### Text editing
 
 * [change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : `[F1]` > `Change case` ... `Lower` (minuscules) _or_ `Upper` (majuscules).
 
-## Source control
+### Source control
 
-### Git
+#### Git
 
 * [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
 * [Git Project Manager](https://marketplace.visualstudio.com/items?itemName=felipecaputo.git-project-manager)
 * [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 
-### TFS
+#### TFS
 
 * [Visual Studio Team Services](https://marketplace.visualstudio.com/items?itemName=ms-vsts.team)
 
-## Programming languages
+### Programming languages
 
-### Java
+#### Java
 
 * [Language Support for Java™ by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.java)
 
-### PHP
+#### PHP
 
 * [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
 * [Twig](https://marketplace.visualstudio.com/items?itemName=whatwedo.twig)
 
-## To develop on local server
 
-### Simple HTML pages
+### To develop on local server
+
+#### Simple HTML pages
 
 * [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 
-### PHP
+#### PHP
+
+    {
+        // native php in VScode
+        "php.validate.enable": true,
+        "php.suggest.basic": true,
+        "php.validate.executablePath": "C:/wamp64/bin/php/php7.4.0/php.exe", //wampserver64 v.3.2.2.2
+    }
 
 * [PHP Server](https://marketplace.visualstudio.com/items?itemName=brapifra.phpserver)
 * [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
+
+    {
+        // extension `PHP Intellisense`
+        "php.suggest.basic": false // to prevent conflict with VScode's native php linter
+    }
+
 * [Wordpress Snippet](https://marketplace.visualstudio.com/items?itemName=tungvn.wordpress-snippet)
 
-### ASP.NET
+
+
+#### ASP.NET
 
 * [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 * [IIS Express](https://marketplace.visualstudio.com/items?itemName=warren-buckley.iis-express)
 
-# Extensions Settings
+## Extension Settings
+
+### [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
+
+    {
+        // extension name: `Auto Close Tag`
+        "auto-close-tag.SublimeText3Mode": true
+    }
+
+### [Beautify]((https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify))
+
+    {
+        // extension name: `Beautify`
+        "beautify.language": {
+            "css": ["css", "scss"]
+        }
+    }
+
+
+### [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md)
+
+The following setup, recommanded for WORKSPACE SETTINGS of a Wordpress Theme development, expect the SASS files to be within a dedicated folder (ex: `/css-sources`) located at the same level as the `/css` folder.
+
+    {
+        // extension name: `Live Sass Compiler`
+        "liveSassCompile.settings.formats": [
+            {
+                "format": "expanded",
+                "extensionName": ".css",
+                "savePath": "~/../css/"
+            },
+            {
+                "format": "compressed",
+                "extensionName": ".min.css",
+                "savePath": "~/../css/"
+            }
+        ],
+        "liveSassCompile.settings.includeItems": [
+            "**/wp-content/themes/**"
+        ],
+        "liveSassCompile.settings.excludeList": [ 
+            "**/node_modules/**",
+            ".vscode/**",
+            "**/wp-admin/**",
+            "**/wp-includes/**",
+            "**/wp-content/themes/twenty**/**",
+            "**/wp-content/themes/**/style.css"
+        ]
+    }
