@@ -10,7 +10,7 @@ The best secure protocol to access git sources from cloud services sutch as **[G
 
 ### Can't find that folder !?
 
-> First make sur that you have the **access rights to view _System files_**.
+> _First make sur that you have the **_access rights to view_ System files**.
 
 If you don't have an « .ssh » folder on your workstation, here the Bash Terminal command lines to create it:
 
