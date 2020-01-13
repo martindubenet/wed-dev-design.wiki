@@ -74,6 +74,24 @@ The following setup expect the SASS files to be within a dedicated folder (ex: `
 * Mac OS : <https://go.microsoft.com/fwlink/?linkid=832143>
 * Linux: <https://go.microsoft.com/fwlink/?linkid=832144>
 
+### Comments
+
+| Key combination | Définition |
+| --- | --- |
+| `Ctrl`+`K` + `Ctrl`+`C` | Comment line: Add|
+| `Ctrl`+`K` + `Ctrl`+`U` | Comment line: Remove |
+| `Ctrl`+`/` | Comment line: Toggle |
+| `Shift`+`Alt`+`A` | Comment block: Toggle |
+
+### Jumping/Moving code lines
+
+| Key combination | Définition |
+| --- | --- |
+| `Ctrl`+`Shift`+`\` | Jump to matching bracket |
+| `Ctrl`+`Alt`+`↓` _-or-_ `↑` | Insert cursor Above _-or-_ Below |
+| `Alt`+`↓` _-or-_ `↑` | Move line Up _-or-_ Down |
+| `Shift`+`Alt`+`↓` _-or-_ `↑` | Copy line Up _-or-_ Down |
+
 # Extensions for front-end development
 
 > _To install an extension use the shortcut_ **Ctrl**+**Shift**+**P**.
