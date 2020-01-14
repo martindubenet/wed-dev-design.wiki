@@ -4,6 +4,8 @@
 
 * https://git-scm.com/downloads (this includes the _Git Bash_ app)
 
+> _Read my document regarding_ [setting up my SSH key](/martindubenet/wed-dev/wiki/setup-•-SSH-key).
+
 > _**Mac OS users**, first you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some kind of obscure modification that will allow Git to work properly._
 <https://developer.apple.com/xcode/>
 
@@ -30,6 +32,7 @@ Chronological steps to manage files (_when everything goes OK_)
 To know where your `git.exe` is located on your workstation type this:
 
     cd / && pwd -W
+
 
 ***
 
