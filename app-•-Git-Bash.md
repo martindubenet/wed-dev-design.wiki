@@ -21,22 +21,30 @@ Both of those Git solutions will install *Git Bash* by default:
 
 ### Add custom Alias for my Git commands
 
-**Via the Terminal**
-
-    $ git config --global alias.chc checkout
-    $ git config --global alias.get pull
-    $ git config --global alias.ss status
-    $ git config --global alias.save stash
-    $ git config --global alias.saved stash pop
-    $ git config --global alias.csaved stash clear
-    $ git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"
-    $ git config --global alias.type 'cat-file -t'
-    $ git config --global alias.dump 'cat-file -p'
-
-**-OR- by editing the global _git config_ file on workstation located at the root of my User profil**
+Look for the .gitconfig file at the root of your Windows Username
 
 * `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
+
+If you have any, create the file
+
+    touch .gitconfig
+
+**Via the Terminal**
+
+    git config --global alias.chc checkout
+    git config --global alias.get pull
+    git config --global alias.ss status
+    git config --global alias.save stash
+    git config --global alias.saved stash pop
+    git config --global alias.csaved stash clear
+    git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"
+    git config --global alias.type 'cat-file -t'
+    git config --global alias.dump 'cat-file -p'
+
+**-OR- by editing the global _git config_ file on workstation located at the root of my User profil**
+
+
 
 ***
 
