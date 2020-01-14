@@ -6,7 +6,7 @@ The best secure protocol to access git sources from cloud services sutch as **[G
 
 ## Where are my SSH keys ?
 
-    C:\Users\VOTRE_USERNAME\.ssh
+    C:\Users\YOUR_USERNAME\.ssh
 
 ### Can't find that folder !?
 
@@ -14,16 +14,18 @@ The best secure protocol to access git sources from cloud services sutch as **[G
 
 If you don't have an « .ssh » folder on your workstation, here the Bash Terminal command lines to create it:
 
-    cd Users/YOUR_USERNAME/
+    cd ~/
     mkdir .rss
 
-Then, next steps would be:
+Then generate the two SSH required files « `id_rsa` » and « `id_rsa.pub` » : 
 
-1. Use an app to **generate a public key** file in your `\.rss\` folder.
-2. Open the public key with a text editor and **copy the content** of your local _public key_ and **paste it** within your online cloub service's Account Settings.
+    $ ssh-keygen -o
 
+> The _password_ is optional. If you don't want to provide one simple click **_Enter_** when the command ask to provide one.
 
 # Bitbucket
 
-1. BitBucket expect a file named `id_rsa.pub` as this : `C:\Users\VOTRE_USERNAME\.ssh\id_rsa.pub`.
+BitBucket expect a file named `id_rsa.pub` as this : `C:\Users\YOUR_USERNAME\.ssh\id_rsa.pub`.
+
+1. Open `id_rsa.pub` with your prefered text editor and **copy** the content of the file.
 2. Login your BitBucket account, go to **Profile > Settings > SSH Keys**. Click on **Add a new key**, give it a name according to your workstation like « office pc », paste the content of your key then save it.
