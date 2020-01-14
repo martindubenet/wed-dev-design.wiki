@@ -21,7 +21,7 @@ Then generate the two SSH required files « `id_rsa` » and « `id_rsa.pub` » :
 
     $ ssh-keygen -o
 
-> The _password_ is optional. If you don't want to provide one simple click **_Enter_** when the command ask to provide one.
+> _The _password_ is optional. If you don't want to provide one simple click **_Enter_** when the command ask to provide one._
 
 # Bitbucket
 
