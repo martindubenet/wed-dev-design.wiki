@@ -30,7 +30,7 @@ If you have any, create the file
 
     touch .gitconfig
 
-**Via the Terminal**
+**Via the Terminal** by copy/pasting the lines below **_-OR-_** by editing the global _git config_ file on workstation located at the root of my User profil.
 
     git config --global alias.chc checkout
     git config --global alias.get pull
@@ -38,9 +38,6 @@ If you have any, create the file
     git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"
     git config --global alias.type 'cat-file -t'
     git config --global alias.dump 'cat-file -p'
-
-**-OR- by editing the global _git config_ file on workstation located at the root of my User profil**
-
 
 
 ***
