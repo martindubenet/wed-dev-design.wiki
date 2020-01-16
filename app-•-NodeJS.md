@@ -39,3 +39,11 @@ Download [NodeJS](https://nodejs.org/en/download/)
 | --save | | List the package within `dependencies` |
 | --save-dev | | List the package within `devDependencies` |
 | install | i | _Self explanatory_ |
+
+# Great npm packages
+
+* [bootstrap](https://www.npmjs.com/package/bootstrap)
+* [cli-real-favicon](https://www.npmjs.com/package/cli-real-favicon) replicates the webapp functionalities of [RealFaviconGenerator.net](https://realfavicongenerator.net/) from within your project.
+* [concat](https://www.npmjs.com/package/concat) to Concatenate multiple files into one.
+* [fontawesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free)
+* [node-sass](https://www.npmjs.com/package/node-sass) but install it globally : `npm install -g node-sass`.
