@@ -1,6 +1,6 @@
 ## Get Mustache
 
-* https://github.com/janl/mustache.js : `git clone https://github.com/janl/mustache.js.git`
+* https://github.com/janl/mustache.js/blob/master/mustache.min.js
 * https://www.npmjs.com/package/mustache : `$ npm install mustache --save`
 
 ## Tutorials
