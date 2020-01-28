@@ -14,7 +14,7 @@
 | [Float](https://getbootstrap.com/docs/4.4/utilities/float/) | `float-right`, `float-sm-left` — `float-none` | Toggle floats on any element, across any breakpoint, using the responsive float utilities. |
 | [Image Replecement](https://getbootstrap.com/docs/4.4/utilities/image-replacement/) | `text-hide` | Use the .text-hide class to maintain the accessibility and SEO benefits of heading tags, but want to utilize a background-image instead of text. |
 | [Overflow](https://getbootstrap.com/docs/4.4/utilities/overflow/) |||
-| [Position](https://getbootstrap.com/docs/4.4/utilities/position/) | `position-relative` — `sticky-top` — `fixed-bottom` ||
+| [Position](https://getbootstrap.com/docs/4.4/utilities/position/) | `position-absolute`, `position-fixed`, `position-relative`, `position-static`, `position-sticky` — `fixed-top`, `fixed-bottom` — `sticky-top` ||
 | [Screen Readers](https://getbootstrap.com/docs/4.4/utilities/screen-readers/) | `sr-only sr-only-focusable` | Use screen reader utilities to hide elements on all devices except screen readers. |
 | [Shadows](https://getbootstrap.com/docs/4.4/utilities/shadows/) | `shadow`, `shadow-small`, `shadow-lg` — `shadow-none` | Add or remove shadows to elements with box-shadow utilities. |
 | [Sizing](https://getbootstrap.com/docs/4.4/utilities/sizing/) | `h-25`, `h-50`, `h-75`, `h-100`, `h-auto` — `mh-100` — `w-25`, `w-50`, `w-75`, `w-100`, `w-auto` — `mw-100` — `min-vw-100`, `min-vh-100` — `vw-100`, `vh-100` | **Relative to the parent**. Includes support for 25%, 50%, 75%, 100%, and auto by default. The _**m**_ (`mw-*`, `mh-*`) accronymes are for _max-width_ and _max-height_  while the _**v**_ (`vw-*`, `vh-*`) accronymes are for _viewport-size_ values. |
