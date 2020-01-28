@@ -10,8 +10,8 @@
 | [Colors](https://getbootstrap.com/docs/4.4/utilities/colors/) |||
 | [Display](https://getbootstrap.com/docs/4.4/utilities/display/) | `d-block` — `d-inline-…` — `d-inline-flex` ||
 | [Embeds](https://getbootstrap.com/docs/4.4/utilities/embed/) |||
-| [Flex](https://getbootstrap.com/docs/4.4/utilities/flex/) |||
-| [FLoat](https://getbootstrap.com/docs/4.4/utilities/float/) |||
+| [Flex](https://getbootstrap.com/docs/4.4/utilities/flex/) | `d-flex` OR `d-inline-flex` — `flex-row`, `flex-row-reverse` VS `flex-column`, `flex-column-reverse` — `justify-content-start`, `justify-content-end`, `justify-content-center`, `justify-content-between`, `justify-content-around` — `align-items-start`, `align-items-end`, `align-items-center`, `align-items-baseline`, `align-items-stretch` — `align-self-start`, `align-self-end`, `align-self-center`, `align-self-baseline`, `align-self-stretch` — `flex-fill` — `flex-grow-*` VS `flex-shrink-*` — `flex-wrap`, `flex-wrap-reverse`, `flex-nowrap` — `order-*` — `align-content-start`, `align-content-end`, `align-content-center`, `align-content-between`, `align-content-around` ||
+| [Float](https://getbootstrap.com/docs/4.4/utilities/float/) | `float-right`, `float-sm-left` — `float-none` | Toggle floats on any element, across any breakpoint, using the responsive float utilities. |
 | [Image Replecement](https://getbootstrap.com/docs/4.4/utilities/image-replacement/) | `text-hide` | Use the .text-hide class to maintain the accessibility and SEO benefits of heading tags, but want to utilize a background-image instead of text. |
 | [Overflow](https://getbootstrap.com/docs/4.4/utilities/overflow/) |||
 | [Position](https://getbootstrap.com/docs/4.4/utilities/position/) | `position-relative` — `sticky-top` — `fixed-bottom` ||
