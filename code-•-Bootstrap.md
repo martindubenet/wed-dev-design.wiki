@@ -17,17 +17,17 @@
 | [Embeds](https://getbootstrap.com/docs/4.4/utilities/embed/) |||
 | [Flex](https://getbootstrap.com/docs/4.4/utilities/flex/) |||
 | [FLoat](https://getbootstrap.com/docs/4.4/utilities/float/) |||
-| [Image Replecement](https://getbootstrap.com/docs/4.4/utilities/image-replacement/) |||
+| [Image Replecement](https://getbootstrap.com/docs/4.4/utilities/image-replacement/) | `text-hide` | Use the .text-hide class to maintain the accessibility and SEO benefits of heading tags, but want to utilize a background-image instead of text. |
 | [Overflow](https://getbootstrap.com/docs/4.4/utilities/overflow/) |||
 | [Position](https://getbootstrap.com/docs/4.4/utilities/position/) | `position-relative` — `sticky-top` — `fixed-bottom` | position: …; |
-| [Screen Readers](https://getbootstrap.com/docs/4.4/utilities/screen-readers/) |||
+| [Screen Readers](https://getbootstrap.com/docs/4.4/utilities/screen-readers/) | `sr-only sr-only-focusable` | Use screen reader utilities to hide elements on all devices except screen readers. |
 | [Shadows](https://getbootstrap.com/docs/4.4/utilities/shadows/) |||
 | [Sizing](https://getbootstrap.com/docs/4.4/utilities/sizing/) |||
 | [Spacing](https://getbootstrap.com/docs/4.4/utilities/spacing/) |||
 | [Stretched Links](https://getbootstrap.com/docs/4.4/utilities/stretched-link/) |||
-| [Text](https://getbootstrap.com/docs/4.4/utilities/text/) |||
-| [Vertical Alignment](https://getbootstrap.com/docs/4.4/utilities/vertical-align/) |||
-| [Visibility](https://getbootstrap.com/docs/4.4/utilities/visibility/) |||
+| [Text](https://getbootstrap.com/docs/4.4/utilities/text/) | `font-weight-bold`, `font-weight-light`, `font-weight-normal` — `font-italic` — `text-center`, `text-md-center`, `text-left`, `text-right` — `text-break` VS `text-truncate` — `text-lowercase`, `text-uppercase`, `text-capitalize` — `text-wrap` VS `text-nowrap` ||
+| [Vertical Alignment](https://getbootstrap.com/docs/4.4/utilities/vertical-align/) | `align-baseline` — `align-bottom` — `align-middle` — `align-text-bottom` — `align-text-top` — `align-top` ||
+| [Visibility](https://getbootstrap.com/docs/4.4/utilities/visibility/) | `visible` VS `invisible` | Control the visibility, without modifying the display, of elements with visibility utilities. |
 
 ## Official Documentation
 
