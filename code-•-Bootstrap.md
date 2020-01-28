@@ -1,25 +1,20 @@
-## Bootstrap 4 Ressources
+## Atomic CSS utility classes
 
-* [Sass Mixins](https://gist.github.com/anschaef/d7552885c0e1f127cf8830d3bbf6e4b1)
-* [**All** CSS Class](https://www.w3schools.com/bootstrap4/bootstrap_ref_all_classes.asp)
+> _The following data has been copy/pasted from the [official documentation](https://getbootstrap.com/docs/4.4/utilities/) in order to find quickly what I'm looking for._
 
-### Atomic CSS utility classes
-
-* https://getbootstrap.com/docs/4.4/utilities/
-
-| Context | Accronymes | CSS |
+| Context | Classes | Description |
 | --- | --- | --- |
 | [Borders](https://getbootstrap.com/docs/4.4/utilities/borders/) |||
 | [Clearfix](https://getbootstrap.com/docs/4.4/utilities/clearfix/) |||
 | [Close Icon](https://getbootstrap.com/docs/4.4/utilities/close-icon/) |||
 | [Colors](https://getbootstrap.com/docs/4.4/utilities/colors/) |||
-| [Display](https://getbootstrap.com/docs/4.4/utilities/display/) | `d-block` — `d-inline-…` — `d-inline-flex` | display: … |
+| [Display](https://getbootstrap.com/docs/4.4/utilities/display/) | `d-block` — `d-inline-…` — `d-inline-flex` ||
 | [Embeds](https://getbootstrap.com/docs/4.4/utilities/embed/) |||
 | [Flex](https://getbootstrap.com/docs/4.4/utilities/flex/) |||
 | [FLoat](https://getbootstrap.com/docs/4.4/utilities/float/) |||
 | [Image Replecement](https://getbootstrap.com/docs/4.4/utilities/image-replacement/) | `text-hide` | Use the .text-hide class to maintain the accessibility and SEO benefits of heading tags, but want to utilize a background-image instead of text. |
 | [Overflow](https://getbootstrap.com/docs/4.4/utilities/overflow/) |||
-| [Position](https://getbootstrap.com/docs/4.4/utilities/position/) | `position-relative` — `sticky-top` — `fixed-bottom` | position: …; |
+| [Position](https://getbootstrap.com/docs/4.4/utilities/position/) | `position-relative` — `sticky-top` — `fixed-bottom` ||
 | [Screen Readers](https://getbootstrap.com/docs/4.4/utilities/screen-readers/) | `sr-only sr-only-focusable` | Use screen reader utilities to hide elements on all devices except screen readers. |
 | [Shadows](https://getbootstrap.com/docs/4.4/utilities/shadows/) | `shadow`, `shadow-small`, `shadow-lg` — `shadow-none` | Add or remove shadows to elements with box-shadow utilities. |
 | [Sizing](https://getbootstrap.com/docs/4.4/utilities/sizing/) | `h-25`, `h-50`, `h-75`, `h-100`, `h-auto` — `mh-100` — `w-25`, `w-50`, `w-75`, `w-100`, `w-auto` — `mw-100` — `min-vw-100`, `min-vh-100` — `vw-100`, `vh-100` | **Relative to the parent**. Includes support for 25%, 50%, 75%, 100%, and auto by default. The _**m**_ (`mw-*`, `mh-*`) accronymes are for _max-width_ and _max-height_  while the _**v**_ (`vw-*`, `vh-*`) accronymes are for _viewport-size_ values. |
@@ -32,8 +27,14 @@
 ## Official Documentation
 
 * https://getbootstrap.com/docs/4.4/getting-started/introduction/
+* https://getbootstrap.com/docs/4.4/utilities/
 
 ### Sources
 
+* [_utilities.scss](https://github.com/twbs/bootstrap/blob/master/scss/_utilities.scss)
 * [_variables.scss](https://github.com/twbs/bootstrap/blob/master/scss/_variables.scss)
 
+## Other Ressources
+
+* [Sass Mixins](https://gist.github.com/anschaef/d7552885c0e1f127cf8830d3bbf6e4b1)
+* [**All** CSS Class](https://www.w3schools.com/bootstrap4/bootstrap_ref_all_classes.asp)
