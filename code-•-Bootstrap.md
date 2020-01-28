@@ -4,12 +4,12 @@
 
 | Context | Classes | Description |
 | --- | --- | --- |
-| [Borders](https://getbootstrap.com/docs/4.4/utilities/borders/) |||
-| [Clearfix](https://getbootstrap.com/docs/4.4/utilities/clearfix/) |||
-| [Close Icon](https://getbootstrap.com/docs/4.4/utilities/close-icon/) |||
-| [Colors](https://getbootstrap.com/docs/4.4/utilities/colors/) |||
+| [Borders](https://getbootstrap.com/docs/4.4/utilities/borders/) | `border`, `border-top`, `border-right`, `border-bottom`, `border-left` — `border-primary` — `rounded` VS `rounded-0` — `rounded-top`, `rounded-right`, `rounded-bottom`, `rounded-left`, `rounded-circle`, `rounded-pill` — `rounded-sm`, `rounded-lg` | Border-radius are set via the `rounded` set of classes. |
+| [Clearfix](https://getbootstrap.com/docs/4.4/utilities/clearfix/) | `clearfix` ||
+| [Close Icon](https://getbootstrap.com/docs/4.4/utilities/close-icon/) | `close` ||
+| [Colors](https://getbootstrap.com/docs/4.4/utilities/colors/) | `text-primary` — `bg-primary text-white` — `bg-gradient-primary` — | Some of the available colors are `primary`, `secondary`, `success`, `danger`, `warning`, `info`, light`, `dark`. |
 | [Display](https://getbootstrap.com/docs/4.4/utilities/display/) | `d-block` — `d-inline-…` — `d-inline-flex` ||
-| [Embeds](https://getbootstrap.com/docs/4.4/utilities/embed/) |||
+| [Embeds](https://getbootstrap.com/docs/4.4/utilities/embed/) | `embed-responsive embed-responsive-16by9` on the container + on the child `<iframe class="embed-responsive-item">`| Create responsive video or slideshow embeds based on the width of the parent by creating an intrinsic ratio that scales on any device. Available ratios are `…-21by9`, `…-16by9`, `…-4by3` or `…-1by1` for squares. |
 | [Flex](https://getbootstrap.com/docs/4.4/utilities/flex/) | `d-flex` OR `d-inline-flex` — `flex-row`, `flex-row-reverse` VS `flex-column`, `flex-column-reverse` — `justify-content-start`, `justify-content-end`, `justify-content-center`, `justify-content-between`, `justify-content-around` — `align-items-start`, `align-items-end`, `align-items-center`, `align-items-baseline`, `align-items-stretch` — `align-self-start`, `align-self-end`, `align-self-center`, `align-self-baseline`, `align-self-stretch` — `flex-fill` — `flex-grow-*` VS `flex-shrink-*` — `flex-wrap`, `flex-wrap-reverse`, `flex-nowrap` — `order-*` — `align-content-start`, `align-content-end`, `align-content-center`, `align-content-between`, `align-content-around` ||
 | [Float](https://getbootstrap.com/docs/4.4/utilities/float/) | `float-right`, `float-sm-left` — `float-none` | Toggle floats on any element, across any breakpoint, using the responsive float utilities. |
 | [Image Replecement](https://getbootstrap.com/docs/4.4/utilities/image-replacement/) | `text-hide` | Use the .text-hide class to maintain the accessibility and SEO benefits of heading tags, but want to utilize a background-image instead of text. |
