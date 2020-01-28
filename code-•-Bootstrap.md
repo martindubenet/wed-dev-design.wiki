@@ -23,8 +23,8 @@
 | [Screen Readers](https://getbootstrap.com/docs/4.4/utilities/screen-readers/) | `sr-only sr-only-focusable` | Use screen reader utilities to hide elements on all devices except screen readers. |
 | [Shadows](https://getbootstrap.com/docs/4.4/utilities/shadows/) |||
 | [Sizing](https://getbootstrap.com/docs/4.4/utilities/sizing/) |||
-| [Spacing](https://getbootstrap.com/docs/4.4/utilities/spacing/) |||
-| [Stretched Links](https://getbootstrap.com/docs/4.4/utilities/stretched-link/) |||
+| [Spacing](https://getbootstrap.com/docs/4.4/utilities/spacing/) | `m-0`, `mt-0`, `mr-0`, `mb-0`, `ml-0` — `p-0`, `pt-0`, `pr-0`, `pb-0`, `pl-0` | Spacing values are based on a multiplication of the `$spacer` var where **1** = `$spacer * .25`, **2** = `$spacer * .5`, **3** = `$spacer`, **4** = `$spacer * 1.5` and **5** = `$spacer * 3`. |
+| [Stretched Links](https://getbootstrap.com/docs/4.4/utilities/stretched-link/) | `stretched-link` | Make any HTML element or Bootstrap component clickable by “_stretching_” a nested link via CSS. |
 | [Text](https://getbootstrap.com/docs/4.4/utilities/text/) | `font-weight-bold`, `font-weight-light`, `font-weight-normal` — `font-italic` — `text-center`, `text-md-center`, `text-left`, `text-right` — `text-break` VS `text-truncate` — `text-lowercase`, `text-uppercase`, `text-capitalize` — `text-wrap` VS `text-nowrap` ||
 | [Vertical Alignment](https://getbootstrap.com/docs/4.4/utilities/vertical-align/) | `align-baseline` — `align-bottom` — `align-middle` — `align-text-bottom` — `align-text-top` — `align-top` ||
 | [Visibility](https://getbootstrap.com/docs/4.4/utilities/visibility/) | `visible` VS `invisible` | Control the visibility, without modifying the display, of elements with visibility utilities. |
