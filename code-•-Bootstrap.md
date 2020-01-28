@@ -1,4 +1,4 @@
-## Atomic CSS utility classes
+## Bootstrap utility classes for Atomic CSS
 
 > _The following data has been copy/pasted from the [official documentation](https://getbootstrap.com/docs/4.4/utilities/) in order to find quickly what I'm looking for._
 
