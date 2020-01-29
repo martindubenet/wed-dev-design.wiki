@@ -8,10 +8,17 @@ Very basic PHP stuff that I keep on forgetting after a while...
 
 ## Json
 
-### Read external dataset from Json file : `file_get_contents`
+### Read external dataset from Json file
+
+This works fine for a simple single level of data
 
 ```
-$string = file_get_contents("../any_path/file.json");
+$jsonFile 	= file_get_contents("../any_path/file.json");
+$phpArray	= json_decode($jsonFile, true);
+
+foreach( $phpArray as $item ) {
+	echo '<li>'.$item["sentence"].'</li>';
+}
 ```
 
 ## Logics
