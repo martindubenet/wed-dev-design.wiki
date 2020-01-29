@@ -6,7 +6,15 @@ Very basic PHP stuff that I keep on forgetting after a while...
 | --- | --- |
 | `<?php echo( `$my_var` ); ?>` | `<?=` $my_var `?>` |
 
-## Conditions
+## Json
+
+### Read external dataset from Json file : `file_get_contents`
+
+```
+$string = file_get_contents("../any_path/file.json");
+```
+
+## Logics
 
 ### If a var exist and is NOT empty : « `!` + `empty` »
 
