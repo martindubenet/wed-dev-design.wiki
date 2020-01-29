@@ -6,7 +6,22 @@ Very basic PHP stuff that I keep on forgetting after a while...
 | --- | --- |
 | `<?php echo( `$my_var` ); ?>` | `<?=` $my_var `?>` |
 
-## Json
+
+## Logics
+
+### If a var exist and is « NOT empty » : « `!` + `empty` »
+
+This is fundamentally a negative check so in order to use it you need to add the negation « `!` » as prefex to make it positive.
+
+In the following example
+
+```
+<?php
+if (!empty( $var1 )) {
+	echo '<code>' . $var2 . '</code>';
+}
+?>
+```
 
 ### Read external dataset from Json file
 
@@ -19,20 +34,4 @@ $phpArray	= json_decode($jsonFile, true);
 foreach( $phpArray as $item ) {
 	echo '<li>'.$item["sentence"].'</li>';
 }
-```
-
-## Logics
-
-### If a var exist and is NOT empty : « `!` + `empty` »
-
-This is fundamentally a negative check so in order to use it you need to add the negation « `!` » as prefex to make it positive.
-
-In the following example
-
-```
-<?php
-if (!empty( $var1 )) {
-	echo '<code>' . $var2 . '</code>';
-}
-?>
 ```
