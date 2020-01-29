@@ -2,7 +2,7 @@
 
 # Git Bash (MINGW64) : Linux Terminal on Windows PC
 
-> _**Git Bash** app is installed by default when you install Git globally on your workstation.
+> _**Git Bash** app is installed by default when you install Git globally on your workstation._
 
 It is a free BASH emulator that allow you to run Git from command lines just like the "git" command in LINUX and UNIX environments (Mac OS) Terminal. There for I'll use the term "_Bash Terminal_" when refering to Git Bash. 
 
