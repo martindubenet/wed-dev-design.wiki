@@ -32,6 +32,6 @@ $jsonFile 	= file_get_contents("../any_path/file.json");
 $phpArray	= json_decode($jsonFile, true);
 
 foreach( $phpArray as $item ) {
-	echo '<li>'.$item["sentence"].'</li>';
+	echo '<li>' . $item["sentence"] . '</li>';
 }
 ```
