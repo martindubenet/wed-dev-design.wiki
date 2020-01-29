@@ -1,5 +1,9 @@
 ### Conditional example
 
+1. `{{ alertHeadingClass|default('h3') }}`
+2. `{% if listItems is defined and not null %}`
+
+```
     <div class="row">
         <div class="col">
             <h3 class="{{ alertHeadingClass|default('h3') }}">{{ alertHeadingTitle|default('Alert heading title') }}</h3>
@@ -18,3 +22,4 @@
             {% include 'atoms-link-element' with { text: 'CTA link element' } %}
         </div>
     </div>
+```
