@@ -39,11 +39,11 @@ $jsonFile 	= utf8_encode( file_get_contents( "../any_path/file.json" ) );
 $phpArray	= json_decode($jsonFile, true);
 
 // Loop through the associative array of a multi-level Json data node
-foreach( $phpArray as $item ) {
+foreach( $phpArray as $loopedWithinSquareBracketItem ) {
 	echo '<dt>'
-		.$item["simple_jsonNode"]. 
+		.$phpArray["unlooping_jsonNode"]. 
 		'</dt><dd>'
-		.$item["parentLevel_jsonNode"]["childLevel_jsonNode"].
+		.$loopedWithinSquareBracketItem["parentContainer_jsonNode"]["childData_jsonNode"].
 		'</dt>';
 }
 ```
