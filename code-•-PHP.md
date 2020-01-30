@@ -6,6 +6,9 @@ Very basic PHP stuff that I keep on forgetting after a while...
 | --- | --- |
 | `<?php echo( `$my_var` ); ?>` | `<?=` $my_var `?>` |
 
+## Tips
+
+* Return and start on a new line : `echo "\r\n";` (_this requires double quotes characters_)
 
 ## Logics
 
