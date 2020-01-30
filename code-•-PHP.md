@@ -28,7 +28,7 @@ if (!empty( $var1 )) {
 This works fine for a simple single level of data
 
 ```
-$jsonFile 	= file_get_contents("../any_path/file.json");
+$jsonFile 	= utf8_encode( file_get_contents( "../any_path/file.json" ) );
 $phpArray	= json_decode($jsonFile, true);
 
 foreach( $phpArray as $item ) {
