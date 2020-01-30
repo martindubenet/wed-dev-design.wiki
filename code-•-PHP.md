@@ -40,6 +40,10 @@ $phpArray	= json_decode($jsonFile, true);
 
 // Loop through the associative array of a multi-level Json data node
 foreach( $phpArray as $item ) {
-	echo '<dt>' .$item["simple_jsonNode"]. '</dt><dd>' .$item["parentLevel_jsonNode"]["childLevel_jsonNode"]. '</dt>';
+	echo '<dt>'
+		.$item["simple_jsonNode"]. 
+		'</dt><dd>'
+		.$item["parentLevel_jsonNode"]["childLevel_jsonNode"].
+		'</dt>';
 }
 ```
