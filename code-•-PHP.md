@@ -8,7 +8,10 @@ Very basic PHP stuff that I keep on forgetting after a while...
 
 ## Tips
 
-* Return and start on a new line : `echo "\r\n";` (_this requires double quotes characters_)
+Return and start on a new line. (_this requires double quotes characters_)
+```
+echo "\r\n";
+```
 
 ## Logics
 
