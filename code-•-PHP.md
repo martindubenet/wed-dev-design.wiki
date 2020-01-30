@@ -35,9 +35,11 @@ This works fine for a simple single level of data
 
 ```
 $jsonFile 	= utf8_encode( file_get_contents( "../any_path/file.json" ) );
+// Decode JSON data as a PHP associative array
 $phpArray	= json_decode($jsonFile, true);
 
+// Loop through the associative array of a multi-level Json data node
 foreach( $phpArray as $item ) {
-	echo '<li>' . $item["sentence"] . '</li>';
+	echo '<dt>' .$item["simple_jsonNode"]. '</dt><dd>' .$item["parentLevel_jsonNode"]["childLevel_jsonNode"]. '</dt>';
 }
 ```
