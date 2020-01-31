@@ -37,6 +37,16 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 * https://cloud.google.com/speech-to-text/docs/best-practices
 * http://www.moreawesomeweb.com/demos/speech_translate.html
 
+### Font shorthand
+
+`font-size` and `font-family` are the minimum requirement for the shorthand to work, otherwise it'll just be a syntax error and do nothing.
+
+```
+body {
+  font: font-style font-variant font-weight font-size/line-height font-family;
+}
+```
+
 ### At root
 
 ```
