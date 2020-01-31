@@ -78,3 +78,9 @@ $cssTriangleDimension: 100px;
 ```
 * https://css-tricks.com/the-shapes-of-css/
 
+### CSS comment
+
+To generate a `<br>` effect within a `comment`string you need :
+
+1. Set `white-space: pre;`.
+2. Use the escaping character `\A` as a break line character.
