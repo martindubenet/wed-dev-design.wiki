@@ -58,6 +58,9 @@ body {
 
 * https://css-tricks.com/snippets/css/css-box-shadow/
 
+| box-shadow | H offset | V offset | Blur radius | Spread radius | Color |
+| --- | :---: | :---: | :---: | :---:| --- |
+
 ### Shapes
 
 ```
