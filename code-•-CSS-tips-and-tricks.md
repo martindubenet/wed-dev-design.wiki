@@ -60,7 +60,8 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 
 ```
 * {
-    box-shadow:  x  y  blurRadius  spreadRadius  hexColor;
+    box-shadow:   x  y  blurRadius  spreadRadius  hexColor;
+    text-shadow:  x  y  blurRadius  hexColor;
 }
 ```
 
