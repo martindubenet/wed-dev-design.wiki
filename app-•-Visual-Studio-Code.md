@@ -44,6 +44,8 @@ From top menu bar: File > Preferences > Settings
         "git.autofetch": true,
         "git.fetchOnPull": true,
         "workbench.welcome.enabled": "newUntitledFile",
+        "terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe",
+        "workbench.welcome.enabled": "newUntitledFile",
     }
 
 ## Extensions for front-end development
