@@ -42,8 +42,8 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 `font-size` and `font-family` are the minimum requirement for the shorthand to work, otherwise it'll just be a syntax error and do nothing.
 
 ```
-body {
-  font: font-style font-variant font-weight font-size/line-height font-family;
+* {
+    font:  font-style  font-variant  font-weight  font-size/line-height  font-family;
 }
 ```
 
@@ -58,8 +58,11 @@ body {
 
 * https://css-tricks.com/snippets/css/css-box-shadow/
 
-| box-shadow | H offset | V offset | Blur radius | Spread radius | Color |
-| --- | :---: | :---: | :---: | :---:| --- |
+```
+* {
+    box-shadow:  x  y  blurRadius  spreadRadius  hexColor;
+}
+```
 
 ### Shapes
 
