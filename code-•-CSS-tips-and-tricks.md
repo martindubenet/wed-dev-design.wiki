@@ -68,17 +68,44 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 ### Shapes
 
 ```
+// var
 $cssTriangleDimension: 100px;
-
-.css-triangle-up {
+// style
+.css-triangle {
     width: 0;
     height: 0;
     border: 0 solid transparent;
-    border-left-width: ($cssTriangleDimension /2);
-    border-right-width: ($cssTriangleDimension /2);
-    border-bottom-width: $cssTriangleDimension;
-    border-bottom-color: red;
+
+    // Up
+    &.pointing-up {
+            border-left-width: ($cssTriangleDimension /2);
+            border-right-width: ($cssTriangleDimension /2);
+            border-bottom-width: $cssTriangleDimension;
+            border-bottom-color: red;
+    }
+    // Down
+    &.pointing-down {
+            border-left-width: ($cssTriangleDimension /2);
+            border-right-width: ($cssTriangleDimension /2);
+            border-top-width: $cssTriangleDimension;
+            border-top-color: green;
+    }
+    // Right
+    &.pointing-right {
+            border-top-width: ($cssTriangleDimension /2);
+            border-bottom-width: ($cssTriangleDimension /2);
+            border-left-width: $cssTriangleDimension;
+            border-left-color: orange;
+    }
+    // Left
+    &.pointing-left {
+            border-top-width: ($cssTriangleDimension /2);
+            border-bottom-width: ($cssTriangleDimension /2);
+            border-right-width: $cssTriangleDimension;
+            border-right-color: blue;
+    }
 }
+
 ```
 * https://css-tricks.com/the-shapes-of-css/
 
