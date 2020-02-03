@@ -67,6 +67,8 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 
 ### Shapes
 
+* https://css-tricks.com/the-shapes-of-css/
+
 ```
 // var
 $cssTriangleDimension: 100px;
@@ -105,9 +107,7 @@ $cssTriangleDimension: 100px;
             border-right-color: blue;
     }
 }
-
 ```
-* https://css-tricks.com/the-shapes-of-css/
 
 ### CSS comment
 
@@ -115,3 +115,9 @@ To generate a `<br>` effect within a `comment`string you need :
 
 1. Set `white-space: pre;`.
 2. Use the escaping character `\A` as a break line character.
+
+```
+.css-text:after {
+    content: 'First row \A second row';
+    white-space: pre;
+}
