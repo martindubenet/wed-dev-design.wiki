@@ -23,16 +23,18 @@ How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SAS
         }
     }
 
-# Use interpolation
+# Use interpolation to parse variables
 
 `#{`$…`}`
+
+## To parse a [quoted string](https://sass-lang.com/documentation/interpolation#quoted-strings)
 
 ```
 $img-path-to-assets: '../img';
 background-image: url(#{$img-path-to-assets}/logo.png)
 ```
 
-# At Root
+## At Root interpolation
 
 « @at-root » to combine a unique class to different HTML tags at the same time.
 
