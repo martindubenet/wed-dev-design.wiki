@@ -11,16 +11,16 @@
 * Linux: <https://go.microsoft.com/fwlink/?linkid=832144>
 
 
-| Key combination | Comments|
-| --- | --- |
+| (en-US) key combination | Comments | Logitech K800 fr-CA |
+| --- | --- | --- |
 | `Ctrl`+`K` + `Ctrl`+`C` | Comment line: Add|
 | `Ctrl`+`K` + `Ctrl`+`U` | Comment line: Remove |
-| `Ctrl`+`/` | Comment line: Toggle |
+| `Ctrl`+`/` | Comment line: Toggle | `Ctrl`+`é` |
 | `Shift`+`Alt`+`A` | Comment block: Toggle |
 
-| Key combination | Jumping/Moving code lines |
-| --- | --- |
-| `Ctrl`+`Shift`+`\` | Jump to matching bracket |
+| Key combination | Jumping/Moving code lines | Logitech K800 fr-CA |
+| --- | --- | --- |
+| `Ctrl`+`Shift`+`\` | Jump to matching bracket | `Ctrl`+`Shift`+`<` |
 | `Ctrl`+`Alt`+`↓` _-or-_ `↑` | Insert cursor Above _-or-_ Below |
 | `Alt`+`↓` _-or-_ `↑` | Move line Up _-or-_ Down |
 | `Shift`+`Alt`+`↓` _-or-_ `↑` | Copy line Up _-or-_ Down |
