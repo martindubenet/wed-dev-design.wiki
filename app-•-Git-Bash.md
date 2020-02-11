@@ -39,8 +39,11 @@ If you have any, create the file
     git config --global alias.type 'cat-file -t'
     git config --global alias.dump 'cat-file -p'
 
+## Useful command lines
 
 ### Undo local change
+
+> https://docs.gitlab.com/ee/topics/git/numerous_undo_possibilities_in_git/#undo-local-changes
 
 | command line | description |
 | --- | --- |
@@ -48,7 +51,6 @@ If you have any, create the file
 | `git checkout -- <file>` | Discarding local changes (permanently) to a specific file. |
 | `git reset --hard` | Discard ALL local changes to ALL files permanently. |
 
-* https://docs.gitlab.com/ee/topics/git/numerous_undo_possibilities_in_git/#undo-local-changes
 
 ***
 
