@@ -5,7 +5,8 @@
 
 ### Common sets of characters
 
-* Apostrophe (single cote): `’`
+* Single cote (_apostrophe français_): `’`
+* EM dash (_trait d’union large_): `—`
 
 ##### Common coding brackets as HTML characters
 
