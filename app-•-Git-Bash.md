@@ -40,6 +40,16 @@ If you have any, create the file
     git config --global alias.dump 'cat-file -p'
 
 
+### Undo local change
+
+| command line | description |
+| --- | --- |
+| `git stash` | Discard all local changes, but save them for possible re-use later by running `git stash pop` command line. |
+| `git checkout -- <file>` | Discarding local changes (permanently) to a specific file. |
+| `git reset --hard` | Discard ALL local changes to ALL files permanently. |
+
+* https://docs.gitlab.com/ee/topics/git/numerous_undo_possibilities_in_git/#undo-local-changes
+
 ***
 
 ![ConEmu](https://pbs.twimg.com/profile_images/555161156306751488/Jn2TFnel_400x400.png)
