@@ -2,6 +2,34 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 
 ## CSS usefull links
 
+### Font shorthand
+
+`font-size` and `font-family` are the minimum requirement for the shorthand to work, otherwise it'll just be a syntax error and do nothing.
+
+```
+* {
+    font:  font-style  font-variant  font-weight  font-size/line-height  font-family;
+}
+```
+
+### At root
+
+```
+@at-root #{&} { … }
+```
+* https://sass-lang.com/documentation/at-rules/at-root
+
+### Shadow
+
+* https://css-tricks.com/snippets/css/css-box-shadow/
+
+```
+* {
+    box-shadow:   x  y  blurRadius  spreadRadius  hexColor;
+    text-shadow:  x  y  blurRadius  hexColor;
+}
+```
+
 ### At media queries
 
 ```
@@ -37,33 +65,6 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 * https://cloud.google.com/speech-to-text/docs/best-practices
 * http://www.moreawesomeweb.com/demos/speech_translate.html
 
-### Font shorthand
-
-`font-size` and `font-family` are the minimum requirement for the shorthand to work, otherwise it'll just be a syntax error and do nothing.
-
-```
-* {
-    font:  font-style  font-variant  font-weight  font-size/line-height  font-family;
-}
-```
-
-### At root
-
-```
-@at-root #{&} { … }
-```
-* https://sass-lang.com/documentation/at-rules/at-root
-
-### Shadow
-
-* https://css-tricks.com/snippets/css/css-box-shadow/
-
-```
-* {
-    box-shadow:   x  y  blurRadius  spreadRadius  hexColor;
-    text-shadow:  x  y  blurRadius  hexColor;
-}
-```
 
 ### Shapes
 
