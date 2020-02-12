@@ -7,7 +7,7 @@
 
 * Single cote (_apostrophe français_): `’`
 * EM dash (_trait d’union large_): `—`
-* Navigating throughout menus : `‥➥`
+* Navigating throughout menus : `‥/➥`
 * Illustrating repositories : `↳🗁↴`
 
 ##### Common coding brackets as HTML characters
