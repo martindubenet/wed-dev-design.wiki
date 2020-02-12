@@ -110,7 +110,7 @@ $cssTriangleDimension: 100px;
 }
 ```
 
-### CSS comment
+### CSS content
 
 To generate a `<br>` effect within a `comment`string you need :
 
