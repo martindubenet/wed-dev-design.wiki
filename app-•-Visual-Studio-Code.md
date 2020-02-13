@@ -47,7 +47,7 @@ From top menu bar: File > Preferences > Settings
         "terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe",
         "window.zoomLevel": 1,
         "workbench.tree.indent": 30,
-        "workbench.welcome.enabled": "newUntitledFile",
+        "workbench.startupEditor": "newUntitledFile",
     }
 
 ## Extensions for front-end development
