@@ -4,7 +4,7 @@
 
 | Context | Classes | Description |
 | --- | --- | --- |
-| [Borders](https://getbootstrap.com/docs/4.4/utilities/borders/) | `border`. <br>- single side border: `border-top`, `border-right`, `border-bottom`, `border-left`. <br>- border-color: `border-primary`, `border-warning`, etc… <br>- border-radius: `rounded` VS `rounded-0`. <br>- border-radius on specific corners: `rounded-top`, `rounded-right`, `rounded-bottom`, `rounded-left`. <br>- border-radius styles: `rounded-circle`, `rounded-pill`. <br>- border-radius on @breakpoints: `rounded-sm`, `rounded-md`, `rounded-lg`, `rounded-xl`. | Border-radius are set via the `rounded` set of classes. |
+| [Borders](https://getbootstrap.com/docs/4.4/utilities/borders/) | `border`. <br>- single side border: `border-top`, `border-right`, `border-bottom`, `border-left`. <br>- border-color: `border border-primary`, `border border-warning`, etc… <br><br>- border-radius: `rounded` VS `rounded-0`. <br>- border-radius on specific corners: `rounded-top`, `rounded-right`, `rounded-bottom`, `rounded-left`. <br>- border-radius styles: `rounded-circle`, `rounded-pill`. <br>- border-radius on @breakpoints: `rounded-sm`, `rounded-md`, `rounded-lg`, `rounded-xl`. | Border-radius are set via the `rounded` set of classes. |
 | [Clearfix](https://getbootstrap.com/docs/4.4/utilities/clearfix/) | `clearfix` ||
 | [Close Icon](https://getbootstrap.com/docs/4.4/utilities/close-icon/) | `close` ||
 | [Colors](https://getbootstrap.com/docs/4.4/utilities/colors/) | `text-primary` — `bg-primary text-white` — `bg-gradient-primary` — | Some of the available colors are `primary`, `secondary`, `success`, `danger`, `warning`, `info`, `light`, `dark`. |
