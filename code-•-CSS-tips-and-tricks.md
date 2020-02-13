@@ -35,7 +35,7 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 Background-color property is supported for the `<svg>` tag itself. NOT for the child tags within the SVGs.
 To assign background colors SVGs use the `fill` property. This is supported for about any child tags within SVGs (ex: `<path class="any" fill="…"`)
 
-This works for inline SVG and JavaScript injected SVGs. **But NOT for CSS { background-image: url(*.svg) }
+This works for inline SVG and JavaScript injected SVGs. **But NOT for CSS** ~{ background-image: url(*.svg) }~
 
 ```
 svg.icon {
