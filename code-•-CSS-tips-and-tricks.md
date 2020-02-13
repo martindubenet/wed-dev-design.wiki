@@ -30,6 +30,24 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 }
 ```
 
+### Background-color for SVG
+
+Background-color property is supported for the `<svg>` tag itself. NOT for the child tags within the SVGs.
+To assign background colors SVGs use the `fill` property. This is supported for about any child tags within SVGs (ex: `<path class="any" fill="…"`)
+
+```
+svg.icon {
+	background-color: transparent;
+	//
+	path {
+		fill: Red;
+	}
+	.any {
+		fill: transparent;
+	}
+}
+```
+
 ### At media queries
 
 ```
