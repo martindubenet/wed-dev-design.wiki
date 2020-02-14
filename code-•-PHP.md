@@ -47,3 +47,18 @@ foreach( $phpArray as $loopedItem ) {
 		'</dt>';
 }
 ```
+
+### Localhost VS other server
+
+Because when developping with [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/en/) local servers we sometimes forget to reset the "OTHER" server... It's alway useful to have those at hand.
+
+```
+$this_server_ip		= $_SERVER['REMOTE_ADDR'];
+$localhost_ip		= "127.0.0.1";
+
+if ( ( $this_server_ip == $localhost_ip ) || (empty( $rootPath )) ) {
+	$rootPath = "http://localhost/";
+} else {
+	$rootPath = "/";
+}
+```
