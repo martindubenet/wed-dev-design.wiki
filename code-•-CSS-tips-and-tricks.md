@@ -142,14 +142,39 @@ To generate a `<br>` effect within a `content` string you need :
     content: 'First row \A second row';
     white-space: pre;
 }
+```
 
 ### Remove glowing on clicked controls in Chrome (and Webkit)
 
 ```
 a,
 button {
-	&:focus {
-		outline: none;
+    &:focus {
+        outline: none;
+    }
+}
+```
+
+### Latin quotation marks
+
+French and Spanish commonly use a different set opening/closing character for quotation marks: ` «&nbsp; `…` &nbsp;» ` instead of ` “ `…` ” `.
+
+```
+q {
+	&:before {
+		content: '\201c';
+	}
+	&:after {
+		content: '\201d';
+	}
+	&:lang(es),
+	&:lang(fr) {
+		&:before {
+			content: '\00ab\0020';
+		}
+		&:after {
+			content: '\0020\00bb';
+		}
 	}
 }
 ```
