@@ -142,3 +142,14 @@ To generate a `<br>` effect within a `content` string you need :
     content: 'First row \A second row';
     white-space: pre;
 }
+
+### Remove glowing on clicked controls in Chrome (and Webkit)
+
+```
+a,
+button {
+	&:focus {
+		outline: none;
+	}
+}
+```
