@@ -51,6 +51,9 @@ From top menu bar: File > Preferences > Settings
         "window.zoomLevel": 1,
         "workbench.tree.indent": 30,
         "workbench.startupEditor": "newUntitledFile",
+        "[css]": {
+            "editor.codeLens": false
+        },
     }
 
 ## Extensions for front-end development
