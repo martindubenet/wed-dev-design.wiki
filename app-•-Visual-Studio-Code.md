@@ -32,13 +32,15 @@ From top menu bar: File > Preferences > Settings
 ### User Settings
 
     {
+        "editor.autoClosingBrackets": "always",
         "editor.codeLens": false,
-        "editor.fontSize": 16,,
-        "editor.insertSpaces": false
+        "editor.fontSize": 16,
+        "editor.insertSpaces": true,
         "editor.renderControlCharacters": true,
         "editor.renderIndentGuides": true,
         "editor.renderWhitespace": "boundary",
         "editor.wordWrap": "on",
+        "editor.wordWrapColumn": 40,
         "editor.wrappingIndent": "deepIndent",
         "emmet.triggerExpansionOnTab": true,
         "explorer.confirmDragAndDrop": true,
