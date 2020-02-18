@@ -33,7 +33,8 @@ From top menu bar: File > Preferences > Settings
 
     {
         "editor.codeLens": false,
-        "editor.fontSize": 16,
+        "editor.fontSize": 16,,
+        "editor.insertSpaces": false
         "editor.renderControlCharacters": true,
         "editor.renderIndentGuides": true,
         "editor.renderWhitespace": "boundary",
