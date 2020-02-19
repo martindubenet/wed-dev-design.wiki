@@ -30,32 +30,35 @@
 From top menu bar: File > Preferences > Settings
 
 ### User Settings
-
-    {
-        "editor.autoClosingBrackets": "always",
-        "editor.codeLens": false,
-        "editor.fontSize": 16,
-        "editor.insertSpaces": true,
-        "editor.renderControlCharacters": true,
-        "editor.renderIndentGuides": true,
-        "editor.renderWhitespace": "boundary",
-        "editor.wordWrap": "on",
-        "editor.wordWrapColumn": 40,
-        "editor.wrappingIndent": "deepIndent",
-        "emmet.triggerExpansionOnTab": true,
-        "explorer.confirmDragAndDrop": true,
-        "files.defaultLanguage": "activeEditorLanguage",
-        "git.autofetch": true,
-        "git.fetchOnPull": true,
-        "html.format.wrapLineLength": 4,
-        "terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe",
-        "window.zoomLevel": 1,
-        "workbench.tree.indent": 30,
-        "workbench.startupEditor": "newUntitledFile",
-        "[css]": {
-            "editor.codeLens": false
-        },
-    }
+```
+{
+    "editor.autoClosingBrackets": "always",
+    "editor.codeLens": false,
+    "editor.fontSize": 16,
+    "editor.insertSpaces": true,
+    "editor.renderControlCharacters": true,
+    "editor.renderIndentGuides": true,
+    "editor.renderWhitespace": "boundary",
+    "editor.wordWrap": "on",
+    "editor.wordWrapColumn": 40,
+    "editor.wrappingIndent": "deepIndent",
+    "emmet.triggerExpansionOnTab": true,
+    "explorer.confirmDragAndDrop": true,
+    "files.defaultLanguage": "activeEditorLanguage",
+    "files.saveConflictResolution": "askUser",
+    "git.autofetch": true,
+    "git.fetchOnPull": true,
+    "html.format.wrapLineLength": 4,
+    "terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe",
+    "window.zoomLevel": 1,
+    "workbench.preferredDarkColorTheme": "Default Dark+",
+    "workbench.startupEditor": "newUntitledFile",
+    "workbench.tree.indent": 30,
+    "[css]": {
+        "editor.codeLens": false
+    },
+}
+```
 
 ## Extensions for front-end development
 
@@ -131,20 +134,24 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 
 #### PHP
 
-    {
-        // native php in VScode
-        "php.validate.enable": true,
-        "php.suggest.basic": true,
-        "php.validate.executablePath": "C:/wamp64/bin/php/php7.4.0/php.exe", //wampserver64 v.3.2.2.2
-    }
+```
+{
+    // native php in VScode
+    "php.validate.enable": true,
+    "php.suggest.basic": true,
+    "php.validate.executablePath": "C:/wamp64/bin/php/php7.4.0/php.exe", //wampserver64 v.3.2.2.2
+}
+```
 
 * [PHP Server](https://marketplace.visualstudio.com/items?itemName=brapifra.phpserver)
 * [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
 
-    {
-        // extension `PHP Intellisense`
-        "php.suggest.basic": false // to prevent conflict with VScode's native php linter
-    }
+```
+{
+   // extension `PHP Intellisense`
+   "php.suggest.basic": false // to prevent conflict with VScode's native php linter
+}
+```
 
 * [Wordpress Snippet](https://marketplace.visualstudio.com/items?itemName=tungvn.wordpress-snippet)
 
