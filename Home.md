@@ -1,3 +1,10 @@
+| Common sets of characters | `’` | `—` | `‥/➥` | `↳🗁↴` | &nbsp;Quoted `&hellip;` =&nbsp; “…” &nbsp;_vs_&nbsp; « … » &nbsp;_or_&nbsp; "…" &nbsp;|
+| --- | --- | --- | --- | --- | --- |
+
+> _Quick link to my complete [HTML Characters cheatsheet](https://github.com/martindubenet/wed-dev/wiki/Characters-cheatsheet-%E2%80%93-HTML-vs-HEX-vs-Glyphicons-%E2%80%93-En-Fr-lexicon)_.
+
+---
+
 ## _Welcome to my Wed Dev & Design wiki!_
 
 Find in the sidebar menu a list of all my precious documents regarding stuff that I use for developing websites
