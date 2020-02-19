@@ -44,6 +44,7 @@ From top menu bar: File > Preferences > Settings
         "editor.wrappingIndent": "deepIndent",
         "emmet.triggerExpansionOnTab": true,
         "explorer.confirmDragAndDrop": true,
+        "files.defaultLanguage": "activeEditorLanguage",
         "git.autofetch": true,
         "git.fetchOnPull": true,
         "html.format.wrapLineLength": 4,
