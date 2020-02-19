@@ -133,7 +133,6 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 * [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 
 #### PHP
-
 ```
 {
     // native php in VScode
@@ -165,49 +164,51 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 ## Extension Settings
 
 ### [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
-
-    {
-        // extension name: `Auto Close Tag`
-        "auto-close-tag.SublimeText3Mode": true
-    }
+```
+{
+    // extension name: `Auto Close Tag`
+    "auto-close-tag.SublimeText3Mode": true
+}
+```
 
 ### [Beautify]((https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify))
-
-    {
-        // extension name: `Beautify`
-        "beautify.language": {
-            "css": ["css", "scss"]
-        }
+```
+{
+    // extension name: `Beautify`
+    "beautify.language": {
+        "css": ["css", "scss"]
     }
-
+}
+```
 
 ### [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md)
 
 The following setup, recommanded for WORKSPACE SETTINGS of a Wordpress Theme development, expect the SASS files to be within a dedicated folder (ex: `/css-sources`) located at the same level as the `/css` folder.
-
-    {
-        // extension name: `Live Sass Compiler`
-        "liveSassCompile.settings.formats": [
-            {
-                "format": "expanded",
-                "extensionName": ".css",
-                "savePath": "~/../css/"
-            },
-            {
-                "format": "compressed",
-                "extensionName": ".min.css",
-                "savePath": "~/../css/"
-            }
-        ],
-        "liveSassCompile.settings.includeItems": [
-            "**/wp-content/themes/**"
-        ],
-        "liveSassCompile.settings.excludeList": [ 
-            "**/node_modules/**",
-            ".vscode/**",
-            "**/wp-admin/**",
-            "**/wp-includes/**",
-            "**/wp-content/themes/twenty**/**",
-            "**/wp-content/themes/**/style.css"
-        ]
-    }
+```
+{
+    // extension name: `Live Sass Compiler`
+    "liveSassCompile.settings.formats": [
+        {
+            "format": "expanded",
+            "extensionName": ".css",
+            "savePath": "~/../css/"
+        },
+        {
+            "format": "compressed",
+            "extensionName": ".min.css",
+            "savePath": "~/../css/"
+        }
+    ],
+    "liveSassCompile.settings.includeItems": [
+        "**/wp-content/themes/**"
+    ],
+    "liveSassCompile.settings.excludeList": [ 
+        "**/node_modules/**",
+        ".vscode/**",
+        "**/wp-admin/**",
+        "**/wp-includes/**",
+        "**/wp-content/themes/twenty**/**",
+        "**/wp-content/themes/**/style.css"
+    ]
+}
+```
