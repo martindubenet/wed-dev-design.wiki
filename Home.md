@@ -1,6 +1,5 @@
-> Singles quotes characters `'` _vs_ `’` &nbsp;—&nbsp; Doubles quotes characters "…" _vs EN_ “…” _vs FR_ « … ».
->
-> _Quick link to my complete [HTML Characters cheatsheet](https://github.com/martindubenet/wed-dev/wiki/Characters-cheatsheet-%E2%80%93-HTML-vs-HEX-vs-Glyphicons-%E2%80%93-En-Fr-lexicon)_.
+> **Common quote characters&nbsp;:**&nbsp; <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kbd title="Latin « apostrophe » character">’</kbd> &nbsp;—&nbsp; <kbd title="Mathematical double quotes for coding">"…"</kbd> _vs_ <kbd title="English double quotes">“…”</kbd> _vs_ <kbd title="French double quotes">« … »</kbd>.&nbsp;
+> _View my complete [**HTML Characters cheatsheet**](https://github.com/martindubenet/wed-dev/wiki/Characters-cheatsheet-%E2%80%93-HTML-vs-HEX-vs-Glyphicons-%E2%80%93-En-Fr-lexicon) for more_.
 
 
 ## _Welcome to my Wed Dev & Design wiki!_
