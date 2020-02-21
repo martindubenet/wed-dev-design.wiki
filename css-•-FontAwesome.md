@@ -1,4 +1,6 @@
-### Atomic CSS Styling Class
+### Atomic CSS Styling
+
+Add the following CSS class within the DOM of the document to style it according to [FontAwesome styling librairy](https://fontawesome.com/how-to-use/on-the-web/styling).
 
 | CSS class | Description & link to doc |
 | --- | --- |
