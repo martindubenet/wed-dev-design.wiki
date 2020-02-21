@@ -1,4 +1,4 @@
-## Font awesome utility classes for Atomic CSS
+## FontAwesome utility classes for Atomic CSS
 
 Add the following CSS class within the DOM of the document to style it according to [FontAwesome styling librairy](https://fontawesome.com/how-to-use/on-the-web/styling).
 
