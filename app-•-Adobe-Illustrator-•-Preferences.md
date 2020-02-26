@@ -1,5 +1,3 @@
-## Preferences
-
 ### (1) General
 
 | State | En | Fr | State | En | Fr |
