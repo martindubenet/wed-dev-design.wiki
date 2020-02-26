@@ -17,6 +17,8 @@
 | ✅ | Append \[Converted\] Upon Opening Legacy Files | ||||
 | ∅ | Force Enable Pinch-to-Zoom on Touchpad | ||||
 
+---
+
 ### (2) Selection & Anchor Display
 
 #### Selection
@@ -43,6 +45,8 @@
 
 - Enable rubber band for: ✅ Pen tool ✅ Curvature tool
 
+---
+
 ### (6) Smart Guides
 
 #### Display options
@@ -56,3 +60,30 @@
 - ∅ Construction guides: `90° & 45° Angles`
 
 #### Snapping Tolerance: `4 pt`
+
+---
+
+### (5) Guides & Grid
+
+#### Grid
+
+- Gridline every: `10`px
+- Subdivisions: `5`
+- ✅ Grids in back
+- ✅ Show pixel grid (above 600% zoom)
+
+---
+
+### (11) Performance
+
+#### Others
+
+- Undo counts: `100`
+
+---
+
+### (12) File Handling & Clipboard
+
+#### Files
+
+- Number of Recent Files to display (0-30): `20`
