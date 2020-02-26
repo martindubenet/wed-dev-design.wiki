@@ -1,0 +1,58 @@
+## Preferences
+
+### (1) General
+
+| State | En | Fr | State | En | Fr |
+| :---: | --- | --- | :---: | --- | --- |
+| ∅ | Disable Auto Add/Delete || ✅ | Double click To isolate ||
+| ∅ | Use Precise Cursors || ∅ | Use Japanese crop marks ||
+| ✅ | Show Tool Tips || ✅ | Transform pattern tiles ||
+| ∅ | Show/Hide Rulers Across All Documents || ∅ | Scale corners ||
+| ✅ | Anti-aliased Artwork || ∅ | Scale strokes & effects ||
+| ∅ | Select Same Tint % || ✅ | Enable content aware defaults ||
+| ∅ | Show The Home Screen When No Documents Are Open | ||||
+| ∅ | Use legacy « File New » interface | ||||
+| ∅ | Use Preview Bounds | ||||
+| ✅ | Display Print Size at 100% Zoom | ||||
+| ✅ | Append \[Converted\] Upon Opening Legacy Files | ||||
+| ∅ | Force Enable Pinch-to-Zoom on Touchpad | ||||
+
+### (2) Selection & Anchor Display
+
+#### Selection
+
+- Tolerance: `3` px
+
+| State | En | Fr |
+| :---: | --- | --- |
+| ∅ | Object selection by Path only ||
+| ✅ | Snap to point `1` px ||
+| ✅ | Control click to select Objects behind ||
+| ∅ | Constrain path dragging on segment reshape ||
+| ∅ | Show anchor points in selection tool and shape tools ||
+| ✅ | Zoom to selection ||
+| ∅ | Move locked and hidden Artwork with Artboard ||
+
+#### Anchor points, Handle and Bounding box display
+
+| State | En | Fr |
+| :---: | --- | --- |
+| ✅ | Highligh anchors on mouse over ||
+| ∅ | Show handles when multiple anchors are selected ||
+| ✅ | Hide corner widget for angles greater than: `177`° ||
+
+- Enable rubber band for: ✅ Pen tool ✅ Curvature tool
+
+### (6) Smart Guides
+
+#### Display options
+
+| State | En | Fr | State | En | Fr |
+| :---: | --- | --- | :---: | --- | --- |
+| ✅ | Alignment guides || ✅ | Anchor/Path labels ||
+| ✅ | Object highlighting || ✅ | Measurement labels ||
+| ∅ | Transform tools || ✅ | Spacing guides ||
+
+- ∅ Construction guides: `90° & 45° Angles`
+
+#### Snapping Tolerance: `4 pt`
