@@ -13,7 +13,7 @@
 | ∅ | Use Preview Bounds | ||||
 | ✅ | Display Print Size at 100% Zoom | ||||
 | ✅ | Append \[Converted\] Upon Opening Legacy Files | ||||
-| ∅ | Force Enable Pinch-to-Zoom on Touchpad | ||||
+| ✅ | Force Enable Pinch-to-Zoom on Touchpad | ||||
 
 ---
 
