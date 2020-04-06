@@ -43,12 +43,19 @@ To know where your `git.exe` is located on your workstation type this:
 1. [First time Git set-up](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 2. [Cache your GitHub password in Git](https://help.github.com/articles/caching-your-github-password-in-git/)
 
-### Sync local VS remote repositories
+### Set the repository : Sync local VS remote
 
-Sync with one of our existing repositories, or go and create a new one (online from the GitHub.com).
+> _You can sync an existing repository to GitHub server or vice-versa but in any case GitHub recommend to first create the new repository online from the GitHub.com._
+> 
+> ![Create New Repository from Github menu](https://help.github.com/assets/images/help/repository/repo-create.png)
 
-* If the project already exist on the server, [clone the GitHub repository using the command line](https://help.github.com/articles/cloning-a-repository/).
-* If you created the new project on your station, [add your project (directory) to the server using the command lines](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/).
+#### From _Github server_ to PC
+
+If the directory already exist on the server, [clone the GitHub repository using the command line](https://help.github.com/articles/cloning-a-repository/).
+
+#### From PC to _Github server_
+
+If you already created the (_new_) directory on your station, [add your existing project (_directory_) to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/).
 
 ## Git tutorials (_by Atlassian_)
 
