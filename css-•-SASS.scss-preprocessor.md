@@ -132,6 +132,8 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 
 ### Heading tags looping
 
+Original post : [« _SASS function loop for headings h1, h2, h3, h4, h5, h6_ » by Alex](https://guwii.com/bytes/sass-function-loop-headings-h1h2h3h4h5h6/)
+
     @function headingTags ($from: 1, $to: 6) {
         @if $from == $to {
             @return 'h#{$from}';
@@ -140,6 +142,13 @@ This loop is to assign any color from Bootstrap Theme to a custom call
             @return 'h#{$from},' + headingTags($from+1, $to);
         }
     }
+
+Usage
+```
+#{headings(1,6)} {
+    color: white;
+}
+```
 
 ### IE fallback for CSS variable 
 
