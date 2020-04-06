@@ -1,6 +1,6 @@
 ![Git logo](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/320px-Git-logo.svg.png)
 
-# Download and install Git: 
+## Download and install Git: 
 
 * https://git-scm.com/downloads (this includes the _Git Bash_ app)
 
@@ -9,7 +9,7 @@
 > _**Mac OS users**, first you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some kind of obscure modification that will allow Git to work properly._
 <https://developer.apple.com/xcode/>
 
-## Git flow (_reminder_)
+### Git flow (_reminder_)
 
 Chronological steps to manage files (_when everything goes OK_)
 
@@ -22,21 +22,21 @@ Chronological steps to manage files (_when everything goes OK_)
     $ git push -u origin master
     $ git log
 
-## Git configurations
+### Git configurations
 
 * `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
 
-### Where is located my Git.exe on my computer?
+#### Where is located my Git.exe on my computer?
 
 To know where your `git.exe` is located on your workstation type this:
 
     cd / && pwd -W
 
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 
-***
-
-## Git set-up (_by GitHub_)
+# Git set-up (_by GitHub_)
 
 ### Config your Git using [Terminal](/martindubenet/wed-dev/wiki/app-•-Git-Bash)
 
@@ -57,16 +57,20 @@ If the directory already exist on the server, [clone the GitHub repository using
 
 If you already created the (_new_) directory on your station, [add your existing project (_directory_) to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/).
 
-***
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 
 # Tips & Ticks
 
 * [How To Write Proper Git Commit Messages](https://medium.com/@steveamaza/how-to-write-a-proper-git-commit-message-e028865e5791)
 
 
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
 # Great tutorials
 
-## Atlassian
+### Atlassian
 
 Atlassian offers a very well documented complete tutorial :
 
