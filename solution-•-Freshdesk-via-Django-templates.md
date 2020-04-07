@@ -8,11 +8,28 @@ The [**Freshdesk**](https://freshdesk.com/) webapp, a product developed by [Fres
 
 * [FreshThemes Guide](https://support.freshdesk.com/support/solutions/71599)
 
+
+### [Multilingual portal](https://support.freshdesk.com/support/solutions/articles/221416-multilingual-portal)
+
+#### Lang switcher
+
+In the portal, users will have an option to switch between the supported languages by using the language switcher `{{ portal | language_list }}`.
+
+#### Lang conditinal option
+
+```
+{% if portal.current_language.code == "en" %}
+    Checkspear language
+{% elsif portal.current_language.code == "fr" %}
+    Langue de Molière
+{% endif %}
+```
+
 ### Portal customization options
 
 #### « [_Color and Font_](https://support.freshdesk.com/support/solutions/articles/65024-palettes-and-hex-codes) »
 
-![« Color and Font » window](https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/40258270/original/2YBIG6dwWORQUgBy5XIXMCrvSjYGlzXrhg.png?1534395632|width=300)
+![« Color and Font » window](https://i.imgur.com/DGLzkBD.png)
 
 #### « [_Stylesheet_](https://support.freshdesk.com/support/solutions/articles/65025-custom-style-magic) »
 
@@ -52,22 +69,6 @@ This available for us to customize is a **SASS.scss** file that is `@import` wit
 | $portal_accentColor__heading | Form element: **Heading divider and input focus glow** |
 | $portal_btnColor__primary | Form element: **Primary action button** |
 | $portal_btnColor__secondary | Form element: **Secondary action button** |
-
-### [Multilingual portal](https://support.freshdesk.com/support/solutions/articles/221416-multilingual-portal)
-
-#### Lang switcher
-
-In the portal, users will have an option to switch between the supported languages by using the language switcher `{{ portal | language_list }}`.
-
-#### Lang conditinal option
-
-```
-{% if portal.current_language.code == "en" %}
-    Checkspear language
-{% elsif portal.current_language.code == "fr" %}
-    Langue de Molière
-{% endif %}
-```
 
 <p>&nbsp;</p>
 
