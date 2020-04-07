@@ -75,26 +75,34 @@ I propose this set of custom vars to replicate « _Color and Font_ » values wit
 
 #### Layout slots
 
-- Head
-- Header
-- Footer
-- Page layout (_global template_)
+* Head
+* Header
+* Footer
+* Page layout (_global template_)
 
 #### Available page templates
 
-- The Portal home
-- New user signup
-- Login page
-- Search results
-- Solutions home
-- Article list
-- Article view
-- Discussions home
-- My Topics
-- Topic list
-- Topic view
-- New topic
-- New ticket
+* _General pages_
+  * Portal home
+  * New user signup
+  * Login page
+  * Search results
+* _Solutions_
+  * Solutions home
+  * Article list
+  * Article view
+  * Solution category home
+* _Discussions_
+  * Discussions home
+  * Discussion category home
+  * Topic list
+  * My Topics
+  * Topic view
+  * New topic
+* _Tickets_
+  * New ticket
+  * Tickets list
+  * Ticket details
 
 <p>&nbsp;</p>
 
