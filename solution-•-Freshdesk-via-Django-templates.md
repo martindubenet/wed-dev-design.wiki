@@ -12,7 +12,7 @@ The [**Freshdesk**](https://freshdesk.com/) webapp, a product developed by [Fres
 
 #### « [_Color and Font_](https://support.freshdesk.com/support/solutions/articles/65024-palettes-and-hex-codes) »
 
-![« Color and Font » window](https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/40258270/original/2YBIG6dwWORQUgBy5XIXMCrvSjYGlzXrhg.png?1534395632 | width=400)
+![« Color and Font » window](https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/40258270/original/2YBIG6dwWORQUgBy5XIXMCrvSjYGlzXrhg.png?1534395632|width=300)
 
 #### « [_Stylesheet_](https://support.freshdesk.com/support/solutions/articles/65025-custom-style-magic) »
 
