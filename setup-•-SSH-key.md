@@ -23,9 +23,12 @@ Then generate the two SSH required files « `id_rsa` » and « `id_rsa.pub` » :
 
 > _The **password is optional**. If you don't want to provide one simple click « Enter » when the command ask to provide one._
 
-# Bitbucket
+![SSH key file : Privale file VS Public « id_rsa.pub »](https://i.imgur.com/BCZG0QG.png)
 
-BitBucket expect a file named `id_rsa.pub` as this : `C:\Users\YOUR_USERNAME\.ssh\id_rsa.pub`.
+# How to use it
 
-1. Open `id_rsa.pub` with your prefered text editor and **copy** the content of the file.
-2. Login your BitBucket account, go to `Profile` > `Settings` > `SSH Keys`. Click on « _Add a new key_ », give it a name according to your workstation like « office pc », then **paste** the content of your key then save it.
+* Open « `id_rsa.pub` » with your prefered text editor and **copy** the content of the file.
+* Go to your account settings, go to `Profile` > `Settings` > `SSH Keys`:
+  * **GitHub** : https://github.com/settings/keys
+  * **BitBucket** : https://bitbucket.org/account/ > `Security / SSH keys`
+* Click on « **_Add a new key_** », give it a name according to your workstation like « _office pc_ », then **paste** the content of your key then save it.
