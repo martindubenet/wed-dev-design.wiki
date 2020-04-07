@@ -73,14 +73,14 @@ I propose this set of custom vars to replicate « _Color and Font_ » values wit
 
 ### Tab 3: « [_Layout and pages_](https://support.freshdesk.com/support/solutions/articles/65026-omg-layout-customization) »
 
-#### Layout slots
+#### Portal layout (slots)
 
 * Head
 * Header
 * Footer
 * Page layout (_global template_)
 
-#### Available page templates
+#### Portal pages (templates)
 
 * _General pages_
   * Portal home
