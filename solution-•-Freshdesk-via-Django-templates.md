@@ -2,7 +2,56 @@ The [**Freshdesk**](https://freshdesk.com/) webapp, a product developed by [Fres
 
 > « _Freshdesk is to **Online Support Website** what Wordpress.com for Bloging_ »
 
-# Customizing a theme
+<p>&nbsp;</p>
+
+## Customizing a theme
+
+* [FreshThemes Guide](https://support.freshdesk.com/support/solutions/71599)
+
+### Portal customization options
+
+#### « [_Color and Font_](https://support.freshdesk.com/support/solutions/articles/65024-palettes-and-hex-codes) »
+
+![« Color and Font » window](https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/40258270/original/2YBIG6dwWORQUgBy5XIXMCrvSjYGlzXrhg.png?1534395632 | width=400)
+
+#### « [_Stylesheet_](https://support.freshdesk.com/support/solutions/articles/65025-custom-style-magic) »
+
+This available for us to customize is a **SASS.scss** file that is `@import` within the app's `theme.css` file.
+
+```
+/support/theme.css?v=*******
+```
+
+> _At the moment it does NOT look like the «_ Color and Font _» values are available for us to use within this SCSS stylesheet. I do know a few mixins and breakpoints variables and values._
+
+| mixin / variable | value |
+| --- | --- |
+| `@include at-breakpoint( $media-mobile )` | @media screen and (min-width: 30em; ) |
+| `@include at-breakpoint( $media-mobile-tablet )` | @media screen and (min-width: 45em; ) |
+| `@include border-radius()` |  |
+| `@include box-shadow()` |  |
+| `@include transition-duration()` |  |
+| `@include transition-property()` |  |
+
+##### Custom variables to replicate « _Color and Font_ » values within our stylesheet
+
+| form labels | scss variables |
+| --- | --- |
+| $portal_bgColor__body | Background-color: **Body** |
+| $portal_bgColor__header | Background-color: **Header** |
+| $portal_bgColor__footer | Background-color: **Footer** |
+| $portal_bgColor__help | Background-color: **Help&nbsp;center** |
+| $portal_tabColor__bg | Tab colors: **Background** |
+| $portal_tabColor__active | Tab colors: **Active&nbsp;tab** |
+| $portal_fontFamily__base | Portal fonts: **Base&nbsp;font** |
+| $portal_fontFamily__heading | Portal fonts: **Heading&nbsp;font** |
+| $portal_fontColor__base | Portal fonts: **Base&nbsp;color** |
+| $portal_fontColor__heading | Portal fonts: **Heading&nbsp;color** |
+| $portal_linkColor__base | Link color: **Link&nbsp;text** |
+| $portal_linkColor__hover | Link color: **Link&nbsp;text&nbsp;hover** |
+| $portal_accentColor__heading | Form element: **Heading divider and input focus glow** |
+| $portal_btnColor__primary | Form element: **Primary action button** |
+| $portal_btnColor__secondary | Form element: **Secondary action button** |
 
 ### [Multilingual portal](https://support.freshdesk.com/support/solutions/articles/221416-multilingual-portal)
 
@@ -20,6 +69,8 @@ In the portal, users will have an option to switch between the supported languag
 {% endif %}
 ```
 
-# Developing a theme
+<p>&nbsp;</p>
 
-[Freshdesk SDK](https://developers.freshdesk.com/docs/freshdesk-sdk/)
+## Developing a theme
+
+* [Freshdesk SDK](https://developers.freshdesk.com/docs/freshdesk-sdk/)
