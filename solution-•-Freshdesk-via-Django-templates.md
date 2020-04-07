@@ -8,7 +8,21 @@ Included features
 
 # Customizing a theme
 
+### [Multilingual portal](https://support.freshdesk.com/support/solutions/articles/221416-multilingual-portal)
 
+#### Lang switcher
+
+In the portal, users will have an option to switch between the supported languages by using the language switcher `{{ portal | language_list }}`.
+
+#### Lang conditinal option
+
+```
+{% if portal.current_language.code == "en" %}
+    Checkspear language
+{% elsif portal.current_language.code == "fr" %}
+    Langue de Molière
+{% endif %}
+```
 
 # Developing a theme
 
