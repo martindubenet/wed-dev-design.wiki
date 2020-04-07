@@ -51,6 +51,16 @@ If you have any, create the file
 | `git checkout -- <file>` | Discarding local changes (permanently) to a specific file. |
 | `git reset --hard` | Discard ALL local changes to ALL files permanently. |
 
+## Customize Git Bash app style
+
+### Windows PC
+
+#### Rename the app window
+
+1. `C:\Program Files\Git\etc\profile.d\`
+2. Edit **git-prompt.sh**
+3. Follow this tutorial « [_How To Customize The Git For Windows Bash Shell Prompt_ by Alan Barber](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) »
+
 
 ***
 
