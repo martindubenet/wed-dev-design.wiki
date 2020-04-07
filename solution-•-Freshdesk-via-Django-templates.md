@@ -49,7 +49,9 @@ This available for us to customize is a [**SASS.scss**](https://github.com/marti
 | `@include transition-duration()` |  |
 | `@include transition-property()` |  |
 
-##### Custom variables to replicate « _Color and Font_ » values within our stylesheet
+##### Custom variables 
+
+I propose this set of custom vars to replicate « _Color and Font_ » values within our stylesheet.
 
 | form labels | scss variables |
 | --- | --- |
