@@ -58,8 +58,9 @@ If you have any, create the file
 #### Rename the app window
 
 1. `C:\Program Files\Git\etc\profile.d\`
-2. Edit **git-prompt.sh**
-3. Follow this tutorial « [_How To Customize The Git For Windows Bash Shell Prompt_ by Alan Barber](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) »
+2. Launch your code editor **_run as administrator_**.
+3. Open **git-prompt.sh** with your code editor.
+4. Follow this tutorial « [_How To Customize The Git For Windows Bash Shell Prompt_ by Alan Barber](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) »
 
 
 ***
