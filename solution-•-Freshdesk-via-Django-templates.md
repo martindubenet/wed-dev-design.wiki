@@ -78,7 +78,7 @@ I propose this set of custom vars to replicate « _Color and Font_ » values wit
 * Head
 * Header
 * Footer
-* Page layout (_global template_)
+* Page layout (_main template_)
 
 #### Portal pages (templates)
 
