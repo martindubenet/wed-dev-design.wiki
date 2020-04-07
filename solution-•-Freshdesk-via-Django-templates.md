@@ -55,21 +55,21 @@ I propose this set of custom vars to replicate « _Color and Font_ » values wit
 
 | form labels | scss variables |
 | --- | --- |
-| $portal_bgColor__body | Background-color: **Body** |
-| $portal_bgColor__header | Background-color: **Header** |
-| $portal_bgColor__footer | Background-color: **Footer** |
-| $portal_bgColor__help | Background-color: **Help&nbsp;center** |
-| $portal_tabColor__bg | Tab colors: **Background** |
-| $portal_tabColor__active | Tab colors: **Active&nbsp;tab** |
-| $portal_fontFamily__base | Portal fonts: **Base&nbsp;font** |
-| $portal_fontFamily__heading | Portal fonts: **Heading&nbsp;font** |
-| $portal_fontColor__base | Portal fonts: **Base&nbsp;color** |
-| $portal_fontColor__heading | Portal fonts: **Heading&nbsp;color** |
-| $portal_linkColor__base | Link color: **Link&nbsp;text** |
-| $portal_linkColor__hover | Link color: **Link&nbsp;text&nbsp;hover** |
-| $portal_accentColor__heading | Form element: **Heading divider and input focus glow** |
-| $portal_btnColor__primary | Form element: **Primary action button** |
-| $portal_btnColor__secondary | Form element: **Secondary action button** |
+| $portal-bgColor__body | Background-color: **Body** |
+| $portal-bgColor__header | Background-color: **Header** |
+| $portal-bgColor__footer | Background-color: **Footer** |
+| $portal-bgColor__help | Background-color: **Help&nbsp;center** |
+| $portal-tabColor__bg | Tab colors: **Background** |
+| $portal-tabColor__active | Tab colors: **Active&nbsp;tab** |
+| $portal-fontFamily__base | Portal fonts: **Base&nbsp;font** |
+| $portal-fontFamily__heading | Portal fonts: **Heading&nbsp;font** |
+| $portal-fontColor__base | Portal fonts: **Base&nbsp;color** |
+| $portal-fontColor__heading | Portal fonts: **Heading&nbsp;color** |
+| $portal-linkColor__base | Link color: **Link&nbsp;text** |
+| $portal-linkColor__hover | Link color: **Link&nbsp;text&nbsp;hover** |
+| $portal-accentColor__heading | Form element: **Heading divider and input focus glow** |
+| $portal-btnColor__primary | Form element: **Primary action button** |
+| $portal-btnColor__secondary | Form element: **Secondary action button** |
 
 ### Tab 3: « [_Layout and pages_](https://support.freshdesk.com/support/solutions/articles/65026-omg-layout-customization) »
 
