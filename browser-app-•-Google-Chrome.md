@@ -1,3 +1,7 @@
+## Inspect @media print
+
+[Force Chrome DevTools Into Print Preview Mode (CSS Print Media Type)](https://developers.google.com/web/tools/chrome-devtools/css/print-preview)
+
 ## Recommended Extensions
 
 1. [All in one web searcher](https://chrome.google.com/webstore/detail/all-in-one-web-searcher/enofjgiadilpmldfknojklfjbeaooiap)
