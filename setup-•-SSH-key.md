@@ -8,6 +8,8 @@ The best secure protocol to access git sources from cloud services sutch as **[G
 
     C:\Users\YOUR_USERNAME\.ssh
 
+![SSH key file : Privale file VS Public « id_rsa.pub »](https://i.imgur.com/BCZG0QG.png)
+
 ### Can't find that folder !?
 
 > _First make sur that you have the access rights to view **System files**._
@@ -22,8 +24,6 @@ Then generate the two SSH required files « `id_rsa` » and « `id_rsa.pub` » :
     $ ssh-keygen -o
 
 > _The **password is optional**. If you don't want to provide one simple click « Enter » when the command ask to provide one._
-
-![SSH key file : Privale file VS Public « id_rsa.pub »](https://i.imgur.com/BCZG0QG.png)
 
 # How to use it
 
