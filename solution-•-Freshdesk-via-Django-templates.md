@@ -32,7 +32,7 @@ In the portal, users will have an option to switch between the supported languag
 
 #### Tab 2: « [_Stylesheet_](https://support.freshdesk.com/support/solutions/articles/65025-custom-style-magic) »
 
-This available for us to customize is a **SASS.scss** file that is `@import` within the app's `theme.css` file.
+This available for us to customize is a [**SASS.scss**](https://github.com/martindubenet/wed-dev/wiki/css-%E2%80%A2-SASS.scss-preprocessor) file that is `@import` within the app's `theme.css` file.
 
 ```
 /support/theme.css?v=*******
