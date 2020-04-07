@@ -8,7 +8,6 @@ The [**Freshdesk**](https://freshdesk.com/) webapp, a product developed by [Fres
 
 * [FreshThemes Guide](https://support.freshdesk.com/support/solutions/71599)
 
-
 ### [Multilingual portal](https://support.freshdesk.com/support/solutions/articles/221416-multilingual-portal)
 
 #### Lang switcher
@@ -29,7 +28,7 @@ In the portal, users will have an option to switch between the supported languag
 
 #### « [_Color and Font_](https://support.freshdesk.com/support/solutions/articles/65024-palettes-and-hex-codes) »
 
-![« Color and Font » window](https://i.imgur.com/DGLzkBD.png)
+![« Color and Font » window](https://i.imgur.com/DGLzkBD.png)[+](https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/40258270/original/2YBIG6dwWORQUgBy5XIXMCrvSjYGlzXrhg.png?1534395632)
 
 #### « [_Stylesheet_](https://support.freshdesk.com/support/solutions/articles/65025-custom-style-magic) »
 
