@@ -26,11 +26,11 @@ In the portal, users will have an option to switch between the supported languag
 
 ### Portal customization options
 
-#### « [_Color and Font_](https://support.freshdesk.com/support/solutions/articles/65024-palettes-and-hex-codes) »
+#### 1: « [_Color and Font_](https://support.freshdesk.com/support/solutions/articles/65024-palettes-and-hex-codes) »
 
 ![« Color and Font » window](https://i.imgur.com/DGLzkBD.png)[+](https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/40258270/original/2YBIG6dwWORQUgBy5XIXMCrvSjYGlzXrhg.png?1534395632)
 
-#### « [_Stylesheet_](https://support.freshdesk.com/support/solutions/articles/65025-custom-style-magic) »
+#### 2: « [_Stylesheet_](https://support.freshdesk.com/support/solutions/articles/65025-custom-style-magic) »
 
 This available for us to customize is a **SASS.scss** file that is `@import` within the app's `theme.css` file.
 
@@ -68,6 +68,31 @@ This available for us to customize is a **SASS.scss** file that is `@import` wit
 | $portal_accentColor__heading | Form element: **Heading divider and input focus glow** |
 | $portal_btnColor__primary | Form element: **Primary action button** |
 | $portal_btnColor__secondary | Form element: **Secondary action button** |
+
+#### 3: « [_Layout and pages_](https://support.freshdesk.com/support/solutions/articles/65026-omg-layout-customization) »
+
+**Layout slots**
+
+- Head
+- Header
+- Footer
+- Page layout (_global template_)
+
+**Available page templates**
+
+- The Portal home
+- New user signup
+- Login page
+- Search results
+- Solutions home
+- Article list
+- Article view
+- Discussions home
+- My Topics
+- Topic list
+- Topic view
+- New topic
+- New ticket
 
 <p>&nbsp;</p>
 
