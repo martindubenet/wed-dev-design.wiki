@@ -2,10 +2,6 @@ The [**Freshdesk**](https://freshdesk.com/) webapp, a product developed by [Fres
 
 > « _Freshdesk is to **Online Support Website** what Wordpress.com for Bloging_ »
 
-Included features
-
-* **Ticket system** to track issues reported by your clients (like Jira bugs).
-
 # Customizing a theme
 
 ### [Multilingual portal](https://support.freshdesk.com/support/solutions/articles/221416-multilingual-portal)
