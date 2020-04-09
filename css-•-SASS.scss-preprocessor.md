@@ -71,77 +71,112 @@ background-image: url(#{$img-path-to-assets}/logo.png)
 
 This loop is to assign any color from Bootstrap Theme to a custom call
 
-    @each $themeColor, $value in $theme-colors {
-      .link-hover--#{$themeColor} {
+```
+@each $themeColor, $value in $theme-colors {
+    .link-hover--#{$themeColor} {
         @include hover-focus(){
-          color: $value !important;
+            color: $value !important;
         }
-      }
     }
+}
+```
 
 # Useful mixins
 
+### Animated transition with ease
+
+```
+@mixin anim($speed: 0.3, $attr: all, $animStyle: ease) {
+    $speed_s: $speed + s; //string interpolation as seconds
+    //
+    -webkit-transition: $attr $speed_s $animStyle;
+    -moz-transition: $attr $speed_s $animStyle;
+    -o-transition: $attr $speed_s $animStyle;
+    transition: $attr $speed_s $animStyle;
+}
+```
+
+### Background size with vendor prefix
+```
+@mixin bg-size($value: 100%) {
+    -webkit-background-size: $value;
+    -moz-background-size: $value;
+    -o-background-size: $value;
+    background-size: $value;
+}
+```
+
 ### CSS arrows
 
-    @mixin arrow-setup($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
-      display: inline-block;
-      width: $size;
-      height: $size;
-      padding: $padding;
-      border: solid blue;
-      border-width: 0 $borderWidth $borderWidth 0;
-      transform: rotate($rotation);
-    }
-    //
-    .icon {
-      // <i.icon-arrow-to-right>,
-      // <i.icon-arrow-to-left>
-      &-arrow-to {
-        &-right {
-          @include arrow-setup(5px, 2px);
-          margin-left: 0.75rem;
+```
+@mixin arrow-setup($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
+    display: inline-block;
+    width: $size;
+    height: $size;
+    padding: $padding;
+    border: solid blue;
+    border-width: 0 $borderWidth $borderWidth 0;
+    transform: rotate($rotation);
+}
+//
+.icon {
+// <i.icon-arrow-to-right>,
+// <i.icon-arrow-to-left>
+&-arrow-to {
+    &-right {
+            @include arrow-setup(5px, 2px);
+            margin-left: 0.75rem;
         }
         &-left {
-          @include arrow-setup(5px, 2px, 135deg);
-          margin-right: 0.75rem;
+            @include arrow-setup(5px, 2px, 135deg);
+            margin-right: 0.75rem;
         }
-      }
     }
+}
+```
 
 ### Background « Barber style » stripped gradient
 
-    @mixin backgroundStriped($color1: transparent, $color2: rgba(255, 255, 255, 0.25)) {
-        background-image: repeating-linear-gradient(-45deg, $color1 0rem, $color1 1.5rem, $color2 1.5rem, $color2 3rem);
-    }
+```
+@mixin backgroundStriped($color1: transparent, $color2: rgba(255, 255, 255, 0.25)) {
+    background-image: repeating-linear-gradient(-45deg, $color1 0rem, $color1 1.5rem, $color2 1.5rem, $color2 3rem);
+}
+```
 
 ### Background-image size
 
-    @mixin bgSize ($scale_X: 100%, $scale_Y: auto) {
-        -webkit-background-size: $scale_X $scale_Y;
-        -moz-background-size: $scale_X $scale_Y;
-        -o-background-size: $scale_X $scale_Y;
-        background-size: $scale_X $scale_Y;
-    }
+```
+@mixin bgSize ($scale_X: 100%, $scale_Y: auto) {
+    -webkit-background-size: $scale_X $scale_Y;
+    -moz-background-size: $scale_X $scale_Y;
+    -o-background-size: $scale_X $scale_Y;
+    background-size: $scale_X $scale_Y;
+}
+```
 
 ### FontAwesome icon dimensions
 
-    @mixin dimensions ($width: 1px, $height: 1px ) {
-        width: $width;
-        height: $height;
-    }
+```
+@mixin dimensions ($width: 1px, $height: 1px ) {
+    width: $width;
+    height: $height;
+}
+```
 
 ### Heading tags looping
 
 Original post : [« _SASS function loop for headings h1, h2, h3, h4, h5, h6_ » by Alex](https://guwii.com/bytes/sass-function-loop-headings-h1h2h3h4h5h6/)
 
-    @function headingTags ($from: 1, $to: 6) {
-        @if $from == $to {
-            @return 'h#{$from}';
-        }
-        @else {
-            @return 'h#{$from},' + headingTags($from+1, $to);
-        }
+```
+@function headingTags ($from: 1, $to: 6) {
+    @if $from == $to {
+        @return 'h#{$from}';
     }
+    @else {
+        @return 'h#{$from},' + headingTags($from+1, $to);
+    }
+}
+```
 
 Usage
 ```
@@ -156,12 +191,14 @@ Clean fallback (not a hack) for IE (previous to Edge) browsers
 
 Kendo script adds a class to identify the browsers on the html tag : `<html class="k-ie k-ie11">`. This mixins rely on that browser detection script.
 
-    @mixin cssVar_ie_fallback($css_property, $default_value, $ie_value: $default_value) {
-        #{$css_property}: $default_value;
-        html.k-ie & {
-            #{$css_property}: $ie_value;
-        }
+```
+@mixin cssVar_ie_fallback($css_property, $default_value, $ie_value: $default_value) {
+    #{$css_property}: $default_value;
+    html.k-ie & {
+        #{$css_property}: $ie_value;
     }
+}
+```
 
 ### Placeholder font-style and color
 
@@ -169,34 +206,36 @@ Style input's placeholders to make it look different when not filled. Expending 
 
 > Author: www.stackoverflow.com/questions/20773665/fail-to-change-placeholder-color-with-bootstrap-3
 
-    @mixin placeholder_fontStyleColor ($style: normal, $color: #ccc) {
-        // Old Safari and Chrome
-        &::-webkit-input-placeholder {
-            font-style: $style;
-            color: $color;
-        }
-        // Old Firefox
-        &::-moz-placeholder {
-            font-style: $style;
-            color: $color;
-            opacity: 1; // Override Firefox's unusual default opacity; See //github.com/twbs/bootstrap/pull/11526
-        }
-        // Microsoft IE 10-11
-        &:-ms-input-placeholder {
-            font-style: $style;
-            color: $color;
-        }
-        // Microsoft Edge
-        &::-ms-input-placeholder {
-            font-style: $style;
-            color: $color;
-        }
-        // w3c
-        &::placeholder {
-            font-style: $style;
-            color: $color;
-        }
+```
+@mixin placeholder_fontStyleColor ($style: normal, $color: #ccc) {
+    // Old Safari and Chrome
+    &::-webkit-input-placeholder {
+        font-style: $style;
+        color: $color;
     }
+    // Old Firefox
+    &::-moz-placeholder {
+        font-style: $style;
+        color: $color;
+        opacity: 1; // Override Firefox's unusual default opacity; See //github.com/twbs/bootstrap/pull/11526
+    }
+    // Microsoft IE 10-11
+    &:-ms-input-placeholder {
+        font-style: $style;
+        color: $color;
+    }
+    // Microsoft Edge
+    &::-ms-input-placeholder {
+        font-style: $style;
+        color: $color;
+    }
+    // w3c
+    &::placeholder {
+        font-style: $style;
+        color: $color;
+    }
+}
+```
 
 ### Prefixid Container Ratio To Child Contents
 
@@ -205,51 +244,53 @@ Style input's placeholders to make it look different when not filled. Expending 
 * Requirement: Can only contain ONE of either <img>, <iframe>, <object> or <video> tags and nothing else.
 
 ```
-    @mixin fixedRatio_toChild ( $ratioX: 16, $ratioY: 9, $framePadding: 0 ) {
-        position: relative;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        overflow: hidden;
-        padding: 0;
-        //
-        &:before {
-            content: '';
-            display: block;
-            padding-top: ($ratioY / $ratioX) * 100%;
-        }
-        // child containers
-        > iframe,
-        > object,
-        > video {
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            width: 100%;
-            height: 100%;
-        }
-        // child images
-        > img {
-            flex: 0 0 auto;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            max-width: 100%;
-            width: auto;
-            height: auto;
-            max-height: 100%;
-            padding: $framePadding;
-        }
+@mixin fixedRatio_toChild ( $ratioX: 16, $ratioY: 9, $framePadding: 0 ) {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 0;
+    //
+    &:before {
+        content: '';
+        display: block;
+        padding-top: ($ratioY / $ratioX) * 100%;
     }
+    // child containers
+    > iframe,
+    > object,
+    > video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        height: 100%;
+    }
+    // child images
+    > img {
+        flex: 0 0 auto;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        max-width: 100%;
+        width: auto;
+        height: auto;
+        max-height: 100%;
+        padding: $framePadding;
+    }
+}
 ```
 
 ### Text-shadow as border
 
 Use Text Shadow as wrapping border around text
 
-    @mixin textShadow_asBorder ($borderCorlor: black ) {
-        text-shadow: -1px -1px 0 $borderCorlor, 1px -1px 0 $borderCorlor, -1px 1px 0 $borderCorlor, 1px 1px 0 $borderCorlor;
-    }
+```
+@mixin textShadow_asBorder ($borderCorlor: black ) {
+    text-shadow: -1px -1px 0 $borderCorlor, 1px -1px 0 $borderCorlor, -1px 1px 0 $borderCorlor, 1px 1px 0 $borderCorlor;
+}
+```
