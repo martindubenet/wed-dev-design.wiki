@@ -29,6 +29,7 @@ Then generate the two SSH required files « `id_rsa` » and « `id_rsa.pub` » :
 
 * Open « `id_rsa.pub` » with your prefered text editor and **copy** the content of the file.
 * Go to your account settings, go to `Profile` > `Settings` > `SSH Keys`:
-  * **GitHub** : https://github.com/settings/keys
   * **BitBucket** : https://bitbucket.org/account/ > `Security / SSH keys`
+  * **GitHub** : https://github.com/settings/keys
+  * **GitLab** : https://gitlab.com/profile/keys/
 * Click on « **_Add a new key_** », give it a name according to your workstation like « _office pc_ », then **paste** the content of your key then save it.
