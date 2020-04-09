@@ -10,7 +10,7 @@ The [**Freshdesk**](https://freshdesk.com/) webapp, a product developed by [Fres
 
 ## Responsive breakpoints
 
-Reference | Media queries | Class CSS<br>(`display:` ✅`block`&nbsp;VS&nbsp;❌`none`)
+Reference | Media queries | Class CSS<br>`display:`&nbsp;✅`block`&nbsp;VS&nbsp;❌`none`
 --- | --- | ---
 **Desktop** (default) | @media screen {…} | .hide-desktop❌<br>.hide-tablet❌<br>.hide-in-mobile✅<br>.show-in-mobile❌
 **Laptop** | `@media screen and (max-width: 75em){…}` <br>Viewport ≤ **75em**/~1200px | .hide-desktop❌<br>.hide-tablet❌<br>.hide-in-mobile✅<br>.show-in-mobile❌
