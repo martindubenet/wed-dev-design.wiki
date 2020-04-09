@@ -39,7 +39,7 @@ To know where your `git.exe` is located on your workstation type this:
 
 provider | pros/cons
 --- | ---
-**[BitBucket.org](https://bitbucket.org/)** | Par of the Atlassian ecosystem.
+**[BitBucket.org](https://bitbucket.org/)** | Part of the Atlassian ecosy$tem.
 **[GitHub.com](https://github.com/)** | Now own by Microsoft. **_Free_ only public git repositories**. You have to pay 7$/month for access to private repositories.
 **[GitLab.com](https://gitlab.com/)** | the only one listed here with a **_FREE_ PRIVATE** git repository.
 
