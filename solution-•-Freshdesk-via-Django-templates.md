@@ -15,8 +15,8 @@ Reference | Media queries | Class CSS<br>`display:`&nbsp;✅`block`&nbsp;VS&nbsp
 **Desktop** (default) | @media screen {…} | .hide-desktop❌<br>.hide-tablet❌<br>.hide-in-mobile✅<br>.show-in-mobile❌
 **Laptop** | `@media screen and (max-width: 75em){…}` <br>Viewport ≤ **75em**/~1200px | .hide-desktop❌<br>.hide-tablet❌<br>.hide-in-mobile✅<br>.show-in-mobile❌
 **Tablet** (horizontal) | `@include at-breakpoint($media-mobile-tablet){…}` <br>Viewport ≤ **60em**/~960px | .hide-desktop✅<br>.hide-tablet❌<br>.hide-in-mobile✅<br>.show-in-mobile❌
-**Tablet** (vertical) | `@media screen and (max-width: 45em){…}` <br>Viewport ≤ **45em**/~720px | .hide-desktop✅<br>.hide-tablet✅<br>.hide-in-mobile✅<br>.show-in-mobile❌
-**Smartphone** | `@include at-breakpoint($media-mobile){…}` <br>Viewport **30em**/~480px | .hide-desktop✅<br>.hide-tablet✅<br>.hide-in-mobile✅<br>.show-in-mobile❌
+**Tablet** (vertical) | `@media screen and (max-width: 45em){…}` <br>Viewport ≤ **45em**/~720px | .hide-desktop✅<br>.hide-tablet✅<br>.hide-in-mobile❌<br>.show-in-mobile✅
+**Smartphone** | `@include at-breakpoint($media-mobile){…}` <br>Viewport **30em**/~480px | .hide-desktop✅<br>.hide-tablet✅<br>.hide-in-mobile❌<br>.show-in-mobile✅
 
 ## [Multilingual portal](https://support.freshdesk.com/support/solutions/articles/221416-multilingual-portal)
 
