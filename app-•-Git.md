@@ -43,6 +43,8 @@ provider | pros/cons
 **[GitHub.com](https://github.com/)** | Now own by Microsoft. **_Free_ only public git repositories**. You have to pay 7$/month for access to private repositories.
 **[GitLab.com](https://gitlab.com/)** | the only one listed here with a **_FREE_ PRIVATE** git repository.
 
+> _Need to set-up an **SSH key**!? [Follow my tutorial](https://github.com/martindubenet/wed-dev/wiki/setup-%E2%80%A2-SSH-key)_
+
 <p>&nbsp;</p>
 
 # Git set-up (_by GitHub_)
