@@ -1,4 +1,4 @@
-# Shorthand conditional MVC script
+# MVC syntaxes
 
 Useful for doing fast « Search & Replace » actions in a temples page.
 
