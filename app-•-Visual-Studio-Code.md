@@ -16,7 +16,7 @@
 | `Ctrl`+`K` + `Ctrl`+`C` | Comment line: Add|
 | `Ctrl`+`K` + `Ctrl`+`U` | Comment line: Remove |
 | `Ctrl`+`/` | Comment line: Toggle | `Ctrl`+`é` |
-| `Shift`+`Alt`+`A` | Comment block: Toggle |
+| `Shift`+`Alt`+`A` | Comment block: Toggle | `Ctrl`+`é`
 
 | Key combination | Jumping/Moving code lines | Logitech K800 fr-CA |
 | --- | --- | --- |
