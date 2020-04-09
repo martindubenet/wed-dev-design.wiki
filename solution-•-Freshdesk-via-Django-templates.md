@@ -10,6 +10,8 @@ The [**Freshdesk**](https://freshdesk.com/) webapp, a product developed by [Fres
 
 ## Responsive breakpoints
 
+The 4 following class CSS exist within the solution, as a mandatory stylesheet from the app itself. You can find them in **[portal_utils-*.css](https://assets10.freshdesk.com/assets/cdn/portal_utils-1a0b7ed3c7bf3359f3e5a5916af1ddd5.css)**.
+
 Reference | Media queries | Class CSS<br>`display:`&nbsp;✅`block`&nbsp;VS&nbsp;❌`none`
 --- | --- | ---
 **Desktop** (default) | @media screen {…} | .hide-desktop❌<br>.hide-tablet❌<br>.hide-in-mobile✅<br>.show-in-mobile❌
