@@ -8,6 +8,16 @@ The [**Freshdesk**](https://freshdesk.com/) webapp, a product developed by [Fres
 
 * [FreshThemes Guide](https://support.freshdesk.com/support/solutions/71599)
 
+## Responsive breakpoints
+
+Reference | Media queries | Class CSS (`display:` ✅`block` VS ❌`none`)
+--- | --- | ---
+**Desktop** (default) | @media screen {…} | .hide-desktop❌<br>.hide-tablet❌<br>.hide-in-mobile✅<br>.show-in-mobile❌
+**Laptop** | `@media screen and (max-width: 75em){…}` <br>Viewport ≤ **75em**/~1200px | .hide-desktop❌<br>.hide-tablet❌<br>.hide-in-mobile✅<br>.show-in-mobile❌
+**Tablet** (horizontal) | `@include at-breakpoint($media-mobile-tablet){…}` <br>Viewport ≤ **60em**/~960px | .hide-desktop✅<br>.hide-tablet❌<br>.hide-in-mobile✅<br>.show-in-mobile❌
+**Tablet** (vertical) | `@media screen and (max-width: 45em){…}` <br>Viewport ≤ **45em**/~720px | .hide-desktop✅<br>.hide-tablet✅<br>.hide-in-mobile✅<br>.show-in-mobile❌
+**Smartphone** | `@include at-breakpoint($media-mobile){…}` <br>Viewport **30em**/~480px | .hide-desktop✅<br>.hide-tablet✅<br>.hide-in-mobile✅<br>.show-in-mobile❌
+
 ## [Multilingual portal](https://support.freshdesk.com/support/solutions/articles/221416-multilingual-portal)
 
 ### Lang switcher
@@ -16,11 +26,13 @@ In the portal, users will have an option to switch between the supported languag
 
 ### Lang conditinal option
 
+> _I tried the simpler_ `{% else %}` _for English but it appered buggy in some situation._
+
 ```
-{% if portal.current_language.code == "en" %}
-    Checkspear language
-{% elsif portal.current_language.code == "fr" %}
+{% if portal.current_language.code == 'fr' %}
     Langue de Molière
+{% elsif portal.current_language.code == 'en' %}
+    Checkspear language
 {% endif %}
 ```
 
@@ -40,36 +52,35 @@ This available for us to customize is a [**SASS.scss**](https://github.com/marti
 
 > _At the moment it does NOT look like the «_ Color and Font _» values are available for us to use within this SCSS stylesheet. I do know a few mixins and breakpoints variables and values._
 
-| mixin / variable | value |
-| --- | --- |
-| `@include at-breakpoint( $media-mobile )` | @media screen and (min-width: 30em; ) |
-| `@include at-breakpoint( $media-mobile-tablet )` | @media screen and (min-width: 45em; ) |
-| `@include border-radius()` |  |
-| `@include box-shadow()` |  |
-| `@include transition-duration()` |  |
-| `@include transition-property()` |  |
+mixin + variable | value
+:---: | ---
+`@include at-breakpoint( $media-mobile )` | @media screen and (min-width: 30em; )
+`@include at-breakpoint( $media-mobile-tablet )` | @media screen and (min-width: 60em; )
+`@include border-radius()` | *-border-radius: …;<br>border-radius: …;
+`@include box-shadow()` | *-box-shadow: …;<br>box-shadow: …;
+`@include transition-duration()`<br>in conjonction with<br>`@include transition-property()` | transition-duration: …;<br>transition-property: …;
 
 #### Custom variables 
 
 I propose this set of custom vars to replicate « _Color and Font_ » values within our stylesheet.
 
-| form labels | scss variables |
-| --- | --- |
-| $portal-bgColor__body | Background-color: **Body** |
-| $portal-bgColor__header | Background-color: **Header** |
-| $portal-bgColor__footer | Background-color: **Footer** |
-| $portal-bgColor__help | Background-color: **Help&nbsp;center** |
-| $portal-tabColor__bg | Tab colors: **Background** |
-| $portal-tabColor__active | Tab colors: **Active&nbsp;tab** |
-| $portal-fontFamily__base | Portal fonts: **Base&nbsp;font** |
-| $portal-fontFamily__heading | Portal fonts: **Heading&nbsp;font** |
-| $portal-fontColor__base | Portal fonts: **Base&nbsp;color** |
-| $portal-fontColor__heading | Portal fonts: **Heading&nbsp;color** |
-| $portal-linkColor__base | Link color: **Link&nbsp;text** |
-| $portal-linkColor__hover | Link color: **Link&nbsp;text&nbsp;hover** |
-| $portal-accentColor__heading | Form element: **Heading divider and input focus glow** |
-| $portal-btnColor__primary | Form element: **Primary action button** |
-| $portal-btnColor__secondary | Form element: **Secondary action button** |
+form labels | scss variables
+--- | ---
+$portal-bgColor__body | Background-color: **Body**
+$portal-bgColor__header | Background-color: **Header**
+$portal-bgColor__footer | Background-color: **Footer**
+$portal-bgColor__help | Background-color: **Help&nbsp;center**
+$portal-tabColor__bg | Tab colors: **Background**
+$portal-tabColor__active | Tab colors: **Active&nbsp;tab**
+$portal-fontFamily__base | Portal fonts: **Base&nbsp;font**
+$portal-fontFamily__heading | Portal fonts: **Heading&nbsp;font**
+$portal-fontColor__base | Portal fonts: **Base&nbsp;color**
+$portal-fontColor__heading | Portal fonts: **Heading&nbsp;color**
+$portal-linkColor__base | Link color: **Link&nbsp;text**
+$portal-linkColor__hover | Link color: **Link&nbsp;text&nbsp;hover**
+$portal-accentColor__heading | Form element: **Heading divider and input focus glow**
+$portal-btnColor__primary | Form element: **Primary action button**
+$portal-btnColor__secondary | Form element: **Secondary action button**
 
 ### Tab 3: « [_Layout and pages_](https://support.freshdesk.com/support/solutions/articles/65026-omg-layout-customization) »
 
