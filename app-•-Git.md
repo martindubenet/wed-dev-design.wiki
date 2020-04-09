@@ -34,6 +34,13 @@ To know where your `git.exe` is located on your workstation type this:
     cd / && pwd -W
 
 <p>&nbsp;</p>
+
+# Git server providers
+
+* **[BitBucket.org](https://bitbucket.org/)** by Atlassian)
+* [GitHub.com](https://github.com/) now own by Microsoft
+* [GitLab.com]()
+
 <p>&nbsp;</p>
 
 # Git set-up (_by GitHub_)
@@ -41,7 +48,7 @@ To know where your `git.exe` is located on your workstation type this:
 ### Config your Git using [Terminal](/martindubenet/wed-dev/wiki/app-•-Git-Bash)
 
 1. [First time Git set-up](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
-2. [Cache your GitHub password in Git](https://help.github.com/articles/caching-your-github-password-in-git/)
+1. [Cache your GitHub password in Git](https://help.github.com/articles/caching-your-github-password-in-git/)
 
 ### Set the repository : Sync local VS remote
 
@@ -58,14 +65,11 @@ If the directory already exist on the server, [clone the GitHub repository using
 If you already created the (_new_) directory on your station, [add your existing project (_directory_) to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/).
 
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 
 # Tips & Ticks
 
 * [How To Write Proper Git Commit Messages](https://medium.com/@steveamaza/how-to-write-a-proper-git-commit-message-e028865e5791)
 
-
-<p>&nbsp;</p>
 <p>&nbsp;</p>
 
 # Great tutorials
