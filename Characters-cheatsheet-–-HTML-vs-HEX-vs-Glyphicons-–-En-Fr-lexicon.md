@@ -32,7 +32,16 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 2. CSS: `.example:after { content: "\2026"; }`
 3. Result: _Lorem ipsum…_
 
+<p>&nbsp;</p>
+
 # LEXICON
+
+## Device
+
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| 📱 | `&#128241;` | 1f4f1 | Phone device | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid) |
+| 🗔 | `&#128468;` | 1f5d4 | Desktop browser window | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
 
 ## Punctuation
 
@@ -187,6 +196,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ∅ | `&empty;` | 2205 | Empty set, Mathematical null value. | Vide, Valeure numérique nulle | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
 | ² | `&sup2;` | 00b2 | | Exposant 2 | |
 | ³ | `&sup3;` | 00b3 | | Exposant 3 | |
+
+<p>&nbsp;</p>
 
 # Latin characters with accent
 
