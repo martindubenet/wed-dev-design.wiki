@@ -40,7 +40,7 @@
 
 1. Open any file in Photoshop then do a « **_Save For Web_** » action.
 2. From the « _Save For Web_ » window click on the **micro menu button** next to « _Preset_ ».
-3. From the « _Preset_ » menu, choose the **« _Edit Output Settings_ » option** (last).
+3. From this dropdown menu, choose the **« _Edit Output Settings_ » option** (last).
 4. From the « _Output Settings_ » window, from the second (2nd) dropdown menu, select the **« _Saving Files_ » option**.
 5. From the « _Filename Compatibility_ » options **UNcheck the « _Unix_ » option** (last checkbox on the right).
 
