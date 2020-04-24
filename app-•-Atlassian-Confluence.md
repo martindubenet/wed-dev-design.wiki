@@ -5,7 +5,7 @@
 
 ****
 
-## Stand alone app
+## « Companion », the stand alone app
 
 * [Administering the Atlassian Companion App](https://confluence.atlassian.com/doc/administering-the-atlassian-companion-app-958456281.html)
 
