@@ -5,9 +5,9 @@
 
 ****
 
-## Stand alone app for Windows
+## Stand alone app
 
-* https://companion-release-server.us-west-1.prod.public.atl-paas.net/releases/stable
+* [Administering the Atlassian Companion App](https://confluence.atlassian.com/doc/administering-the-atlassian-companion-app-958456281.html)
 
 ## Macros 
 
