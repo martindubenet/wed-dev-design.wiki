@@ -231,11 +231,11 @@ Lettres accentuées couramment utilisées en français
 
 W3Schools.com offers complete [list of all available Symbols encoded in UTF-8 and Hex](https://www.w3schools.com/charsets/ref_utf_punctuation.asp) that are very useful.
 
+1. [**fileformat.info** > Search Unicode](https://www.fileformat.info/info/unicode/char/search.htm)
 1. https://www.toptal.com/designers/htmlarrows/punctuation/
-2. http://graphemica.com/
-3. http://www.fileformat.info/
-4. https://glyphsearch.com/
-5. https://en.wikipedia.org/wiki/List_of_Unicode_characters
+1. http://graphemica.com/
+1. https://glyphsearch.com/
+1. https://en.wikipedia.org/wiki/List_of_Unicode_characters
 
 # What is a Glyphicons!?
 
@@ -248,8 +248,8 @@ Characters used as icons. There are a lot of icon libraries out there that allow
 These are the more stable options available sorted by popularity:
 
 1. [Font Awesome](http://fontawesome.io/icons/)
-2. [Google Material Icons](https://material.io/icons/)
-3. [Glyphicons](http://glyphicons.com/)
+1. [Google Material Icons](https://material.io/icons/)
+1. [Glyphicons](http://glyphicons.com/)
 
 # Useful combinations
 
