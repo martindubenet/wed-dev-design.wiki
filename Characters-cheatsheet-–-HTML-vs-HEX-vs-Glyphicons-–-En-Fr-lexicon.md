@@ -229,9 +229,8 @@ Lettres accentuées couramment utilisées en français
 
 ## Find more unicode characters
 
-W3Schools.com offers complete [list of all available Symbols encoded in UTF-8 and Hex](https://www.w3schools.com/charsets/ref_utf_punctuation.asp) that are very useful.
-
-1. [**fileformat.info** > Search Unicode](https://www.fileformat.info/info/unicode/char/search.htm)
+1. [**fileformat.info** ➥ Search Unicode](https://www.fileformat.info/info/unicode/char/search.htm)
+1. [**w3schools.com** ➥ W3UTF-8 General Punctuation](https://www.w3schools.com/charsets/ref_utf_punctuation.asp)
 1. https://www.toptal.com/designers/htmlarrows/punctuation/
 1. http://graphemica.com/
 1. https://glyphsearch.com/
