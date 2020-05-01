@@ -1,4 +1,4 @@
-# Access « _Environment Variables_ »
+## Access « _Environment Variables_ »
 
 1. From Windows Start menu, launch « CMD ».
 2. Type the command line « `sysdm.cpl` » then press enter.
@@ -10,9 +10,27 @@
 
 * [Change which apps run automatically at startup in Windows 10](https://support.microsoft.com/en-us/help/4026268/windows-10-change-startup-apps)
 
+### Step 1 : Go to your _Startup_ folder
+
 ```
 C:\Users\YOUR_USER_NAME\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
 ```
+
+### Step 2 : Find the `*.exe` file location
+
+From there two options available depending if your application was installed via the « Microsoft Store's **INSTALL** » button or a traditional local executable installer file (_.exe_). The main difference being that with the later it is more easy to find the `*.exe` file using the following method to find:
+
+> _Windows Start_ menu ➥ Right-click the app ➥ _More_ ➥ **_Open file location_**
+
+If you don't see the « _Open file location_ », try the follwing methods:
+
+> _Windows Start_ menu ➥ Click/Select the app then do a **Drag&Drop** ➥ « Programs\Startup » folder from step #1
+
+-Or-
+
+> _Windows Start_ menu ➥ Right-click the app ➥ _Create a shortcut_ ➥ **Drag&Drop** the shortcut to ➥ « Programs\Startup » folder from step #1
+
+<p>&nbsp;</p>
 
 # Advance Settings
 
@@ -38,9 +56,13 @@ C:\Users\YOUR_USER_NAME\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\St
 6. ❌ Uncheck _**Hide extensions for known file types**_
 7. ✅ Check _**Expand to open folder**_
 
+<p>&nbsp;</p>
+
 # Win10 issues
 
 * [Update drivers in Windows 10](https://support.microsoft.com/en-us/help/4028443/windows-10-update-drivers)
+
+<p>&nbsp;</p>
 
 # Microsoft Store
 
