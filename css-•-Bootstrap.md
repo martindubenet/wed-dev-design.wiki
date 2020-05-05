@@ -27,6 +27,7 @@
 ## Official Documentation
 
 * https://getbootstrap.com/docs/4.4/getting-started/introduction/
+* https://getbootstrap.com/docs/4.4/content/typography/
 * https://getbootstrap.com/docs/4.4/utilities/
 
 ### Sources
