@@ -1,3 +1,15 @@
+# Reminder
+
+| color function | min | max |
+| --- | :---: | :---: |
+| [Lighten](https://sass-lang.com/documentation/modules/color#lighten) | lighten($pigment, 0%) = same | lighten($pigment, 100%) = white |
+| [Darken](https://sass-lang.com/documentation/modules/color#darken) | darken($pigment, 0%) = same | darken($pigment, 100%) = black |
+| [Saturate](https://sass-lang.com/documentation/modules/color#saturate) | saturate($pigment, 0%) = same | saturate($pigment, 100%) = vivid |
+| [Desaturate](https://sass-lang.com/documentation/modules/color#desaturate) | desaturate($pigment, 0%) = same | desaturate($pigment, 100%) = gray |
+
+> _Online sass color generator :_ http://scg.ar-ch.org/
+
+
 # BEM my SCSS
 
 How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SASS preprocessor stylesheets
