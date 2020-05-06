@@ -1,6 +1,8 @@
 # Reminder
 
-| color function | min | max |
+## Color functions
+
+| function | min | max |
 | --- | :---: | :---: |
 | [Lighten](https://sass-lang.com/documentation/modules/color#lighten) | lighten($pigment, 0%) = same | lighten($pigment, 100%) = white |
 | [Darken](https://sass-lang.com/documentation/modules/color#darken) | darken($pigment, 0%) = same | darken($pigment, 100%) = black |
@@ -8,6 +10,13 @@
 | [Desaturate](https://sass-lang.com/documentation/modules/color#desaturate) | desaturate($pigment, 0%) = same | desaturate($pigment, 100%) = gray |
 
 > _Online sass color generator :_ http://scg.ar-ch.org/
+
+## Math function
+
+| function | example |
+| --- | :---: | :---: |
+| [Ceil](https://sass-lang.com/documentation/modules/math#ceil) | ceil(1.25) = 2 |
+| [Floor](https://sass-lang.com/documentation/modules/math#floor) | floor(1.75) = 1 |
 
 
 # BEM my SCSS
