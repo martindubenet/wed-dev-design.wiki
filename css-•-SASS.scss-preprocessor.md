@@ -1,6 +1,6 @@
-# Reminder
+## Useful reminder
 
-## Color functions
+### Color functions
 
 | function | min | max |
 | --- | :---: | :---: |
@@ -11,13 +11,14 @@
 
 > _Online sass color generator :_ http://scg.ar-ch.org/
 
-## Math function
+### Math function
 
 | function | example |
-| --- | :---: | :---: |
+| --- | :---: |
 | [Ceil](https://sass-lang.com/documentation/modules/math#ceil) | ceil(1.25) = 2 |
 | [Floor](https://sass-lang.com/documentation/modules/math#floor) | floor(1.75) = 1 |
 
+<p>&nbsp;</p>
 
 # BEM my SCSS
 
@@ -43,6 +44,9 @@ How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SAS
             color: blue;
         }
     }
+
+
+<p>&nbsp;</p>
 
 # Use interpolation to parse variables
 
@@ -88,6 +92,9 @@ background-image: url(#{$img-path-to-assets}/logo.png)
         }                                 }
     }
 
+
+<p>&nbsp;</p>
+
 # Looping through an array with `@each`
 
 This loop is to assign any color from Bootstrap Theme to a custom call
@@ -101,6 +108,8 @@ This loop is to assign any color from Bootstrap Theme to a custom call
     }
 }
 ```
+
+<p>&nbsp;</p>
 
 # Useful mixins
 
