@@ -17,7 +17,7 @@
 | --- | :---: |
 | [Ceil](https://sass-lang.com/documentation/modules/math#ceil) | `ceil(1.25)` = 2 |
 | [Floor](https://sass-lang.com/documentation/modules/math#floor) | `floor(1.75)` = 1 |
-| [Percentage](https://sass-lang.com/documentation/modules/math#percentage) | `percentage( $value100 / $value2 )` = 50 |
+| [Percentage](https://sass-lang.com/documentation/modules/math#percentage) | `percentage( $value100 / $value50 )` = 200% |
 
 <p>&nbsp;</p>
 
