@@ -4,10 +4,10 @@
 
 | function | min | max |
 | --- | :---: | :---: |
-| [Lighten](https://sass-lang.com/documentation/modules/color#lighten) | lighten($pigment, 0%) = same | lighten($pigment, 100%) = white |
-| [Darken](https://sass-lang.com/documentation/modules/color#darken) | darken($pigment, 0%) = same | darken($pigment, 100%) = black |
-| [Saturate](https://sass-lang.com/documentation/modules/color#saturate) | saturate($pigment, 0%) = same | saturate($pigment, 100%) = vivid |
-| [Desaturate](https://sass-lang.com/documentation/modules/color#desaturate) | desaturate($pigment, 0%) = same | desaturate($pigment, 100%) = gray |
+| [Lighten](https://sass-lang.com/documentation/modules/color#lighten) | `lighten($pigment, 0%)` = same | `lighten($pigment, 100%)` = white |
+| [Darken](https://sass-lang.com/documentation/modules/color#darken) | `darken($pigment, 0%)` = same | `darken($pigment, 100%)` = black |
+| [Saturate](https://sass-lang.com/documentation/modules/color#saturate) | `saturate($pigment, 0%)` = same | `saturate($pigment, 100%)` = vivid |
+| [Desaturate](https://sass-lang.com/documentation/modules/color#desaturate) | `desaturate($pigment, 0%)` = same | `desaturate($pigment, 100%)` = gray |
 
 > _Online sass color generator :_ http://scg.ar-ch.org/
 
@@ -15,8 +15,9 @@
 
 | function | example |
 | --- | :---: |
-| [Ceil](https://sass-lang.com/documentation/modules/math#ceil) | ceil(1.25) = 2 |
-| [Floor](https://sass-lang.com/documentation/modules/math#floor) | floor(1.75) = 1 |
+| [Ceil](https://sass-lang.com/documentation/modules/math#ceil) | `ceil(1.25)` = 2 |
+| [Floor](https://sass-lang.com/documentation/modules/math#floor) | `floor(1.75)` = 1 |
+| [Percentage](https://sass-lang.com/documentation/modules/math#percentage) | `percentage( $value100 / $value2 )` = 50 |
 
 <p>&nbsp;</p>
 
