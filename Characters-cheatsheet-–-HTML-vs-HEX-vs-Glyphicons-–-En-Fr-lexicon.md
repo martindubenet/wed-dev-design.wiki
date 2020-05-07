@@ -55,11 +55,13 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | 🛈 | `&#128712;` | 1f6c8 | Circled information sign | | [fa](https://fontawesome.com/icons/exclamation-circle?style=solid) |
 | 💡 | `&#128161;` | 1f4a1 | Electric light bulb on, Idea | Ampoule électrique alumée, Idée | [fa](https://fontawesome.com/icons/lightbulb-on?style=solid) |
 
+
 ## Punctuation
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc | |
+| @ | `&#64;` | 0040 | Commercial at | Arobase | [fa](https://fontawesome.com/icons?d=gallery&q=At&c=communication) |
 | * | `&ast;` | 002a | Asterisk, Star | Astérisque | [fa](https://fontawesome.com/icons?d=gallery&q=Asterisk) |
 | # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon | [fa](https://fontawesome.com/icons?d=gallery&q=Hashtag) |
 | ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation | [fa](https://fontawesome.com/icons?d=gallery&q=Exclamation) |
@@ -96,6 +98,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Heart&c=shapes) |
 | ♠ | `&spades;` | 2664 | Black Spade Suit | Piques _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Spade&c=shapes) |
 | ♣ | `&clubs;` | 2667 | Black Club Suit | Trèfles (jeux de cartes) |[fa](https://fontawesome.com/icons?d=gallery&q=Club&c=shapes) |
+| © | `&copy;` | 00a9 | Copyrights | Droits | [fa](https://fontawesome.com/icons?d=gallery&q=Copy&c=business) |
+| ® | `&reg;` | | Registered | _Enregistré_ | [fa](https://fontawesome.com/icons?d=gallery&q=Registered&c=business) |
 
 ## Units
 
@@ -116,9 +120,6 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) | |
-| @ | `&#64;` | 0040 | Commercial at | Arobase | [fa](https://fontawesome.com/icons?d=gallery&q=At&c=communication) |
-| © | `&copy;` | 00a9 | Copyrights | Droits | [fa](https://fontawesome.com/icons?d=gallery&q=Copy&c=business) |
-| ® | `&reg;` | | Registered | _Enregistré_ | [fa](https://fontawesome.com/icons?d=gallery&q=Registered&c=business) |
 | / | `&#47;` | 002f | Slash, Forward slash mark, Solidus | Barre oblique | |
 | \ | `&#92;` | 005c | Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée | [fa](https://fontawesome.com/icons?d=gallery&q=Slash) |
 | \|  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube | |
