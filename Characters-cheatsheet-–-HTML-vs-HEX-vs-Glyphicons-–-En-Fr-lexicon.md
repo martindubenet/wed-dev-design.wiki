@@ -43,6 +43,18 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | 📱 | `&#128241;` | 1f4f1 | Phone device | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid) |
 | 🗔 | `&#128468;` | 1f5d4 | Desktop browser window | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
 
+## UI
+
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| 🔍 | `&#x1f50d;` | 1f50d | Search, Magifying glass | Recherche, loupe | [fa](https://fontawesome.com/icons/search?style=solid) |
+| 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-up) |
+| 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-down) |
+| 🛆 | `&#128710;` | 1f6c6 | Triangle outlined shape | Triangle tracée, Attention | [fa](https://fontawesome.com/icons/triangle?style=solid) |
+| ⚠ | `&#9888;` | 26A0 | Warning triangle sign | Mise en garde, triangle, point d'exclamation | [fa](https://fontawesome.com/icons/exclamation-triangle?style=regular) |
+| 🛈 | `&#128712;` | 1f6c8 | Circled information sign | | [fa](https://fontawesome.com/icons/exclamation-circle?style=solid) |
+| 💡 | `&#128161;` | 1f4a1 | Electric light bulb on, Idea | Ampoule électrique alumée, Idée | [fa](https://fontawesome.com/icons/lightbulb-on?style=solid) |
+
 ## Punctuation
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
@@ -84,12 +96,6 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Heart&c=shapes) |
 | ♠ | `&spades;` | 2664 | Black Spade Suit | Piques _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Spade&c=shapes) |
 | ♣ | `&clubs;` | 2667 | Black Club Suit | Trèfles (jeux de cartes) |[fa](https://fontawesome.com/icons?d=gallery&q=Club&c=shapes) |
-| 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-up) |
-| 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-down) |
-| 🛆 | `&#128710;` | 1f6c6 | Triangle outlined shape | Triangle tracée, Attention | [fa](https://fontawesome.com/icons/triangle?style=solid) |
-| ⚠ | `&#9888;` | 26A0 | Warning triangle sign | Mise en garde, triangle, point d'exclamation | [fa](https://fontawesome.com/icons/exclamation-triangle?style=regular) |
-| 🛈 | `&#128712;` | 1f6c8 | Circled information sign | | [fa](https://fontawesome.com/icons/exclamation-circle?style=solid) |
-| 💡 | `&#128161;` | 1f4a1 | Electric light bulb on, Idea | Ampoule électrique alumée, Idée | [fa](https://fontawesome.com/icons/lightbulb-on?style=solid) |
 
 ## Units
 
