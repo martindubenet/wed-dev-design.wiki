@@ -50,6 +50,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | 🔍 | `&#x1f50d;` | 1f50d | Search, Magifying glass | Recherche, loupe | [fa](https://fontawesome.com/icons/search?style=solid) |
 | 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-up) |
 | 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-down) |
+| ☁ | `&#9729;` | 2601 | Cloud upload/download, Server storage | Nuage, Sauvegarde sur le serveur, Téléchargement/Téléversement nuagique | [fa](https://fontawesome.com/icons/cloud-upload?style=solid) |
 | 🛆 | `&#128710;` | 1f6c6 | Triangle outlined shape | Triangle tracée, Attention | [fa](https://fontawesome.com/icons/triangle?style=solid) |
 | ⚠ | `&#9888;` | 26A0 | Warning triangle sign | Mise en garde, triangle, point d'exclamation | [fa](https://fontawesome.com/icons/exclamation-triangle?style=regular) |
 | 🛈 | `&#128712;` | 1f6c8 | Circled information sign | | [fa](https://fontawesome.com/icons/exclamation-circle?style=solid) |
