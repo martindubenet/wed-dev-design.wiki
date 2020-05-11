@@ -17,11 +17,13 @@ Useful for template layouts
 
 | Macro name | Description (En) | French name | French description |
 | :---: | --- | :---: | --- |
-| **Children Display** | Lists a page's children and their descendant pages. | **Affichage des enfants** | Répertorier tous les enfants d'une page (et peut-être leurs enfants). |
-| **Page Tree** | Renders a page tree. | **Arborescence de page** | Affiche l'arborescence des pages. |
+| **Children Display** | Lists a page's children and their descendant pages. | **Affichage des enfants** | Répertorier tous les enfants d’une page (et peut-être leurs enfants). |
+| **Page Tree** | Renders a page tree. | **Arborescence de page** | Affiche l’arborescence des pages. |
 | **Table Of Contents** | Creates a Table of Contents for the current page based on headings in the page. | **Sommaire** | Crée une table des matières pour la page en cours en fonction des en-têtes de la page. |
-| **Excerpt** | Marks part of the page's content for use by other macros. | **Extrait** | Marquer une section d'une page en tant qu'extrait des résumés des pages. |
-| **Excerpt Include** | Displays the excerpted contents from another page within the same space. | **Inclusion d'extrait** | Inclure l'extrait d'une page dans une autre page. |
+| **Excerpt** | Marks part of the page's content for use by other macros. | **Extrait** | Marquer une section d’une page en tant qu’extrait des résumés des pages. |
+| **Excerpt Include** | Displays the excerpted contents from another page within the same space. | **Inclusion d'extrait** | Inclure l’extrait d'une page dans une autre page. |
+| **Expand** | This macro displays a toggle an accordeon controller that expandable/collapsible his content within your page. By default it is collapsed. | **Développer** | Ce marco affiche un contrôleur (de style accordéon) qui permet de basculer la visibilité de son contenu à même la page. |
+| **Panel** | This macro displays a set `panel-header` (_optional_) and `panel-body` blocks of text within a customizable panel. | **Volet**  | Ce marco affiche une section titre (_optionnelle_) et une section de contenu dans une boîte pour mettre en évidence son contenu. |
 
 ### Alert containers
 
