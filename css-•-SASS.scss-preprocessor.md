@@ -1,27 +1,11 @@
-## Useful reminder
+# Migration tool
 
-### Color functions
+https://sass-lang.com/documentation/cli/migrator
 
-| function | min | max | new scale |
-| --- | :---: | :---: | --- |
-| [Lighten](https://sass-lang.com/documentation/modules/color#lighten) | `lighten($pigment, 0%)` = same | `lighten($pigment, 100%)` = white | color.scale($pigment, $lightness: 50%); |
-| [Darken](https://sass-lang.com/documentation/modules/color#darken) | `darken($pigment, 0%)` = same | `darken($pigment, 100%)` = black | color.scale($pigment, $lightness: -50%); |
-| [Saturate](https://sass-lang.com/documentation/modules/color#saturate) | `saturate($pigment, 0%)` = same | `saturate($pigment, 100%)` = vivid | color.scale($pigment, $saturation: 50%); |
-| [Desaturate](https://sass-lang.com/documentation/modules/color#desaturate) | `desaturate($pigment, 0%)` = same | `desaturate($pigment, 100%)` = gray | color.scale($pigment, $saturation: -50%); |
+1. `npm install -g sass-migrator`
+1. assign the migration name to a specific file: `sass-migrator module style.scss`.
 
-> _Online sass color generator :_ http://scg.ar-ch.org/
-
-### Math function
-
-| function | example |
-| --- | :---: |
-| [Ceil](https://sass-lang.com/documentation/modules/math#ceil) | `ceil(1.25)` = 2 |
-| [Floor](https://sass-lang.com/documentation/modules/math#floor) | `floor(1.75)` = 1 |
-| [Percentage](https://sass-lang.com/documentation/modules/math#percentage) | `percentage( $value100 / $value50 )` = 200% |
-
-<p>&nbsp;</p>
-
-# Importing via namespaces method
+## Importing via new module
 
 ```
 @use '_variables.scss';
@@ -32,6 +16,29 @@ a{ color: variables.$primary; }
 $btn-color: $color; // buttons.$color without a namespace
 $form-border: f.$input-border; // forms.$input-border with a custom namespace
 ```
+<p>&nbsp;</p>
+
+## Useful reminder
+
+### Color functions
+
+| function | min | max | new color scale module |
+| --- | :---: | :---: | --- |
+| [Lighten](https://sass-lang.com/documentation/modules/color#lighten) | `lighten($pigment, 0%)` = same | `lighten($pigment, 100%)` = white | `color.scale($pigment, $lightness: 50%);` |
+| [Darken](https://sass-lang.com/documentation/modules/color#darken) | `darken($pigment, 0%)` = same | `darken($pigment, 100%)` = black | `color.scale($pigment, $lightness: -50%);` |
+| [Saturate](https://sass-lang.com/documentation/modules/color#saturate) | `saturate($pigment, 0%)` = same | `saturate($pigment, 100%)` = vivid | `color.scale($pigment, $saturation: 50%);` |
+| [Desaturate](https://sass-lang.com/documentation/modules/color#desaturate) | `desaturate($pigment, 0%)` = same | `desaturate($pigment, 100%)` = gray | `color.scale($pigment, $saturation: -50%);` |
+
+> _Online sass color generator :_ http://scg.ar-ch.org/
+
+### Math function
+
+| function | example | new math module |
+| --- | :---: | :---: |
+| [Ceil](https://sass-lang.com/documentation/modules/math#ceil) | `ceil(1.25)` = 2 | `math.ceil()` |
+| [Floor](https://sass-lang.com/documentation/modules/math#floor) | `floor(1.75)` = 1 | `math.floor()` |
+| [Percentage](https://sass-lang.com/documentation/modules/math#percentage) | `percentage( $value100 / $value50 )` = 200% = `percentage( 2.0 )` | `math.percentage()` |
+| [Random](https://sass-lang.com/documentation/modules/math#random) | `random(100)` = 0>99 | `math.random()`|
 
 <p>&nbsp;</p>
 
