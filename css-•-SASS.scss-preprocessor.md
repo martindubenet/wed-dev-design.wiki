@@ -18,9 +18,9 @@ $form-border: f.$input-border; // forms.$input-border with a custom namespace
 ```
 <p>&nbsp;</p>
 
-## Useful reminder
+## Useful functions reminder
 
-### Color functions
+### [Color functions](https://sass-lang.com/documentation/modules/color)
 
 | function | min | max | new color scale module |
 | --- | :---: | :---: | --- |
@@ -31,7 +31,7 @@ $form-border: f.$input-border; // forms.$input-border with a custom namespace
 
 > _Online sass color generator :_ http://scg.ar-ch.org/
 
-### Math functions
+### [Math functions](https://sass-lang.com/documentation/modules/math)
 
 | function | example | new math module |
 | --- | :---: | :---: |
@@ -39,6 +39,13 @@ $form-border: f.$input-border; // forms.$input-border with a custom namespace
 | [Floor](https://sass-lang.com/documentation/modules/math#floor) | `floor(1.75)` = 1 | `math.floor()` |
 | [Percentage](https://sass-lang.com/documentation/modules/math#percentage) | `percentage( $value100 / $value50 )` = 200% = `percentage( 2.0 )` | `math.percentage()` |
 | [Random](https://sass-lang.com/documentation/modules/math#random) | `random(100)` = 0>99 | `math.random()`|
+
+### [String functions](https://sass-lang.com/documentation/modules/string)
+
+| function | example | new string module |
+| --- | :---: | :---: |
+| [Lenght](https://sass-lang.com/documentation/modules/string#length) | `lenght($example)` | `string.length($example)` |
+| [To lower case](https://sass-lang.com/documentation/modules/string#to-lower-case) | `to-lower-case($example)` | `string.to-lower-case($example)` |
 
 <p>&nbsp;</p>
 
