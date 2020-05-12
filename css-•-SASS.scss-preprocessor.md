@@ -2,12 +2,12 @@
 
 ### Color functions
 
-| function | min | max |
-| --- | :---: | :---: |
-| [Lighten](https://sass-lang.com/documentation/modules/color#lighten) | `lighten($pigment, 0%)` = same | `lighten($pigment, 100%)` = white |
-| [Darken](https://sass-lang.com/documentation/modules/color#darken) | `darken($pigment, 0%)` = same | `darken($pigment, 100%)` = black |
-| [Saturate](https://sass-lang.com/documentation/modules/color#saturate) | `saturate($pigment, 0%)` = same | `saturate($pigment, 100%)` = vivid |
-| [Desaturate](https://sass-lang.com/documentation/modules/color#desaturate) | `desaturate($pigment, 0%)` = same | `desaturate($pigment, 100%)` = gray |
+| function | min | max | new scale |
+| --- | :---: | :---: | --- |
+| [Lighten](https://sass-lang.com/documentation/modules/color#lighten) | `lighten($pigment, 0%)` = same | `lighten($pigment, 100%)` = white | color.scale($pigment, $lightness: 50%); |
+| [Darken](https://sass-lang.com/documentation/modules/color#darken) | `darken($pigment, 0%)` = same | `darken($pigment, 100%)` = black | color.scale($pigment, $lightness: -50%); |
+| [Saturate](https://sass-lang.com/documentation/modules/color#saturate) | `saturate($pigment, 0%)` = same | `saturate($pigment, 100%)` = vivid | color.scale($pigment, $saturation: 50%); |
+| [Desaturate](https://sass-lang.com/documentation/modules/color#desaturate) | `desaturate($pigment, 0%)` = same | `desaturate($pigment, 100%)` = gray | color.scale($pigment, $saturation: -50%); |
 
 > _Online sass color generator :_ http://scg.ar-ch.org/
 
@@ -18,6 +18,20 @@
 | [Ceil](https://sass-lang.com/documentation/modules/math#ceil) | `ceil(1.25)` = 2 |
 | [Floor](https://sass-lang.com/documentation/modules/math#floor) | `floor(1.75)` = 1 |
 | [Percentage](https://sass-lang.com/documentation/modules/math#percentage) | `percentage( $value100 / $value50 )` = 200% |
+
+<p>&nbsp;</p>
+
+# Importing via namespaces method
+
+```
+@use '_variables.scss';
+@use 'buttons' as *; // the star removes any namespace
+@use 'forms' as f;
+
+a{ color: variables.$primary; }
+$btn-color: $color; // buttons.$color without a namespace
+$form-border: f.$input-border; // forms.$input-border with a custom namespace
+```
 
 <p>&nbsp;</p>
 
