@@ -31,7 +31,7 @@ $form-border: f.$input-border; // forms.$input-border with a custom namespace
 
 > _Online sass color generator :_ http://scg.ar-ch.org/
 
-### Math function
+### Math functions
 
 | function | example | new math module |
 | --- | :---: | :---: |
