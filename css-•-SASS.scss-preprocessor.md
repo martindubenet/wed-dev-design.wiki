@@ -46,6 +46,7 @@ $form-border: f.$input-border; // forms.$input-border with a custom namespace
 | --- | :---: | :---: |
 | [Lenght](https://sass-lang.com/documentation/modules/string#length) | `lenght($example)` | `string.length($example)` |
 | [To lower case](https://sass-lang.com/documentation/modules/string#to-lower-case) | `to-lower-case($example)` | `string.to-lower-case($example)` |
+| [Unique ID](https://sass-lang.com/documentation/modules/string#unique-id) | `unique-id()` | `string.unique-id()` |
 
 <p>&nbsp;</p>
 
