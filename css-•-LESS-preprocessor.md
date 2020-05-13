@@ -14,6 +14,7 @@ Mixin example
 }
 
 // Applying my mixin
+
 .image-1 {
    @my-mixin(); // missing the « @required-value »
 }
@@ -27,6 +28,7 @@ Mixin example
 In this example, the fallback « default-value» , as declared on the first line of the mixin, **if not over-rules** when applyed, will print `auto`. At the opposite if a value does not have a fallback value, as our `@required-value`, example it will generate an error and your LESS Compiler won't execute itself.
 ```
 // Compiled CSS result
+
 .image-1 {
     !!! ERROR !!! It won't compile since missing a required value.
 }
