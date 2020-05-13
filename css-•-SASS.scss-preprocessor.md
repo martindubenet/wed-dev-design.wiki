@@ -1,7 +1,7 @@
 | preprocessor | prefix | mixin declaration | mixin usage |
 | :---: | :---: | :---: | :---: |
-| [less](/martindubenet/wed-dev/wiki/css-•-LESS-preprocessor) | `@` | `.my-mixin(){…}` | `@my-mixin();` |
 | **sass** | `$` | `@mixin my-mixin(){…}` | `@includ my-mixin();` |
+| [less](/martindubenet/wed-dev/wiki/css-•-LESS-preprocessor) | `@` | `.my-mixin(){…}` | `@my-mixin();` |
 
 # Migration tool
 
