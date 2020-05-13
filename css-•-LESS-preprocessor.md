@@ -3,11 +3,13 @@
 | **less** | `@` | `.my-mixin(){…}` | `@my-mixin();` |
 | [sass](/martindubenet/wed-dev/wiki/css-•-SASS.scss-preprocessor) | `$` | `@mixin my-mixin(){…}` | `@includ my-mixin();` |
 
+> _LESS is kind of obsolete now. It use to be an easy transition with a short learning curve when front-end developpement was starting to be serious. Now, if developpers want simple color variables, CSS vars are now supported in modern browsers for that type of light usage variables. And if we need more logic, SASS preprocessor is more powerfull, allowing better abstraction for fancy functions, and better accepted by the development community._
+
+<p>&nbsp;</p>
+
 # LESScss
 
 http://lesscss.org/
-
-> _LESS is kind of obsolete now. It use to be an easy transition with a short learning curve when front-end developpement was starting to be serious. Now, if developpers want simple color variables, CSS vars are now supported in modern browsers for that type of light usage variables. And if we need more logic, SASS preprocessor is more powerfull, allowing better abstraction for fancy functions, and better accepted by the development community._
 
 ## Mixins syntaxe
 
