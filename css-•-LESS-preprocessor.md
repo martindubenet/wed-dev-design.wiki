@@ -1,7 +1,7 @@
-| preprocessor | prefix |
-| :---: | :---: |
-| [sass](/martindubenet/wed-dev/wiki/css-•-SASS.scss-preprocessor) | $ |
-| less | @ |
+| preprocessor | prefix | mixin declaration | mixin usage |
+| :---: | :---: | :---: | :---: |
+| [sass](/martindubenet/wed-dev/wiki/css-•-SASS.scss-preprocessor) | `$` | `@mixin my-mixin(){…}` | `@includ my-mixin();` |
+| less | `@` | `.my-mixin(){…}` | `@my-mixin();` |
 
 # LESScss
 
