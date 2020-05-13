@@ -1,3 +1,8 @@
+| preprocessor | prefix |
+| :---: | :---: |
+| [less](/martindubenet/wed-dev/wiki/css-•-LESS-preprocessor) | @ |
+| sass | $ |
+
 # Migration tool
 
 https://sass-lang.com/documentation/cli/migrator
