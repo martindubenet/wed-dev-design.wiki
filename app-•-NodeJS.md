@@ -8,8 +8,15 @@ This example is for a new Wordpress Theme
 
 1. `cd /wp-content/theme/{MY_THEME}`
 2. `npm init`
-3. `npm install {-g} {PACKAGE_NAME}`
+3. `npm install {-g} {PACKAGE_NAME}` (common package: [bootstrap](https://www.npmjs.com/package/bootstrap) & [font awesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free))
 4. `npm install`
+
+### « _You must install peer dependencies yourself_ »
+If you get this type of message: « `npm WARN {this} requires a peer of {whatever} but none is installed. You must install peer dependencies yourself.` » it simply means that you are missing `{whatever}` in your « package.json➥`devDependencies` ». To fix this simply use the following syntaxe:
+
+```
+npm install --save-dev "{whatever}"
+```
 
 # Options
 
@@ -18,7 +25,7 @@ This example is for a new Wordpress Theme
 * `npm i bootstrap` : Install [bootstrap](https://www.npmjs.com/package/bootstrap) in my project.
 * `npm i concat` : Install [concat](https://www.npmjs.com/package/concat) in my project.
 * `npm install --save-dev @fortawesome/fontawesome-free`: Install [FontAwesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free) in my project.
-* `npm install -g node-sass` : Install [node-sass](https://www.npmjs.com/package/node-sass/v/4.11.0) globally
+* `npm install --save-dev node-sass` : Install [node-sass](https://www.npmjs.com/package/node-sass/v/4.11.0) globally
 
 ***
 
