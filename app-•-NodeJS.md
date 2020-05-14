@@ -8,7 +8,7 @@ This example is for a new Wordpress Theme
 
 1. `cd /wp-content/theme/{MY_THEME}`
 2. `npm init`
-3. `npm install {-g} {PACKAGE_NAME}` (common package: [bootstrap](https://www.npmjs.com/package/bootstrap) & [font awesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free))
+3. `npm install {-g} {PACKAGE_NAME}`
 4. `npm install`
 
 ### « _You must install peer dependencies yourself_ »
@@ -22,9 +22,11 @@ npm install --save-dev "{whatever}"
 
 ## Useful packages
 
-* `npm i bootstrap` : Install [bootstrap](https://www.npmjs.com/package/bootstrap) in my project.
-* `npm i concat` : Install [concat](https://www.npmjs.com/package/concat) in my project.
+> The present set of package is « saved for development » since the CSS will be compiled locally **before uploaded** to the server.
+
+* `npm install --save-dev bootstrap` : Install [bootstrap](https://www.npmjs.com/package/bootstrap) in my project.
 * `npm install --save-dev @fortawesome/fontawesome-free`: Install [FontAwesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free) in my project.
+* `npm install --save-dev concat` : Install [concat](https://www.npmjs.com/package/concat) in my project.
 * `npm install --save-dev node-sass` : Install [node-sass](https://www.npmjs.com/package/node-sass/v/4.11.0) globally
 
 ***
