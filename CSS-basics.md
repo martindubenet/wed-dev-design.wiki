@@ -8,10 +8,10 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 
 ```
 :root {
-  --primary: Red;
+  --value: bold;
 }
-div {
-  color: var(--primary);
+selector {
+  property: var(--value);
 }
 ```
 
