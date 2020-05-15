@@ -6,7 +6,7 @@ Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by.
 
 ```
 :root {
-  --value: bold;
+  --value: #FEFEFE;
 }
 selector {
   property: var(--value);
