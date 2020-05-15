@@ -1,8 +1,6 @@
-Cause I keep on forgetting cool (basic and fancy) CSS features as years pass by...
+### CSS nomenclature
 
 ![CSS lexicon](https://i.imgur.com/34J0msJ.png)
-
-### CSS variables nomenclature
 
 ```
 :root {
