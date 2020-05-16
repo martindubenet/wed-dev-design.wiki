@@ -51,6 +51,21 @@ If you have any, create the file
 | `git checkout -- <file>` | Discarding local changes (permanently) to a specific file. |
 | `git reset --hard` | Discard ALL local changes to ALL files permanently. |
 
+### Got a conflict « Merge branch » message!?
+
+> _Message_<br>
+> `Please enter a commit message to explain why this merge is necessary`<br>
+> `especially if it merges an updated upstream into a topic branch.`
+
+This is not a Git error message, it's the editor as git uses your default editor. To solve this:
+
+1. Press « **i** »
+1. Write your merge message
+1. Press « **Esc** »
+1. Write « `:wq` »
+1. Press « **Enter** »
+
+
 ## Customize Git Bash app style
 
 ### Windows PC
