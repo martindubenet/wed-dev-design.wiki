@@ -88,9 +88,10 @@ Group multiple Bash terminal windows as TABs within a single app
 
 * https://conemu.github.io/
 
-### To view multiple GitBash Terminals [within one split-screen](https://conemu.github.io/en/SplitScreen.html) do the following shortcut:
+### To view multiple GitBash Terminals [within one split-screen](https://conemu.github.io/en/SplitScreen.html):
 
-* [WIndows] + [Shift] + [W]
+1. Do the shortcut [WIndows] + [Shift] + [W]
+1. Select from the « _New console split_ » dialog options.
 
 ![View multiple GitBash Terminals within one split screens view](https://i.imgur.com/z2hVvM6.png)
 
