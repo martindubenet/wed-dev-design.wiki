@@ -87,5 +87,10 @@ This is not a Git error message, it's the editor as git uses your default editor
 Group multiple Bash terminal windows as TABs within a single app
 
 * https://conemu.github.io/
-  * [SplitScreen options in « _Create new console_ » dialog](https://conemu.github.io/en/SplitScreen.html)
+
+## To [view multiple GitBash Terminals within split-screens](https://conemu.github.io/en/SplitScreen.html) do the following shortcut:
+
+* [WIndows] + [Shift] + [W]
+
+![View multiple GitBash Terminals within one split screens view](https://i.imgur.com/nGOElyU.png)
 
