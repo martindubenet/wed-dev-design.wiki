@@ -92,5 +92,5 @@ Group multiple Bash terminal windows as TABs within a single app
 
 * [WIndows] + [Shift] + [W]
 
-![View multiple GitBash Terminals within one split screens view](https://i.imgur.com/nGOElyU.png)
+![View multiple GitBash Terminals within one split screens view](https://i.imgur.com/z2hVvM6.png)
 
