@@ -6,8 +6,11 @@
 
 ## Enable Linux subsystem on Windows 10
 
-| https://docs.microsoft.com/en-us/windows/wsl/install-win10 |
-| --- |
+> ### [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)<br>
+> 1. Start **PowerShell as administrator**<br>
+> 1. Copy/Paste this in it `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
+
+### Other features from Linux within Windows 
 
 1. [How to Enable the Linux Bash Shell in Windows 10](https://www.laptopmag.com/articles/use-bash-shell-windows-10) !! obsolete !!
 
