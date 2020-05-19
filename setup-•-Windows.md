@@ -1,3 +1,16 @@
+## Check your Windows version
+
+1. [Windows logo key] + [R],
+1. type **winver**,
+1. Select **OK**
+
+## Enable Linux subsystem on Windows 10
+
+| https://docs.microsoft.com/en-us/windows/wsl/install-win10 |
+| --- |
+
+1. [How to Enable the Linux Bash Shell in Windows 10](https://www.laptopmag.com/articles/use-bash-shell-windows-10) !! obsolete !!
+
 ## Access « _Environment Variables_ »
 
 1. From Windows Start menu, launch « CMD ».
