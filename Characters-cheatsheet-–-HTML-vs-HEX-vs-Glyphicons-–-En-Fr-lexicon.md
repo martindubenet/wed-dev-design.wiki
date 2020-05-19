@@ -116,7 +116,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ¥ | `&yen;` | 00a5 | Yen, Chinese currency | Chinois | [fa](https://fontawesome.com/icons?d=gallery&q=Yen&c=currency) |
 | № | `&#8470;` | 2116 | Number sign | Numéro | |
 
-## Utilities
+## Coding utilities
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
@@ -176,7 +176,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ▶ | `&#9654;` | 25b6 | Carret to Right, Black Right-pointing triangle | Pointe vers le bas | |
 | ◀ | `&#9664;` | 25b0 | Carret to Left, Black Left-pointing triangle | Pointe vers le bas | |
 
-## Caractères mathématiques
+## Mathematical characters
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
@@ -206,6 +206,12 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ∅ | `&empty;` | 2205 | Empty set, Mathematical null value. | Vide, Valeure numérique nulle | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
 | ² | `&sup2;` | 00b2 | | Exposant 2 | |
 | ³ | `&sup3;` | 00b3 | | Exposant 3 | |
+
+## Engeniring characters
+
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| ℄ | `&#8452;` | 2104 | Center line, the central axis of a shape in technical drawings. | Le centre médiant d'une forme dessinées dans les plans techniques. | |
 
 <p>&nbsp;</p>
 
