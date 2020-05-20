@@ -67,7 +67,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon | [fa](https://fontawesome.com/icons?d=gallery&q=Hashtag) |
 | ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation | [fa](https://fontawesome.com/icons?d=gallery&q=Exclamation) |
 | ? | `&quest;` | 003f | Question mark | Point d’interrogation | [fa](https://fontawesome.com/icons?d=gallery&q=Question) |
-| … | `&hellip;` | 2026 | Horizontal ellipsis (three dots) | Trois points | [fa](https://fontawesome.com/icons?d=gallery&q=Ellipsis) |
+| ⋮ | `&#8942;` | 22ee | Vertical ellipsis (three dots) | Trois points verticaux | [fa](https://fontawesome.com/icons/ellipsis-v?style=solid) |
+| … | `&hellip;` | 2026 | Horizontal ellipsis (three dots) | Trois points horizontaux | [fa](https://fontawesome.com/icons?d=gallery&q=Ellipsis) |
 | ‥ | `&#8229;` | 2025 | Two dots. Often used in code | Deux points | |
 | : | `&#58;` | 003a | Colon | Deux points | |
 | ; | `&#59;` | 003b | Semicolon | Point virgule | |
