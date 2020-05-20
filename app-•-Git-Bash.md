@@ -19,6 +19,8 @@ Both of those Git solutions will install *Git Bash* by default:
 
     $ git config --global core.autocrlf false
 
+> Read more about this issue: _[Resolving Git line ending issues in WSL (resulting in many modified files)](https://code.visualstudio.com/docs/remote/troubleshooting#_resolving-git-line-ending-issues-in-wsl-resulting-in-many-modified-files)_.
+
 ### Add custom Alias for my Git commands
 
 Look for the .gitconfig file at the root of your Windows Username
