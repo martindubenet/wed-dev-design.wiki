@@ -9,18 +9,25 @@
 > _**Mac OS users**, first you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some kind of obscure modification that will allow Git to work properly._
 <https://developer.apple.com/xcode/>
 
+### Initialise Git in my project
+
+```
+cd MY_PROJECT
+git init
+```
+
 ### Git flow (_reminder_)
 
 Chronological steps to manage files (_when everything goes OK_)
 
-    $ git stash
-    $ git pull -r origin master
-    $ git stash pop
-    $ git status
-    $ git add .
-    $ git commit -m 'my comment here'
-    $ git push -u origin master
-    $ git log
+    git stash
+    git pull -r origin master
+    git stash pop
+    git status
+    git add .
+    git commit -m 'my comment here'
+    git push -u origin master
+    git log
 
 ### Git configurations
 
