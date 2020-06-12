@@ -36,7 +36,7 @@
 
 <p>&nbsp;</p>
 
-### Stylesheet example
+### Global app stylesheet example
 
 This would be the equivalence of a `style.css` file for the entire site.
 
