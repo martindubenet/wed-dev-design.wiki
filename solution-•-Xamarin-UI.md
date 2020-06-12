@@ -14,23 +14,23 @@
 
 ```
 <Style x:Key="ListIconButton" TargetType="buttons:SfButton">
-<Setter Property="BackgroundColor" Value="{DynamicResource Brand}" />
-<Setter Property="TextColor" Value="{DynamicResource White}" />
-<Setter Property="FontFamily" Value="{StaticResource fa-regular-400}"/>
-<Setter Property="FontSize" Value="23" />
-<Setter Property="HeightRequest" Value="50" />
-<Setter Property="WidthRequest" Value="50" />
-<Setter Property="CornerRadius" Value="1000" />
-<Setter Property="VerticalTextAlignment" Value="Center" />
-<Setter Property="Margin" Value="0" />
+    <Setter Property="BackgroundColor" Value="{DynamicResource Brand}" />
+    <Setter Property="TextColor" Value="{DynamicResource White}" />
+    <Setter Property="FontFamily" Value="{StaticResource fa-regular-400}"/>
+    <Setter Property="FontSize" Value="23" />
+    <Setter Property="HeightRequest" Value="50" />
+    <Setter Property="WidthRequest" Value="50" />
+    <Setter Property="CornerRadius" Value="1000" />
+    <Setter Property="VerticalTextAlignment" Value="Center" />
+    <Setter Property="Margin" Value="0" />
 </Style>
 
 <Style x:Key="BrandIconButton" TargetType="buttons:SfButton" BasedOn="{StaticResource ListIconButton}">
-<Setter Property="BackgroundColor" Value="{DynamicResource Brand}" />
+    <Setter Property="BackgroundColor" Value="{DynamicResource Brand}" />
 </Style>
 
 <Style x:Key="RedIconButton" TargetType="buttons:SfButton" BasedOn="{StaticResource ListIconButton}">
-<Setter Property="BackgroundColor" Value="{DynamicResource Red}" />
+    <Setter Property="BackgroundColor" Value="{DynamicResource Red}" />
 </Style>
 ```
 
