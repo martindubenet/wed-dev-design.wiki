@@ -1,4 +1,12 @@
-[Style a Cross-Platform Xamarin.Forms Application](https://docs.microsoft.com/en-us/xamarin/get-started/quickstarts/styling?pivots=windows)
+## Official ressources
+
+1. [Style a Cross-Platform Xamarin.Forms Application](https://docs.microsoft.com/en-us/xamarin/get-started/quickstarts/styling?pivots=windows) docs from Microsoft.
+1. [xamarin-forms-samples](https://github.com/xamarin/xamarin-forms-samples/tree/master/GetStarted/Notes/Styled) code on GitHub.
+
+
+
+***
+
 
 ## Style codes within a Xamarin Solution
 
