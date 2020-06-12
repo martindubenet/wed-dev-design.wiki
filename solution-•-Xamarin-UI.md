@@ -40,25 +40,20 @@ This would be the equivalence of a `style.css` file for the entire site.
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:buttons="clr-namespace:Syncfusion.XForms.Buttons;assembly=Syncfusion.Buttons.XForms">
 
-    <!-- WebappExemple colors -->
+    <!-- BRAND related colors (subject to change if whitelabelling this app) -->
     <Color x:Key="Brand">#4ED01A</Color>
     <Color x:Key="Primary">#1D8CF5</Color>
-    <Color x:Key="Secondary">#405A75</Color>
-    <Color x:Key="MainGray">#d3dbe2</Color>
-    <!-- /WebappExemple colors ends -->
-
     <Color x:Key="PrimaryDarkColor">#d0424f</Color>
     <Color x:Key="PrimaryDarkenColor">#ab3641</Color>
     <Color x:Key="PrimaryLighterColor">#edcacd</Color>
     <Color x:Key="PrimaryGradient">#e83f94</Color>
     <Color x:Key="PrimaryLight">#ffe8f4</Color>
+    <Color x:Key="Secondary">#405A75</Color>
     <Color x:Key="SecondaryGradient">#7644ad</Color>
-    <Color x:Key="Green">#7ed321</Color>
-    <Color x:Key="Red">#ff4a4a</Color>
-    <Color x:Key="Orange">#ff844a</Color>
-    <Color x:Key="Blue">#4acaff</Color>
     <Color x:Key="HyperLink">#567cd7</Color>
+    <Color x:Key="MainGray">#d3dbe2</Color>
 
+    <!-- UI related colors -->
     <Color x:Key="Gray-100">#f6f7f8</Color>
     <Color x:Key="Gray-200">#ebecef</Color>
     <Color x:Key="Gray-300">#ced2d9</Color>
@@ -70,8 +65,16 @@ This would be the equivalence of a `style.css` file for the entire site.
     <Color x:Key="Gray-900">#333942</Color>
     <Color x:Key="Gray-Black">#000000</Color>
     <Color x:Key="Gray-White">#ffffff</Color>
-
     <Color x:Key="Transparent">Transparent</Color>
+
+    <!-- ALERTS & STATUS related colors -->
+    <Color x:Key="Green">#7ed321</Color>
+    <Color x:Key="Red">#ff4a4a</Color>
+    <Color x:Key="Orange">#ff844a</Color>
+    <Color x:Key="Blue">#4acaff</Color>
+
+
+    <!-- Global components (stylesheet) -->
 
     <OnPlatform x:Key="FontIcons" x:TypeArguments="x:String">
         <OnPlatform.Platforms>
