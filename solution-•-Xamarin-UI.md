@@ -3,7 +3,11 @@
 1. [Style a Cross-Platform Xamarin.Forms Application](https://docs.microsoft.com/en-us/xamarin/get-started/quickstarts/styling?pivots=windows) docs from Microsoft.
 1. [xamarin-forms-samples](https://github.com/xamarin/xamarin-forms-samples/tree/master/GetStarted/Notes/Styled) code on GitHub.
 
-> BIG difference when styling Xamarin files (compare to using CSS) is that you can NOT add multiple class for one element. So using, like Bootstrap does, a generic class for the form plus a specific class for the color details like `btn btn-primary btn-large` is not supported in Xamarin. You are limited to ONLY ONE CLASS like `btn-primary-large` instead.
+***
+
+## Xamarin VS CSS
+
+BIG difference when styling Xamarin files (compare to using CSS) is that you can NOT add multiple class for one element. So using, like Bootstrap does, a generic class for the form plus a specific class for the color details like `btn btn-primary btn-large` is not supported in Xamarin. You are limited to **ONLY ONE CLASS** like `btn-primary-large` instead.
 
 ***
 
