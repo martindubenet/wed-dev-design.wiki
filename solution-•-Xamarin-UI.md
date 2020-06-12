@@ -74,7 +74,7 @@ xmlns:buttons="clr-namespace:Syncfusion.XForms.Buttons;assembly=Syncfusion.Butto
 <Color x:Key="Blue">#4acaff</Color>
 
 
-<!-- Global components (stylesheet) -->
+<!-- FONTS -->
 
 <OnPlatform x:Key="FontIcons" x:TypeArguments="x:String">
     <OnPlatform.Platforms>
@@ -147,6 +147,9 @@ xmlns:buttons="clr-namespace:Syncfusion.XForms.Buttons;assembly=Syncfusion.Butto
         <On Platform="UWP" Value="Assets/fa-solid-900.ttf#Font Awesome 5 Pro" />
     </OnPlatform.Platforms>
 </OnPlatform>
+
+
+<!-- COMPONENTS -->
 
 <Style x:Key="SfDefaultSwitch" TargetType="buttons:SfSwitch">
     <Setter Property="AllowIndeterminateState" Value="False" />
