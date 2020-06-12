@@ -7,7 +7,7 @@
 
 ## Xamarin VS CSS
 
-BIG difference when styling Xamarin files (compare to using CSS) is that you can NOT add multiple class for one element. So using, like Bootstrap does, a generic class for the form plus a specific class for the color details like `"btn btn-primary btn-large"` is not supported in Xamarin.
+BIG difference when styling Xamarin **XML files** (compare to using CSS) is that you can NOT add multiple class for one element. So using, like Bootstrap does, a generic class for the form plus a specific class for the color details like `"btn btn-primary btn-large"` is not supported in Xamarin.
 
 You are limited to **ONLY ONE CLASS** like `"btn-primary-large"` instead.
 
