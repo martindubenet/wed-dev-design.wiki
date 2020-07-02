@@ -1,10 +1,15 @@
-# Plugins
+## Plugins
 
-* http://telegraphics.com.au/sw/product/WebPFormat : For converting Google's `.webp` file format. This plugin is recommanded by Google.
+### [WebPShop](https://developers.google.com/speed/webp/docs/webpshop) (`*.webp`) file format
 
-# My Preferences
+1. Plugin for Photoshop : https://github.com/webmproject/WebPShop
+1. For converting Google's `.webp` file format : http://telegraphics.com.au/sw/product/WebPFormat
 
-## General Options
+<p>&nbsp;</p>
+
+## My Preferences
+
+### General Options
 
 * ✅ Auto-Update Open Documents
 * ✅ Disable the Home Screen
@@ -17,26 +22,28 @@
 * ✅ Resize Image During Place
 * ✅ Always Create Smart Objects when Placing
 
-## Transparency & Gamut
+### Transparency & Gamut
 
 * Choose a lighter grid color
 
-## Units & Rulers
+### Units & Rulers
 
 * Rulers + Types : Select **Pixels**
 
-# Step-by-Step guide to solve irritants from predefined Preferences
+<p>&nbsp;</p>
 
-## Stay with legacy settings
+## Step-by-Step guide to solve irritants from predefined Preferences
 
-### How to disable layer selection on click
+### Stay with legacy settings
+
+#### How to disable layer selection on click
 
 ![Auto-select](https://i.stack.imgur.com/3Ms4U.png)
 
 1. Select a layer and press the _(shortcut)_ `[V]` on your keyboard to get the « **_Move_** » tool.
 2. From the « _Move_ » tool's Options Bar, above the artboard, [uncheck the "**_Auto-select_**" option](https://graphicdesign.stackexchange.com/questions/60570/how-to-select-a-layer-in-photoshop-by-clicking-on-layer-content).
 
-## Stop « _Save For Web_ » tool to rename the files by adding hyphen
+### Stop « _Save For Web_ » tool to rename the files by adding hyphen
 
 1. Open any file in Photoshop then do a « **_Save For Web_** » action.
 2. From the « _Save For Web_ » window click on the **micro menu button** next to « _Preset_ ».
@@ -44,7 +51,7 @@
 4. From the « _Output Settings_ » window, from the second (2nd) dropdown menu, select the **« _Saving Files_ » option**.
 5. From the « _Filename Compatibility_ » options **UNcheck the « _Unix_ » option** (last checkbox on the right).
 
-## Clear all « _Unsued Swatches_ »
+### Clear all « _Unsued Swatches_ »
 
 1. Download an empty set of Swatches : Available from [Dodona's blog post here](https://dodona.wordpress.com/2008/11/17/how-do-i-clear-my-color-swatches-in-photoshop-cs3/)
 2. Go to Photoshop, click the contextual (burger) menu from the right corner of the Swatches window.
