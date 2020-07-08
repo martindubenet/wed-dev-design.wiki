@@ -221,29 +221,14 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 Lettres accentuées couramment utilisées en français
 
-* `&Acirc;` 	= Â
-* `&acirc;` 	= â
-* `&Agrave;` 	= À
-* `&agrave;` 	= à
-* `&Eacute;` 	= É
-* `&eacute;` 	= é
-* `&Egrave;` 	= È
-* `&egrave;` 	= è
-* `&Euml;` 	= Ë
-* `&euml;` 	= ë
-* `&Icirc;` 	= Î
-* `&icirc;` 	= î
-* `&Iuml;` 	= Ï
-* `&iuml;` 	= ï
-* `&Ocirc;` 	= Ô
-* `&ocirc;` 	= ô
-* `&ouml;` 	= Ö
-* `&ouml;` 	= ö
-* `&Ucirc;` 	= Û
-* `&ucirc;` 	= û
-* `&Ugrave;` 	= Ù
-* `&ugrave;` 	= ù
-* `&œ;` 	= œ
+| Lettre | Circonflexe | Grâve | Aigu | Tréma |
+| :---: | :---: | :---: | :---: | :---: |
+| A | `&Acirc;` = Â, `&acirc;` = â | `&Agrave;` = À, `&agrave;` = à |||
+| E | `&Ecirc;` = Ê, `&ecirc;` = ê | `&Egrave;` = È, `&egrave;` = è | `&Eacute;` = É, `&eacute;` = é ||
+| I | `&Icirc;` = Î, `&icirc;` = î | `&Iuml;` = Ï, `&iuml;` = ï |||
+| O | `&Ocirc;` = Ô, `&ocirc;` = ô ||| `&ouml;` = Ö, `&ouml;` = ö |
+| U | `&Ucirc;` = Û, `&ucirc;` = û | `&Ugrave;` = Ù, `&ugrave;` = ù |||
+| other | `&œ;` = œ |||
 
 ## Find more unicode characters
 
