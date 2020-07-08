@@ -47,7 +47,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| ⚙ | `&#9881;` | 2699 | Geared wheel, Gog, Settings | Roue dentelée, Engrenage, Réglages | [fa](https://fontawesome.com/icons/cog?style=light) |
+| ⚙ | `&#9881;` | 2699 | Geared wheel, Cog, Settings | Roue dentelée, Engrenage, Réglages | [fa](https://fontawesome.com/icons/cog?style=light) |
 | 🔍 | `&#x1f50d;` | 1f50d | Search, Magifying glass | Recherche, loupe | [fa](https://fontawesome.com/icons/search?style=solid) |
 | 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-up) |
 | 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-down) |
