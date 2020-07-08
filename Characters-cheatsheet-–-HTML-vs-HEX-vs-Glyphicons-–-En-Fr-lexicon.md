@@ -225,7 +225,7 @@ Lettres accentuées couramment utilisées en français
 | :---: | :---: | :---: | :---: | :---: |
 | A | `&Acirc;` = Â,<br>`&acirc;` = â | `&Agrave;` = À,<br> `&agrave;` = à |||
 | E | `&Ecirc;` = Ê,<br>`&ecirc;` = ê | `&Egrave;` = È,<br>`&egrave;` = è | `&Eacute;` = É,<br>`&eacute;` = é ||
-| I | `&Icirc;` = Î,<br>`&icirc;` = î | `&Iuml;` = Ï,<br>`&iuml;` = ï |||
+| I | `&Icirc;` = Î,<br>`&icirc;` = î ||| `&Iuml;` = Ï,<br>`&iuml;` = ï |
 | O | `&Ocirc;` = Ô,<br> `&ocirc;` = ô ||| `&ouml;` = Ö,<br>`&ouml;` = ö |
 | U | `&Ucirc;` = Û,<br> `&ucirc;` = û | `&Ugrave;` = Ù,<br>`&ugrave;` = ù |||
 | other | `&œ;` = œ |||
