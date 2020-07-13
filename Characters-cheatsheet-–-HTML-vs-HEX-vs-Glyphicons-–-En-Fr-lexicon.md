@@ -75,10 +75,12 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ; | `&#59;` | 003b | Semicolon | Point virgule | |
 | ‘ | `&lsquo;` | 2018 | Left single quotation mark | Apostrophe d’ouverture, Simple guillemet | |
 | ’ | `&rsquo;` | 2019 | Right single quotation mark | Apostrophe d’ouverture, Simple guillemet | |
+| ' | `&#39;` | 27 | Mathematical (neutral) apostrophe, Single quotation mark used in coding | Apostrophe neutre, Simple guillemet mathématiques utilisés pour coder ||
 | “ | `&ldquo;` | 201c | English opening double quotation mark | Doubles guillemets anglais d’ouverture | [fa](https://fontawesome.com/icons?d=gallery&q=Quote-left) |
 | ” | `&rdquo;` | 201d | French closing double quotation mark | Doubles guillemets anglais de fermeture | [fa](https://fontawesome.com/icons?d=gallery&q=Quote-right) |
-| « | `&laquo;` | 00ab | French opening (double) quotes | Guillemets français de d'ouverture | [fa](https://fontawesome.com/icons?d=gallery&q=angle-double-left) |
-| » | `&raquo;`| 00bb | French closing (double) quotes | Guillemets français de fermeture | [fa](https://fontawesome.com/icons?d=gallery&q=angle-double-right) |
+| « | `&laquo;` | 00ab | French opening (double) quotes | Doubles guillemets français de d'ouverture | [fa](https://fontawesome.com/icons?d=gallery&q=angle-double-left) |
+| » | `&raquo;`| 00bb | French closing (double) quotes | Doubles guillemets français de fermeture | [fa](https://fontawesome.com/icons?d=gallery&q=angle-double-right) |
+| " | `&quot;` | 0022 | Mathematical (neutral) double quotation mark used in coding | Doubles guillemets mathématiques utilisés pour coder ||
 | • | `&bull;` | 2022 | Bullet | Boulet | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video) |
 | ⚬ | `&#9900;` | 26ac | Bullet | Boulet | [fa](https://fontawesome.com/icons/circle?style=regular) |
 | ● | `&#9679;` | 25cf | Medium black circle, Medium black bullet | Boulet noir medium | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video) |
