@@ -20,7 +20,7 @@
 
 | WYSIWYG string | Coding quotes | English quotes | French quotes |
 | :---: | :---: | :---: | :---: |
-|  `<q>&hellip;</q>` | `'…'` `"…"` | “…” | « … » |
+|  `<q>&hellip;</q>` | `'…'` `"…"`<br>`&#39; … &#39;` `&quot; … &quot;` | “…” | « … » |
 
 Read more regarding [styling `<q>` quotation marks for multi-languages websites](http://www.martindube.net/web-user-interface/styling-quote-from-quotation-marks-to-guillemets-comillas/) on my blog.
 
