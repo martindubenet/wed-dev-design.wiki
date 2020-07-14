@@ -1,3 +1,7 @@
+> Bs5 documentation : https://v5.getbootstrap.com/docs/5.0/
+
+----
+
 ## Bootstrap (4.4) utility classes for Atomic CSS
 
 > _The following data has been copy/pasted from the [official documentation](https://getbootstrap.com/docs/4.4/utilities/) in order to find quickly what I'm looking for._
