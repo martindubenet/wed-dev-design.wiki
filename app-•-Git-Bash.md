@@ -27,21 +27,21 @@ Both of those Git solutions will install *Git Bash* by default:
 
 1. Look for the « **.gitconfig** » file at the root of your Windows Username.
 
-* `~/.gitconfig`
-* Windows: `/c/Users/<UserName>/.gitconfig`
+   * `~/.gitconfig`
+   * Windows: `/c/Users/<UserName>/.gitconfig`
 
 2. If you have any, create the file
 
-    touch .gitconfig
+   * `touch .gitconfig`
 
-3. **Via the Terminal** by copy/pasting the lines below **_-OR-_** by editing the global _git config_ file on workstation located at the root of my User profil.
+3. **Via the Terminal** by copy/pasting the lines below (the last two are optional).
 
-    git config --global alias.chc checkout
-    git config --global alias.get pull
-    git config --global alias.ss status
-    git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"
-    git config --global alias.type 'cat-file -t'
-    git config --global alias.dump 'cat-file -p'
+   1. `git config --global alias.get pull`
+   1. `git config --global alias.chc checkout`
+   1. `git config --global alias.ss status`
+   1. `git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"`
+   1. `git config --global alias.type 'cat-file -t'`
+   1. `git config --global alias.dump 'cat-file -p'`
 
 ## Useful command lines
 
