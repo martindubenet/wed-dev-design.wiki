@@ -23,16 +23,18 @@ Both of those Git solutions will install *Git Bash* by default:
 
 ### Add custom Alias for my Git commands
 
-Look for the .gitconfig file at the root of your Windows Username
+> _Main reason to create these alias is, by experience, the confusion between_ `git pull` _and_ `git push` _command lines when using the_ [**arrow up**] _button to navigate within your previous command lines._
+
+1. Look for the « **.gitconfig** » file at the root of your Windows Username.
 
 * `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
 
-If you have any, create the file
+2. If you have any, create the file
 
     touch .gitconfig
 
-**Via the Terminal** by copy/pasting the lines below **_-OR-_** by editing the global _git config_ file on workstation located at the root of my User profil.
+3. **Via the Terminal** by copy/pasting the lines below **_-OR-_** by editing the global _git config_ file on workstation located at the root of my User profil.
 
     git config --global alias.chc checkout
     git config --global alias.get pull
