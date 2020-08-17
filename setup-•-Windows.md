@@ -61,6 +61,7 @@ If you don't see the « _Open file location_ », try the follwing methods:
 ## Change _Input Language_ or _Keyboard Layout_ using keyboard shortcut in Windows 10
 
 1. Windows **Start**.
+1. **Settings**.
 1. **Time & Language**.
 1. In the left sidebar, go to **Language**.
 1. In the upper right _Related setting_, choose **Spelling, typing & keyboard settings**.
