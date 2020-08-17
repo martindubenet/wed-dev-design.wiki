@@ -50,17 +50,25 @@ If you don't see the « _Open file location_ », try the follwing methods:
 
 # Advance Settings
 
+## Enable _Super Admin_ access rights
+
+> _https://www.maketecheasier.com/activate-super-administrator-account-windows/_
+
+1. From the Start Menu enter `CMD` so you see the **Comand Prompt**, Right-Clic and choose « Run as administrator ».
+1. Once the command prompt has been opened, enter the following command `Net user administrator /active:yes` then press the Enter.
+1. Once you are done playing with the super administrator account, it is always a good idea to disable it: `Net user administrator /active:no`.
+
 ## Change _Input Language_ or _Keyboard Layout_ using keyboard shortcut in Windows 10
 
 1. Windows **Start**.
-2. **Time & Language**.
-3. In the left sidebar, go to **Language**.
-4. In the upper right _Related setting_, choose **Spelling, typing & keyboard settings**.
-5. Scroll down to _More Keyboard settings_ and click on the link **Advanced keyboard settings**.
-6. Clink on the link **Language bar options**.
-7. In the (2nd) **tab _Advanced Ket Settings_**,
-8. Click the button **Change Key Sequence**.
-9. Choose your preferred shortcut sequence.
+1. **Time & Language**.
+1. In the left sidebar, go to **Language**.
+1. In the upper right _Related setting_, choose **Spelling, typing & keyboard settings**.
+1. Scroll down to _More Keyboard settings_ and click on the link **Advanced keyboard settings**.
+1. Clink on the link **Language bar options**.
+1. In the (2nd) **tab _Advanced Ket Settings_**,
+1. Click the button **Change Key Sequence**.
+1. Choose your preferred shortcut sequence.
 
 ## Folder View Options
 
