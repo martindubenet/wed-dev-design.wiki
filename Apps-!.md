@@ -12,7 +12,7 @@
     1. [Ruby](https://www.ruby-lang.org/en/downloads/)
     1. [Java](https://www.java.com/en/download/manual.jsp)
 1. [BrowserSync](https://www.browsersync.io/)
-    1. Use a plugin for Microsoft [Visual Studio Code](/smartdub/wed-dev/wiki/app:-Visual-Studio-Code).
+    1. Use a plugin for Microsoft [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code).
 
 
 ## Design tools
@@ -21,7 +21,7 @@
 1. [Affinity Dersigner](https://affinity.serif.com/en-us/designer/desktop/) for desktop. Sketch App for ALL OS.
 1. [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
 1. [SkyFonts](https://www.fonts.com/web-fonts/google) : To sync and manage Google Fonts on my work station.
-1. [InkScape](/martindubenet/wed-dev/wiki/app:-InkScape) : Vertorial drawing app. Great for SVG files.
+1. [InkScape](/martindubenet/wed-dev/wiki/app-•-InkScape) : Vertorial drawing app. Great for SVG files.
 1. [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS free app.
 1. [Color Declination Picker](https://codepen.io/martindubenet/full/ZZLMMa) : Online open-sourced Webapp from [_Mozilla Developer Network_](https://developer.mozilla.org/fr/docs/Web/CSS/Couleurs_CSS/S%C3%A9lecteur_de_couleurs)
 
@@ -29,8 +29,8 @@
 
 1. [Typora.io](https://typora.io) : Markdown`.md` file editor FREE for all OS (Windows, Linux & _BETA MacOS_)
 1. [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
-1. [Visual Studio Code](/smartdub/wed-dev/wiki/app:-Visual-Studio-Code) : FREE source code editor from Microsoft.
-1. [Webstorm](/smartdub/wed-dev/wiki/app:-Jetbrains-Webstorm) : 120$/year (USD) source code editor from jetBrains.
+1. [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code) : FREE source code editor from Microsoft.
+1. [Webstorm](/smartdub/wed-dev/wiki/app-•-Jetbrains-Webstorm) : 120$/year (USD) source code editor from jetBrains.
 
 ## For Mac OS workstations
 
