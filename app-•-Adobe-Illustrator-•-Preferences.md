@@ -85,3 +85,9 @@
 #### Files
 
 - Number of Recent Files to display (0-30): `20`
+
+## Plugins
+
+### SVGO
+
+* https://github.com/davidderaedt/SVG-NOW
