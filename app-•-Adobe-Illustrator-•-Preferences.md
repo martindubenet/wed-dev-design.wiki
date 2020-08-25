@@ -90,4 +90,6 @@
 
 ### SVGO
 
+About « **SVG O**ptimisation » : https://www.sarasoueidan.com/blog/svgo-tools/
+
 * https://github.com/davidderaedt/SVG-NOW
