@@ -86,9 +86,19 @@
 
 - Number of Recent Files to display (0-30): `20`
 
-## Plugins
+## SVGs
 
-### SVGO
+Here's how I generate cleaned SVG icons
+
+1. Design it within Adobe Illustrator.
+1. Save it as « `….ai.svg` » on your station.
+1. Go online to the **_SVGOMG_ webapp** : https://jakearchibald.github.io/svgomg/
+1. Upload my « `….ai.svg` ».
+1. Download the optimised SVG file and rename it from « `….ai.svg` » to « `….svg` ».
+1. Open the file with my HTML text editor.
+1. Replace `id`s attributes by `class` wherever it is possible.
+
+### SVGO Plugin
 
 About « **SVG O**ptimisation » : https://www.sarasoueidan.com/blog/svgo-tools/
 
