@@ -29,7 +29,8 @@
 
 ## Content edition/integration
 
-1. [Typora.io](https://typora.io) : Markdown`.md` file editor FREE for all OS (Windows, Linux & _BETA MacOS_)
+1. [LingvaNex](https://lingvanex.com/products/) : Free translation application for all OS.
+1. [Typora.io](https://typora.io) : Markdown`.md` file editor FREE for all OS (Windows, Linux & _BETA MacOS_).
 1. [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
 1. [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code) : FREE source code editor from Microsoft.
 1. [Webstorm](/smartdub/wed-dev/wiki/app-•-Jetbrains-Webstorm) : 120$/year (USD) source code editor from jetBrains.
