@@ -1,3 +1,10 @@
+# Menu
+
+1. **View > Snap to Pixel** ❌ : Turn off this feature.
+1. **Window > Control** ✅ : Toggle this to show/hide the top control bar.
+
+# Preferences
+
 ### (1) General
 
 | State | En | Fr | State | En | Fr |
