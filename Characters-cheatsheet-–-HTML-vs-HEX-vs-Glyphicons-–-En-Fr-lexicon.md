@@ -58,18 +58,12 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ⏰ | `&#9200;` | 23f0 | Alarm clock | Réveille matin | [fa](https://fontawesome.com/icons/alarm-clock?style=solid) |
 | ⏳ | `&#9203;` | 23f3 | Hourglass with flowing sand | Sablier de temps écoulé | [fa](https://fontawesome.com/icons/hourglass?style=solid) |
 | 📅 | `&#128197;` | 1f4c5 | Calendar, Agenda | Calendrier | [fa](https://fontawesome.com/icons?d=gallery&q=Calendar) |
-| 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-up) |
-| 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-down) |
 | ☁ | `&#9729;` | 2601 | Cloud upload/download, Server storage | Nuage, Sauvegarde sur le serveur, Téléchargement/Téléversement nuagique | [fa](https://fontawesome.com/icons/cloud-upload?style=solid) |
 | 🛆 | `&#128710;` | 1f6c6 | Triangle outlined shape | Triangle tracée, Attention | [fa](https://fontawesome.com/icons/triangle?style=solid) |
 | ⚠ | `&#9888;` | 26A0 | Warning triangle sign | Mise en garde, triangle, point d'exclamation | [fa](https://fontawesome.com/icons/exclamation-triangle?style=regular) |
 | 🛈 | `&#128712;` | 1f6c8 | Circled information sign | | [fa](https://fontawesome.com/icons/exclamation-circle?style=solid) |
 | 💡 | `&#128161;` | 1f4a1 | Electric light bulb on, Idea | Ampoule électrique alumée, Idée | [fa](https://fontawesome.com/icons/lightbulb-on?style=solid) |
-| ★ | `&#9733;` | 2605 | Black star, Positive rating star | Étoile noir, Étoile de cote d'appréciation positive ||
-| ☆ | `&#9734;` | 2606 | White star, Negative rating star | Étoile vide, Étoile de cote d'appréciation négative ||
 | ☺ | `&#9786;` | 263a | Smiling face | Visage sourrire | [fa](https://fontawesome.com/icons/smile?style=solid) |
-| 🙂 | `&#128578;` | 1f642 | Smiling face | Visage sourrire | [fa](https://fontawesome.com/icons/smile?style=solid) |
-| 🙁 | `&#128577;` | 1f641 | Sad face, Frowning  face, Deception | Visage triste, Fronçant les sourcis, Déception | [fa](https://fontawesome.com/icons/frown?style=solid) |
 | 🌐 | `&#127760;` | 1f310 | Globe with meridians, Language sign | Globe terrestre avec les méridiens, Symbole des langues | [fa](https://fontawesome.com/icons/globe?style=solid) |
 | 🎨 | `&#127912;` | 1f3a8 | Artist palette, Color option | Palette d'artiste, Choix de couleurs | [fa](https://fontawesome.com/icons/palette?style=solid) |
 | 🏠 | `&#127968;` | 1f3e0 | House building, Homepage | Maison, Page d'accueil | [fa](https://fontawesome.com/icons/home-alt?style=solid) |
@@ -86,7 +80,17 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | 🎓 | `&#127891;` | 1f393 | Graduation cap, Diploma | Chapeau de graduation, Diplôme | [fa](https://fontawesome.com/icons/graduation-cap?style=solid) |
 | 🎧 | `&#127911;` | 1f3a7 | Headphone | Écouteurs, Casque d'écoute | [fa](https://fontawesome.com/icons/headphones?style=solid) |
 
-## UI media
+## UI Rating
+
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-up) |
+| 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-down) |
+| ★ | `&#9733;` | 2605 | Black star, Positive rating star | Étoile noir, Étoile de cote d'appréciation positive ||
+| ☆ | `&#9734;` | 2606 | White star, Negative rating star | Étoile vide, Étoile de cote d'appréciation négative ||
+| 🙂 | `&#128578;` | 1f642 | Smiling face | Visage sourrire | [fa](https://fontawesome.com/icons/smile?style=solid) |
+| 🙁 | `&#128577;` | 1f641 | Sad face, Frowning  face, Deception | Visage triste, Fronçant les sourcis, Déception | [fa](https://fontawesome.com/icons/frown?style=solid) |
+
+## UI Medias
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
