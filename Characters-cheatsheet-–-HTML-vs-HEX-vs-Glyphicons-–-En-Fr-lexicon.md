@@ -65,7 +65,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ★ | `&#9733;` | 2605 | Black star, Positive rating star | Étoile noir, Étoile de cote d'appréciation positive ||
 | ☆ | `&#9734;` | 2606 | White star, Negative rating star | Étoile vide, Étoile de cote d'appréciation négative ||
 | ☺ | `&#9786;` | 263a | Smiling face | Visage sourrire | [fa](https://fontawesome.com/icons/smile?style=solid) |
-| ☹ | `&#9785;` | 2639 | Sad face, Frowning  face, Deception | Visage triste, Fronçant les sourcis, Déception | [fa](https://fontawesome.com/icons/frown?style=solid) |
+| 🙂 | `&#128578;` | 1f642 | Smiling face | Visage sourrire | [fa](https://fontawesome.com/icons/smile?style=solid) |
+| 🙁 | `&#128577;` | 1f641 | Sad face, Frowning  face, Deception | Visage triste, Fronçant les sourcis, Déception | [fa](https://fontawesome.com/icons/frown?style=solid) |
 | 🌐 | `&#127760;` | 1f310 | Globe with meridians, Language sign | Globe terrestre avec les méridiens, Symbole des langues | [fa](https://fontawesome.com/icons/globe?style=solid) |
 | 🎨 | `&#127912;` | 1f3a8 | Artist palette, Color option | Palette d'artiste, Choix de couleurs | [fa](https://fontawesome.com/icons/palette?style=solid) |
 | 🏠 | `&#127968;` | 1f3e0 | House building, Homepage | Maison, Page d'accueil | [fa](https://fontawesome.com/icons/home-alt?style=solid) |
