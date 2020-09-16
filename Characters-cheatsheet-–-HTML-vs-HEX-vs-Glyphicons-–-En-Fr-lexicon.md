@@ -48,6 +48,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
+| ⋮ | `&#8942;` | 22ee | Vertical hellips |
 | ⚙ | `&#9881;` | 2699 | Geared wheel, Cog, Settings | Roue dentelée, Engrenage, Réglages | [fa](https://fontawesome.com/icons/cog?style=light) |
 | 📁 | `&#128193;` | 1f4c1 | File folder, Repository | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
 | 📂 | `&#128194;` | 1f4c2 | Opened file folder, Opened repository | Dossier ouvert, Répertoire ouvert | [fa](https://fontawesome.com/icons/folder-open?style=solid) |
@@ -109,7 +110,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon | [fa](https://fontawesome.com/icons?d=gallery&q=Hashtag) |
 | ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation | [fa](https://fontawesome.com/icons?d=gallery&q=Exclamation) |
 | ? | `&quest;` | 003f | Question mark | Point d’interrogation | [fa](https://fontawesome.com/icons?d=gallery&q=Question) |
-| ⋮ | `&#8942;` | 22ee | Vertical ellipsis (three dots) | Trois points verticaux | [fa](https://fontawesome.com/icons/ellipsis-v?style=solid) |
+| ⋮ | `&#8942;` | 22ee | Vertical ellipsis (three dots), Menu | Trois points verticaux, Navigation | [fa](https://fontawesome.com/icons/ellipsis-v?style=solid) |
 | … | `&hellip;` | 2026 | Horizontal ellipsis (three dots) | Trois points horizontaux | [fa](https://fontawesome.com/icons?d=gallery&q=Ellipsis) |
 | ‥ | `&#8229;` | 2025 | Two dots. Often used in code | Deux points | |
 | : | `&#58;` | 003a | Colon | Deux points | |
