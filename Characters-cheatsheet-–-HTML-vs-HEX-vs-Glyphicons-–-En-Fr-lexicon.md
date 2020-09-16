@@ -48,7 +48,6 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| ⋮ | `&#8942;` | 22ee | Vertical hellips |
 | ⚙ | `&#9881;` | 2699 | Geared wheel, Cog, Settings | Roue dentelée, Engrenage, Réglages | [fa](https://fontawesome.com/icons/cog?style=light) |
 | 📁 | `&#128193;` | 1f4c1 | File folder, Repository | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
 | 📂 | `&#128194;` | 1f4c2 | Opened file folder, Opened repository | Dossier ouvert, Répertoire ouvert | [fa](https://fontawesome.com/icons/folder-open?style=solid) |
