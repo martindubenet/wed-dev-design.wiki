@@ -41,6 +41,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | 📱 | `&#128241;` | 1f4f1 | Phone device | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid) |
+| 💻 | `&#128187;` | 1f4bb | Personnal computer (PC), Laptop, Notepad | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid) |
 | 🗔 | `&#128468;` | 1f5d4 | Desktop browser window | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
 
 ## UI
@@ -48,7 +49,12 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ⚙ | `&#9881;` | 2699 | Geared wheel, Cog, Settings | Roue dentelée, Engrenage, Réglages | [fa](https://fontawesome.com/icons/cog?style=light) |
+| 📁 | `&#128193;` | 1f4c1 | File folder, Repository | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
+| 📂 | `&#128194;` | 1f4c2 | Opened file folder, Opened repository | Dossier ouvert, Répertoire ouvert | [fa](https://fontawesome.com/icons/folder-open?style=solid) |
 | 🔍 | `&#x1f50d;` | 1f50d | Search, Magifying glass | Recherche, loupe | [fa](https://fontawesome.com/icons/search?style=solid) |
+| ⏰ | `&#9200;` | 23f0 | Alarm clock | Réveille matin | [fa](https://fontawesome.com/icons/alarm-clock?style=solid) |
+| ⏳ | `&#9203;` | 23f3 | Hourglass with flowing sand | Sablier de temps écoulé | [fa](https://fontawesome.com/icons/hourglass?style=solid) |
+| 📅 | `&#128197;` | 1f4c5 | Calendar, Agenda | Calendrier | [fa](https://fontawesome.com/icons?d=gallery&q=Calendar) |
 | 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-up) |
 | 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-down) |
 | ☁ | `&#9729;` | 2601 | Cloud upload/download, Server storage | Nuage, Sauvegarde sur le serveur, Téléchargement/Téléversement nuagique | [fa](https://fontawesome.com/icons/cloud-upload?style=solid) |
@@ -56,6 +62,37 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ⚠ | `&#9888;` | 26A0 | Warning triangle sign | Mise en garde, triangle, point d'exclamation | [fa](https://fontawesome.com/icons/exclamation-triangle?style=regular) |
 | 🛈 | `&#128712;` | 1f6c8 | Circled information sign | | [fa](https://fontawesome.com/icons/exclamation-circle?style=solid) |
 | 💡 | `&#128161;` | 1f4a1 | Electric light bulb on, Idea | Ampoule électrique alumée, Idée | [fa](https://fontawesome.com/icons/lightbulb-on?style=solid) |
+| ★ | `&#9733;` | 2605 | Black star, Positive rating star | Étoile noir, Étoile de cote d'appréciation positive ||
+| ☆ | `&#9734;` | 2606 | White star, Negative rating star | Étoile vide, Étoile de cote d'appréciation négative ||
+| ☺ | `&#9786;` | 263a | Smiling face | Visage sourrire | [fa](https://fontawesome.com/icons/smile?style=solid) |
+| ☹ | `&#9785;` | 2639 | Sad face, Frowning  face, Deception | Visage triste, Fronçant les sourcis, Déception | [fa](https://fontawesome.com/icons/frown?style=solid) |
+| 🌐 | `&#127760;` | 1f310 | Globe with meridians, Language sign | Globe terrestre avec les méridiens, Symbole des langues | [fa](https://fontawesome.com/icons/globe?style=solid) |
+| 🎨 | `&#127912;` | 1f3a8 | Artist palette, Color option | Palette d'artiste, Choix de couleurs | [fa](https://fontawesome.com/icons/palette?style=solid) |
+| 🏠 | `&#127968;` | 1f3e0 | House building, Homepage | Maison, Page d'accueil | [fa](https://fontawesome.com/icons/home-alt?style=solid) |
+| 🏢 | `&#127970;` | 1f3e2 | Office building | Tour à bureaux, Bureau, Entreprise | [fa](https://fontawesome.com/icons/building?style=solid) |
+| 🏴 | `&#127988;` | 1f3f4 | Waving flag | Drapeau au vent | [fa](https://fontawesome.com/icons/flag?style=solid) |
+| 💳 | `&#128179;` | 1f4b3 | Credit card | Carte de crédit | [fa](https://fontawesome.com/icons/credit-card?style=solid) |
+| ♻ | `&#9851;` | 267b | Recycle, Recycling | Recyclage, Recycler | [fa](https://fontawesome.com/icons/recycle?style=solid) |
+| ♿ | `&#9855;` | 267f | Wheelchair, Handicapped, Disabled, Person with a disability | Chaise roulante, Handicapée, Personne ayant une déficience | [fa](https://fontawesome.com/icons/wheelchair?style=solid) |
+| 👁 | `&#128065;` | 1f441 | Eye, View | Oeil (œil), Vue | [fa](https://fontawesome.com/icons/eye?style=solid) |
+| 💣 | `&#128163;` | 1f4a3 | Bomb | Bombe | [fa](https://fontawesome.com/icons/bomb?style=solid) |
+| ⚡ | `&#9889;` | 26a1 | Electricity, High voltage sign, Bolt | Électricité, Haut voltage | [fa](https://fontawesome.com/icons/bolt?style=solid) |
+| 🌈 | `&#127752;` | 1f308 | Rainbow | Arc-en-ciel, Ça và bien aller | [fa](https://fontawesome.com/icons/rainbow?style=solid) |
+| 🎓 | `&#127891;` | 1f393 | Graduation cap, Diploma | Chapeau de graduation, Diplôme | [fa](https://fontawesome.com/icons/graduation-cap?style=solid) |
+| 🎧 | `&#127911;` | 1f3a7 | Headphone | Écouteurs, Casque d'écoute | [fa](https://fontawesome.com/icons/headphones?style=solid) |
+
+## UI media
+
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| ⏭ | `&#9197;` | 23ed | Double triangle to Right with vertical bar (or pipe) for FAST FORWARD TO THE END of media | Double triangles et barre verticale pour AVANCER JUSQU'À LA FIN du média ||
+| ⏮ | `&#9198;` | 23ee | Vertical bar (or pipe) with double triangle to Left for REWIND TO BEGINNING of media | Barre verticale et double triangles pointant à gauche pour RECULER JUSQU'AU DÉBUT du média ||
+| ⏸ | `&#9208;` | 23f8 | Double vertical bars (or pipes) for PAUSE of media | Double barres verticales pour PAUSE du média ||
+| ⏹ | `&#9209;` | 23f9 | Black square for STOP of media | Carré noir pour ARRÊT du média ||
+| ⏺ | `&#9210;` | 23fa | Black circle for RECORD of media | Cercle noir pour ENREGISTREMENT du média ||
+| ♫ | `&#9835;` | 266b | Music note | Note de musique | [fa](https://fontawesome.com/icons/music?style=regular) |
+| 🎵 | `&#127925;` | 1f3b5 | Music note | Note de musique | [fa](https://fontawesome.com/icons/music?style=regular) |
+| 🔈 | `&#128264;` | 1f508 | Speaker, Volume off, Sound | Haut-parleur, Volume éteint, Son | [fa](https://fontawesome.com/icons/volume-off?style=solid) |
 
 
 ## Punctuation
@@ -65,6 +102,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc | |
 | @ | `&#64;` | 0040 | Commercial at | Arobase | [fa](https://fontawesome.com/icons?d=gallery&q=At&c=communication) |
 | * | `&ast;` | 002a | Asterisk, Star | Astérisque | [fa](https://fontawesome.com/icons?d=gallery&q=Asterisk) |
+| ✱ | `&#10033;` | 2731 | Heavy asterisk, Star | Astérisque gras | [fa](https://fontawesome.com/icons?d=gallery&q=Asterisk) |
 | # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon | [fa](https://fontawesome.com/icons?d=gallery&q=Hashtag) |
 | ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation | [fa](https://fontawesome.com/icons?d=gallery&q=Exclamation) |
 | ? | `&quest;` | 003f | Question mark | Point d’interrogation | [fa](https://fontawesome.com/icons?d=gallery&q=Question) |
@@ -91,7 +129,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ▷ | `&#9655;` | 25b7 | White triangle pointer, Play audio video media button | Bouton Play blanc pour médias audio et vidéo | [fa](https://fontawesome.com/icons?d=gallery&q=Play&c=audio-video) |
 | † | `&dagger;` | 2020 | Dagger | Croix (simple) | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
 | ‡ | `&Dagger;`| 2021 | Double dagger | Croix double | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
-| & | `&amp;` | 0026 | Ampersand | Esperluette | |
+| ☨ | `&#9768;` | 2628 | Cross of lorraine | Croix de laurraine ||
+| & | `&amp;` | 0026 | Ampersand | Esperluette ||
 | ¶ | `&para;` | 00b6 | Reversed pilcrow sign, Paragraph return | Retour de paragraphe `</p>` | [fa](https://fontawesome.com/icons?d=gallery&q=Paragraph&c=writing) |
 | ⏎ | `&#9166;` | 23CE | « _Return_ » symbol on keyboard | Symbole de « _Entrée_ » sur les claviers || 
 | ¦ | `&brvbar;` | 00a6 | Broken bar | Barre verticale discontinue, barre déjointe | [fa](https://fontawesome.com/icons?d=gallery&q=Line) |
@@ -114,6 +153,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ℃ | `&deg;C` | 2103 | Celsius degree | Degré Celsius | |
 | ℉ | `&deg;F` | 2109 | Fahrenheight degree | Degré Fahrenheight | |
 | $ | `&dollar;` | 0024 | CDN & USD currency | Monnaie américaine | [fa.1](https://fontawesome.com/icons?d=gallery&q=Dollar&c=currency) [fa.2](https://fontawesome.com/icons?d=gallery&q=USD&c=currency) |
+| 💲 | `&#128178;` | 1f4b2 | CDN & USD currency | Monnaie américaine | [fa.1](https://fontawesome.com/icons?d=gallery&q=Dollar&c=currency) [fa.2](https://fontawesome.com/icons?d=gallery&q=USD&c=currency) |
 | ¢ | `&cent;` | 00a2 | Cent currency | Centime de dollar, pièce de monnaie | |
 | € | `&euro;` | 20ac | Europeen currency | Euro, Europe | [fa](https://fontawesome.com/icons?d=gallery&q=Euro&c=currency) |
 | £ | `&pound;` | 00a3 | Pound sterling, England currency | Livre sterling, Angleterre | [fa](https://fontawesome.com/icons?d=gallery&q=Pound&c=currency) |
@@ -144,14 +184,19 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | :---: | :---: | :---: | --- | --- | :---: |
 | ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
 | ✔ | `&#10004;` | 2714 | `state=True`, Approved, Successful status, Done, Heavy check mark | Crochet, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check) |
-| ☑ | `&#9745;` | 2611 | Checked check mark, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
+| ☑ | `&#9745;` | 2611 | Checked check mark, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) 
 | ⬜ | `&#11036;` | 2b1c | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
+| ✘ | `&#10008;` | 2718 | `state=False`, Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
 | ❌ | `&#10060;` | 274c | `state=False`, Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
 | ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | [fa](https://fontawesome.com/icons?d=gallery&q=Times-square) |
 | ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée | [fa](https://fontawesome.com/icons?d=gallery&q=Times-circle) |
-| ⊙ |  | 2299 | Circled dot | Point encerclé, Option non sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video&s=regular) |
-| ⦿ | `&#10687;` | | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Dot-circle) |
-| ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
+| ⊙ | `&#8857;` | 2299 | Circled dot | Point encerclé, Option non sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video&s=regular) |
+| 🔘 | `&#128280;` | 1f518 | Radio button control | Contrôle de type bouton radio | [fa](https://fontawesome.com/icons?d=gallery&q=Dot-circle) |
+| ⦿ | `&#10687;` | 29bf | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Dot-circle) |
+| ⌾ | `&#9022;` | 233e | Circle JOT, Unselected radio button, functional symbol | Boulet vide encerclé, Option non-sélectionnée ||
+| ⌽ | `&#9021;` | 233d | Circled vertical bar, Reverse functional symbol |  
+|  ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
+| 🚫 | `&#128683;` | 1f6ab | No entry sign | Interdiction d'entrée | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
 
 ## Arrows
 
@@ -234,7 +279,7 @@ Lettres accentuées couramment utilisées en français
 
 ## Find more unicode characters
 
-1. [**fileformat.info** ➥ Search Unicode](https://www.fileformat.info/info/unicode/char/search.htm)
+1. [**fileformat.info** ➥ Search Unicode](https://www.fileformat.info/info/unicode/char/search.htm) or this [list of symbols](https://www.fileformat.info/info/unicode/category/So/list.htm).
 1. [**w3schools.com** ➥ W3UTF-8 General Punctuation](https://www.w3schools.com/charsets/ref_utf_punctuation.asp)
 1. https://www.toptal.com/designers/htmlarrows/punctuation/
 1. http://graphemica.com/
@@ -260,6 +305,10 @@ These are the more stable options available sorted by popularity:
 | 1 | 2 | 3 | 4 |
 | :---: | :---: | :---: | :---: |
 | … | ‥➥ | « » | “” |
+
+# brand
+| Sign | HTML | HEX | Brand name |
+| ⏣ | 
 
 **Notes**
 * _How to render [HTML table in Markdown](https://help.github.com/articles/organizing-information-with-tables/)_
