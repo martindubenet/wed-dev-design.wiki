@@ -217,7 +217,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ↴ | `&#8628;` | 21b4 | Rightwards down arrow | À droite en bas | [fa](https://fontawesome.com/icons?d=gallery&q=Level-down&c=arrows) |
 | ↵ | `&crarr;` | 21b5 | Return sign as illustrated in hidden caracters; Arrow with square corner leftwards; HTML break line icon | Symbole utilisé pour identifier un retour de ligne | |
 | ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente | [fa](https://fontawesome.com/icons?d=gallery&q=Undo&c=arrows) |
-| ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | [fa](https://fontawesome.com/icons?d=gallery&q=Undo&c=arrows) |
+| ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | [fa](https://fontawesome.com/icons?d=gallery&q=Redo&c=arrows) |
 | ➥ | `&#10149;` | 27a5 | Heavy black down right arrow. Sub list | Grosse flèche grasse pointant en bas à droite. Sous liste ||
 | ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur ||
 | ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur ||
@@ -225,10 +225,10 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ↤ | `&#8612;` | 21a4 | Tab key, left indentation | Touche de tabulation vers la gauche ||
 | ▲ | `&#9660;` | 25b2 | Big carret Up, Black Up-pointing triangle | Pointe vers le haut ||
 | ▼ | `&#9660;` | 25bc | Big carret Down, Black Down-pointing triangle | Pointe vers le bas ||
-| ▴ | `&#9652;` | 25b4 | Carret to Top, Black Top-pointing small triangle | Pointe vers le haut ||
-| ▸ | `&#9656;` | 25b8 | Carret to Right, Black Right-pointing small triangle | Pointe vers la droite ||
-| ▾ | `&#9662;` | 25be | Carret to Down, Black Bottom-pointing small triangle | Pointe vers le bas ||
-| ◂ | `&#9666;` | 25c2 | Carret to Left, Black Left-pointing small triangle | Pointe vers la gauche ||
+| ▴ | `&#9652;` | 25b4 | Carret to Top, Black Top-pointing small triangle | Pointe vers le haut | [fa](https://fontawesome.com/icons/caret-up?style=solid) |
+| ▸ | `&#9656;` | 25b8 | Carret to Right, Black Right-pointing small triangle | Pointe vers la droite | [fa](https://fontawesome.com/icons/caret-right?style=solid) |
+| ▾ | `&#9662;` | 25be | Carret to Down, Black Bottom-pointing small triangle | Pointe vers le bas | [fa](https://fontawesome.com/icons/caret-down?style=solid) |
+| ◂ | `&#9666;` | 25c2 | Carret to Left, Black Left-pointing small triangle | Pointe vers la gauche | [fa](https://fontawesome.com/icons/caret-left?style=solid) |
 
 ## Mathematical characters
 
