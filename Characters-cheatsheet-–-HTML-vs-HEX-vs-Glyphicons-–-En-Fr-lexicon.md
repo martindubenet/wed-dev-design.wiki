@@ -74,6 +74,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | 🏴 | `&#127988;` | 1f3f4 | Waving flag | Drapeau au vent | [fa](https://fontawesome.com/icons/flag?style=solid) |
 | 💳 | `&#128179;` | 1f4b3 | Credit card | Carte de crédit | [fa](https://fontawesome.com/icons/credit-card?style=solid) |
 | ♻ | `&#9851;` | 267b | Recycle, Recycling | Recyclage, Recycler | [fa](https://fontawesome.com/icons/recycle?style=solid) |
+| 🗑 | `&#128465;` | 1f5d1 | Waste basket, Delete | Corbeil à déchet, Supprimer | [fa](https://fontawesome.com/icons/trash-alt?style=solid) |
 | ♿ | `&#9855;` | 267f | Wheelchair, Handicapped, Disabled, Person with a disability | Chaise roulante, Handicapée, Personne ayant une déficience | [fa](https://fontawesome.com/icons/wheelchair?style=solid) |
 | 👁 | `&#128065;` | 1f441 | Eye, View | Oeil (œil), Vue | [fa](https://fontawesome.com/icons/eye?style=solid) |
 | 💣 | `&#128163;` | 1f4a3 | Bomb | Bombe | [fa](https://fontawesome.com/icons/bomb?style=solid) |
