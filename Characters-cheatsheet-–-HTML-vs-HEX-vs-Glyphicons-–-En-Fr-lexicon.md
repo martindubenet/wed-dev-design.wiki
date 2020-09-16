@@ -85,11 +85,14 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| ⏭ | `&#9197;` | 23ed | Double triangle to Right with vertical bar (or pipe) for FAST FORWARD TO THE END of media | Double triangles et barre verticale pour AVANCER JUSQU'À LA FIN du média ||
-| ⏮ | `&#9198;` | 23ee | Vertical bar (or pipe) with double triangle to Left for REWIND TO BEGINNING of media | Barre verticale et double triangles pointant à gauche pour RECULER JUSQU'AU DÉBUT du média ||
-| ⏸ | `&#9208;` | 23f8 | Double vertical bars (or pipes) for PAUSE of media | Double barres verticales pour PAUSE du média ||
-| ⏹ | `&#9209;` | 23f9 | Black square for STOP of media | Carré noir pour ARRÊT du média ||
-| ⏺ | `&#9210;` | 23fa | Black circle for RECORD of media | Cercle noir pour ENREGISTREMENT du média ||
+| ⏩ | `&#9193;` | 23e9 | Double triangle to Right for FAST FORWARD within the track | Double triangles vers la droite pour AVANCER dans la piste | [fa](https://fontawesome.com/icons/forward?style=solid) |
+| ⏪ | `&#9194;` | 23ea | Double triangle to Left for BACKWARD/REWIND within the track | Double triangles vers la gauche pour RECULER dans la piste | [fa](https://fontawesome.com/icons/backward?style=solid) |
+| ⏭ | `&#9197;` | 23ed | Double triangle to Right with vertical bar (or pipe) for FAST FORWARD TO THE END of media | Double triangles et barre verticale pour AVANCER JUSQU'À LA FIN du média | [fa](https://fontawesome.com/icons/fast-forward?style=solid) |
+| ⏮ | `&#9198;` | 23ee | Vertical bar (or pipe) with double triangle to Left for FAST BACKFORWARD/REWIND TO BEGINNING of media | Barre verticale et double triangles pointant à gauche pour RECULER JUSQU'AU DÉBUT du média | [fa](https://fontawesome.com/icons/fast-backward?style=solid) |
+| ▶ | `&#9654;` | 25b6 | Right pointing triangle for PLAY the media | Triangle pointant vers la droite pour JOUER/ÉCOUTER/REGARDER le média | [fa](https://fontawesome.com/icons/play-circle?style=solid) |
+| ⏸ | `&#9208;` | 23f8 | Double vertical bars (or pipes) for PAUSE of media | Double barres verticales pour PAUSE du média | [fa](https://fontawesome.com/icons/pause-circle?style=solid) |
+| ⏹ | `&#9209;` | 23f9 | Black square for STOP of media | Carré noir pour ARRÊT du média | [fa](https://fontawesome.com/icons/stop-circle?style=solid) |
+| ⏺ | `&#9210;` | 23fa | Black circle for RECORD of media | Cercle noir pour ENREGISTREMENT du média | [fa](https://fontawesome.com/icons/scrubber?style=solid) |
 | ♫ | `&#9835;` | 266b | Music note | Note de musique | [fa](https://fontawesome.com/icons/music?style=regular) |
 | 🎵 | `&#127925;` | 1f3b5 | Music note | Note de musique | [fa](https://fontawesome.com/icons/music?style=regular) |
 | 🔈 | `&#128264;` | 1f508 | Speaker, Volume off, Sound | Haut-parleur, Volume éteint, Son | [fa](https://fontawesome.com/icons/volume-off?style=solid) |
