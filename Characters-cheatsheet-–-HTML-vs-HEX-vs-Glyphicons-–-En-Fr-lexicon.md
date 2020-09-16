@@ -83,12 +83,13 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 ## UI Rating
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
-| 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-up) |
-| 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-down) |
+| :---: | :---: | :---: | --- | --- | :---: |
+| 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | Pouce en haut, Positif | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-up) |
+| 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | Pouce en bas, Négatif | [fa](https://fontawesome.com/icons?d=gallery&q=Thumbs-down) |
 | ★ | `&#9733;` | 2605 | Black star, Positive rating star | Étoile noir, Étoile de cote d'appréciation positive ||
 | ☆ | `&#9734;` | 2606 | White star, Negative rating star | Étoile vide, Étoile de cote d'appréciation négative ||
-| 🙂 | `&#128578;` | 1f642 | Smiling face | Visage sourrire | [fa](https://fontawesome.com/icons/smile?style=solid) |
-| 🙁 | `&#128577;` | 1f641 | Sad face, Frowning  face, Deception | Visage triste, Fronçant les sourcis, Déception | [fa](https://fontawesome.com/icons/frown?style=solid) |
+| 🙂 | `&#128578;` | 1f642 | Smiling face | Visage sourrire, Appréciation positive | [fa](https://fontawesome.com/icons/smile?style=solid) |
+| 🙁 | `&#128577;` | 1f641 | Sad face, Frowning  face, Deception | Visage triste, Fronçant les sourcis, Appréciation négative, Déception | [fa](https://fontawesome.com/icons/frown?style=solid) |
 
 ## UI Medias
 
