@@ -36,6 +36,12 @@
 
 ### Stay with legacy settings
 
+Go to menu Window > Shapes then click at the top right of the panel that opens and in the drop down menu choose ["Legacy Shapes and More"](https://community.adobe.com/t5/photoshop/where-s-the-old-shapes-gone-from-photoshop-arrows-icons-etc-now-we-have-boats-really/td-p/10717677?page=2)
+
+#### Bring back `Arrows` within my list of **Shapes**.
+
+Since version 2020 the default stack of Shapes has been replaced by « `Boats`, `Flowers`, `Leaf Trees` and `Wild Animals` ». To
+
 #### How to disable layer selection on click
 
 ![Auto-select](https://i.stack.imgur.com/3Ms4U.png)
