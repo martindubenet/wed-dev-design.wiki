@@ -16,6 +16,10 @@
 
 # Tips and tricks
 
+### Components design
+
+(Components with Overrides – Adobe XD Release May 2019)[https://www.youtube.com/watch?v=PCICHoZDxhM]
+
 ### Resizing or Editing SVG image within Adobe XD
 
 ![Editing SVG image within Adobe XD](https://i.imgur.com/vRfkj3b.png)
@@ -24,9 +28,11 @@
 2. Enable « LOCK ASPECT » option.
 3. Desable the « RESPONSIVE RESIZE » option.
 
-# Bug fix
+# Known bugs and get around tricks
 
-### Resolve issue with « [_Adobe XD not launching on Windows 10_](https://forums.adobe.com/thread/2283870) »
+### Resolve issue with « [~Adobe XD not launching on Windows 10~](https://forums.adobe.com/thread/2283870) »
+
+> _This bug is fixed since late 2019_
 
 1. Uninstall XD.
 2. Quit Creative Cloud Desktop
