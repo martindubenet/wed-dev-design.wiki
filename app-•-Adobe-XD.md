@@ -18,7 +18,8 @@
 
 ### Components design
 
-* Youtube tutorial released on May 2019 on how to [use **Components** within Adobe XD](https://www.youtube.com/watch?v=PCICHoZDxhM)
+* Shortcut : Windows `[Ctrl]`+`[K]`.
+* Youtube tutorial released on May 2019 on how to [use **Components** within Adobe XD](https://www.youtube.com/watch?v=PCICHoZDxhM).
 
 ### Resizing or Editing SVG image within Adobe XD
 
