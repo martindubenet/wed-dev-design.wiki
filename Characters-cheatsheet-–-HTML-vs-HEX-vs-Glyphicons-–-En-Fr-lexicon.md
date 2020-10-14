@@ -296,6 +296,7 @@ Lettres accentuées couramment utilisées en français
 
 ## Find more unicode characters
 
+1. Wikipedia's [Box drawing characters](https://en.wikipedia.org/wiki/Box-drawing_character)
 1. [**fileformat.info** ➥ Search Unicode](https://www.fileformat.info/info/unicode/char/search.htm) or this [list of symbols](https://www.fileformat.info/info/unicode/category/So/list.htm).
 1. [**w3schools.com** ➥ W3UTF-8 General Punctuation](https://www.w3schools.com/charsets/ref_utf_punctuation.asp)
 1. https://www.toptal.com/designers/htmlarrows/punctuation/
