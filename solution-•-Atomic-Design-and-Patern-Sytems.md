@@ -1,0 +1,23 @@
+## Atomic Design
+
+![Atomic Design concept](https://miro.medium.com/max/700/1*fOVQj8dgr1Oobj3Uta24JQ.png)
+
+| Nomenclature | Concept | Usage (_based on Bootstrap v4 components_) |
+| :---: | --- | --- |
+| _Big Bang_ | Basic set-up framworks required for the projet | Librairies for front-end technologies (_NodeJS_, _Webpack_ VS _Gulp_, _Angular_ VS _React_ VS _VueJS_), interfaces (_jQuery_, _Bootstrap_) and fonts (_Google Fonts_, _Font Awesome_, etc…) and the default `font-family` and `font-size` for the `<body>`. |
+| **Atoms** | If you can’t divide without it becoming useless, then it’s an atom | Color swatches — Typographic styles (`<p>`, `<li>` and `<label>` VS heading tags `<h1>` to `<h6>`) — Links anchors `<a>` — Buttons `<a.btn>` and `<button>` — Icons (_Font Awesome_ or else) — Form controls (`<input>` fields without labels), boolean inputs (radio buttons and checkboxes), sliders — Toggle switchs — Tabs, pills, badges and tags — Tooltips — Avatars and product image placeholders (with responsive dimension chart) |
+| **Molecules** | Groups of atoms that work as a single component with a single function | [`<select>` dropdowns](https://getbootstrap.com/docs/4.4/components/dropdowns/) — Dropdown buttons — Dropdown menus — Radio/checkbox buttons inside regular buttons — Date pickers — Search components — Blockquotes — [Breadcrumbs](https://getbootstrap.com/docs/4.4/components/breadcrumb/) — [Card components](https://getbootstrap.com/docs/4.4/components/card/) or [Media objects](https://getbootstrap.com/docs/4.4/components/media-object/) with [streched links](https://getbootstrap.com/docs/4.4/utilities/stretched-link/) — [Input groups](https://getbootstrap.com/docs/4.4/components/input-group/) (special `<label>` for `<input type>` or combined radio/checkbox and text inputs) — [Collapsible group items](https://getbootstrap.com/docs/4.4/components/collapse/#accordion-example) — [Alert messages](https://getbootstrap.com/docs/4.4/components/alerts/) — Informative and boolean [modal windows](https://getbootstrap.com/docs/4.4/components/modal/) with a [close button icon](https://getbootstrap.com/docs/4.4/utilities/close-icon/) |
+| **Organims** | Combinations of multiple molecules and have more than one function | [Navigation bars](https://getbootstrap.com/docs/4.4/components/navbar/) — [Nav tab controls](https://getbootstrap.com/docs/4.4/components/navs/#tabs) (_active_ VS clickables tabs) — Media (Music, Video) [embeded players](https://getbootstrap.com/docs/4.4/utilities/embed/) — Media grids
+Progress indicator
+Data tables
+Carousels
+Form fieldsets |
+| **Templates** | Layout of pages based on a purpose | Index of articles pages — Detailed article pages — Media player pages — Search results pages — Interactive form pages |
+| **Pages** | A unique page that as it's own mockup or specifications | Homepage — Contact us — 404 Error — Legal terms of usage and/or privacy statements |
+
+
+## Patern Systems
+
+1. ### [Fractal](/frctl/fractal)
+1. ### [PaternLab Node](/pattern-lab/patternlab-node)
+   * https://patternlab.io/docs/starterkits/
