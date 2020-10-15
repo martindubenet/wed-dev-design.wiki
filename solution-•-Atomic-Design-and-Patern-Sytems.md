@@ -1,5 +1,7 @@
 ## Atomic Design
 
+« _Atomic Design_ » is about coming up with a consistent taxonomy, finding a grouping principle for an intrinsic elements based on the different extrinsic types of dependencies.
+
 ![Atomic Design concept](https://miro.medium.com/max/700/1*fOVQj8dgr1Oobj3Uta24JQ.png)
 
 | Nomenclature | Concept | Usage (_based on Bootstrap v4 components_) |
