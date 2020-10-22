@@ -27,6 +27,15 @@
 1. [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS free app.
 1. [Color Declination Picker](https://codepen.io/martindubenet/full/ZZLMMa) : Online open-sourced Webapp from [_Mozilla Developer Network_](https://developer.mozilla.org/fr/docs/Web/CSS/Couleurs_CSS/S%C3%A9lecteur_de_couleurs)
 
+### Brainstorming tools
+
+1. [Microsoft Whiteboard](https://www.microsoft.com/en-ca/p/microsoft-whiteboard/)
+1. [Mindmeister](https://www.mindmeister.com/) : Collaborative online mind mapping.
+1. [Miro Mind Map](https://miro.com/mind-map-software-new/) : Collaborative online mind mapping.
+1. [Miro Whiteboard](https://miro.com/online-whiteboard/)
+
+> _Miro webapps_ [tutorials on Youtube](https://www.youtube.com/watch?v=7L1-0DOGHDY).
+
 ## Content edition/integration
 
 1. [LingvaNex](https://lingvanex.com/products/) : Free translation application for all OS.
