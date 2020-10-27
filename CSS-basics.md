@@ -83,6 +83,45 @@ To generate a `<br>` effect within a `content` string you need :
 }
 ```
 
+### Disable a Click Event
+
+The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to pointer events
+
+```
+a[disabled],
+button[disabled] {
+    pointer-events: none;
+    cursor: auto;
+}
+```
+
+
+### Quotation marks for latin characters
+
+> _The language pseudo selector_ [`:lang`](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang) _is very useful for styling multi-lingual websites. It takkle the two first characters set in the parent HTML attribute (or meta) `lang` anywhere in the DOM structure. If any it reads all up to the (HTML5 required)_ `<html lang="fr-CA">` _declaration. The best of all, we don't need to replicate the DOM structure within our CSS alowing for a much cleaner stylesheet code._
+
+French and Spanish commonly use a different set opening/closing character for quotation marks: ` «&nbsp; `…` &nbsp;» ` instead of ` “ `…` ” `.
+
+```
+q {
+	&:before {
+		content: '\201c';
+	}
+	&:after {
+		content: '\201d';
+	}
+	&:lang(es),
+	&:lang(fr) {
+		&:before {
+			content: '\00ab\0020';
+		}
+		&:after {
+			content: '\0020\00bb';
+		}
+	}
+}
+```
+
 
 ### Shadow
 
@@ -152,31 +191,6 @@ button {
 }
 ```
 
-### Quotation marks for latin characters
-
-> _The language pseudo selector_ [`:lang`](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang) _is very useful for styling multi-lingual websites. It takkle the two first characters set in the parent HTML attribute (or meta) `lang` anywhere in the DOM structure. If any it reads all up to the (HTML5 required)_ `<html lang="fr-CA">` _declaration. The best of all, we don't need to replicate the DOM structure within our CSS alowing for a much cleaner stylesheet code._
-
-French and Spanish commonly use a different set opening/closing character for quotation marks: ` «&nbsp; `…` &nbsp;» ` instead of ` “ `…` ” `.
-
-```
-q {
-	&:before {
-		content: '\201c';
-	}
-	&:after {
-		content: '\201d';
-	}
-	&:lang(es),
-	&:lang(fr) {
-		&:before {
-			content: '\00ab\0020';
-		}
-		&:after {
-			content: '\0020\00bb';
-		}
-	}
-}
-```
 
 <p>&nbsp;</p>
 
