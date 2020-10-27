@@ -74,12 +74,12 @@ If you don't see the « _Open file location_ », try the follwing methods:
 ## Folder View Options
 
 1. Open a FILE EXPLORER window.
-2. Look for the VIEW tab, last on right of the other FILE EXPLORER MENU.
-3. From the FOLDER OPTION window, go to the 2nd tab, also named VIEW.
-4. From the Advanced settings:
-5. Under _Hiddeen files and folders_, ✅ choose _**Show hidden files, folders and drivers**_
-6. ❌ Uncheck _**Hide extensions for known file types**_
-7. ✅ Check _**Expand to open folder**_
+1. Look for the VIEW tab, last on right of the other FILE EXPLORER MENU.
+1. From the FOLDER OPTION window, go to the 2nd tab, also named VIEW.
+1. From the Advanced settings:
+1. Under _Hiddeen files and folders_, ✅ choose _**Show hidden files, folders and drivers**_
+1. ❌ Uncheck _**Hide extensions for known file types**_
+1. ✅ Check _**Expand to open folder**_
 
 <p>&nbsp;</p>
 
@@ -92,5 +92,6 @@ If you don't see the « _Open file location_ », try the follwing methods:
 # Microsoft Store
 
 1. [Mouse Locator](https://www.microsoft.com/en-ca/p/mouse-locator/9n09pqjf082q)
-2. [Pure Text](https://www.microsoft.com/en-ca/p/puretext/9pkjv6319qtl)
-3. [Wox launcher](https://github.com/Wox-launcher/Wox) : Fast task launcher (like Alfred) for Windows
+1. [Pure Text](https://www.microsoft.com/en-ca/p/puretext/9pkjv6319qtl)
+1. [Windows Scan](https://www.microsoft.com/store/productId/9WZDNCRFJ3PV)
+1. [Wox launcher](https://github.com/Wox-launcher/Wox) : Fast task launcher (like Alfred) for Windows
