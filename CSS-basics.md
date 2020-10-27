@@ -154,6 +154,7 @@ $cssTriangleDimension: 100px;
             border-left-width: ($cssTriangleDimension /2);
             border-right-width: ($cssTriangleDimension /2);
             border-bottom-width: $cssTriangleDimension;
+            // Set background-color
             border-bottom-color: red;
     }
     // Down
@@ -161,6 +162,7 @@ $cssTriangleDimension: 100px;
             border-left-width: ($cssTriangleDimension /2);
             border-right-width: ($cssTriangleDimension /2);
             border-top-width: $cssTriangleDimension;
+            // Set background-color
             border-top-color: green;
     }
     // Right
@@ -168,6 +170,7 @@ $cssTriangleDimension: 100px;
             border-top-width: ($cssTriangleDimension /2);
             border-bottom-width: ($cssTriangleDimension /2);
             border-left-width: $cssTriangleDimension;
+            // Set background-color
             border-left-color: orange;
     }
     // Left
@@ -175,6 +178,7 @@ $cssTriangleDimension: 100px;
             border-top-width: ($cssTriangleDimension /2);
             border-bottom-width: ($cssTriangleDimension /2);
             border-right-width: $cssTriangleDimension;
+            // Set background-color
             border-right-color: blue;
     }
 }
