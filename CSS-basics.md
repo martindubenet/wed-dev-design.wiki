@@ -88,8 +88,8 @@ To generate a `<br>` effect within a `content` string you need :
 The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to pointer events
 
 ```
-a[disabled],
-button[disabled] {
+.disabled,
+*[disabled] {
     pointer-events: none;
     cursor: auto;
 }
