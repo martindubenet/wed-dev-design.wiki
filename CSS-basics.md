@@ -32,36 +32,6 @@ selector {
 ```
 * https://sass-lang.com/documentation/at-rules/at-root
 
-### Shadow
-
-* https://css-tricks.com/snippets/css/css-box-shadow/
-
-```
-* {
-    box-shadow:   x  y  blurRadius  spreadRadius  hexColor;
-    text-shadow:  x  y  blurRadius  hexColor;
-}
-```
-
-### SVG fill vs Background-color
-
-Background-color property is supported for the `<svg>` tag itself. NOT for the child tags within the SVGs.
-To assign background colors SVGs use the `fill` property. This is supported for about any child tags within SVGs (ex: `<path class="any" fill="…"`)
-
-This works for inline SVG and JavaScript injected SVGs. **But NOT for CSS** ~{ background-image: url(*.svg) }~
-
-```
-svg.icon {
-	background-color: transparent;
-	//
-	path {
-		fill: Red;
-	}
-	.any {
-		fill: transparent;
-	}
-}
-```
 
 ### At media queries
 
@@ -97,6 +67,33 @@ svg.icon {
 * https://developers.google.com/web/updates/2014/01/Web-apps-that-talk-Introduction-to-the-Speech-Synthesis-API
 * https://cloud.google.com/speech-to-text/docs/best-practices
 * http://www.moreawesomeweb.com/demos/speech_translate.html
+
+
+### Break line within CSS content
+
+To generate a `<br>` effect within a `content` string you need :
+
+1. Set `white-space: pre;`.
+2. Use the escaping character `\A` as a break line character.
+
+```
+.css-text:after {
+    content: 'First row \A second row';
+    white-space: pre;
+}
+```
+
+
+### Shadow
+
+* https://css-tricks.com/snippets/css/css-box-shadow/
+
+```
+* {
+    box-shadow:   x  y  blurRadius  spreadRadius  hexColor;
+    text-shadow:  x  y  blurRadius  hexColor;
+}
+```
 
 
 ### Shapes
@@ -143,19 +140,6 @@ $cssTriangleDimension: 100px;
 }
 ```
 
-### CSS content
-
-To generate a `<br>` effect within a `content` string you need :
-
-1. Set `white-space: pre;`.
-2. Use the escaping character `\A` as a break line character.
-
-```
-.css-text:after {
-    content: 'First row \A second row';
-    white-space: pre;
-}
-```
 
 ### Remove glowing on clicked controls in Chrome (and Webkit)
 
@@ -168,7 +152,7 @@ button {
 }
 ```
 
-### The latin quotation marks
+### Quotation marks for latin characters
 
 > _The language pseudo selector_ [`:lang`](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang) _is very useful for styling multi-lingual websites. It takkle the two first characters set in the parent HTML attribute (or meta) `lang` anywhere in the DOM structure. If any it reads all up to the (HTML5 required)_ `<html lang="fr-CA">` _declaration. The best of all, we don't need to replicate the DOM structure within our CSS alowing for a much cleaner stylesheet code._
 
@@ -190,6 +174,28 @@ q {
 		&:after {
 			content: '\0020\00bb';
 		}
+	}
+}
+```
+
+<p>&nbsp;</p>
+
+## SVG fill vs Background-color
+
+Background-color property is supported for the `<svg>` tag itself. NOT for the child tags within the SVGs.
+To assign background colors SVGs use the `fill` property. This is supported for about any child tags within SVGs (ex: `<path class="any" fill="…"`)
+
+This works for inline SVG and JavaScript injected SVGs. **But NOT for CSS** ~{ background-image: url(*.svg) }~
+
+```
+svg.icon {
+	background-color: transparent;
+	//
+	path {
+		fill: Red;
+	}
+	.any {
+		fill: transparent;
 	}
 }
 ```
