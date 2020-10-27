@@ -135,13 +135,14 @@ q {
 ```
 
 
-### Shapes
+### Triangle shapes
 
 * https://css-tricks.com/the-shapes-of-css/
 
 ```
 // var
 $cssTriangleDimension: 100px;
+
 // style
 .css-triangle {
     width: 0;
