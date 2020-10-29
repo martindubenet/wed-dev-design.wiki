@@ -208,18 +208,7 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 }
 ```
 
-### Background-image size
-
-```
-@mixin bgSize ($scale_X: 100%, $scale_Y: auto) {
-    -webkit-background-size: $scale_X $scale_Y;
-    -moz-background-size: $scale_X $scale_Y;
-    -o-background-size: $scale_X $scale_Y;
-    background-size: $scale_X $scale_Y;
-}
-```
-
-### FontAwesome icon dimensions
+### Dimensions shorthand
 
 ```
 @mixin dimensions ($width: 1px, $height: 1px ) {
