@@ -1,3 +1,20 @@
+Useful SASS mixin for _FA_ icons
+
+```
+// pigments for .fa:before:hover
+@mixin linkIconColor_hover ( $colorBase, $colorHover ) {
+    &:before {
+        color: $colorBase;
+    }
+
+    &:hover, &:focus {
+        &:before {
+            color: $colorHover;
+        }
+    }
+}
+```
+
 ## FontAwesome utility classes for Atomic CSS
 
 Add the following CSS class within the DOM of the document to style it according to [FontAwesome styling librairy](https://fontawesome.com/how-to-use/on-the-web/styling).
