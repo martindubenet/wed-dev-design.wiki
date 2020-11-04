@@ -1,9 +1,13 @@
 ## Plugins
 
-### [WebPShop](https://developers.google.com/speed/webp/docs/webpshop) (`*.webp`) file format
+### Dealing with the WebPShop (`*.webp`) file format
 
-1. Plugin for Photoshop : https://github.com/webmproject/WebPShop
-1. For converting Google's `.webp` file format : http://telegraphics.com.au/sw/product/WebPFormat
+For converting Google's `.webp` file format go here : http://telegraphics.com.au/sw/product/WebPFormat.
+
+#### Install the plugin for Photoshop
+
+1. Get the link to the `*.8bi` file on this page : https://github.com/webmproject/WebPShop
+1. Install it following these instructions : https://developers.google.com/speed/webp/docs/webpshop#windows_installation_steps
 
 <p>&nbsp;</p>
 
