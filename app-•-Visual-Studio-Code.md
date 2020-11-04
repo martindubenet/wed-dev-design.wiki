@@ -6,9 +6,9 @@
 
 [Keyboard Shortcuts Reference](https://code.visualstudio.com/docs/customization/keybindings#_keyboard-shortcuts-reference)
 
-* Windows: <https://go.microsoft.com/fwlink/?linkid=832145>
-* Mac OS : <https://go.microsoft.com/fwlink/?linkid=832143>
-* Linux: <https://go.microsoft.com/fwlink/?linkid=832144>
+1. Windows: <https://go.microsoft.com/fwlink/?linkid=832145>
+1. Mac OS : <https://go.microsoft.com/fwlink/?linkid=832143>
+1. Linux: <https://go.microsoft.com/fwlink/?linkid=832144>
 
 
 | (en-US) key combination | Comments | Logitech K800 fr-CA |
@@ -64,74 +64,78 @@ From top menu bar: File > Preferences > Settings
 
 > _To install an extension use the shortcut_ **Ctrl**+**Shift**+**P**.
 
-* [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
-* [AutoFileName](https://marketplace.visualstudio.com/items?itemName=JerryHong.autofilename)
-* [beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
-* [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
-* [Bootstrap 3 Snippets](https://marketplace.visualstudio.com/items?itemName=wcwhitehead.bootstrap-3-snippets)
-* [browserSync plugin](https://marketplace.visualstudio.com/items?itemName=jeremyrajan.browsersync) requires [BrowserSync script](https://www.browsersync.io) installed globally.
-* [Class autocomplete for HTML](https://marketplace.visualstudio.com/items?itemName=AESSoft.aessoft-class-autocomplete)
-* [Change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : Switch to/from Lowercase, Uppercase, Chamelcase, etc.
-* [Color Info](https://marketplace.visualstudio.com/items?itemName=bierner.color-info)
-* [CSS in JS](https://marketplace.visualstudio.com/items?itemName=paulmolluzzo.convert-css-in-js)
-* [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) : Debug your JavaScript code in the Google Chrome browser.
-* [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple) : Directly _Open_, _Edit_ and _Save_ files live on the server.
-* [gettext](https://marketplace.visualstudio.com/items?itemName=mrorz.language-gettext) : Adds syntax highlight to `.po`, `.pot` and `.potx` files.
-* [HEX-to-RGBA](https://marketplace.visualstudio.com/items?itemName=dakshmiglani.hex-to-rgba) : Allows designers to easily convert selected Hex Code to RGBA on VSCode.
-* [Highlight Matching Tag](https://marketplace.visualstudio.com/items?itemName=vincaslt.highlight-matching-tag)
-* [HTML Boilerplate](https://marketplace.visualstudio.com/items?itemName=sidthesloth.html5-boilerplate)
-* [HTML CSS Support](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css)
-* [HTMLHint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint)
-* [jQUery Code Snippets](https://marketplace.visualstudio.com/items?itemName=donjayamanne.jquerysnippets)
-* [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
-* [npm Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.npm-intellisense)
-* [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
-* [Placeholder Images](https://marketplace.visualstudio.com/items?itemName=JakeWilson.vscode-placeholder-images)
-* [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server)
-* [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
-* [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
+1. [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
+1. [AutoFileName](https://marketplace.visualstudio.com/items?itemName=JerryHong.autofilename)
+1. [beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
+1. [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
+1. [Bootstrap 3 Snippets](https://marketplace.visualstudio.com/items?itemName=wcwhitehead.bootstrap-3-snippets)
+1. [browserSync plugin](https://marketplace.visualstudio.com/items?itemName=jeremyrajan.browsersync) requires [BrowserSync script](https://www.browsersync.io) installed globally.
+1. [Class autocomplete for HTML](https://marketplace.visualstudio.com/items?itemName=AESSoft.aessoft-class-autocomplete)
+1. [Change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : Switch to/from Lowercase, Uppercase, Chamelcase, etc.
+1. [Color Info](https://marketplace.visualstudio.com/items?itemName=bierner.color-info)
+1. [CSS in JS](https://marketplace.visualstudio.com/items?itemName=paulmolluzzo.convert-css-in-js)
+1. [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) : Debug your JavaScript code in the Google Chrome browser.
+1. [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple) : Directly _Open_, _Edit_ and _Save_ files live on the server.
+1. [gettext](https://marketplace.visualstudio.com/items?itemName=mrorz.language-gettext) : Adds syntax highlight to `.po`, `.pot` and `.potx` files.
+1. [HEX-to-RGBA](https://marketplace.visualstudio.com/items?itemName=dakshmiglani.hex-to-rgba) : Allows designers to easily convert selected Hex Code to RGBA on VSCode.
+1. [Highlight Matching Tag](https://marketplace.visualstudio.com/items?itemName=vincaslt.highlight-matching-tag)
+1. [HTML Boilerplate](https://marketplace.visualstudio.com/items?itemName=sidthesloth.html5-boilerplate)
+1. [HTML CSS Support](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css)
+1. [HTMLHint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint)
+1. [jQUery Code Snippets](https://marketplace.visualstudio.com/items?itemName=donjayamanne.jquerysnippets)
+1. [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
+1. [npm Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.npm-intellisense)
+1. [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
+1. [Placeholder Images](https://marketplace.visualstudio.com/items?itemName=JakeWilson.vscode-placeholder-images)
+1. [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server)
+1. [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
+1. [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
 
 ### CSS preprocessors
 
 Visual Studio Code has built-in support for editing style sheets in CSS `.css`, SCSS `.scss` and Less `.less`. In addition, you can install an extension for greater functionality and/or [transpiling Sass and Less into CSS](https://code.visualstudio.com/docs/languages/css#_transpiling-sass-and-less-into-css).
 
-* [Less IntelliSense](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-less)
-* [Live SASS Compiler](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass) — _See the **Workspace Settings** above_.
-* [Sass Variables Helper](https://marketplace.visualstudio.com/items?itemName=Nkzq.sass-variables-helper)
+1. [Less IntelliSense](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-less)
+1. [Live SASS Compiler](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass) — _See the **Workspace Settings** above_.
+1. [Sass Variables Helper](https://marketplace.visualstudio.com/items?itemName=Nkzq.sass-variables-helper)
+
+### Design system
+
+1. [Adobe XD for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=Adobe.xd&ssr=false#overview)
 
 ### Text editing
 
-* [change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : `[F1]` > `Change case` ... `Lower` (minuscules) _or_ `Upper` (majuscules).
+1. [change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : `[F1]` > `Change case` ... `Lower` (minuscules) _or_ `Upper` (majuscules).
 
 ### Source control
 
 #### Git
 
-* [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
-* [Git Project Manager](https://marketplace.visualstudio.com/items?itemName=felipecaputo.git-project-manager)
-* [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+1. [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
+1. [Git Project Manager](https://marketplace.visualstudio.com/items?itemName=felipecaputo.git-project-manager)
+1. [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 
 #### TFS
 
-* [Visual Studio Team Services](https://marketplace.visualstudio.com/items?itemName=ms-vsts.team)
+1. [Visual Studio Team Services](https://marketplace.visualstudio.com/items?itemName=ms-vsts.team)
 
 ### Programming languages
 
 #### Java
 
-* [Language Support for Java™ by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.java)
+1. [Language Support for Java™ by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.java)
 
 #### PHP
 
-* [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
-* [Twig](https://marketplace.visualstudio.com/items?itemName=whatwedo.twig)
+1. [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
+1. [Twig](https://marketplace.visualstudio.com/items?itemName=whatwedo.twig)
 
 
 ### To develop on local server
 
 #### Simple HTML pages
 
-* [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+1. [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 
 #### PHP
 ```
@@ -143,8 +147,8 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 }
 ```
 
-* [PHP Server](https://marketplace.visualstudio.com/items?itemName=brapifra.phpserver)
-* [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
+1. [PHP Server](https://marketplace.visualstudio.com/items?itemName=brapifra.phpserver)
+1. [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
 
 ```
 {
@@ -153,14 +157,14 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 }
 ```
 
-* [Wordpress Snippet](https://marketplace.visualstudio.com/items?itemName=tungvn.wordpress-snippet)
+1. [Wordpress Snippet](https://marketplace.visualstudio.com/items?itemName=tungvn.wordpress-snippet)
 
 
 
 #### ASP.NET
 
-* [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
-* [IIS Express](https://marketplace.visualstudio.com/items?itemName=warren-buckley.iis-express)
+1. [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
+1. [IIS Express](https://marketplace.visualstudio.com/items?itemName=warren-buckley.iis-express)
 
 ## Extension Settings
 
