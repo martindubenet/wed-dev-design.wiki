@@ -26,6 +26,14 @@
 
 * Video presentation: [Announcement: Adobe XD extensions for Visual Studio Code and Design System Packages (DSP)](https://vimeo.com/466431987)
 * [**Design System Package (_DSP_)**](https://github.com/AdobeXD/design-system-package-dsp) on GitHub
+   * [Spectrum](https://spectrum.adobe.com/) is a design system build as a Adobe XD DSP demo : https://spectrum.adobe.com/
+      * https://opensource.adobe.com/spectrum-css/
+      * https://react-spectrum.adobe.com/react-spectrum/index.html
+* Compatible with:
+   * https://www.knapsack.cloud/
+   * https://draculatheme.com/ui
+   * https://specifyapp.com/
+
 
 More about Adobe's design systems
 
