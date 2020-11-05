@@ -24,7 +24,9 @@
 
 ### Adobe XD Design System Package
 
-Video presentation: [Announcement: Adobe XD extension for Visual Studio Code and Design System Packages (DSP)](https://vimeo.com/466431987)
+* Video presentation: [Announcement: Adobe XD extensions for Visual Studio Code and Design System Packages (DSP)](https://vimeo.com/466431987)
+* [**Design System Package (_DSP_)**](https://github.com/AdobeXD/design-system-package-dsp) on GitHub
 
-* [Design Systems with Creative Cloud Libraries](https://helpx.adobe.com/ca/xd/help/design-systems.html)
-* [Design System Package (_DSP_)](https://github.com/AdobeXD/design-system-package-dsp)
+More about Adobe's design systems
+
+* How to use [Design Systems with Creative Cloud Libraries](https://helpx.adobe.com/ca/xd/help/design-systems.html) when working as a creative team member.
