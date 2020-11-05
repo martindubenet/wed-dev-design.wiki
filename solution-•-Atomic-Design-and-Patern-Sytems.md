@@ -19,3 +19,7 @@
 1. ### [Fractal](/frctl/fractal)
 1. ### [PaternLab Node](/pattern-lab/patternlab-node)
    * https://patternlab.io/docs/starterkits/
+
+## Design Systems
+
+1. [Design Systems with Creative Cloud Libraries](https://helpx.adobe.com/ca/xd/help/design-systems.html)
