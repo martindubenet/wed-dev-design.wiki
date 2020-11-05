@@ -1,7 +1,9 @@
 # Useful links
 
 1. Adobe Cloud Server Status : https://status.adobe.com/
-1. Adobe XD plugin for Microsoft Visual Studio Code : https://marketplace.visualstudio.com/items?itemName=Adobe.xd
+1. Adobe XD plugins for [**Microsoft Visual Studio Code**](https://github.com/martindubenet/wed-dev/wiki/app-%E2%80%A2-Visual-Studio-Code) : 
+   * [Adobe XD Extension for VS Code](https://marketplace.visualstudio.com/items?itemName=Adobe.xd)
+   * [Bootstrap 5 DSP for the Adobe XD Extension for VS Code](https://foxbox.com/blog/adobe-xd-vs-code-bootstrap-dsp/)
 1. Youtube [Adobe Creative Cloud : Adobe XD](https://www.youtube.com/user/AdobeCreativeCloud/search?query=adobe+xd)
 1. [XdrResources.co](https://xdresources.co/)
 
