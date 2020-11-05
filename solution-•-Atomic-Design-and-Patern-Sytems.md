@@ -14,12 +14,17 @@
 | **Pages** | A unique page that as it’s own mockup or specifications | Homepage — Contact us — 404 Error — Legal terms of usage and/or privacy statements |
 
 
-## Patern Systems
+### Atomic Patern Systems
 
-1. ### [Fractal](/frctl/fractal)
-1. ### [PaternLab Node](/pattern-lab/patternlab-node)
+* #### [Fractal](/frctl/fractal)
+* #### [PaternLab Node](/pattern-lab/patternlab-node)
    * https://patternlab.io/docs/starterkits/
 
-## Design Systems
+## Other Design Systems
 
-1. [Design Systems with Creative Cloud Libraries](https://helpx.adobe.com/ca/xd/help/design-systems.html)
+### Adobe XD Design System Package
+
+Video presentation: [Announcement: Adobe XD extension for Visual Studio Code and Design System Packages (DSP)](https://vimeo.com/466431987)
+
+* [Design Systems with Creative Cloud Libraries](https://helpx.adobe.com/ca/xd/help/design-systems.html)
+* [Design System Package (_DSP_)](https://github.com/AdobeXD/design-system-package-dsp)
