@@ -3,6 +3,7 @@
 1. Adobe Cloud Server Status : https://status.adobe.com/
 1. Adobe XD **_Design System Packages_ (DSP)** :
    * [Design Systems with Creative Cloud Libraries](https://helpx.adobe.com/ca/xd/help/design-systems.html)
+   * [Announcement of Adobe XD extensions for Visual Studio Code and Design System Packages (DSP)](https://vimeo.com/466431987)
 1. Adobe XD plugins for [**Microsoft Visual Studio Code**](https://github.com/martindubenet/wed-dev/wiki/app-%E2%80%A2-Visual-Studio-Code) : 
    * [Adobe XD Extension for VS Code](https://marketplace.visualstudio.com/items?itemName=Adobe.xd)
    * [Bootstrap 5 DSP for the Adobe XD Extension for VS Code](https://foxbox.com/blog/adobe-xd-vs-code-bootstrap-dsp/)
