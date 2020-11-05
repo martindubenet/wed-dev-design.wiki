@@ -102,6 +102,8 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 ### Design system
 
 1. [Adobe XD for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=Adobe.xd&ssr=false#overview)
+   * [**Design System Package (_DSP_)**](https://github.com/AdobeXD/design-system-package-dsp) on GitHub
+      * [Bootstrap 5 DSP for the Adobe XD Extension for VS Code](https://foxbox.com/blog/adobe-xd-vs-code-bootstrap-dsp/)
 
 ### Text editing
 
