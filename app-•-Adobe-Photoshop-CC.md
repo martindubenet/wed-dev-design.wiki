@@ -71,7 +71,7 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 
 ## Tips and Tricks
 
-## Select hair
+### Select and mask hair
 
 ![4 steps to REFINE SELECT hair](https://i.imgur.com/mlC7kVO.gif)
 
