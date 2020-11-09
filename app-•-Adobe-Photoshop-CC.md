@@ -1,6 +1,7 @@
 ## Hidden shortcuts
 
-1. `[Ctrl]+[J]` : Duplicate selected layer.
+1. `[Ctrl]+[J]` = Duplicate selected layer.
+1. `[Ctrl]+[Alt]+[Shift]+[e]` = Merge all selected layers into one new layer.
 
 <p>&nbsp;</p>
 
