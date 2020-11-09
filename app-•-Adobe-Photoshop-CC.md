@@ -1,3 +1,9 @@
+## Hidden shortcuts
+
+1. `[Ctrl]+[J]` : Duplicate selected layer.
+
+<p>&nbsp;</p>
+
 ## Plugins
 
 ### Dealing with the WebPShop (`*.webp`) file format
@@ -68,6 +74,8 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 1. From the contextual menu options, choose « **Replace Swatches...** ».
 1. Load the « _No_Swatches.aco_ » file that you downloaded at step 1 (above).
 1. This should clear all thw swatches and leave you with only the black color.
+
+<p>&nbsp;</p>
 
 ## Tips and Tricks
 
