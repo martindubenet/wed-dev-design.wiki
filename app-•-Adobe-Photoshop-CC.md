@@ -2,6 +2,8 @@
 
 1. `[Ctrl]+[J]` = Duplicate selected layer.
 1. `[Ctrl]+[Alt]+[Shift]+[e]` = Merge all selected layers into one new layer.
+1. `[Ctrl]+[Shift]+[F]` = Fade Smart Sharpen.
+
 
 <p>&nbsp;</p>
 
@@ -80,6 +82,8 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 
 ## Tips and Tricks
 
+For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you to use it immediately after applying a brush or filter. If you do anything else this option is disabled and appears as grayed out.
+
 ### Select and mask hair
 
 > _This method is available since Photoshop CC 2021. See the_ [original tutorial here](https://helpx.adobe.com/ca/photoshop/how-to/select-hair.html).
@@ -90,3 +94,19 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 1. From the top toolbar, click on the « **Select and Mask** » button,
 1. From the left toolbar, click on the « **Refine Edge Brush Tool** » button `[R]`,
 1. From the top toolbar again, click on the « **Refine Hair** » button.
+
+### Transform a picture in an illustration
+
+> _See the_ [original youtube tutorial here](https://www.youtube.com/watch?v=EKUfujkx_MU)
+
+1. **If** you have multiple layers, merge them as one layer.
+1. Duplicate the layer,
+1. New layer mode : **Hard light**,
+1. Apply the **High Pass** filter on it : Filter > Other > High Pass,
+1. Select both layers and merge them as one new layer : `[Ctrl]+[Alt]+[Shift]+[e]`,
+1. Apply the **Diffuse** filter on this new (3rd) layer : Filter > Stylize > Diffuse,
+1. From within the _Diffuse_ window, selec the mode **Anisotropic**,
+1. Make sure you're view your image at a **100% zoom** level then open the **Smart Sharpen** filter window : Filter > Sharpen > Smart Sharpen,
+1. Adjust the **amount** to eliminate the blurring on the image,
+1. Now we remove some of that sharpening by going to : Edit > Fade Smart Sharpen `[Ctrl]+[Shift]+[F]`,
+1. 
