@@ -109,7 +109,8 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
    1. Select the mode **Anisotropic**,
    1. Click OK.
 1. Make sure you're view your image at a **100% zoom** level then open the **Smart Sharpen** filter window : Filter > Sharpen > Smart Sharpen,
-1. Adjust the **amount** to eliminate the blurring on the image,
+   1. Adjust the **amount** to eliminate the blurring on the image,
+   1. Click OK.
 1. Now we remove some of that sharpening by going to : Edit > Fade Smart Sharpen `[Ctrl]+[Shift]+[F]`,
 1. From within the **Fade** option window,
    1. Change the **mode** from Normal to **Overlay**,
