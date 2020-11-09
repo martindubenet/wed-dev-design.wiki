@@ -51,20 +51,31 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 ![Auto-select](https://i.stack.imgur.com/3Ms4U.png)
 
 1. Select a layer and press the _(shortcut)_ `[V]` on your keyboard to get the « **_Move_** » tool.
-2. From the « _Move_ » tool's Options Bar, above the artboard, [uncheck the "**_Auto-select_**" option](https://graphicdesign.stackexchange.com/questions/60570/how-to-select-a-layer-in-photoshop-by-clicking-on-layer-content).
+1. From the « _Move_ » tool's Options Bar, above the artboard, [uncheck the "**_Auto-select_**" option](https://graphicdesign.stackexchange.com/questions/60570/how-to-select-a-layer-in-photoshop-by-clicking-on-layer-content).
 
 ### Stop « _Save For Web_ » tool to rename the files by adding hyphen
 
 1. Open any file in Photoshop then do a « **_Save For Web_** » action.
-2. From the « _Save For Web_ » window click on the **micro menu button** next to « _Preset_ ».
-3. From this dropdown menu, choose the **« _Edit Output Settings_ » option** (last).
-4. From the « _Output Settings_ » window, from the second (2nd) dropdown menu, select the **« _Saving Files_ » option**.
-5. From the « _Filename Compatibility_ » options **UNcheck the « _Unix_ » option** (last checkbox on the right).
+1. From the « _Save For Web_ » window click on the **micro menu button** next to « _Preset_ ».
+1. From this dropdown menu, choose the **« _Edit Output Settings_ » option** (last).
+1. From the « _Output Settings_ » window, from the second (2nd) dropdown menu, select the **« _Saving Files_ » option**.
+1. From the « _Filename Compatibility_ » options **UNcheck the « _Unix_ » option** (last checkbox on the right).
 
 ### Clear all « _Unsued Swatches_ »
 
 1. Download an empty set of Swatches : Available from [Dodona's blog post here](https://dodona.wordpress.com/2008/11/17/how-do-i-clear-my-color-swatches-in-photoshop-cs3/)
-2. Go to Photoshop, click the contextual (burger) menu from the right corner of the Swatches window.
-3. From the contextual menu options, choose « **Replace Swatches...** ».
-4. Load the « _No_Swatches.aco_ » file that you downloaded at step 1 (above).
-5. This should clear all thw swatches and leave you with only the black color.
+1. Go to Photoshop, click the contextual (burger) menu from the right corner of the Swatches window.
+1. From the contextual menu options, choose « **Replace Swatches...** ».
+1. Load the « _No_Swatches.aco_ » file that you downloaded at step 1 (above).
+1. This should clear all thw swatches and leave you with only the black color.
+
+## Tips and Tricks
+
+## Select hair
+
+![4 steps to REFINE SELECT hair](https://imgur.com/mlC7kVO)
+
+1. From main nemu click « **SELECT** », then « **Select and Mask** » option `[Ctrl]+[Alt]+[R]`,
+1. From the top toolbar, click on the « **Select and Mask** » button,
+1. From the left toolbar, click on the « **Refine Edge Brush Tool** » button `[R]`,
+1. From the top toolbar again, click on the « **Refine Hair** » button.
