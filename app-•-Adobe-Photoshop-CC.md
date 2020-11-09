@@ -73,6 +73,8 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 
 ### Select and mask hair
 
+> _This method is available since Photoshop CC 2021. See the_ [original tutorial here](https://helpx.adobe.com/ca/photoshop/how-to/select-hair.html).
+
 ![4 steps to REFINE SELECT hair](https://i.imgur.com/mlC7kVO.gif)
 
 1. From main nemu click « **SELECT** », then « **Select and Mask** » option `[Ctrl]+[Alt]+[R]`,
