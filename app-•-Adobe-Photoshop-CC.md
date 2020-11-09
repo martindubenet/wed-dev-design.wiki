@@ -105,8 +105,19 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
 1. Apply the **High Pass** filter on it : Filter > Other > High Pass,
 1. Select both layers and merge them as one new layer : `[Ctrl]+[Alt]+[Shift]+[e]`,
 1. Apply the **Diffuse** filter on this new (3rd) layer : Filter > Stylize > Diffuse,
-1. From within the _Diffuse_ window, selec the mode **Anisotropic**,
+1. From within the _Diffuse_ option window, 
+   1. Select the mode **Anisotropic**,
+   1. Click OK.
 1. Make sure you're view your image at a **100% zoom** level then open the **Smart Sharpen** filter window : Filter > Sharpen > Smart Sharpen,
 1. Adjust the **amount** to eliminate the blurring on the image,
 1. Now we remove some of that sharpening by going to : Edit > Fade Smart Sharpen `[Ctrl]+[Shift]+[F]`,
-1. 
+1. From within the **Fade** option window,
+   1. Change the **mode** from Normal to **Overlay**,
+   1. Change the **Opacity** value from 100% down to **_about_ 50%**,
+   1. Click OK.
+1. Apply a **Surface Blur** to it : Filter > Blur > Surface Blur,
+1. From the **Surface Blur** option window, (_whatever value you chose try keeping a ratio of radius been 1/3 of the threshold_).
+   1. Radius **_about_ 5** pixels,
+   1. Threshold **_about_ 15** levels,
+   1. Click OK.
+1. _Done!_
