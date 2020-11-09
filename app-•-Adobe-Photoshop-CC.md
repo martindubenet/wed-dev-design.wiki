@@ -73,7 +73,7 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 
 ## Select hair
 
-![4 steps to REFINE SELECT hair](https://imgur.com/mlC7kVO)
+![4 steps to REFINE SELECT hair](https://i.imgur.com/mlC7kVO.gif)
 
 1. From main nemu click « **SELECT** », then « **Select and Mask** » option `[Ctrl]+[Alt]+[R]`,
 1. From the top toolbar, click on the « **Select and Mask** » button,
