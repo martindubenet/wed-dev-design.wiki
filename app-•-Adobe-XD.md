@@ -25,8 +25,14 @@
 
 ### Components design
 
-1. Shortcut : Windows `[Ctrl]`+`[K]`.
-1. Youtube tutorial released on May 2019 on how to [use **Components** within Adobe XD](https://www.youtube.com/watch?v=PCICHoZDxhM).
+Components are comment modules that are reused within your document. But they offer the advantage of also been usable from other documents via your shared **Adobe CC Libray**. This advantage makes _Components_ the feature to use **for building Design Systems**.
+
+> _Youtube tutorial released on May 2019 on how to_ [use **Components** within Adobe XD](https://www.youtube.com/watch?v=PCICHoZDxhM).
+
+1. Select by layer -OR- select elements with the mouse,
+1. Group them : Windows `[Ctrl]`+`[G]`,
+1. In the layers view, double click on the new Group and rename it,
+1. Make Component : Windows `[Ctrl]`+`[K]`.
 
 ### Resizing or Editing SVG image within Adobe XD
 
