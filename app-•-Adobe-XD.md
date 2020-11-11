@@ -1,6 +1,6 @@
 ## Components design
 
-Components are comment modules that are reused within your document. But they offer the advantage of also been usable from other documents via your shared **Adobe CC Libray**. This advantage makes _Components_ the feature to use **for building Design Systems**.
+Components are comment modules that are reused within your document. But they offer the advantage of also been usable from other documents via your shared **Adobe CC Libray**. This advantage makes _Components_ the feature to use **for building [Design Systems](https://github.com/martindubenet/wed-dev/wiki/solution-%E2%80%A2-Atomic-Design-and-Patern-Sytems)**.
 
 > _Youtube tutorial released on May 2019 on how to_ [use **Components** within Adobe XD](https://www.youtube.com/watch?v=PCICHoZDxhM).
 
@@ -10,7 +10,7 @@ Components are comment modules that are reused within your document. But they of
 1. From the same selected folder **_Make Component_** `[Ctrl]+[K]`,
 1. Now if you switch to the **_Libraries_ view** `[Ctrl]+[Shift]+[Y]`, this new component is listed under « _Components_ ».
 
-### Useful ressources for _Design Systems_
+### Useful ressources for [Design Systems](https://github.com/martindubenet/wed-dev/wiki/solution-%E2%80%A2-Atomic-Design-and-Patern-Sytems)
 
 1. Adobe Cloud Server Status : https://status.adobe.com/
 1. Adobe XD **_Design System Packages_ (DSP)** :
