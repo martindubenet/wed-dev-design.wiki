@@ -16,8 +16,8 @@
 
 ### Atomic Patern Systems
 
-* #### [Fractal](/frctl/fractal)
-* #### [PaternLab Node](/pattern-lab/patternlab-node)
+* [**Fractal**](/frctl/fractal)
+* [**PaternLab Node**](/pattern-lab/patternlab-node)
    * https://patternlab.io/docs/starterkits/
 
 ## Other Design Systems
