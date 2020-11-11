@@ -1,4 +1,4 @@
-## Atomic Design
+## Atomic Design System
 
 « _Atomic Design_ » is about coming up with a consistent taxonomy, finding a grouping principle for an intrinsic elements based on the different extrinsic types of dependencies.
 
