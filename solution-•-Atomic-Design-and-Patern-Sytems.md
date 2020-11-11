@@ -14,7 +14,7 @@
 | **Pages** | A unique page that as it’s own mockup or specifications | Homepage — Contact us — 404 Error — Legal terms of usage and/or privacy statements |
 
 
-### Atomic Patern Systems
+### _Atomic Patern Systems_ solutions
 
 * [**Fractal**](/frctl/fractal)
 * [**PaternLab Node**](/pattern-lab/patternlab-node)
