@@ -52,13 +52,7 @@ Components are comment modules that are reused within your document. But they of
 ### Resolve issue with « [~Adobe XD not launching on Windows 10~](https://forums.adobe.com/thread/2283870) »
 
 > _This bug is fixed since late 2019_
-
-1. Uninstall XD.
-1. Quit Creative Cloud Desktop
-1. Go in Windows Task manager app and kill all related processes.
-1. Delete temp files by going to _**run**_ `(Win+r)`, then `%temp%`
-1. Delete the folder « **Adobe XD** » from  `C:\Program Files\Common Files\Adobe`
-1. Restart computer.
-1. Install XD.
-
-https://helpx.adobe.com/creative-cloud/kb/cc-cleaner-tool-installation-problems.html
+>
+> `#1.` Uninstall XD, ➥ `#2.` Quit Creative Cloud Desktop, ➥ `#3.` Go in Windows Task manager app and kill all related processes, ➥ `#4.` Delete temp files by going to _**run**_ `(Win+r)`, then `%temp%`, ➥ `#5.` Delete the folder « **Adobe XD** » from  `C:\Program Files\Common Files\Adobe`, ➥ `#6.` Restart computer, ➥ `#7.` Install XD.
+>
+> https://helpx.adobe.com/creative-cloud/kb/cc-cleaner-tool-installation-problems.html
