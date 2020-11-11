@@ -5,9 +5,10 @@ Components are comment modules that are reused within your document. But they of
 > _Youtube tutorial released on May 2019 on how to_ [use **Components** within Adobe XD](https://www.youtube.com/watch?v=PCICHoZDxhM).
 
 1. Select by layer -OR- select elements with the mouse,
-1. Group them : Windows `[Ctrl]`+`[G]`,
-1. In the layers view, double click on the new Group and rename it,
-1. Make Component : Windows `[Ctrl]`+`[K]`.
+1. Group them : `[Ctrl]+[G]`,
+1. In the _Layers_ view `[Ctrl]+[Y]`, double click on the new Group and rename it,
+1. Make Component : Windows `[Ctrl]+[K]`,
+1. Now if you switch to the _Libraries_ view `[Ctrl]+[Shift]+[Y]`, this new component is listed under « _Components_ ».
 
 ### Useful ressources for _Design Systems_
 
