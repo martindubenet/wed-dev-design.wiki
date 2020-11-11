@@ -97,7 +97,7 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
 
 ### Transform a picture in an illustration
 
-#### The old way
+#### Cartooning method 1
 
 > _See the_ [original youtube tutorial here](https://www.youtube.com/watch?v=EKUfujkx_MU)
 
@@ -119,7 +119,7 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
    * Threshold **_about_ 15** levels — Then click _OK_.
 1. _Done!_
 
-#### Using the Poster Edge
+#### Cartooning method 2
 
 > _Youtube tutorial_ [here](https://youtu.be/e_654r3-RDw)
 
