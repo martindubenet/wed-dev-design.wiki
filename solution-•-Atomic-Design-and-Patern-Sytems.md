@@ -24,6 +24,8 @@
 
 ### [Adobe XD](https://github.com/martindubenet/wed-dev/wiki/app-%E2%80%A2-Adobe-XD) Design System Package
 
+Adobe’s design systems relies on **_Fonts_**, **_Tokens_** _and_ **_Components_** instead of the _Atomic_ nomenclature.
+
 * Video presentation: [Announcement: Adobe XD extensions for Visual Studio Code and Design System Packages (DSP)](https://vimeo.com/466431987)
 * [**Design System Package (_DSP_)**](https://github.com/AdobeXD/design-system-package-dsp) on GitHub
    * [Spectrum](https://spectrum.adobe.com/) is a design system build as a Adobe XD DSP demo : https://spectrum.adobe.com/
