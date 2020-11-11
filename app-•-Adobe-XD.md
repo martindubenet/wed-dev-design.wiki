@@ -1,4 +1,15 @@
-# Useful links
+## Components design
+
+Components are comment modules that are reused within your document. But they offer the advantage of also been usable from other documents via your shared **Adobe CC Libray**. This advantage makes _Components_ the feature to use **for building Design Systems**.
+
+> _Youtube tutorial released on May 2019 on how to_ [use **Components** within Adobe XD](https://www.youtube.com/watch?v=PCICHoZDxhM).
+
+1. Select by layer -OR- select elements with the mouse,
+1. Group them : Windows `[Ctrl]`+`[G]`,
+1. In the layers view, double click on the new Group and rename it,
+1. Make Component : Windows `[Ctrl]`+`[K]`.
+
+### Useful ressources for _Design Systems_
 
 1. Adobe Cloud Server Status : https://status.adobe.com/
 1. Adobe XD **_Design System Packages_ (DSP)** :
@@ -11,7 +22,9 @@
 1. Youtube [Adobe Creative Cloud : Adobe XD](https://www.youtube.com/user/AdobeCreativeCloud/search?query=adobe+xd)
 1. [XdrResources.co](https://xdresources.co/)
 
-### Plugins
+<p>&nbsp;</p>
+
+## Plugins
 
 > For XD to know your plugin exists, you'll need to put it in a certain folder on your computer and give it a name. On this page, you can learn where plugins are stored on your machine.
 > * Windows : `C:\Users\%USERNAME%\AppData\Local\Packages\Adobe.CC.XD_adky2gkssdxte\LocalState\`
@@ -21,18 +34,9 @@
 1. [Maps generator](https://github.com/boopeshmahendran/AdobeXD-maps/)
 1. [VizzyCharts](https://www.vizzycharts.com/)
 
-# Tips and tricks
+<p>&nbsp;</p>
 
-### Components design
-
-Components are comment modules that are reused within your document. But they offer the advantage of also been usable from other documents via your shared **Adobe CC Libray**. This advantage makes _Components_ the feature to use **for building Design Systems**.
-
-> _Youtube tutorial released on May 2019 on how to_ [use **Components** within Adobe XD](https://www.youtube.com/watch?v=PCICHoZDxhM).
-
-1. Select by layer -OR- select elements with the mouse,
-1. Group them : Windows `[Ctrl]`+`[G]`,
-1. In the layers view, double click on the new Group and rename it,
-1. Make Component : Windows `[Ctrl]`+`[K]`.
+## Tips and tricks
 
 ### Resizing or Editing SVG image within Adobe XD
 
