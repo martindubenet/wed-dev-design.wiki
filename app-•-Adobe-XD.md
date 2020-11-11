@@ -53,6 +53,6 @@ Components are comment modules that are reused within your document. But they of
 
 > _This bug is fixed since late 2019_
 >
-> `#1.` Uninstall XD, ➥ `#2.` Quit Creative Cloud Desktop, ➥ `#3.` Go in Windows Task manager app and kill all related processes, ➥ `#4.` Delete temp files by going to _**run**_ `(Win+r)`, then `%temp%`, ➥ `#5.` Delete the folder « **Adobe XD** » from  `C:\Program Files\Common Files\Adobe`, ➥ `#6.` Restart computer, ➥ `#7.` Install XD.
+> `#1.` Uninstall XD; ➥ `#2.` Quit Creative Cloud Desktop; ➥ `#3.` Go in Windows Task manager app and kill all related processes; ➥ `#4.` Delete temp files by going to _**run**_ `(Win+r)`, then `%temp%`; ➥ `#5.` Delete the folder « **Adobe XD** » from  `C:\Program Files\Common Files\Adobe`; ➥ `#6.` Restart computer; ➥ `#7.` Install XD.
 >
 > https://helpx.adobe.com/creative-cloud/kb/cc-cleaner-tool-installation-problems.html
