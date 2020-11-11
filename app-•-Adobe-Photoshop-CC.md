@@ -97,6 +97,8 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
 
 ### Transform a picture in an illustration
 
+#### The old way
+
 > _See the_ [original youtube tutorial here](https://www.youtube.com/watch?v=EKUfujkx_MU)
 
 1. **If** you have multiple layers, merge them as one layer.
@@ -115,4 +117,50 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
 (_whatever value you chose try keeping a ratio of radius been 1/3 of the threshold_)
    * Radius **_about_ 5** pixels,
    * Threshold **_about_ 15** levels — Then click _OK_.
+1. _Done!_
+
+#### Using the Poster Edge
+
+> _Youtube tutorial_ [here](https://youtu.be/e_654r3-RDw)
+
+1. Duplicate the original layer,
+1. **Select and Mask** `[L]` on this layer to isolate your subject,
+1. `Filter > Filter Gallery > Artistic > Poster Edge`,
+1. Adjust **Poster Edge** values to;
+   * Tickness: **0**,
+   * Intensity: **0**,
+   * Posterization: _Adjust for your needs_.
+1. Add some sharpening to _un-blur_ your image: `Filter > Sharpen > Unsharp Mask`;
+   * Amount: **_about_ 90** %,
+   * Radius: **_about_ 5** pixels,
+   * Threshold: **_about_ 10** levels.
+1. `Filter > Stylize > Oil Paint`,
+1. Adjust **Oil Paint** values;
+   * Stylization: **_about_ 4**,
+   * Cleanliness: **_about_ 3**,
+   * Scale: **_about_ 0.1**,
+   * Bristle Detail: **0**,
+   * Angular Direction: **0**,
+   * Shine: **0**.
+1. Again, add sharpening to your image for a 2nd time: `Filter > Sharpen > Unsharp Mask`;
+   * Amount: Decrease to **_about_ 60** %,
+   * Radius: Keep the same 5 pixels,
+   * Threshold: Decrease to **_about_ 5** levels.
+1. Select the above (duplicated) layer,
+1. Again, `Filter > Filter Gallery > Artistic > Poster Edge`,
+1. Adjust **Poster Edge** values to;
+   * Tickness: **0**,
+   * Intensity: **3**,
+   * Posterization: **_about_ 6**.
+1. Again, `Filter > Stylize > Oil Paint`, keep the previous values and click OK,
+1. Reduce opacity to this (above) layer to **_about_ 25%**,
+1. Rename this layer to « _Outlines_ »,
+1. Go to the 3rd duplicated layer above all — Rename it to « _High pass_ » — Then make it visible,
+1. Apply the **High Pass** filter on it : `Filter > Other > High Pass`,
+1. Change **High Pass Radius** value to **_about_ 2.0** pixels,
+1. Change the layer's **Mode** to **_Overlay_**,
+1. Add some color adjustment : `Window > Adjustment > Color Lookup`,
+1. Adjust the **Color Lookup** values;
+   * From the dropdown menu choose « **3Strip.Look** » — Then click _OK_.
+1. Apply an **opacity** of **_about_ 50%** on the Color Lookup layer.
 1. _Done!_
