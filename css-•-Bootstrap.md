@@ -6,10 +6,12 @@
 
 ----
 
-## Bootstrap (4.4) utility classes for Atomic CSS
+## Bootstrap (4.4)
 
 1. [Bootstrap **typography** demo](https://codepen.io/martindubenet/full/wvWRWmM).
 1. [Bootstrap **colors** demo](https://codepen.io/martindubenet/full/OYbKym).
+
+### Utility classes for Atomic CSS
 
 > _The following data has been copy/pasted from the [official documentation](https://getbootstrap.com/docs/4.4/utilities/) in order to find quickly what I'm looking for._
 
