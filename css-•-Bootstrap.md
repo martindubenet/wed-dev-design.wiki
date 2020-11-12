@@ -8,7 +8,8 @@
 
 ## Bootstrap (4.4) utility classes for Atomic CSS
 
-> _Basic Bootstrap 4 [_atoms_ and _molecules_ demo site](https://codepen.io/martindubenet/full/OYbKym).
+1. [Bootstrap **typography** demo](https://codepen.io/martindubenet/full/wvWRWmM).
+1. [Bootstrap **colors** demo](https://codepen.io/martindubenet/full/OYbKym).
 
 > _The following data has been copy/pasted from the [official documentation](https://getbootstrap.com/docs/4.4/utilities/) in order to find quickly what I'm looking for._
 
