@@ -133,7 +133,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | « | `&laquo;` | 00ab | French opening (double) quotes | Doubles guillemets français de d'ouverture | [fa](https://fontawesome.com/icons?d=gallery&q=angle-double-left) |
 | » | `&raquo;`| 00bb | French closing (double) quotes | Doubles guillemets français de fermeture | [fa](https://fontawesome.com/icons?d=gallery&q=angle-double-right) |
 | " | `&quot;` | 0022 | Mathematical (neutral) double quotation mark used in coding | Doubles guillemets mathématiques utilisés pour coder ||
-| • | `&bull;` | 2022 | Bullet | Boulet | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video) |
+| • | `&bull;` | 2022 | List style type disc `<ul><li>`, Bullet | Boulet | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video) |
 | ⚬ | `&#9900;` | 26ac | Bullet | Boulet | [fa](https://fontawesome.com/icons/circle?style=regular) |
 | ● | `&#9679;` | 25cf | Medium black circle, Medium black bullet | Boulet noir medium | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video) |
 | ○ | `&#9675;` | 25cb | Medium white circle, Medium empty bullet | | [fa](https://fontawesome.com/icons/circle?style=regular) |
