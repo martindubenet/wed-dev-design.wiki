@@ -1,4 +1,4 @@
-## Bootstrap 5 SASS file structures
+# Bootstrap 5 SASS file structures
 
 * https://v5.getbootstrap.com/docs/5.0/customize/sass/#file-structure
 
@@ -6,12 +6,26 @@
 
 ----
 
-## Bootstrap (4.4)
+<p>&nbsp;</p>
+
+# Bootstrap (4.4)
+
+### Demos
 
 1. [Bootstrap **typography** demo](https://codepen.io/martindubenet/full/wvWRWmM).
 1. [Bootstrap **colors** demo](https://codepen.io/martindubenet/full/OYbKym).
 
-### Utility classes for Atomic CSS
+### Cheat Sheet
+
+1. [Grid break points graph `.pdf`](http://1idweb.com/doc/cheatsheet/Bootstrap-grid-break-points_1idweb.pdf)
+1. [All SASS mixins](https://gist.github.com/anschaef/d7552885c0e1f127cf8830d3bbf6e4b1)
+
+### Sources
+
+1. [_utilities.scss](https://github.com/twbs/bootstrap/blob/master/scss/_utilities.scss)
+1. [_variables.scss](https://github.com/twbs/bootstrap/blob/master/scss/_variables.scss)
+
+## Utility classes for Atomic CSS
 
 > _The following data has been copy/pasted from the [official documentation](https://getbootstrap.com/docs/4.4/utilities/) in order to find quickly what I'm looking for._
 
@@ -37,7 +51,7 @@
 | [Vertical Alignment](https://getbootstrap.com/docs/4.4/utilities/vertical-align/) | `align-baseline` — `align-bottom` — `align-middle` — `align-text-bottom` — `align-text-top` — `align-top` ||
 | [Visibility](https://getbootstrap.com/docs/4.4/utilities/visibility/) | `visible` VS `invisible` ||
 
-### Grouped by context from [_variables.scss](https://github.com/twbs/bootstrap/blob/main/scss/_variables.scss)
+## Grouped by context from [_variables.scss](https://github.com/twbs/bootstrap/blob/main/scss/_variables.scss)
 
 #### Disabled
 
@@ -84,12 +98,8 @@ $pagination-disabled-border-color:                          $gray-300 !default;
 * https://getbootstrap.com/docs/4.4/content/typography/
 * https://getbootstrap.com/docs/4.4/utilities/
 
-### Sources
 
-* [_utilities.scss](https://github.com/twbs/bootstrap/blob/master/scss/_utilities.scss)
-* [_variables.scss](https://github.com/twbs/bootstrap/blob/master/scss/_variables.scss)
-
-## Other Ressources
+# Other Ressources
 
 * [Sass Mixins](https://gist.github.com/anschaef/d7552885c0e1f127cf8830d3bbf6e4b1)
 * [**All** CSS Class](https://www.w3schools.com/bootstrap4/bootstrap_ref_all_classes.asp)
