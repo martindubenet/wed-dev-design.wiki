@@ -25,6 +25,31 @@ selector {
 }
 ```
 
+### Accesskey attribute layout
+
+This attribute allow us to set a **keyboard shortcut** combination associated with the browser that we use. See each [browser’s shortcut on Wikipedia](https://en.wikipedia.org/wiki/Access_key) for a reference. **Bootstrap** use it as a feature of their [v.5 documentation](https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements). See [how they integrated it](https://i.imgur.com/ysKvUeF.png).
+
+```
+*[accesskey] {
+    position: relative;
+}
+*[accesskey]:after {
+    content: 'Ctrl + /';  /* replace the latest by your accesskey value */
+    position: absolute;
+    top: .4rem;
+    right: .4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 1.5rem;
+    padding-right: .25rem;
+    padding-left: .25rem;
+    font-size: .75rem;
+    border: 1px solid gray;
+    border-radius: .125rem;
+}
+```
+
 ### At root
 
 ```
