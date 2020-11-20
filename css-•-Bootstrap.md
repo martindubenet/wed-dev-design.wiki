@@ -37,7 +37,7 @@
 | [Vertical Alignment](https://getbootstrap.com/docs/4.4/utilities/vertical-align/) | `align-baseline` — `align-bottom` — `align-middle` — `align-text-bottom` — `align-text-top` — `align-top` ||
 | [Visibility](https://getbootstrap.com/docs/4.4/utilities/visibility/) | `visible` VS `invisible` ||
 
-### Grouped from _variables.scss
+### Grouped from [_variables.scss](https://github.com/twbs/bootstrap/blob/main/scss/_variables.scss)
 
 #### Disabled related variables
 
