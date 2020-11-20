@@ -37,6 +37,47 @@
 | [Vertical Alignment](https://getbootstrap.com/docs/4.4/utilities/vertical-align/) | `align-baseline` — `align-bottom` — `align-middle` — `align-text-bottom` — `align-text-top` — `align-top` ||
 | [Visibility](https://getbootstrap.com/docs/4.4/utilities/visibility/) | `visible` VS `invisible` ||
 
+### Grouped from _variables.scss
+
+#### Disabled related variables
+
+```
+// line #432
+$btn-disabled-opacity:                                      .65 !default;
+$btn-link-disabled-color:                                   $gray-600!default;
+
+// line #469
+$input-disabled-bg:                                         $gray-200 !default;
+
+// line #530
+$custom-control-indicator-disabled-bg:                      $input-disabled-bg !default;
+$custom-control-label-disabled-color:                       $gray-600 !default;
+$custom-control-indicator-checked-disabled-bg:              rgba(theme-color("primary"), .5) !default;
+
+// line #572
+$custom-select-disabled-color:                              $gray-600 !default;
+$custom-select-disabled-bg:                                 $gray-200 !default;
+
+// line #619
+$custom-range-thumb-disabled-bg:                            $gray-500 !default;
+$custom-file-disabled-bg:                                   $input-disabled-bg !default;
+
+// line #691
+$nav-link-disabled-color:                                   $gray-600 !default;
+
+// line #730
+$navbar-dark-disabled-color:                                rgba($white, .25) !default;
+$navbar-light-disabled-color:                               rgba($black, .3) !default;
+
+// line #772
+$dropdown-link-disabled-color:                              $gray-600 !default;
+
+// line #806
+$pagination-disabled-color:                                 $gray-600 !default;
+$pagination-disabled-bg:                                    $white !default;
+$pagination-disabled-border-color:                          $gray-300 !default;
+```
+
 ## Official Documentation
 
 * https://getbootstrap.com/docs/4.4/getting-started/introduction/
