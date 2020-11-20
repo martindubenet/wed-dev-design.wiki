@@ -1,14 +1,13 @@
-# Bootstrap 5 SASS file structures
+# Bootstrap v.5 — _Alpha 3_
 
-* https://v5.getbootstrap.com/docs/5.0/customize/sass/#file-structure
-
-> Bs5 documentation : https://v5.getbootstrap.com/docs/5.0/
+* **Documentation :** https://v5.getbootstrap.com/docs/5.0/
+* **File structure :** https://v5.getbootstrap.com/docs/5.0/customize/sass/#file-structure
 
 ----
 
 <p>&nbsp;</p>
 
-# Bootstrap (4.4)
+# Bootstrap v.4.4
 
 ### Demos
 
