@@ -15,7 +15,7 @@
 1. [Bootstrap **typography** demo](https://codepen.io/martindubenet/full/wvWRWmM).
 1. [Bootstrap **colors** demo](https://codepen.io/martindubenet/full/OYbKym).
 
-### Cheat Sheet
+### Cheat Sheets
 
 1. [Grid break points graph `.pdf`](http://1idweb.com/doc/cheatsheet/Bootstrap-grid-break-points_1idweb.pdf)
 1. [All SASS mixins](https://gist.github.com/anschaef/d7552885c0e1f127cf8830d3bbf6e4b1)
