@@ -70,6 +70,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | 🏠 | `&#127968;` | 1f3e0 | House building, Homepage | Maison, Page d'accueil | [fa](https://fontawesome.com/icons/home-alt?style=solid) |
 | 🏢 | `&#127970;` | 1f3e2 | Office building | Tour à bureaux, Bureau, Entreprise | [fa](https://fontawesome.com/icons/building?style=solid) |
 | 🏴 | `&#127988;` | 1f3f4 | Waving flag | Drapeau au vent | [fa](https://fontawesome.com/icons/flag?style=solid) |
+| 🚩 | `&#x1f6a9;` | 1f6a9 | Pennant, Red flag, Problem to track, Need your attention | Fanion, Drapeau rouge, Problèmes à surveiller, Votre attention | [fa](https://fontawesome.com/icons/pennant?style=solid) |
 | 💳 | `&#128179;` | 1f4b3 | Credit card | Carte de crédit | [fa](https://fontawesome.com/icons/credit-card?style=solid) |
 | ♻ | `&#9851;` | 267b | Recycle, Recycling | Recyclage, Recycler | [fa](https://fontawesome.com/icons/recycle?style=solid) |
 | 🗑 | `&#128465;` | 1f5d1 | Waste basket, Delete | Corbeil à déchet, Supprimer | [fa](https://fontawesome.com/icons/trash-alt?style=solid) |
