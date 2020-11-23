@@ -1,5 +1,8 @@
+## Design Systems
 
 ### [Adobe XD](https://github.com/martindubenet/wed-dev/wiki/app-%E2%80%A2-Adobe-XD) Design System Package
+
+![XD](https://i.vimeocdn.com/video/949605506_260x146.jpg)
 
 Adobe’s design systems relies on **_Fonts_**, **_Tokens_** _and_ **_Components_** instead of the _Atomic_ nomenclature.
 
@@ -13,10 +16,16 @@ Adobe’s design systems relies on **_Fonts_**, **_Tokens_** _and_ **_Components
    * https://draculatheme.com/ui
    * https://specifyapp.com/
 
-
 More about Adobe's design systems
 
 * How to use [Design Systems with Creative Cloud Libraries](https://helpx.adobe.com/ca/xd/help/design-systems.html) when working as a creative team member.
+
+
+### Architecture Diagrams
+
+> [_A Visual Vocabulary to Relate Systems, Products & Brands_](https://medium.com/eightshapes-llc/design-systems-architecture-diagrams-3fc13ec979e3)
+>
+> ![Diagram](https://miro.medium.com/max/552/1*us7qmiDvAh0RoeWsqKNteA.png)
 
 <p>&nbsp;</p>
 
