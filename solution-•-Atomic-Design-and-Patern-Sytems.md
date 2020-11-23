@@ -25,7 +25,7 @@ More about Adobe's design systems
 
 > [_A Visual Vocabulary to Relate Systems, Products & Brands_](https://medium.com/eightshapes-llc/design-systems-architecture-diagrams-3fc13ec979e3)
 >
-> ![Diagram](https://miro.medium.com/max/552/1*us7qmiDvAh0RoeWsqKNteA.png)
+> ![Diagram](https://miro.medium.com/max/276/1*us7qmiDvAh0RoeWsqKNteA.png)
 
 <p>&nbsp;</p>
 
