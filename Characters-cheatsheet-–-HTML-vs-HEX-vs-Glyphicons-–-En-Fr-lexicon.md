@@ -46,6 +46,25 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | [◳](https://www.fileformat.info/info/unicode/char/25f3/index.htm) | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, Target _blank | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons?d=gallery&q=external&s=solid) |
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid) |
 
+## Keyboard
+
+| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| ⌨ | `&#9000;` | 2328 | Computer Keyboard symbol | Symbole de clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid) |
+| @ | `&#64;` | 0040 | Commercial at | Arobase | [fa](https://fontawesome.com/icons?d=gallery&q=At&c=communication) |
+| # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon | [fa](https://fontawesome.com/icons?d=gallery&q=Hashtag) |
+| ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation | [fa](https://fontawesome.com/icons?d=gallery&q=Exclamation) |
+| ? | `&quest;` | 003f | Question mark | Point d’interrogation | [fa](https://fontawesome.com/icons?d=gallery&q=Question) |
+| ¶ | `&para;` | 00b6 | `</p>`, Reversed pilcrow sign, Hard paragraph _Return_ symbol | Symbole de « _Retour de ligne dûre_ » sur les claviers | [fa](https://fontawesome.com/icons?d=gallery&q=Paragraph&c=writing) |
+| ⏎ | `&#9166;` | 23CE | `<br>`, Soft paragraph _Return_ symbol | Symbole de « _Retour de ligne mou_ » sur les claviers ||
+| ⎆ | `&#9094;` | 2386 | Official « _Enter_ key » / « _Computer Return_ » key symbol on keyboard | Touche « _Retour_ » sur un clavier informatique ||
+| ⌥ | `&#8997;` | 2325 | Official « _Option_ key » symbol on keyboard | Touche « _Option_ » sur un clavier informatique ||
+| ⌦ | `&#8998;` | 2326 | « _Delete_ key » Erase to the Right | Touche « _Supprimer_ » vers la droite ||
+| ⌫ | `&#9003;` | 232b | « _Backspace_ key », Erase to the Left | Touche « _Supprimer_ vers la gauche » ou « _Retour arrière_ » sur un clavier informatique, Effacer vers la gauche ||
+| ⌧ | `&#8999;` | 2327 | Erase action, Delete rectangular button | Action de supprimer, Bouton supprimer de forme rectangulaire, Effacer ||
+| ⌘ | `&#8984;` | 2318 | « _Command_ key » symbol on Apple Mac OS keyboards | Touche « Commande » sur un clavier informatique de Apple Mac OS ||
+
+
 ## UI
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
@@ -78,7 +97,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ♿ | `&#9855;` | 267f | Wheelchair, Handicapped, Disabled, Person with a disability | Chaise roulante, Handicapée, Personne ayant une déficience | [fa](https://fontawesome.com/icons/wheelchair?style=solid) |
 | 👁 | `&#128065;` | 1f441 | Eye, View | Oeil (œil), Vue | [fa](https://fontawesome.com/icons/eye?style=solid) |
 | 💣 | `&#128163;` | 1f4a3 | Bomb | Bombe | [fa](https://fontawesome.com/icons/bomb?style=solid) |
-| ⚡ | `&#9889;` | 26a1 | Electricity, High voltage sign, Bolt | Électricité, Haut voltage | [fa](https://fontawesome.com/icons/bolt?style=solid) |
+| ⚡ | `&#9889;` | 26a1 | Electricity icon, High voltage sign, Bolt | Électricité, Haut voltage | [fa](https://fontawesome.com/icons/bolt?style=solid) |
+| ⌁ | `&#8961;` | 2301 | Official Electricity symbol on architectural plans | Symbole officiel d'électricité sur les plans architecturaux ||
 | 🌈 | `&#127752;` | 1f308 | Rainbow | Arc-en-ciel, Ça và bien aller | [fa](https://fontawesome.com/icons/rainbow?style=solid) |
 | 🎓 | `&#127891;` | 1f393 | Graduation cap, Diploma | Chapeau de graduation, Diplôme | [fa](https://fontawesome.com/icons/graduation-cap?style=solid) |
 | 🎧 | `&#127911;` | 1f3a7 | Headphone | Écouteurs, Casque d'écoute | [fa](https://fontawesome.com/icons/headphones?style=solid) |
@@ -116,12 +136,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character) | Espacement, espace blanc | |
-| @ | `&#64;` | 0040 | Commercial at | Arobase | [fa](https://fontawesome.com/icons?d=gallery&q=At&c=communication) |
 | * | `&ast;` | 002a | Asterisk, Star | Astérisque | [fa](https://fontawesome.com/icons?d=gallery&q=Asterisk) |
 | ✱ | `&#10033;` | 2731 | Heavy asterisk, Star | Astérisque gras | [fa](https://fontawesome.com/icons?d=gallery&q=Asterisk) |
-| # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon | [fa](https://fontawesome.com/icons?d=gallery&q=Hashtag) |
-| ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation | [fa](https://fontawesome.com/icons?d=gallery&q=Exclamation) |
-| ? | `&quest;` | 003f | Question mark | Point d’interrogation | [fa](https://fontawesome.com/icons?d=gallery&q=Question) |
 | ⋮ | `&#8942;` | 22ee | Vertical ellipsis (three dots), Menu | Trois points verticaux, Navigation | [fa](https://fontawesome.com/icons/ellipsis-v?style=solid) |
 | … | `&hellip;` | 2026 | Horizontal ellipsis (three dots) | Trois points horizontaux | [fa](https://fontawesome.com/icons?d=gallery&q=Ellipsis) |
 | ‥ | `&#8229;` | 2025 | Two dots. Often used in code | Deux points | |
@@ -147,9 +163,6 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ‡ | `&Dagger;`| 2021 | Double dagger | Croix double | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
 | ☨ | `&#9768;` | 2628 | Cross of lorraine | Croix de laurraine ||
 | & | `&amp;` | 0026 | Ampersand | Esperluette ||
-| ¶ | `&para;` | 00b6 | `</p>`, Reversed pilcrow sign, Hard paragraph _Return_ symbol | Symbole de « _Retour de ligne dûre_ » sur les claviers | [fa](https://fontawesome.com/icons?d=gallery&q=Paragraph&c=writing) |
-| ⏎ | `&#9166;` | 23CE | `<br>`, Soft paragraph _Return_ symbol | Symbole de « _Retour de ligne mou_ » sur les claviers ||
-| ⎆ | `&#9094;` | 2386 | Official « _Enter_ » / « _Computer Return_ » key symbol on keyboard | Touche de « _RETOUR_ » sur les claviers informatiques ||
 | ¦ | `&brvbar;` | 00a6 | Broken bar | Barre verticale discontinue, barre déjointe | [fa](https://fontawesome.com/icons?d=gallery&q=Line) |
 | – | `&ndash;` | 2013 | EN Dash (medium hyphen) | Trait d’union moyen | [fa](https://fontawesome.com/icons?d=gallery&q=Minus) |
 | — | `&mdash;` | 2014 | EM Dash (large hyphen) | Trait d’union large | [fa](https://fontawesome.com/icons?d=gallery&q=Minus) |
