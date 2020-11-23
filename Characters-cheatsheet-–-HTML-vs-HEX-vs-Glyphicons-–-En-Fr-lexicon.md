@@ -214,6 +214,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ⌽ | `&#9021;` | 233d | Circled vertical bar, Reverse functional symbol |  
 |  ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
 | 🚫 | `&#128683;` | 1f6ab | No entry sign | Interdiction d'entrée | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
+| ⛔ | `&#9940;` | 26d4 | No entry, Do not enter, No trespassing | Interdiction d'entrée, Ne pas entrer, Passage interdit ||
 
 ## Arrows
 
