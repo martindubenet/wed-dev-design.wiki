@@ -147,8 +147,9 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ‡ | `&Dagger;`| 2021 | Double dagger | Croix double | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
 | ☨ | `&#9768;` | 2628 | Cross of lorraine | Croix de laurraine ||
 | & | `&amp;` | 0026 | Ampersand | Esperluette ||
-| ¶ | `&para;` | 00b6 | Reversed pilcrow sign, Paragraph return | Retour de paragraphe `</p>` | [fa](https://fontawesome.com/icons?d=gallery&q=Paragraph&c=writing) |
-| ⏎ | `&#9166;` | 23CE | « _Return_ » symbol on keyboard | Symbole de « _Entrée_ » sur les claviers || 
+| ¶ | `&para;` | 00b6 | `</p>`, Reversed pilcrow sign, Hard paragraph _Return_ symbol | Symbole de « _Retour de ligne dûre_ » sur les claviers | [fa](https://fontawesome.com/icons?d=gallery&q=Paragraph&c=writing) |
+| ⏎ | `&#9166;` | 23CE | `<br>`, Soft paragraph _Return_ symbol | Symbole de « _Retour de ligne mou_ » sur les claviers ||
+| ⎆ | `&#9094;` | 2386 | Official « _Enter_ » / « _Computer Return_ » key symbol on keyboard | Touche de « _RETOUR_ » sur les claviers informatiques ||
 | ¦ | `&brvbar;` | 00a6 | Broken bar | Barre verticale discontinue, barre déjointe | [fa](https://fontawesome.com/icons?d=gallery&q=Line) |
 | – | `&ndash;` | 2013 | EN Dash (medium hyphen) | Trait d’union moyen | [fa](https://fontawesome.com/icons?d=gallery&q=Minus) |
 | — | `&mdash;` | 2014 | EM Dash (large hyphen) | Trait d’union large | [fa](https://fontawesome.com/icons?d=gallery&q=Minus) |
