@@ -14,3 +14,35 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 **Bootstrap** use it as a feature of their [v.5 documentation](https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements)
 
 ![How Bootstrap layed out `accesskey` instructions for their users](https://i.imgur.com/ysKvUeF.png)
+
+<p>&nbsp;</p>
+
+# Vanilla markup ready for copy/pasting
+
+## Tables data grids
+
+```
+<table role="grid" cellpadding="0" cellspacing="0" align="center">
+    <caption>Describe what this table is about</caption>
+    <thead>
+        <tr>
+            <th scope="col" valign="middle">Table heading col.1</th>
+            <th scope="col" valign="middle">Table heading col.2</th>
+        </tr>
+    </thead>
+    <tfoot>
+        <tr>
+            <td colspan="2">Table footer joined cells</td>
+        </tr>
+    </tfoot>
+    <tbody>
+        <tr>
+            <th scope="row">Table body col.1, row heading</th>
+            <td rowspan="2">Table body col.2 joined with the cell of the next row below</td>
+        </tr>
+        <tr>
+            <th scope="row">Table body col.1, row heading</th>
+        </tr>
+    </tbody>
+</table>
+```
