@@ -159,6 +159,17 @@ q {
 }
 ```
 
+### Text orientation : Writing modes
+
+This is very useful on tight `<thead>` layout where you can't trunkate titles. Simply aligning them vertically saves you so much space on a row!
+
+```
+writing-mode: vertical-lr;
+
+// default is
+writing-mode: initial;
+```
+
 
 ### Triangle shapes
 
