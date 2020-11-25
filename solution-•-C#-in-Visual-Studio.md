@@ -6,6 +6,6 @@
 
 ```
 c.Template(p => {} )
-    .Title("th")
+    .Title(".Title(Resources.Template.HeadingString1 + " " + Resources.Template.HeadingString2)")
     .ClientTemplate("td");
 ```
