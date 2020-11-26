@@ -13,7 +13,14 @@ selector {
 
 <p>&nbsp;</p>
 
-## Posts that address interesting CSS issues
+## Useful links
+
+### Webapps
+
+1. Compare colors : https://www.colortools.net/color_compare_colors.html
+1. RGB -vs- HEX color values : https://rgbcolorcode.com/color/converter/
+
+### Posts that address interesting CSS issues
 
 | css properties | url |
 | --- | --- |
