@@ -17,6 +17,7 @@ selector {
 
 | css properties | url |
 | --- | --- |
+| accesskey | https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements |
 | flexbox | https://css-tricks.com/snippets/css/a-guide-to-flexbox/ |
 | overflow-x, overflow-y | https://css-tricks.com/popping-hidden-overflow/ |
 
