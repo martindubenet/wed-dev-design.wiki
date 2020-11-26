@@ -13,6 +13,12 @@ selector {
 
 <p>&nbsp;</p>
 
+## Posts that address interesting CSS issues
+
+| css properties | url |
+| --- | --- |
+| overflow-x, overflow-y | https://css-tricks.com/popping-hidden-overflow/ |
+
 ## CSS tricks I keep forgetting
 
 ### Font shorthand
