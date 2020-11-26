@@ -17,6 +17,7 @@ selector {
 
 | css properties | url |
 | --- | --- |
+| flexbox | https://css-tricks.com/snippets/css/a-guide-to-flexbox/ |
 | overflow-x, overflow-y | https://css-tricks.com/popping-hidden-overflow/ |
 
 ## CSS tricks I keep forgetting
