@@ -17,9 +17,9 @@ selector {
 
 | css properties | url |
 | --- | --- |
+| @media | https://css-tricks.com/snippets/css/media-queries-for-standard-devices/ |
 | accesskey | https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements |
 | flexbox | https://css-tricks.com/snippets/css/a-guide-to-flexbox/ |
-| @media | https://css-tricks.com/snippets/css/media-queries-for-standard-devices/ |
 | overflow-x, overflow-y | https://css-tricks.com/popping-hidden-overflow/ |
 
 ## CSS tricks I keep forgetting
