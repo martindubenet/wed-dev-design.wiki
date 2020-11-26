@@ -17,8 +17,8 @@ selector {
 
 ### Webapps
 
-1. Compare colors : https://www.colortools.net/color_compare_colors.html
-1. RGB -vs- HEX color values : https://rgbcolorcode.com/color/converter/
+1. Compare HEX colors : https://www.colortools.net/color_compare_colors.html
+1. Convert RGB -vs- HEX color values : https://rgbcolorcode.com/color/converter/
 
 ### Posts that address interesting CSS issues
 
