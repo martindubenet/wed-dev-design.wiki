@@ -6,6 +6,15 @@
 @Resources.Template.ResourceManager.GetString(String.ToLower())
 ```
 
+> _Add variables within your_ `.cshtml` _templates._
+
+```
+@{ 
+    var templateBrand = "#= Brand ? 'Brand' : '' #";
+    var templateModel = "#= Model ? 'Model ' : '' #";
+}
+```
+
 # Kendo
 
 ## Kendo UI
