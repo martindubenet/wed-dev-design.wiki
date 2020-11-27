@@ -20,6 +20,7 @@ selector {
 1. HTML colors by name : https://www.w3schools.com/colors/colors_names.asp
 1. Webapp to **compare** HEX colors : https://www.colortools.net/color_compare_colors.html
 1. Webapp to **convert** RGB -vs- HEX color values : https://rgbcolorcode.com/color/converter/
+1. Webapp to **generate variations** using SASS color function : http://scg.ar-ch.org/
 
 ### Posts that address interesting CSS issues
 
