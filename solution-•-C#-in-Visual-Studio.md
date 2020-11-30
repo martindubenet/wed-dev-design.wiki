@@ -1,12 +1,19 @@
 # Ressources
 
-> _Add_ `.ToLower` function to your ressource string to print it in lowercase.
+Add `.ToLower` function to your ressource string to print it in lowercase.
 
 ```
 @Resources.Template.ResourceManager.GetString(String.ToLower())
 ```
 
-> _Add variables within your_ `.cshtml` _templates._
+Shorthand conditionnal logic
+
+```
+"#= Value ? 'True_String' : 'False_String' #"
+@(ViewBag.Value ? "True_String" : "False_String")
+```
+
+Add variables within your `.cshtml` templates.
 
 ```
 @{ 
