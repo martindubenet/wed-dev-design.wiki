@@ -11,10 +11,11 @@
 ## Conditionnal logics
 
 
-One liner shorthands
+One line shorthands
 
 ```
 "#= Value ? 'True_String' : 'False_String' #"
+
 @(ViewBag.Value ? "True_String" : "False_String")
 ```
 
