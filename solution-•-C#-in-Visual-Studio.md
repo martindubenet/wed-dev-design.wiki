@@ -1,3 +1,13 @@
+## Comments
+
+```
+@* Inline commented text *@
+
+@*
+    Block of commented text
+*@
+```
+
 ## Conditionnal logics
 
 
