@@ -1,10 +1,5 @@
-# Ressources
+## Conditionnal logics
 
-Add `.ToLower` function to your ressource string to print it in lowercase.
-
-```
-@Resources.Template.ResourceManager.GetString(String.ToLower())
-```
 
 Shorthand conditionnal logic
 
@@ -21,6 +16,16 @@ Add variables within your `.cshtml` templates.
     var templateModel = "#= Model ? 'Model ' : '' #";
 }
 ```
+
+## Ressources
+
+Add `.ToLower` function to your ressource string to print it in lowercase.
+
+```
+@Resources.Template.ResourceManager.GetString(String.ToLower())
+```
+
+<p>&nbsp;</p>
 
 # Kendo
 
