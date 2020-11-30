@@ -1,14 +1,14 @@
 ## Conditionnal logics
 
 
-Shorthand conditionnal logic
+One liner shorthands
 
 ```
 "#= Value ? 'True_String' : 'False_String' #"
 @(ViewBag.Value ? "True_String" : "False_String")
 ```
 
-Add variables within your `.cshtml` templates.
+Add shorthands as variables within your `.cshtml` templates to clean-up the code for easier maintenance.
 
 ```
 @{ 
