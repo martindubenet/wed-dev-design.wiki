@@ -45,6 +45,7 @@ cd / && pwd -W
 ```
 
 ### Conflicts
+Search for those chains of characters to find conflicts within files.
 
 ```
 <<<<<<< HEAD
