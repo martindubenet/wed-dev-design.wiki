@@ -20,14 +20,16 @@ git init
 
 Chronological steps to manage files (_when everything goes OK_)
 
-    git stash
-    git pull -r origin master
-    git stash pop
-    git status
-    git add .
-    git commit -m 'my comment here'
-    git push -u origin master
-    git log
+```
+git stash
+git pull -r origin master
+git stash pop
+git status
+git add .
+git commit -m 'my comment here'
+git push -u origin master
+git log
+```
 
 ### Git configurations
 
@@ -38,7 +40,17 @@ Chronological steps to manage files (_when everything goes OK_)
 
 To know where your `git.exe` is located on your workstation type this:
 
-    cd / && pwd -W
+```
+cd / && pwd -W
+```
+
+### Conflicts
+
+```
+<<<<<<< HEAD
+…
+>>>>>>>
+```
 
 <p>&nbsp;</p>
 
