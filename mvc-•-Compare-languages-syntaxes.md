@@ -1,4 +1,4 @@
-# MVC syntaxes
+# Common MVC
 
 Useful for doing fast « Search & Replace » actions in a temples page.
 
