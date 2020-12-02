@@ -50,5 +50,5 @@ Add `.ToLower` function to your ressource string to print it in lowercase.
 c.Template(p => {} )
     .Title( Resources.Template.HeadingString1 + " " + Resources.Template.HeadingString2 )
     .ClientTemplate( "td" )
-    .HtmlAttributes(new { @class = "nowrap" });
+    .HtmlAttributes(new { @class = "my-css-class" });
 ```
