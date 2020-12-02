@@ -6,7 +6,7 @@ Useful for doing fast « Search & Replace » actions in a temples page.
 | --- | :---: | :---: | :---: | :---: | :---: |
 | Djanco, templating Python.html | `{{` `}}` | if, elsif, else, endif | and, or || `<!--` `-->` |
 | C# Razor.CSHTML | `@(` `)` || == | `"#= Value ? 'True_String' : 'False_String' #"`<br>—<br>`@(ViewBag.Value ? "True_String" : "False_String")` | `@*` `*@` |
-| C# Kentico portal engine ASCX | `{%` `#%}` | if, elseif, else, end | # |||
+| C# Kentico portal engine ASCX | `{%` `#%}` | if, elseif, else, end | # || `@*` `*@` |
 | PHP | `<?php`, `<?=` `?>` |||| `/*` `*/` |
-| PHP Silex or Symfony ||||||
+| PHP Silex or Symfony ||||| `/*` `*/` |
 
