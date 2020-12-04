@@ -110,3 +110,16 @@ Here's how I generate cleaned SVG icons
 About « **SVG O**ptimisation » : https://www.sarasoueidan.com/blog/svgo-tools/
 
 * _SVG NOW for Adobe Illustrator_ : https://github.com/davidderaedt/SVG-NOW
+
+## Patterns
+
+> Tiled background textures are define as **_Patterns_** in Illustrator.
+
+### Create a new _pattern_
+
+   1. Available from the menu : `Object > Pattern > Make`.
+   1. Once done the new pattern is available from with the **Swatchs** window.
+
+### Apply a _pattern_ to fill a shape :
+
+   * To resize both the container AND it's pattern applied as a Swtach : `[Select the object] > [Right click] > Transform > Scale`.
