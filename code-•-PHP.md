@@ -10,6 +10,7 @@ Very basic PHP stuff that I keep on forgetting after a while...
 
 ## Plugins
 
+1. [**Composer**](https://getcomposer.org/) : Same as [npmJs](https://www.npmjs.com/) but for **PHP**.
 1. [**scssphp**](https://scssphp.github.io/scssphp/) : SCSS compiler written in PHP. ➥ [Github clone](https://github.com/scssphp/scssphp)
 
 <p>&nbsp;</p>
