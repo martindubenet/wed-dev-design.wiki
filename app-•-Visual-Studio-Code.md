@@ -38,9 +38,11 @@ From top menu bar: File > Preferences > Settings
     "editor.autoClosingBrackets": "always",
     "editor.codeLens": false,
     "editor.fontSize": 16,
-    "editor.insertSpaces": false,
+    "editor.formatOnSave": true,
+    "editor.insertSpaces": false,  // false = tabs
     "editor.renderControlCharacters": true,
     "editor.renderIndentGuides": true,
+    "editor.tabSize": 4,
     "editor.renderWhitespace": "boundary",
     "editor.wordWrap": "on",
     "editor.wordWrapColumn": 40,
