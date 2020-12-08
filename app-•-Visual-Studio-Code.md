@@ -29,13 +29,16 @@
 
 From top menu bar: File > Preferences > Settings
 
+* Windows : `%APPDATA%\Code\User\settings.json`
+* MacOS : `$HOME/Library/Application Support/Code/User/settings.json`
+
 ### User Settings
 ```
 {
     "editor.autoClosingBrackets": "always",
     "editor.codeLens": false,
     "editor.fontSize": 16,
-    "editor.insertSpaces": true,
+    "editor.insertSpaces": false,
     "editor.renderControlCharacters": true,
     "editor.renderIndentGuides": true,
     "editor.renderWhitespace": "boundary",
@@ -51,12 +54,23 @@ From top menu bar: File > Preferences > Settings
     "html.format.wrapLineLength": 4,
     "terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe",
     "window.zoomLevel": 1,
+    "workbench.colorTheme": "Visual Studio 2019 Dark",
     "workbench.preferredDarkColorTheme": "Default Dark+",
     "workbench.startupEditor": "newUntitledFile",
     "workbench.tree.indent": 30,
     "[css]": {
         "editor.codeLens": false
     },
+    // php in vs code (native)
+    "php.validate.enable": true,
+    "php.suggest.basic": true, //wampserver64 v.3.2.2.2
+    // plugin Auto Close Tag
+    "auto-close-tag.SublimeText3Mode": true,
+    // plugin Beautify
+    "beautify.language": {
+        "css": ["css", "scss"]
+    },
+    "php.validate.executablePath": "C:/wamp64/bin/php/php7.4.9/php.exe"
 }
 ```
 
