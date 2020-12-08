@@ -6,6 +6,14 @@ Very basic PHP stuff that I keep on forgetting after a while...
 | --- | --- |
 | `<?php echo( `$my_var` ); ?>` | `<?=` $my_var `?>` |
 
+<p>&nbsp;</p>
+
+## Plugins
+
+1. [**scssphp**](https://scssphp.github.io/scssphp/) : SCSS compiler written in PHP. ➥ [Github clone](https://github.com/scssphp/scssphp)
+
+<p>&nbsp;</p>
+
 ## Tips
 
 Return and start on a new line. (_this requires double quotes characters_)
@@ -62,3 +70,4 @@ if ( ( $this_server_ip == $localhost_ip ) || (empty( $rootPath )) ) {
 	$rootPath = "/";
 }
 ```
+
