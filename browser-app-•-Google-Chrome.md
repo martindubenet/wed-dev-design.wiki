@@ -1,3 +1,5 @@
+* `C:\Program Files (x86)\Google\Chrome\Application\` **chrome.exe**
+
 ## Force Chrome to show `http` and `www.` in the adress bar
 
 1. Open a new tab,
