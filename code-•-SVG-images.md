@@ -39,7 +39,7 @@ La bonne façons d’intégrer plusieurs images SVG dans un site, surtout si ell
 
 ```
 <figure class="shape">
-    <svg role="img" class="svg-container" aria-label="@Resources.Image.TriangleDescription">
+    <svg class="svg-container" role="img" aria-label="@Resources.Image.TriangleDescription">
         <use xlink:href="#svg-icon"></use>
     </svg>
 </figure>
