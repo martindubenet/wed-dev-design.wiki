@@ -6,7 +6,9 @@ The best secure protocol to access git sources from cloud services sutch as **[G
 
 ## Where are my SSH keys ?
 
-    C:\Users\YOUR_USERNAME\.ssh
+```
+C:\Users\YOUR_USERNAME\.ssh
+```
 
 ![SSH key file : Privale file VS Public « id_rsa.pub »](https://i.imgur.com/BCZG0QG.png)
 
@@ -16,8 +18,10 @@ The best secure protocol to access git sources from cloud services sutch as **[G
 
 If you don't have an « .ssh » folder on your workstation, here the Bash Terminal command lines to create it:
 
-    cd ~/
-    mkdir .rss
+```
+cd c: && cd ~/
+mkdir .rss
+```
 
 Then generate the two SSH required files « `id_rsa` » and « `id_rsa.pub` » : 
 
