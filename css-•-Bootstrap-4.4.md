@@ -1,11 +1,5 @@
-# Bootstrap v.5 — _Alpha 3_
-
-* **Documentation :** https://v5.getbootstrap.com/docs/5.0/
-* **File structure :** https://v5.getbootstrap.com/docs/5.0/customize/sass/#file-structure
-
+> [Bootstrap v.5](https://github.com/martindubenet/wed-dev/wiki/css-%E2%80%A2-Bootstrap-5)
 ----
-
-<p>&nbsp;</p>
 
 # Bootstrap v.4.4
 
