@@ -1,4 +1,4 @@
-> [Bootstrap v.4.4](https://github.com/martindubenet/wed-dev/wiki/css-%E2%80%A2-Bootstrap-4-4)
+> [Bootstrap v.4.4](https://github.com/martindubenet/wed-dev/wiki/css-%E2%80%A2-Bootstrap-4.4)
 ----
 
 # Bootstrap v.5
