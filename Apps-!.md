@@ -46,11 +46,17 @@
 
 ## For Mac OS workstations
 
+### OS system tools
+
+1. [Sensei](https://sensei.app/) : All in one Mac system overview + TRIM allow SSD disc maintenance.
+
 ### Design tools on OSX
 
-* [Sketch App](https://www.sketchapp.com/) or [Affinity Dersigner](https://affinity.serif.com/en-us/designer/desktop/) for desktop.
+1. [Sketch App](https://www.sketchapp.com/) or [Affinity Dersigner](https://affinity.serif.com/en-us/designer/desktop/) for desktop.
 
 ## For Windows OS workstations
+
+### OS system tools
 
 1. [windirstat (_Windows Directory Statistics_)](https://windirstat.net/) : A disk usage statistics viewer and cleanup tool for various versions of Windows OS.
 1. [Windows Defender Antivirus](https://www.microsoft.com/en-ca/windows/comprehensive-security) : Previously known as _Windows Security Essentials_ for older OS then Win10, this is on of the best (free and clean, without spam) antivirus available out there since at least the mid 20tens.
