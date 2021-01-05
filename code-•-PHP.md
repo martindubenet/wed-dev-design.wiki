@@ -24,6 +24,8 @@ echo "\r\n";
 
 ## Logics
 
+See [logical and comparaison Operators](http://1idweb.com/doc/cheatsheet/php.php#no-6-3)
+
 ### If a var exist and is « NOT empty » : « `!` + `empty` »
 
 This is fundamentally a negative check so in order to use it you need to add the negation « `!` » as prefex to make it positive.
