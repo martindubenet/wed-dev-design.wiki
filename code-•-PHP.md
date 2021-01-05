@@ -38,6 +38,16 @@ if (!empty( $var1 )) {
 ?>
 ```
 
+#### If a var value equal to « false » OR « is NOT set » (_meaning it does not exist_)
+
+```
+<?php
+if ( $var1 == false || (!isset( $var1 )) ) {
+	echo '<code>' . $var2 . '</code>';
+}
+?>
+```
+
 ### Read external dataset from Json file
 
 This works fine for a simple single level of data
