@@ -16,7 +16,6 @@ Install these by other
 
 ### Recommended
 
-1. AppCleaner
 1. [Alfred](https://www.alfredapp.com/)
 1. [Magnet](https://magnet.crowdcafe.com/)
 1. [Paste Plain Text](https://apps.apple.com/ca/app/paste-plain-text/id1407015686?mt=12) : Pasting clipboard copied text as plain text
