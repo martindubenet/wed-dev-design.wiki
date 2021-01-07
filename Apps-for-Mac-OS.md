@@ -1,6 +1,9 @@
 ## OS tips & tricks
 
-* [Take a screenshot on Mac](https://support.apple.com/en-ca/HT201361)
+* Safari Preferences
+   1. Make the entire URL visible within the _Address Bar_ : **Safari ➥ Preferences ➥ Advanced ➥ _Smart Search Field :_** `✅ Show full website address`.
+   1. Show access tools for developing websites : **Safari ➥ Preferences ➥ Advanced ➥** `✅ Show Develop menu in menu bar`.
+* [Screenshot on Mac](https://support.apple.com/en-ca/HT201361)
    1. `[Shift]+[⌘]+[3]` : Captures the entire screen.
    1. `[Shift]+[⌘]+[4]` : Captures a portion of the screen.
    1. `[Shift]+[⌘]+[4]+[Space bar]` : Captures the active window (or menu).
