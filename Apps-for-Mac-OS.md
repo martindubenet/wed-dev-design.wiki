@@ -1,5 +1,8 @@
 ## OS tips & tricks
 
+1. **Notifications**
+   * Click on the date and time to toggle the Notifications.
+   * Scroll down and click on `Edit Widgets` to customize the view to your needs.
 1. **Screenshot on Mac**
    1. `[Shift]+[⌘]+[3]` : Captures the entire screen.
    1. `[Shift]+[⌘]+[4]` : Captures a portion of the screen.
