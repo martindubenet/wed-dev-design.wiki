@@ -1,20 +1,20 @@
-# Mac OS tips & tricks
+## OS tips & tricks
 
-* [Take a screenshot on my Mac](https://support.apple.com/en-ca/HT201361)
+* [Take a screenshot on screencast on Mac](https://support.apple.com/en-ca/HT201361)
    1. `[Shift]+[⌘]+[3]` : Captures the entire screen.
    1. `[Shift]+[⌘]+[4]` : Captures a portion of the screen.
    1. `[Shift]+[⌘]+[4]+[Space bar]` : Captures the active window (or menu).
    1. `[Shift]+[⌘]+[5]` : Take pictures or screen recordings using the [_Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
 
-# Apps
+## Apps
 
-## Required
+### Required
 
 Install these by other
 
 1. [Homebrew](https://brew.sh/) : Package Manager for macOS (or Linux)
 
-## Recommended
+### Recommended
 
 1. AppCleaner
 1. [Alfred](https://www.alfredapp.com/)
@@ -23,7 +23,7 @@ Install these by other
 1. [PDFpen](https://pdfpen.com/pdfpen/) **$** : _(available within [SetApp](https://setapp.com/) package)_.
 1. [Sensei](https://sensei.app/) **$** : All in one Mac system overview that comes with the included [Trim Enabler](https://cindori.org/trimenabler/) app that allow SSD disc maintenance.
 
-## Worth mentionning
+### Worth mentionning
 
 * [ApoloOne](https://apps.apple.com/us/app/apolloone-photo-video-viewer/id1044484672?mt=12) photoviewer.
 * [Gemini](https://macpaw.com/gemini) : Find and manage file duplicatas on your station.
