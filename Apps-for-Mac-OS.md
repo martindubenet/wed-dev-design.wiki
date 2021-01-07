@@ -1,10 +1,10 @@
 ## OS tips & tricks
 
-* [Take a screenshot on screencast on Mac](https://support.apple.com/en-ca/HT201361)
+* [Take a screenshot on Mac](https://support.apple.com/en-ca/HT201361)
    1. `[Shift]+[⌘]+[3]` : Captures the entire screen.
    1. `[Shift]+[⌘]+[4]` : Captures a portion of the screen.
    1. `[Shift]+[⌘]+[4]+[Space bar]` : Captures the active window (or menu).
-   1. `[Shift]+[⌘]+[5]` : Take pictures or screen recordings using the [_Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
+   1. `[Shift]+[⌘]+[5]` : Take pictures or screencast using the [_Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
 
 ## Apps
 
