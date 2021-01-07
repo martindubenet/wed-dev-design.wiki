@@ -15,7 +15,7 @@ Install these by other
 1. [PDFpen](https://pdfpen.com/pdfpen/) **$** : _(available within [SetApp](https://setapp.com/) package)_.
 1. [Sensei](https://sensei.app/) **$** : All in one Mac system overview that comes with the included [Trim Enabler](https://cindori.org/trimenabler/) app that allow SSD disc maintenance.
 
-### Worth mentionning
+## Worth mentionning
 
 * [SetApp](https://setapp.com/) **$**
 * [Spark](https://sparkmailapp.com/) **$** : Mail reader that includes TEAM CHATS associated with a "by email" silos.
