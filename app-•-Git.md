@@ -4,10 +4,15 @@
 
 * https://git-scm.com/downloads (this includes the _Git Bash_ app)
 
-> _Read my document regarding_ [setting up my SSH key](/martindubenet/wed-dev/wiki/setup-•-SSH-key).
+> #### !!! Mac OS users
+>
+> First you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some kind of obscure modification that will allow Git to work properly : <https://developer.apple.com/xcode/>
+>
+> Then copy/paste the following command line within the Terminal: `git --version`.<br>**IF**, after installing Xcode, your git version ends with `(Apple Git-128)` then you'll need the following command line to manually set our path to the local git distro instead of the Apple one: `export PATH=/usr/local/bin:$PATH`.
 
-> _**Mac OS users**, first you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some kind of obscure modification that will allow Git to work properly._
-<https://developer.apple.com/xcode/>
+#### SSH key
+
+Read my document regarding [setting up my SSH key](/martindubenet/wed-dev/wiki/setup-•-SSH-key).
 
 ### Initialise Git in my project
 
