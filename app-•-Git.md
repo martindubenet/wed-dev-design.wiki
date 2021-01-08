@@ -4,7 +4,7 @@
 
 * https://git-scm.com/downloads (this includes the _Git Bash_ app)
 
-> #### !!! Mac OS users
+> #### 🍎 macOS users
 >
 > First you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some kind of obscure modification that will allow Git to work properly : <https://developer.apple.com/xcode/>
 >
