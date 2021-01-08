@@ -1,12 +1,7 @@
 ## OS tips & tricks
 
-1. **System Preferences**
-   * System Preferences ➥ Sharing ➥ **Computer name**.
-   * System Preferences ➥ Users & Groups ➥ _Click the lock (at the bottom) to make changes_ ➥ Enable **Guest User**.
-   * System Preferences ➥ Language & Region ➥ Preferred languages ➥ (1st) **English (Canada) _Primary_** then (2nd) **French (Canada)**.
-   * System Preferences ➥ Keyboard ➥ Input Sources ➥ _Browse using language and set the appropriate keyboard layout_.
-   * System Preferences ➥ Mouse ➥ **_Uncheck_** `⬜ Scroll direction: Natural`.
-   * System Preferences ➥ Internet Accounts ➥ _iCloud and Gmail accounts_.
+1. **Navigate within opened apps**
+   * `[⌘]+[Tab]` : Swap from app to app.
 1. **Notifications**
    * Click on the date and time to toggle the _Notifications_ window.
    * Scroll down the _Notifications_ window and click on `Edit Widgets` to customize the view to your needs.
@@ -25,7 +20,17 @@
 
 * To install Rosetta 2 copy/paste the following command within the **Terminal** : `softwareupdate --install-rosetta`
 
+### System preferences
+
+* System Preferences ➥ Sharing ➥ **Computer name**.
+* System Preferences ➥ Users & Groups ➥ _Click the lock (at the bottom) to make changes_ ➥ Enable **Guest User**.
+* System Preferences ➥ Language & Region ➥ Preferred languages ➥ (1st) **English (Canada) _Primary_** then (2nd) **French (Canada)**.
+* System Preferences ➥ Keyboard ➥ Input Sources ➥ _Browse using language and set the appropriate keyboard layout_.
+* System Preferences ➥ Mouse ➥ **_Uncheck_** `⬜ Scroll direction: Natural`.
+* System Preferences ➥ Internet Accounts ➥ _iCloud and Gmail accounts_.
+
 ### Safari preferences
+
 1. Make the entire URL visible within the _Address Bar_ :<br>&nbsp;&nbsp;**Preferences ➥ Advanced ➥ _Smart Search Field :_** `✅ Show full website address`.
 1. Show access tools for developing websites :<br>&nbsp;&nbsp;**Preferences ➥ Advanced ➥** `✅ Show Develop menu in menu bar`.
 
