@@ -24,13 +24,15 @@
 
 ----
 
-### Required apps
+### Productivity apps
+
+#### Required apps for web developers
 
 Install these by other
 
 1. [Homebrew](https://brew.sh/) : Package Manager for macOS (or Linux)
 
-### Recommended apps
+#### Recommended apps
 
 1. [Alfred](https://www.alfredapp.com/)
 1. [Magnet](https://magnet.crowdcafe.com/)
@@ -38,7 +40,7 @@ Install these by other
 1. [PDFpen](https://pdfpen.com/pdfpen/) **$** : _(available within [SetApp](https://setapp.com/) package)_.
 1. [Sensei](https://sensei.app/) **$** : All in one Mac system overview that comes with the included [Trim Enabler](https://cindori.org/trimenabler/) app that allow SSD disc maintenance.
 
-### Worth mentionning apps
+#### Worth mentionning apps
 
 * [ApoloOne](https://apps.apple.com/us/app/apolloone-photo-video-viewer/id1044484672?mt=12) photoviewer.
 * [Gemini](https://macpaw.com/gemini) : Find and manage file duplicatas on your station.
