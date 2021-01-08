@@ -30,7 +30,7 @@
 
 Install these by other
 
-1. [Homebrew](https://brew.sh/) : Package Manager for macOS (or Linux)
+1. [Homebrew](https://brew.sh/) : Package Manager for macOS (or Linux)<br>**!!! IMPORTANT !!!** For new *M1 Mac* [use the following instructions to install Homebrew using a custom **Terminal Rosetta**](https://5balloons.info/correct-way-to-install-and-use-homebrew-on-m1-macs/).
 
 #### Recommended apps
 
