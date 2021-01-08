@@ -1,11 +1,12 @@
 ## OS tips & tricks
 
-1. **Notifications**
-   * Click on the date and time to toggle the _Notifications_ window.
-   * Scroll down the _Notifications_ window and click on `Edit Widgets` to customize the view to your needs.
+1. **System Preferences**
    * System Preferences ➥ Language & Region ➥ Preferred languages ➥ (1st) **English (Canada) _Primary_** then (2nd) **French (Canada)**.
    * System Preferences ➥ Keyboard ➥ Input Sources ➥ _Browse using language and set the appropriate keyboard layout_.
    * System Preferences ➥ Internet Accounts ➥ _iCloud and Gmail accounts_.
+1. **Notifications**
+   * Click on the date and time to toggle the _Notifications_ window.
+   * Scroll down the _Notifications_ window and click on `Edit Widgets` to customize the view to your needs.
 1. **Screenshot on Mac**
    1. `[Shift]+[⌘]+[3]` : Captures the entire screen.
    1. `[Shift]+[⌘]+[4]` : Captures a portion of the screen.
