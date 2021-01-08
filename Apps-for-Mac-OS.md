@@ -1,8 +1,11 @@
 ## OS tips & tricks
 
 1. **System Preferences**
+   * System Preferences ➥ Sharing ➥ **Computer name**.
+   * System Preferences ➥ Users & Groups ➥ _Click the lock (at the bottom) to make changes_ ➥ Enable **Guest User**.
    * System Preferences ➥ Language & Region ➥ Preferred languages ➥ (1st) **English (Canada) _Primary_** then (2nd) **French (Canada)**.
    * System Preferences ➥ Keyboard ➥ Input Sources ➥ _Browse using language and set the appropriate keyboard layout_.
+   * System Preferences ➥ Mouse ➥ **_Uncheck_** `⬜ Scroll direction: Natural`.
    * System Preferences ➥ Internet Accounts ➥ _iCloud and Gmail accounts_.
 1. **Notifications**
    * Click on the date and time to toggle the _Notifications_ window.
