@@ -12,6 +12,12 @@
 
 ## Apps
 
+### Rosetta 2
+
+> _Installing Rosetta 2 is required for backward compatibility with Intel generation softwares._
+
+* To install Rosetta 2 copy/paste the following command within the **Terminal** : `softwareupdate --install-rosetta`
+
 ### Safari preferences
 1. Make the entire URL visible within the _Address Bar_ :<br>&nbsp;&nbsp;**Preferences ➥ Advanced ➥ _Smart Search Field :_** `✅ Show full website address`.
 1. Show access tools for developing websites :<br>&nbsp;&nbsp;**Preferences ➥ Advanced ➥** `✅ Show Develop menu in menu bar`.
