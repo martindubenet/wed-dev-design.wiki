@@ -14,6 +14,10 @@
 
 ## Apps
 
+### Apple Mail
+
+* [Annotate email attachments](https://support.apple.com/en-ca/guide/mail/mlhl98889a61/mac)
+
 ### Rosetta 2
 
 > _Installing Rosetta 2 is required for backward compatibility with Intel generation softwares._
