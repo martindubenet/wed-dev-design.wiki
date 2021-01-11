@@ -1,7 +1,7 @@
 <p>&nbsp;</p>
 
 > **Common quote characters&nbsp;:**&nbsp; <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kbd title="Latin « apostrophe » character">’</kbd> &nbsp;<span title="&amp;mdash;">—</span>&nbsp; <kbd title="Mathematical double quotes for coding">"…"</kbd> _vs_ <kbd title="English double quotes">“…”</kbd> _vs_ <kbd title="French double quotes">« … »</kbd>.&nbsp;
-> _View my complete [**HTML Characters cheatsheet**](https://github.com/martindubenet/wed-dev/wiki/Characters-cheatsheet-%E2%80%93-HTML-vs-HEX-vs-Glyphicons-%E2%80%93-En-Fr-lexicon) for more_.
+> _View my complete [**HTML Characters cheatsheet**](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-–-En-Fr-lexicon) for more_.
 
 <p>&nbsp;</p>
 
@@ -21,7 +21,9 @@ Find in the sidebar menu a list of all my precious documents regarding stuff tha
 * [`#datavis` technologies](http://biovisualize.github.io/try-datavis-now/_book/chapter-2/web-technologies.html)
 * [D3 design philosophy](http://biovisualize.github.io/try-datavis-now/_book/chapter-3/)
 
-## Web design and development lexicon
+## Lexicon
+
+### Design lexicon
 
 * **Atomic CSS** is a method of coding CSS that uses multiple inline generic CSS class as values to render the element within an HTML `style` attribute. This method offers a fast integration time and the best page download performance at the cost of maintenance since each element needs to be edited one-by-one when change requests comes in.
 * **Atomic Design** consist of (1) _Atoms_, (2) _Molecules_, (3) _Organisms_, (4) _Templates_ and (5) _Pages_ concurrently working together to create effective interface design systems. †Atomic design is not a linear process, but rather a mental model to help us think of our UIs (_User Interfaces_) as both a cohesive whole and a collection of parts at the same time.
@@ -34,5 +36,9 @@ Find in the sidebar menu a list of all my precious documents regarding stuff tha
 * **UX** is the accronyme of _**User Experience**_ which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_.
 * †**MVC** is the accronyme of _**Modal Viewer Controller**_. This model or "pattern" is commonly used by developers for coding modern user interfaces. It provides the fundamental pieces for designing a program and/or a web application using object-oriented programming, since the different models, views, and controllers can be treated as objects and reused within an application. 
 _MVC_ was first described way back in 1979, before the "www" era when there was no concept of web applications. The architecture used today for web applications is an adaptation of the original pattern.
+
+### Scrum lexicon
+
+Refer to the official [_Glossary of Scrum Terms_ available on Scrum.org](https://www.scrum.org/resources/scrum-glossary)
 
 > † : _This definition was copy/pasted from Wikipedia_
