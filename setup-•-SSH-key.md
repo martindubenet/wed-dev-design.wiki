@@ -20,12 +20,14 @@ If you don't have an « .ssh » folder on your workstation, here the Bash Termin
 
 ```
 cd c: && cd ~/
-mkdir .rss
+mkdir .rss && cd .rss
 ```
 
 Then generate the two SSH required files « `id_rsa` » and « `id_rsa.pub` » : 
 
-    $ ssh-keygen -o
+```
+ssh-keygen -o
+```
 
 > _The **password is optional**. If you don't want to provide one simple click « Enter » when the command ask to provide one._
 
