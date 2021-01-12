@@ -13,5 +13,3 @@
 | `external` | Indicates that the hyperlink leads to a resource outside the site of the current page; that is, following the link will make the user leave the site. | `<a>`, `<area>`, `<link>` |
 | `icon` | Defines a resource for representing the page in the user interface, usually an icon (auditory or visual). In the browser, it is usually referred to as the **favicon**. | `<link rel="icon" type="image/x-icon" href="">` |
 | `stylesheet` | Cascading Stylesheet Document (CSS) document | `<link>` |
-
-> `<link rel="stylesheet">` defines a _Cascading Stylesheet Document_ (CSS) document
