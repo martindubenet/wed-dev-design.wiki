@@ -1,15 +1,17 @@
 ## References
 
-### `rel` attributes on links
+### `rel` attributes for SEO
 
 > Source: [_Link types for_ `rel` _attributes_ on developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types)
 
 | Value | Definition | Attributes |
 | :---: | --- | :---: |
-| `alternate` | Defines an alternative page | `<a>`, `<area>`, `<link>` |
 | `archives` | Defines a hyperlink to a document that contains an archive link to this one | `<a>`, `<area>`, `<link>` |
 | `author` | Defines a hyperlink to a page describing the author or providing a way to contact the author. | `<a>`, `<area>`, `<link>` |
 | `canonical` | A canonical link element is an HTML element that helps webmasters prevent duplicate content issues by specifying the "canonical" or "preferred" version of a web page as part of search engine optimization. | `<link>` |
 | `external` | Indicates that the hyperlink leads to a resource outside the site of the current page; that is, following the link will make the user leave the site. | `<a>`, `<area>`, `<link>` |
-| `icon` | Defines a resource for representing the page in the user interface, usually an icon (auditory or visual). In the browser, it is usually referred to as the **favicon**. | `<link rel="icon" type="image/x-icon" href="">` |
-| `stylesheet` | Cascading Stylesheet Document (CSS) document | `<link>` |
+| `nofollow` | Indicates that the linked document is not endorsed by the author of this one, for example if it has no control over it, if it is a bad example or if there is commercial relationship between the two (sold link). | `<a>`, `<form>`, `<link>` |
+| `noopener` | This is especially useful when opening untrusted links, in order to ensure they cannot tamper with the originating document via the Window.opener property (see About rel=noopener for more details), while still providing the Referer HTTP header (unless noreferrer is used as well). | `<a>`, `<form>`, `<link>` |
+| `noreferrer` | Prevents the browser, when navigating to another page, to send this page address, or any other value, as referrer via the Referer: HTTP header. (In Firefox, before Firefox 37, this worked only in links found in pages. Links clicked in the UI, like "Open in a new tab" via the contextual menu, ignored this). | `<a>`, `<form>`, `<link>` |
+| `search` | Indicates that the hyperlink references a document whose interface is specially designed for searching in this document, or site, and its resources. | `<a>`, `<area>`, `< form>`, `<link>` |
+| `up` | Indicates that the page is part of a hierarchical structure and that the hyperlink leads to the higher level resource of that structure. | `<a>`, `<area>`, `<link>` |
