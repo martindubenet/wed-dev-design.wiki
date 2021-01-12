@@ -19,7 +19,7 @@ C:\Users\YOUR_USERNAME\.ssh
 If you don't have an « .ssh » folder on your workstation, here the Bash Terminal command lines to create it:
 
 ```
-cd c: && cd ~/
+cd ~/
 mkdir .rss && cd .rss
 ```
 
