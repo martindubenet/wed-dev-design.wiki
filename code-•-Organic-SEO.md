@@ -2,6 +2,8 @@
 
 ### `rel` attributes on links
 
+> Source: [_Link types for_ `rel` _attributes_ on developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types)
+
 | Value | Definition | Attributes |
 | :---: | --- | :---: |
 | `alternate` | Defines an alternative page | `<a>`, `<area>`, `<link>` |
@@ -13,5 +15,3 @@
 | `stylesheet` | Cascading Stylesheet Document (CSS) document | `<link>` |
 
 > `<link rel="stylesheet">` defines a _Cascading Stylesheet Document_ (CSS) document
-
-Read more about [_Link types for_ `rel` _attributes_ on developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types)
