@@ -1,6 +1,16 @@
-## References
+## HTML semantics
 
-### `rel` attributes for SEO
+1. The `<title>` and `<h1>` of the page should contain the same words (but can differ in phrasing).
+1. It is a common practice to set the URI of the page as a link (not styled as clickable) within the page title: `<h1><a href="http://example.com">Example.com</a></h1>`.
+1. Always fill an `alt` attribute on image: `<img alt="Describe this image for blind readers">`.
+1. Set heading tags hierarchy according to semantic analyses and style them according to mockups using class: [`<h3 class="h1">`](https://getbootstrap.com/docs/4.0/content/typography/#headings).
+1. Use HTML5 structural tags on proper containers: `<header>` VS `<main>` VS `<footer>` ; `<section>` within `<article>`, `<aside>` for sidebars and `<nav>` for site's navigation menus.
+
+## Basic Facebook's _Open Graph Protocol_ within the `<head>`
+
+*
+
+## `rel` attributes for SEO
 
 > Source: [_Link types for_ `rel` _attributes_ on developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types)
 
