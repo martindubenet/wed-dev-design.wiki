@@ -16,7 +16,7 @@
    1. `[⌘]+[Shift]+[5]` : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
    1. `[⌘]+[Shift]+[6]` : Captures the MacBook Pro _Touch Bar_.
 
-## Apps
+## ⚙️Apps
 
 ### Finder
 
@@ -43,8 +43,8 @@
 
 ### Safari preferences
 
-1. Make the entire URL visible within the _Address Bar_ :<br>&nbsp;&nbsp;** Safari  Preferences ➥ Advanced ➥ _Smart Search Field :_** `✅ Show full website address`.
-1. Show access tools for developing websites :<br>&nbsp;&nbsp;** Safari  Preferences ➥ Advanced ➥** `✅ Show Develop menu in menu bar`.
+1. Make the entire URL visible within the _Address Bar_ :<br>&nbsp;&nbsp;**Safari  Preferences ➥ Advanced ➥ _Smart Search Field :_** `✅ Show full website address`.
+1. Show access tools for developing websites :<br>&nbsp;&nbsp;**Safari  Preferences ➥ Advanced ➥** `✅ Show Develop menu in menu bar`.
 
 ----
 
