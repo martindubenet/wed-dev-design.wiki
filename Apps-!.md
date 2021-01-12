@@ -54,6 +54,12 @@
 
 1. [Sketch App](https://www.sketchapp.com/) or [Affinity Dersigner](https://affinity.serif.com/en-us/designer/desktop/) for desktop.
 
+## For macOS
+
+### Content editing/integration on macOS
+
+1. [Paste Plain Text](https://apps.apple.com/us/app/paste-plain-text/id1407015686?mt=12)
+
 ## For Windows OS workstations
 
 ### OS system tools
