@@ -44,23 +44,26 @@
 1. [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code) : FREE source code editor from Microsoft.
 1. [Webstorm](/smartdub/wed-dev/wiki/app-•-Jetbrains-Webstorm) : 120$/year (USD) source code editor from jetBrains.
 
-## For Mac OS workstations
+----
+<p>&nbsp;</p>
+
+## [For macOS](https://github.com/martindubenet/wed-dev/wiki/setup-•-macOS)
 
 ### OS system tools
 
 1. [Sensei](https://sensei.app/) : All in one Mac system overview + TRIM allow SSD disc maintenance.
 
-### Design tools on OSX
+### Design tools on macOS
 
 1. [Sketch App](https://www.sketchapp.com/) or [Affinity Dersigner](https://affinity.serif.com/en-us/designer/desktop/) for desktop.
-
-## For macOS
 
 ### Content editing/integration on macOS
 
 1. [Paste Plain Text](https://apps.apple.com/us/app/paste-plain-text/id1407015686?mt=12)
 
-## For Windows OS workstations
+<p>&nbsp;</p>
+
+## [For Windows](https://github.com/martindubenet/wed-dev/wiki/setup-•-Windows)
 
 ### OS system tools
 
