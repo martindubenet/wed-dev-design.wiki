@@ -7,6 +7,8 @@
 1. **Notifications**
    * Click on the date and time to toggle the _Notifications_ window.
    * Scroll down the _Notifications_ window and click on `Edit Widgets` to customize the view to your needs.
+1. **Mail**
+   * [Annotate email attachments](https://support.apple.com/en-ca/guide/mail/mlhl98889a61/mac).
 1. **Screenshot on Mac**
    1. `[⌘]+[Shift]+[3]` : Captures the entire screen.
    1. `[⌘]+[Shift]+[4]` : Captures a portion of the screen.
@@ -23,10 +25,6 @@
    * `✅ Show all filename extensions`
    * `✅ Applications`
    * `✅ Hard disks`
-
-### Mail
-
-* [Annotate email attachments](https://support.apple.com/en-ca/guide/mail/mlhl98889a61/mac)
 
 ### Rosetta 2
 
