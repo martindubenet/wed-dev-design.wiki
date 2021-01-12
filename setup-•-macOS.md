@@ -58,6 +58,7 @@ Install these by other
 1. [Paste Plain Text](https://apps.apple.com/ca/app/paste-plain-text/id1407015686?mt=12) : Pasting clipboard copied text as plain text
 1. [PDFpen](https://pdfpen.com/pdfpen/) **$** : _(available within [SetApp](https://setapp.com/) package)_.
 1. [Sensei](https://sensei.app/) **$** : All in one Mac system overview that comes with the included [Trim Enabler](https://cindori.org/trimenabler/) app that allow SSD disc maintenance.
+1. [Paste Plain Text](https://apps.apple.com/us/app/paste-plain-text/id1407015686?mt=12) : Clear formatting from text as you copy it in the clipboard.
 
 #### Worth mentionning apps
 
