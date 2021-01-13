@@ -19,9 +19,9 @@
 
 ## Design tools
 
-1. [Adobe Experience Design (_XD_)](https://www.adobe.com/ca/products/experience-design.html) or [Axure](https://www.axure.com/) for live wireframed mockups.
-1. [Affinity Dersigner](https://affinity.serif.com/en-us/designer/desktop/) for desktop. Sketch App for ALL OS.
-1. [Figma app](https://www.figma.com/downloads/) : Figma is a webapp for designing interactive mockups. But it is also available as standalone app on your station allowing better notifications throughout the OS.
+1. [Adobe Experience Design (_XD_)](https://www.adobe.com/ca/products/experience-design.html) or [Axure](https://www.axure.com/) for live interactive UI mockups.
+1. [Affinity Dersigner](https://affinity.serif.com/en-us/designer/desktop/) standalone application (multi OS app) for designing UI mockups. 
+1. [Figma app](https://www.figma.com/downloads/) : Figma is a webapp for designing interactive UI mockups. But it is also available as standalone app on your station allowing better notifications throughout the OS.
 1. [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
 1. [SkyFonts](https://www.fonts.com/web-fonts/google) : To sync and manage Google Fonts on my work station.
 1. [InkScape](/martindubenet/wed-dev/wiki/app-•-InkScape) : Vertorial drawing app. Great for SVG files.
@@ -56,7 +56,7 @@
 
 ### Design tools on macOS
 
-1. [Sketch App](https://www.sketchapp.com/) or [Affinity Dersigner](https://affinity.serif.com/en-us/designer/desktop/) for desktop.
+1. [Sketch App](https://www.sketchapp.com/) is the leader standalone applications on the market for designing UI mockups.
 
 ### Content editing/integration on macOS
 
