@@ -1,3 +1,6 @@
+| _Advance Bash terminal knowledge here:_ [Bash Terminal coding tricks](https://github.com/martindubenet/wed-dev/wiki/code-%E2%80%A2-Bash-Terminal) |
+| :---: |
+
 ![Git For Windows logo](https://gitforwindows.org/img/gwindows_logo.png)
 
 # Git Bash (MINGW64) : Linux Terminal on Windows PC
