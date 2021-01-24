@@ -1,5 +1,7 @@
 ## OS tips & tricks
 
+1. **Desktop**
+   * `[F11]` : Toggle from the actual view to Desktop and back.
 1. **Finder**
    * `[⌘]+[Shift]+[.]` : Toggle hidden files visibility.
 1. **Navigate within opened apps**
