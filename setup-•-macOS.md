@@ -2,12 +2,11 @@
 
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
+   * `[⌘]+[Tab]` : Navigate through open apps.
    * `[⌘]+[h]` : Hide the active window.
    * `[⌘]+[⌥]+[h]` : Hide **ALL** windows.
 1. **Finder**
    * `[⌘]+[Shift]+[.]` : Toggle system’s **hidden files** visibility.
-1. **Navigate within opened apps**
-   * `[⌘]+[Tab]` : Swap from app to app.
 1. **Notifications**
    * Click on the date and time to toggle the _Notifications_ window.
    * Scroll down the _Notifications_ window and click on `Edit Widgets` to customize the view to your needs.
