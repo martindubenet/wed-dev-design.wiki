@@ -14,11 +14,11 @@
 1. **Mail**
    * [Annotate email attachments](https://support.apple.com/en-ca/guide/mail/mlhl98889a61/mac).
 1. **Screenshot on Mac**
-   1. `[⌘]+[Shift]+[3]` : Captures the entire screen.
-   1. `[⌘]+[Shift]+[4]` : Captures a portion of the screen.
-   1. `[⌘]+[Shift]+[4]+[Space bar]` : Captures the active window (or menu).
-   1. `[⌘]+[Shift]+[5]` : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
-   1. `[⌘]+[Shift]+[6]` : Captures the MacBook Pro _Touch Bar_.
+   1. `[Shift]+[⌘]+[3]` : Captures the entire screen.
+   1. `[Shift]+[⌘]+[4]` : Captures a portion of the screen.
+   1. `[Shift]+[⌘]+[4]+[Space bar]` : Captures the active window (or menu).
+   1. `[Shift]+[⌘]+[5]` : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
+   1. `[Shift]+[⌘]+[6]` : Captures the MacBook Pro _Touch Bar_.
 
 ## ⚙️Apps
 
