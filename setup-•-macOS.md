@@ -1,9 +1,11 @@
 ## OS tips & tricks
 
-1. **Desktop**
-   * `[F11]` : Toggle from the actual view to Desktop and back.
+1. **Toggle view**
+   * `[F11]` : Toggle from the actual view to **Desktop** and back.
+   * `[⌘]+[h]` : Hide the active window.
+   * `[⌘]+[⌥]+[h]` : Hide **ALL** windows.
 1. **Finder**
-   * `[⌘]+[Shift]+[.]` : Toggle hidden files visibility.
+   * `[⌘]+[Shift]+[.]` : Toggle system’s **hidden files** visibility.
 1. **Navigate within opened apps**
    * `[⌘]+[Tab]` : Swap from app to app.
 1. **Notifications**
