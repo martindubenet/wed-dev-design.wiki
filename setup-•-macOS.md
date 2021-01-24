@@ -20,6 +20,8 @@
    1. `[Shift]+[⌘]+[5]` : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
    1. `[Shift]+[⌘]+[6]` : Captures the MacBook Pro _Touch Bar_.
 
+> _By default the screenshuts are saved within_ `~/Documents/Screenshots/` _as_ `Screen Shot YYYY-MM-DD at HH.MM.SEC.png`. _[How to change where screenshots are saved on macOS](https://www.macrumors.com/how-to/change-screenshots-folder/)_
+
 ## ⚙️Apps
 
 ### Finder
