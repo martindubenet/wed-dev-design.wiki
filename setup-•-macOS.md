@@ -1,4 +1,4 @@
-## OS tips & tricks
+## 💡 OS tips & tricks
 
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
@@ -21,7 +21,9 @@
 
 > _By default the screenshuts are saved within_ `~/Documents/Screenshots/` _as_ `Screen Shot YYYY-MM-DD at HH.MM.SEC.png`. _[How to change where screenshots are saved on macOS](https://www.macrumors.com/how-to/change-screenshots-folder/)_
 
-## ⚙️Apps preferences
+<p>&nbsp;</p>
+
+## ⚙️ Apps preferences
 
 ### Finder
 
@@ -51,18 +53,18 @@
 1. Make the entire URL visible within the _Address Bar_ :<br>&nbsp;&nbsp;**Safari  Preferences ➥ Advanced ➥ _Smart Search Field :_** `✅ Show full website address`.
 1. Show access tools for developing websites :<br>&nbsp;&nbsp;**Safari  Preferences ➥ Advanced ➥** `✅ Show Develop menu in menu bar`.
 
-----
+<p>&nbsp;</p>
 
-### Productivity apps
+## ⏳ Productivity apps
 
-#### Required apps for web developers
+### Required apps for web developers
 
 Install these by other
 
 1. [Homebrew](https://brew.sh/) : Package Manager for macOS (or Linux)<br>**!!! IMPORTANT !!!** For new *M1 Mac* [use the following instructions to install Homebrew using a custom **Terminal Rosetta**](https://5balloons.info/correct-way-to-install-and-use-homebrew-on-m1-macs/).
 1. [MAMP _free version_](https://www.mamp.info/en/mac/) : Easy to set web solution for localhosted projects development. Ideal for Wordpress.
 
-#### Recommended apps
+### Recommended apps
 
 1. [Alfred](https://www.alfredapp.com/)
 1. [Magnet](https://magnet.crowdcafe.com/)
@@ -71,7 +73,7 @@ Install these by other
 1. [Sensei](https://sensei.app/) **$** : All in one Mac system overview that comes with the included [Trim Enabler](https://cindori.org/trimenabler/) app that allow SSD disc maintenance.
 1. [Paste Plain Text](https://apps.apple.com/us/app/paste-plain-text/id1407015686?mt=12) : Clear formatting from text as you copy it in the clipboard.
 
-#### Worth mentionning apps
+### Worth mentionning apps
 
 * [ApoloOne](https://apps.apple.com/us/app/apolloone-photo-video-viewer/id1044484672?mt=12) photoviewer.
 * [Gemini](https://macpaw.com/gemini) : Find and manage file duplicatas on your station.
