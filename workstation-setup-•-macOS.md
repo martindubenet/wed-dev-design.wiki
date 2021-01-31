@@ -35,7 +35,7 @@
 
 ### Rosetta 2
 
-> _Installing Rosetta 2 is required for backward compatibility with Intel generation softwares._
+> _Installing Rosetta 2 is required for backward compatibility of Intel generation softwares on new Apple Silicon_ M1 _processor._
 
 * To install Rosetta 2 copy/paste the following command within the **Terminal** : `softwareupdate --install-rosetta`
 
