@@ -18,9 +18,9 @@ Both of those Git solutions will install *Git Bash* by default:
 
 ## Git Bash configurations
 
-### Automate rebase
+### Automate rebase to prevent _git merge commits_ mistakes
 
-This force Git to automatically execute a set of « `stash`, `pull` then `stash pop` » everytime you run a `git pull` command.
+This force Git to automatically execute a set of « `stash`, `pull` then `stash pop` » everytime you run a `git pull` command. [Read more](https://www.viget.com/articles/only-you-can-prevent-git-merge-commits/).
 
 1. Enter the following command line in your Terminal to edit your local _gitconfig_ file: `git config branch.master.rebase true`
 1. Once executed, check to make sure that your local gitconfig contains the following two lines:
@@ -29,7 +29,9 @@ This force Git to automatically execute a set of « `stash`, `pull` then `stash 
     autosetuprebase = always
 ```
 
-### « `LF` » vs « `CRLF` » message: Fix the line ending character `¶` on Windows OS:
+### Windows Bash Terminal « `LF` » vs « `CRLF` » warning message
+
+The following command line fix the line ending character `¶` issue:
 
 ```
 git config --global core.autocrlf false
