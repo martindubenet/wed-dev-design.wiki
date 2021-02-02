@@ -6,7 +6,8 @@
    * `[⌘]+[h]` : Hide the active window.
    * `[⌘]+[⌥]+[h]` : Hide **ALL** windows.
 1. **Finder**
-   * `[⌘]+[Shift]+[.]` : Toggle system’s **hidden files** visibility.
+   * `[⌘]+[Shift]+[.]` : Toggle system’s _HIDDEN FILES_ visibility.
+   * `[⌘]+[Shift]+[g]` : Opens the « _GO TO FOLDER_ » window.
 1. **Notifications**
    * Click on the date and time to toggle the _Notifications_ window.
    * Scroll down the _Notifications_ window and click on `Edit Widgets` to customize the view to your needs.
@@ -32,6 +33,7 @@
    * `✅ Show all filename extensions`
    * `✅ Applications`
    * `✅ Hard disks`
+1. To display the path of the _CURRENT FOLDER LOCATION_ within the Finder’s header, copy/paste the following command line in **Terminal**:<br>`defaults write com.apple.finder _FXShowPosixPathInTitle -bool YES && killall Finder`
 
 ### Rosetta 2
 
