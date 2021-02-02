@@ -30,8 +30,11 @@
 
 1. To display the path of the _CURRENT FOLDER LOCATION_ within the Finder’s header, copy/paste the following command line in **Terminal**:<br>`defaults write com.apple.finder _FXShowPosixPathInTitle -bool YES && killall Finder`
 1. Finder Preferences ➥ Sidebar ➥ Show these in sidebar:
-   * `✅ Applications`
-   * `✅ Hard disks`
+   * `Favorites ➥ ✅ Applications`
+   * `Favorites ➥ ✅ Downloads`
+   * `Favorites ➥ ✅ _Username_`
+   * `Locations ➥ ✅ Hard disks`
+   * `Locations ➥ ✅ External disks`
 1. Finder Preferences ➥ Advanced:
    * `✅ Show all filename extensions`
 
