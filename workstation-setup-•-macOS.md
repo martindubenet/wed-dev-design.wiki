@@ -29,11 +29,11 @@
 ### Finder
 
 1. To display the path of the _CURRENT FOLDER LOCATION_ within the Finder’s header, copy/paste the following command line in **Terminal**:<br>`defaults write com.apple.finder _FXShowPosixPathInTitle -bool YES && killall Finder`
-1. Finder Preferences ➥ Advanced ➥ `✅ Show all filename extensions`
 1. Finder Preferences ➥ Sidebar ➥ Show these in sidebar:
-   * `✅ Show all filename extensions`
    * `✅ Applications`
    * `✅ Hard disks`
+1. Finder Preferences ➥ Advanced:
+   * `✅ Show all filename extensions`
 
 ### Rosetta 2
 
