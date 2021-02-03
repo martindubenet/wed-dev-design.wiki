@@ -5,12 +5,6 @@
 
 ![Atomic Design concept](https://miro.medium.com/max/700/1*fOVQj8dgr1Oobj3Uta24JQ.png)
 
-### _Atomic Patern Systems_ solutions
-
-* [**Fractal**](/frctl/fractal)
-* [**PaternLab Node**](/pattern-lab/patternlab-node)
-   * https://patternlab.io/docs/starterkits/
-
 ### Atomic Design lexicon
 
 | Nomenclature | Concept | Usage (_based on Bootstrap v4 components_) |
@@ -24,7 +18,13 @@
 
 <p>&nbsp;</p>
 
-## Design Methods
+## Systems
+
+### _Atomic Patern Systems_ solutions
+
+* [**Fractal**](/frctl/fractal)
+* [**PaternLab Node**](/pattern-lab/patternlab-node)
+   * https://patternlab.io/docs/starterkits/
 
 ### [Adobe XD](https://github.com/martindubenet/wed-dev/wiki/app-%E2%80%A2-Adobe-XD) Design System Package
 
