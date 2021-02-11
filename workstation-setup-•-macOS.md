@@ -99,6 +99,8 @@ Toggle Terminal shell from Terminal :
 
 Install these by other
 
+1. [Xcode](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
+   * To upgrade/install your XCode command-line tools copy/paste this command line in Terminal : `xcode-select --install`
 1. [Homebrew](https://brew.sh/) : Package Manager for macOS (or Linux)<br>**!!! IMPORTANT !!!** For new *M1 Mac* [use the following instructions to install Homebrew using a custom **Terminal Rosetta**](https://5balloons.info/correct-way-to-install-and-use-homebrew-on-m1-macs/).
 1. [MAMP _free version_](https://www.mamp.info/en/mac/) : Easy to set web solution for localhosted projects development. Ideal for Wordpress.
 
