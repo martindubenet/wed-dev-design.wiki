@@ -4,7 +4,6 @@ Keyboard alternative keys for « _**Canadian French - CSA**_ » language
 
 | Opening bracket | Characters | Closing bracket |
 | ---: | :---: | :--- |
-| `[⌥ Alt]+[^]` | ` | _code symbol_|
 | `[⌥ Alt]+[7]` | `{` `}` | `[⌥ Alt]+[8]` |
 | `[⌥ Alt]+[9]` | `[` `]` | `[⌥ Alt]+[0]` |
 | `[⌥ Alt]+[,]` | `<` `>` | `[⌥ Alt]+[.]` |
@@ -12,6 +11,7 @@ Keyboard alternative keys for « _**Canadian French - CSA**_ » language
 | `[⌥ Alt]+[p]` | `“` | _english quotes_|
 | `[⌥ Alt]+[ç]` | `~` | _tilde_|
 | `[⌥ Alt]+[;]` | `°` | _degree_|
+| `[⌥ Alt]+[^]` | ` | _code symbol_|
 
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
