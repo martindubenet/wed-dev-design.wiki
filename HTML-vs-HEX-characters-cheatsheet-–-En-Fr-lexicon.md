@@ -89,7 +89,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ⚠ | `&#9888;` | 26A0 | Warning triangle sign | Mise en garde, triangle, point d'exclamation | [fa](https://fontawesome.com/icons/exclamation-triangle?style=regular) |
 | 🛈 | `&#128712;` | 1f6c8 | Circled information sign | | [fa](https://fontawesome.com/icons/exclamation-circle?style=solid) |
 | 💡 | `&#128161;` | 1f4a1 | Electric light bulb on, Idea | Ampoule électrique alumée, Idée | [fa](https://fontawesome.com/icons/lightbulb-on?style=solid) |
-| ☺ | `&#9786;` | 263a | Smiling face | Visage sourrire | [fa](https://fontawesome.com/icons/smile?style=solid) |
+| ☹ | `&#9785;` | 263a | Frowning face, Negative expression | Visage renfrogné, Expression négative | [fa](https://fontawesome.com/icons/frown?style=solid) |
+| ☺ | `&#9786;` | 263a | Smiling face, Positive expression | Visage sourrire, Expression positive | [fa](https://fontawesome.com/icons/smile?style=solid) |
 | 🌐 | `&#127760;` | 1f310 | Globe with meridians, Language sign | Globe terrestre avec les méridiens, Symbole des langues | [fa](https://fontawesome.com/icons/globe?style=solid) |
 | 🎨 | `&#127912;` | 1f3a8 | Artist palette, Color option | Palette d'artiste, Choix de couleurs | [fa](https://fontawesome.com/icons/palette?style=solid) |
 | 🏠 | `&#127968;` | 1f3e0 | House building, Homepage | Maison, Page d'accueil | [fa](https://fontawesome.com/icons/home-alt?style=solid) |
