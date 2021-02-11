@@ -1,6 +1,6 @@
 ## 💡 OS tips & tricks
 
-Keyboard alternative keys for « _**Canadian French - CSA**_ » language
+Keyboard alternative keys for « _**Canadian French - CSA**_ » language.
 
 | Opening bracket | Characters | Closing bracket |
 | ---: | :---: | :--- |
@@ -12,6 +12,8 @@ Keyboard alternative keys for « _**Canadian French - CSA**_ » language
 | `[⌥ Alt]+[ç]` | `~` | _tilde_|
 | `[⌥ Alt]+[;]` | `°` | _degree_|
 | `[⌥ Alt]+[^]` | ` | _code symbol_|
+
+> _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
