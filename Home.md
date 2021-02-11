@@ -1,7 +1,7 @@
 <p>&nbsp;</p>
 
 > **Common quote characters&nbsp;:**&nbsp; <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kbd title="Latin « apostrophe » character">’</kbd> &nbsp;<span title="&amp;mdash;">—</span>&nbsp; <kbd title="Mathematical double quotes for coding">"…"</kbd> _vs_ <kbd title="English double quotes">“…”</kbd> _vs_ <kbd title="French double quotes">« … »</kbd>.&nbsp;
-> _View my complete [**HTML Characters cheatsheet**](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-–-En-Fr-lexicon) for more_.
+> _View my complete [**HTML Characters cheatsheet**](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon#lexicon) for more_.
 
 <p>&nbsp;</p>
 
