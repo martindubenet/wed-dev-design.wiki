@@ -58,6 +58,14 @@
 1. Make the entire URL visible within the _Address Bar_ :<br>&nbsp;&nbsp;**Safari  Preferences ➥ Advanced ➥ _Smart Search Field :_** `✅ Show full website address`.
 1. Show access tools for developing websites :<br>&nbsp;&nbsp;**Safari  Preferences ➥ Advanced ➥** `✅ Show Develop menu in menu bar`.
 
+### Terminal
+
+> _Since macOS Catalina, Apple is now using_ **Zsh** _as the default shell. Zsh is only the default shell on newly created user accounts, so any existing accounts you have on an upgraded  Mac will still use_ **Bash** _by default unless you change it. Each user account has its own default shell preference._
+
+Toggle Terminal shell :
+* to Bash : `chsh -s /bin/bash`
+* to Zsh : `chsh -s /bin/zsh`
+
 <p>&nbsp;</p>
 
 ## ⏳ Productivity apps
