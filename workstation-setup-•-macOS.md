@@ -1,10 +1,21 @@
+### Keyboard
+
+« _Canadian French - CSA_ » alternative keys
+
+| Opening bracket | Characters | Closing bracket |
+| :---: | :---: | :---: |
+| `[⌥ Alt]+[7]` | `{` `}` | `[⌥ Alt]+[8]` |
+| `[⌥ Alt]+[9]` | `[` `]` | `[⌥ Alt]+[0]` |
+| `[⌥ Alt]+[,]` | `<` `>` | `[⌥ Alt]+[.]` |
+| `[⌥ Alt]+[z]` | `«` `»` | `[⌥ Alt]+[x]` |
+
 ## 💡 OS tips & tricks
 
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
    * `[⌘]+[Tab]` : Navigate through open apps.
    * `[⌘]+[h]` : Hide the active window.
-   * `[⌘]+[⌥]+[h]` : Hide **ALL** windows.
+   * `[⌘]+[⌥ Alt]+[h]` : Hide **ALL** windows.
 1. **Finder**
    * `[⌘]+[Shift]+[.]` : Toggle system’s _HIDDEN FILES_ visibility.
    * `[⌘]+[Shift]+[g]` : Opens the « _GO TO FOLDER_ » window.
@@ -71,6 +82,10 @@
 Toggle Terminal shell from Terminal :
 * to Bash : `chsh -s /bin/bash`
 * to Zsh : `chsh -s /bin/zsh`
+
+#### [Upgrading Bash on macOS][https://itnext.io/upgrading-bash-on-macos-7138bd1066ba
+
+
 
 <p>&nbsp;</p>
 
