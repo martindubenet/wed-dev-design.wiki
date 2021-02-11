@@ -4,12 +4,12 @@ Keyboard alternative keys for « _**Canadian French - CSA**_ » language
 
 | Opening bracket | Characters | Closing bracket |
 | ---: | :---: | :--- |
+| `[⌥ Alt]+[^]` | ` | _code symbol_|
 | `[⌥ Alt]+[7]` | `{` `}` | `[⌥ Alt]+[8]` |
 | `[⌥ Alt]+[9]` | `[` `]` | `[⌥ Alt]+[0]` |
 | `[⌥ Alt]+[,]` | `<` `>` | `[⌥ Alt]+[.]` |
 | `[⌥ Alt]+[z]` | `«` `»` | `[⌥ Alt]+[x]` |
 | `[⌥ Alt]+[p]` | `“` | _english quotes_|
-| `[⌥ Alt]+[^]` | ` ||
 | `[⌥ Alt]+[ç]` | `~` | _tilde_|
 | `[⌥ Alt]+[;]` | `°` | _degree_|
 
