@@ -3,7 +3,7 @@
 « _Canadian French - CSA_ » alternative keys
 
 | Opening bracket | Characters | Closing bracket |
-| :---: | :---: | :---: |
+| ---: | :---: | :--- |
 | `[⌥ Alt]+[7]` | `{` `}` | `[⌥ Alt]+[8]` |
 | `[⌥ Alt]+[9]` | `[` `]` | `[⌥ Alt]+[0]` |
 | `[⌥ Alt]+[,]` | `<` `>` | `[⌥ Alt]+[.]` |
