@@ -41,8 +41,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ⌨ | `&#9000;` | 2328 | Computer Keyboard device | Symbole de clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid) |
-| 👆 | `&#128070;` | 1f446 | Up pointing index, Touch screen device
-| 📱 | `&#128241;` | 1f4f1 | Phone device | Appareil téléphone mobile, Appareil tactile | [fa](https://fontawesome.com/icons/mobile?style=solid) |
+| 👆 | `&#128070;` | 1f446 | Up pointing index finger, Touch screen device | Index de la main pointant vers le haut, Appareil tactile | [fa](https://fontawesome.com/icons/hand-pointer?style=solid) |
+| 📱 | `&#128241;` | 1f4f1 | Phone device | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid) |
 | 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid) |
 | 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
 | 🗔 | `&#128468;` | 1f5d4 | Desktop browser window | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
