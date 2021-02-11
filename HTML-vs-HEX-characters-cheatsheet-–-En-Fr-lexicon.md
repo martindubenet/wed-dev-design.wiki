@@ -58,11 +58,11 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ¶ | `&para;` | 00b6 | `</p>`, Reversed pilcrow sign, Hard paragraph _Return_ symbol | Symbole de « _Retour de ligne dûre_ » sur les claviers | [fa](https://fontawesome.com/icons?d=gallery&q=Paragraph&c=writing) |
 | ⏎ | `&#9166;` | 23CE | `<br>`, Soft paragraph _Return_ symbol | Symbole de « _Retour de ligne mou_ » sur les claviers ||
 | ⎆ | `&#9094;` | 2386 | Official « _Enter_ key » / « _Computer Return_ » key symbol on keyboard | Touche « _Retour_ » sur un clavier informatique ||
-| ⌥ | `&#8997;` | 2325 | Official « _Option_ key » symbol on keyboard | Touche « _Option_ » sur un clavier informatique ||
 | ⌦ | `&#8998;` | 2326 | « _Delete_ key » Erase to the Right | Touche « _Supprimer_ » vers la droite ||
 | ⌫ | `&#9003;` | 232b | « _Backspace_ key », Erase to the Left | Touche « _Supprimer_ vers la gauche » ou « _Retour arrière_ » sur un clavier informatique, Effacer vers la gauche ||
 | ⌧ | `&#8999;` | 2327 | Erase action, Delete rectangular button | Action de supprimer, Bouton supprimer de forme rectangulaire, Effacer ||
-| ⌘ | `&#8984;` | 2318 | « _Command_ key » symbol on Apple Mac OS keyboards | Touche « Commande » sur un clavier informatique de Apple Mac OS ||
+| ⌘ | `&#8984;` | 2318 | « _Command_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboards | Touche « Commande » sur un clavier informatique de Apple ||
+| ⌥ | `&#8997;` | 2325 | Official « _Option_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboard | Touche « _Option_ » sur un clavier informatique de Apple ||
 
 
 ## UI
