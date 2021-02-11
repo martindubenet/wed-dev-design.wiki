@@ -49,6 +49,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | [◳](https://www.fileformat.info/info/unicode/char/25f3/index.htm) | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, `target="_blank"` | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons?d=gallery&q=external&s=solid) |
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid) |
 | 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular) |
+| 🖊 | `&#128394;` | 1f58a | Ink pencil, Handwriting, Signature input | Crayon stylo, Écriture à main levée, Signature personnelle | [fa](https://fontawesome.com/icons/signature?style=solid) |
 
 ## Computer keyboard keys
 
@@ -78,6 +79,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | 🗁 | `&#128449;` | 1f5c1 | Opened file folder, Opened repository | Dossier ouvert, Répertoire ouvert | [fa](https://fontawesome.com/icons/folder-open?style=solid) |
 | 📁 | `&#128193;` | 1f4c1 | File folder, Repository | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
 | 📂 | `&#128194;` | 1f4c2 | Opened file folder, Opened repository | Dossier ouvert, Répertoire ouvert | [fa](https://fontawesome.com/icons/folder-open?style=solid) |
+| 📎 | `&#128206;` | 1f4ce | Paperclip, Attachment | Trombonne, Pièce jointe | [fa](https://fontawesome.com/icons/paperclip) |
 | 🔍 | `&#x1f50d;` | 1f50d | Search, Magifying glass | Recherche, loupe | [fa](https://fontawesome.com/icons/search?style=solid) |
 | ⏰ | `&#9200;` | 23f0 | Alarm clock | Réveille matin | [fa](https://fontawesome.com/icons/alarm-clock?style=solid) |
 | ⏳ | `&#9203;` | 23f3 | Hourglass with flowing sand | Sablier de temps écoulé | [fa](https://fontawesome.com/icons/hourglass?style=solid) |
