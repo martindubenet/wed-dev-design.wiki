@@ -58,11 +58,17 @@
 1. Make the entire URL visible within the _Address Bar_ :<br>&nbsp;&nbsp;**Safari  Preferences ➥ Advanced ➥ _Smart Search Field :_** `✅ Show full website address`.
 1. Show access tools for developing websites :<br>&nbsp;&nbsp;**Safari  Preferences ➥ Advanced ➥** `✅ Show Develop menu in menu bar`.
 
-### Terminal
+### Terminal preferences
+
+1. General ➥ New window profile : `Homebrew`
+1. General ➥ Shells open with : ✅ Command (complete path) : `/bin/bash`
+1. General ➥ `✅  Use ⌘-1 through ⌘-9 to switch tabs`
+
+#### Terminal shell : Zsh VS Bash
 
 > _Since macOS Catalina, Apple is now using_ **Zsh** _as the default shell. Zsh is only the default shell on newly created user accounts, so any existing accounts you have on an upgraded  Mac will still use_ **Bash** _by default unless you change it. Each user account has its own default shell preference._
 
-Toggle Terminal shell :
+Toggle Terminal shell from Terminal :
 * to Bash : `chsh -s /bin/bash`
 * to Zsh : `chsh -s /bin/zsh`
 
