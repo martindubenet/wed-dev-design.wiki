@@ -8,6 +8,10 @@ Keyboard alternative keys for « _**Canadian French - CSA**_ » language
 | `[⌥ Alt]+[9]` | `[` `]` | `[⌥ Alt]+[0]` |
 | `[⌥ Alt]+[,]` | `<` `>` | `[⌥ Alt]+[.]` |
 | `[⌥ Alt]+[z]` | `«` `»` | `[⌥ Alt]+[x]` |
+| `[⌥ Alt]+[p]` | `“` | _english quotes_|
+| `[⌥ Alt]+[^]` | ` ||
+| `[⌥ Alt]+[ç]` | `~` | _tilde_|
+| `[⌥ Alt]+[;]` | `°` | _degree_|
 
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
