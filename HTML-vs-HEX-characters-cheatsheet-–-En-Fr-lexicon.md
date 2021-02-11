@@ -45,7 +45,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | 📱 | `&#128241;` | 1f4f1 | Phone device, Screen size `@media XS` | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid) |
 | 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad, Screen size `@media MD` | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid) |
 | 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device, Screen size `@media XL` | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
-| 🗔 | `&#128468;` | 1f5d4 | Desktop browser window | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
+| 🗔 | `&#128468;` | 1f5d4 | Desktop browser window, ~_macOS_~ | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
 | [◳](https://www.fileformat.info/info/unicode/char/25f3/index.htm) | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, `target="_blank"` | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons?d=gallery&q=external&s=solid) |
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid) |
 | 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular) |
@@ -74,9 +74,9 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ⚙ | `&#9881;` | 2699 | Geared wheel, Cog, Settings | Roue dentelée, Engrenage, Réglages | [fa](https://fontawesome.com/icons/cog?style=light) |
-| 🖿 | `&#128447;` | 1f5bf | Black file folder, Selected repository | Dossier noir, Répertoire sélectionné | [fa](https://fontawesome.com/icons/folder?style=regular) |
-| 🗀 | `&#128448;` | 1f5c0 | File folder, Repository | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
-| 🗁 | `&#128449;` | 1f5c1 | Opened file folder, Opened repository | Dossier ouvert, Répertoire ouvert | [fa](https://fontawesome.com/icons/folder-open?style=solid) |
+| 🖿 | `&#128447;` | 1f5bf | Black file folder, Selected repository, ~_macOS_~ | Dossier noir, Répertoire sélectionné | [fa](https://fontawesome.com/icons/folder?style=regular) |
+| 🗀 | `&#128448;` | 1f5c0 | File folder, Repository, ~_macOS_~ | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
+| 🗁 | `&#128449;` | 1f5c1 | Opened file folder, Opened repository, ~_macOS_~ | Dossier ouvert, Répertoire ouvert | [fa](https://fontawesome.com/icons/folder-open?style=solid) |
 | 📁 | `&#128193;` | 1f4c1 | File folder, Repository | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
 | 📂 | `&#128194;` | 1f4c2 | Opened file folder, Opened repository | Dossier ouvert, Répertoire ouvert | [fa](https://fontawesome.com/icons/folder-open?style=solid) |
 | 📎 | `&#128206;` | 1f4ce | Paperclip, Attachment | Trombonne, Pièce jointe | [fa](https://fontawesome.com/icons/paperclip) |
@@ -85,9 +85,9 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ⏳ | `&#9203;` | 23f3 | Hourglass with flowing sand | Sablier de temps écoulé | [fa](https://fontawesome.com/icons/hourglass?style=solid) |
 | 📅 | `&#128197;` | 1f4c5 | Calendar, Agenda | Calendrier | [fa](https://fontawesome.com/icons?d=gallery&q=Calendar) |
 | ☁ | `&#9729;` | 2601 | Cloud upload/download, Server storage | Nuage, Sauvegarde sur le serveur, Téléchargement/Téléversement nuagique | [fa](https://fontawesome.com/icons/cloud-upload?style=solid) |
-| 🛆 | `&#128710;` | 1f6c6 | Triangle outlined shape | Triangle tracée, Attention | [fa](https://fontawesome.com/icons/triangle?style=solid) |
+| 🛆 | `&#128710;` | 1f6c6 | Triangle outlined shape, ~_macOS_~ | Triangle tracée, Attention | [fa](https://fontawesome.com/icons/triangle?style=solid) |
 | ⚠ | `&#9888;` | 26A0 | Warning triangle sign | Mise en garde, triangle, point d'exclamation | [fa](https://fontawesome.com/icons/exclamation-triangle?style=regular) |
-| 🛈 | `&#128712;` | 1f6c8 | Circled information sign | | [fa](https://fontawesome.com/icons/exclamation-circle?style=solid) |
+| 🛈 | `&#128712;` | 1f6c8 | Circled information sign, ~_macOS_~ | | [fa](https://fontawesome.com/icons/exclamation-circle?style=solid) |
 | 💡 | `&#128161;` | 1f4a1 | Electric light bulb on, Idea | Ampoule électrique alumée, Idée | [fa](https://fontawesome.com/icons/lightbulb-on?style=solid) |
 | ☹ | `&#9785;` | 2639 | Frowning face, Negative expression | Visage renfrogné, Expression négative | [fa](https://fontawesome.com/icons/frown?style=solid) |
 | ☺ | `&#9786;` | 263a | Smiling face, Positive expression | Visage sourrire, Expression positive | [fa](https://fontawesome.com/icons/smile?style=solid) |
@@ -163,7 +163,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ○ | `&#9675;` | 25cb | Medium white circle, Medium empty bullet | | [fa](https://fontawesome.com/icons/circle?style=regular) |
 | ⬤ | `&#11044;` | 2b24 | Large black circle, Largeblack  bullet | Boulet noir large | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video) |
 | ‣ | `&#8227;` | 2023 | Triangle pointer, Mini play icon, Right caret | | [fa](https://fontawesome.com/icons?d=gallery&q=Play&c=audio-video) |
-| ⯈ | `&#11208;` | 2bc8 | Medium black triangle pointer, Play audio video media button | Bouton Play noir pour médias audio et vidéo | [fa](https://fontawesome.com/icons?d=gallery&q=Play&c=audio-video) |
+| ⯈ | `&#11208;` | 2bc8 | Medium black triangle pointer, Play audio video media button, ~_macOS_~ | Bouton Play noir pour médias audio et vidéo | [fa](https://fontawesome.com/icons?d=gallery&q=Play&c=audio-video) |
 | ▷ | `&#9655;` | 25b7 | White triangle pointer, Play audio video media button | Bouton Play blanc pour médias audio et vidéo | [fa](https://fontawesome.com/icons?d=gallery&q=Play&c=audio-video) |
 | † | `&dagger;` | 2020 | Dagger | Croix (simple) | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
 | ‡ | `&Dagger;`| 2021 | Double dagger | Croix double | [fa](https://fontawesome.com/icons?d=gallery&q=Dagger) |
@@ -172,7 +172,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ¦ | `&brvbar;` | 00a6 | Broken bar | Barre verticale discontinue, barre déjointe | [fa](https://fontawesome.com/icons?d=gallery&q=Line) |
 | – | `&ndash;` | 2013 | EN Dash (medium hyphen) | Trait d’union moyen | [fa](https://fontawesome.com/icons?d=gallery&q=Minus) |
 | — | `&mdash;` | 2014 | EM Dash (large hyphen) | Trait d’union large | [fa](https://fontawesome.com/icons?d=gallery&q=Minus) |
-| ⯁ | `&#11201;` | 2bc1 | Diamond, Lozenge, Rotated square | Losange, Carré retournée à 45° | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
+| ⯁ | `&#11201;` | 2bc1 | Diamond, Lozenge, Rotated square, ~_macOS_~ | Losange, Carré retournée à 45° | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
 | ◊ | `&loz;`| 25ca | Diamond, Lozenge | Losange | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
 | ♦ | `&diams;` | 2662 | Black Diamond Suit | Carreaux _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
 | ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Heart&c=shapes) |
@@ -245,7 +245,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ↑ | `&uarr;` | 2191 | Arrow to Top, Top-pointing | Flèche vers le Haut | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-up&c=arrows) |
 | ↓ | `&darr;` | 2193 | Arrow to Bottom, Bottom-pointing | Flèche vers le Bas | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-down&c=arrows) |
 | ↥ | `&#8613;` | 21a5 | Upload, Arrow to top from bottom bar | Téléverser, Flèche vers le haut à partir de la base | [fa](https://fontawesome.com/icons/arrow-from-bottom?style=solid) |
-| ⭳ | `&#11123;` | 2b73 | Download, Arrow from top to bottom bar | Télécharger, Flèche vers la base à partir du haut | [fa](https://fontawesome.com/icons/arrow-to-bottom?style=solid) |
+| ⭳ | `&#11123;` | 2b73 | Download, Arrow from top to bottom bar, ~_macOS_~ | Télécharger, Flèche vers la base à partir du haut | [fa](https://fontawesome.com/icons/arrow-to-bottom?style=solid) |
 | → | `&rarr;` | 2192 | Arrow to Right, Right-pointing | Flèche vers la Droite | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-right&c=arrows) |
 | ← | `&larr;` | 2190 | Arrow to Left, Left-pointing | Flèche vers la Gauche | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-left&c=arrows) |
 | ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | [fa](https://fontawesome.com/icons?d=gallery&q=Arrow-alt-h&c=arrows) |
