@@ -40,8 +40,11 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| 📱 | `&#128241;` | 1f4f1 | Phone device | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid) |
-| 💻 | `&#128187;` | 1f4bb | Personnal computer (PC), Laptop, Notepad | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid) |
+| ⌨ | `&#9000;` | 2328 | Computer Keyboard device | Symbole de clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid) |
+| 👆 | `&#128070;` | 1f446 | Up pointing index, Touch screen device
+| 📱 | `&#128241;` | 1f4f1 | Phone device | Appareil téléphone mobile, Appareil tactile | [fa](https://fontawesome.com/icons/mobile?style=solid) |
+| 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid) |
+| 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
 | 🗔 | `&#128468;` | 1f5d4 | Desktop browser window | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
 | [◳](https://www.fileformat.info/info/unicode/char/25f3/index.htm) | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, `target="_blank"` | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons?d=gallery&q=external&s=solid) |
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid) |
@@ -50,7 +53,6 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| ⌨ | `&#9000;` | 2328 | Computer Keyboard symbol | Symbole de clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid) |
 | @ | `&#64;` | 0040 | Commercial at | Arobase | [fa](https://fontawesome.com/icons?d=gallery&q=At&c=communication) |
 | # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon | [fa](https://fontawesome.com/icons?d=gallery&q=Hashtag) |
 | ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation | [fa](https://fontawesome.com/icons?d=gallery&q=Exclamation) |
@@ -314,9 +316,10 @@ Lettres accentuées couramment utilisées en français
 
 ## Find more unicode characters
 
-1. Wikipedia's [Box drawing characters](https://en.wikipedia.org/wiki/Box-drawing_character)
+1. Wikipedia's [Box drawing characters](https://en.wikipedia.org/wiki/Box-drawing_character).
+1. Wikipedia's [List of XML and HTML character entity references](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references).
 1. [**fileformat.info** ➥ Search Unicode](https://www.fileformat.info/info/unicode/char/search.htm) or this [list of symbols](https://www.fileformat.info/info/unicode/category/So/list.htm).
-1. [**w3schools.com** ➥ W3UTF-8 General Punctuation](https://www.w3schools.com/charsets/ref_utf_punctuation.asp)
+1. [**w3schools.com** ➥ W3UTF-8 General Punctuation](https://www.w3schools.com/charsets/ref_utf_punctuation.asp).
 1. https://www.toptal.com/designers/htmlarrows/punctuation/
 1. http://graphemica.com/
 1. https://glyphsearch.com/
