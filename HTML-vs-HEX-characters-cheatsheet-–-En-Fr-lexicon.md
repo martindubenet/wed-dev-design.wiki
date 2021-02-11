@@ -196,8 +196,9 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) | |
-| / | `&#47;` | 002f | Slash, Forward slash mark, Solidus | Barre oblique | |
+|| `&#9;` | 0009 | Tabulation invisible spacing character | Caractère invisible d'espacement par tabulation ||
+| & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) ||
+| / | `&#47;` | 002f | Slash, Forward slash mark, Solidus | Barre oblique ||
 | \ | `&#92;` | 005c | Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée | [fa](https://fontawesome.com/icons?d=gallery&q=Slash) |
 | \|  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube | |
 | ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales | [fa](https://fontawesome.com/icons?d=gallery&q=Grip-lines) |
