@@ -1,6 +1,6 @@
 ## 💡 OS tips & tricks
 
-Keyboard alternative keys for « _**Canadian French - CSA**_ » language.
+Alternative key combinations on « _**Canadian French - CSA**_ » language keyboard.
 
 | Opening bracket | Characters | Closing bracket |
 | ---: | :---: | :--- |
