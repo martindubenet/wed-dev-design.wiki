@@ -42,12 +42,13 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | :---: | :---: | :---: | --- | --- | :---: |
 | ⌨ | `&#9000;` | 2328 | Computer Keyboard device | Symbole de clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid) |
 | 👆 | `&#128070;` | 1f446 | Up pointing index finger, Touch screen device | Index de la main pointant vers le haut, Appareil tactile | [fa](https://fontawesome.com/icons/hand-pointer?style=solid) |
-| 📱 | `&#128241;` | 1f4f1 | Phone device, XS media screen size | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid) |
-| 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad, MD media screen size | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid) |
-| 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device, XL media screen size | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
+| 📱 | `&#128241;` | 1f4f1 | Phone device, Screen size `@media XS` | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid) |
+| 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad, Screen size `@media MD` | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid) |
+| 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device, Screen size `@media XL` | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
 | 🗔 | `&#128468;` | 1f5d4 | Desktop browser window | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
 | [◳](https://www.fileformat.info/info/unicode/char/25f3/index.htm) | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, `target="_blank"` | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons?d=gallery&q=external&s=solid) |
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid) |
+| 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular) |
 
 ## Computer keyboard keys
 
