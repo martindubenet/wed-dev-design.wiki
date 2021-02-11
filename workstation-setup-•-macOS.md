@@ -1,6 +1,6 @@
-### Keyboard
+## 💡 OS tips & tricks
 
-« _Canadian French - CSA_ » alternative keys
+Keyboard alternative keys for « _**Canadian French - CSA**_ » language
 
 | Opening bracket | Characters | Closing bracket |
 | ---: | :---: | :--- |
@@ -8,8 +8,6 @@
 | `[⌥ Alt]+[9]` | `[` `]` | `[⌥ Alt]+[0]` |
 | `[⌥ Alt]+[,]` | `<` `>` | `[⌥ Alt]+[.]` |
 | `[⌥ Alt]+[z]` | `«` `»` | `[⌥ Alt]+[x]` |
-
-## 💡 OS tips & tricks
 
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
