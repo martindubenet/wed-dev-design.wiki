@@ -1,0 +1,15 @@
+Starting from macOS Catalina, **Zsh** (_Z shell_) is the default shell of the Terminal app.
+
+> _Read about [Bash VS Zsh shell](https://sunlightmedia.org/bash-vs-zsh/)_
+
+Toggle Terminal shell from Terminal :
+* to Bash : `chsh -s /bin/bash`
+* to Zsh : `chsh -s /bin/zsh`
+
+----
+
+| Command | Description |
+| :--- | :--- |
+| `cd /Volumes/Your_External_Drive` | The « _Volumes_ » is required to change directory to other then the « _Macintosh HD_ » root drive. |
+| `pwd` | Show the full path from root |
+| `which zsh` | Validate that you have **Zsh*** intalled |
