@@ -91,7 +91,7 @@ if ( ( $this_server_ip == $localhost_ip ) || (empty( $rootPath )) ) {
 ```
 or
 ```
-$rootPath = "/vrak2014/";
-$mockupsRoot = $_SERVER['DOCUMENT_ROOT'];
-$basePath = $mockupsRoot.$rootPath;
+$projectSlug = "/vrak2014/";
+$serverRoot = $_SERVER['DOCUMENT_ROOT'];
+$rootPath = $serverRoot.$projectSlug;
 ```
