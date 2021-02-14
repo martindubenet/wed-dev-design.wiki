@@ -84,3 +84,9 @@ if ( ( $this_server_ip == $localhost_ip ) || (empty( $rootPath )) ) {
 }
 ```
 
+### Roots
+
+```
+<?php require_once(dirname(__FILE__)."/include/doctype_var.php"); ?>
+```
+
