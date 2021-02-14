@@ -89,4 +89,9 @@ if ( ( $this_server_ip == $localhost_ip ) || (empty( $rootPath )) ) {
 ```
 <?php require_once(dirname(__FILE__)."/include/doctype_var.php"); ?>
 ```
-
+or
+```
+$rootPath = "/vrak2014/";
+$mockupsRoot = $_SERVER['DOCUMENT_ROOT'];
+$basePath = $mockupsRoot.$rootPath;
+```
