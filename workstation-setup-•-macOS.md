@@ -87,7 +87,7 @@ Toggle Terminal shell from Terminal :
 * to Bash : `chsh -s /bin/bash`
 * to Zsh : `chsh -s /bin/zsh`
 
-#### [Upgrading Bash on macOS](https://itnext.io/upgrading-bash-on-macos-7138bd1066ba)
+ [Code Zsh Terminal](https://github.com/martindubenet/wed-dev/wiki/code-%E2%80%A2-Zsh-Terminal) | [Upgrading Bash on macOS](https://itnext.io/upgrading-bash-on-macos-7138bd1066ba)
 
 
 
