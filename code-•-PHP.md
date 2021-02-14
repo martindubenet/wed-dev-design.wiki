@@ -88,7 +88,7 @@ if ( ( $this_server_ip == $localhost_ip ) || (empty( $rootPath )) ) {
 
 ```
 dirname(__FILE__)
-<?php require_once(dirname(__FILE__) . '/include/doctype_var.php'); ?>
+<?php require_once(dirname(__FILE__) . '/inc/variables.php'); ?>
 ```
 or
 ```
