@@ -34,6 +34,7 @@ For converting Google's `.webp` file format go here : http://telegraphics.com.au
 * ✅ Export Clipboard
 * ✅ Resize Image During Place
 * ✅ Always Create Smart Objects when Placing
+* ✅ Preset Syncing
 
 ### Transparency & Gamut
 
