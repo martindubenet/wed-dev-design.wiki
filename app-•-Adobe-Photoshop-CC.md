@@ -24,17 +24,17 @@ For converting Google's `.webp` file format go here : http://telegraphics.com.au
 
 ### General Options
 
-* ✅  Auto-Update Open Documents
-* ✅  Disable the Home Screen
-* ✅  Use Legacy « New Document » Interface
-* ⬜  Skip Transform when Placing
-* ✅  Use Legacy Free Transform
+* ✅ &nbsp; Auto-Update Open Documents
+* ✅ &nbsp; Disable the Home Screen
+* ✅ &nbsp; Use Legacy « New Document » Interface
+* ⬜ &nbsp; Skip Transform when Placing
+* ✅ &nbsp; Use Legacy Free Transform
 
-* ⬜  Beep When Done
-* ✅  Export Clipboard
-* ✅  Resize Image During Place
-* ✅  Always Create Smart Objects when Placing
-* ✅  Preset Syncing
+* ⬜ &nbsp; Beep When Done
+* ✅ &nbsp; Export Clipboard
+* ✅ &nbsp; Resize Image During Place
+* ✅ &nbsp; Always Create Smart Objects when Placing
+* ✅ &nbsp; Preset Syncing
 
 ### Transparency & Gamut
 
