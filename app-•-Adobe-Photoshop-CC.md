@@ -56,7 +56,7 @@ Go to menu Window > Shapes then click at the top right of the panel that opens a
 
 Since version 2020 the default stack of Shapes has been replaced by « `Boats`, `Flowers`, `Leaf Trees` and `Wild Animals` ». To
 
-#### How to disable layer selection on click
+### How to disable layer selection on click
 
 ![Auto-select](https://i.stack.imgur.com/3Ms4U.png)
 
