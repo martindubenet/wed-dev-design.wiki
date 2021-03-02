@@ -24,6 +24,7 @@
 1. [Figma app](https://www.figma.com/downloads/) : Figma is a webapp for designing interactive UI mockups. But it is also available as standalone app on your station allowing better notifications throughout the OS.
 1. [FontBase](https://fontba.se/) : Multi OS free font manager app.
 1. [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
+1. [Pencil](http://pencil.evolus.vn/) : Multi OS open-source GUI prototyping tool for ALL platforms.
 1. [SkyFonts](https://www.fonts.com/web-fonts/google) : To sync and manage Google Fonts on my work station.
 1. [InkScape](/martindubenet/wed-dev/wiki/app-•-InkScape) : Vertorial drawing app. Great for SVG files.
 1. [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS free app.
