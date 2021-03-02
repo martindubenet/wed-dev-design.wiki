@@ -99,6 +99,51 @@ If you already created the (_new_) directory on your station, [add your existing
 
 * [How To Write Proper Git Commit Messages](https://medium.com/@steveamaza/how-to-write-a-proper-git-commit-message-e028865e5791)
 
+# Git ignore
+
+### [.gitignore for macOS](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)
+
+```
+# Folder view configuration files
+.DS_Store
+Desktop.ini
+
+# Thumbnail cache files from macOS
+._*
+Thumbs.db
+
+# Files that might appear on external disks
+.Spotlight-V100
+.Trashes
+
+# Compiled Python files
+*.pyc
+
+# Compiled C++ files
+*.out
+
+# Application specific files
+node_modules
+.sass-cache
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+```
+
+
 <p>&nbsp;</p>
 
 # Great tutorials
