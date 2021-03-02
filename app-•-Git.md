@@ -99,6 +99,8 @@ If you already created the (_new_) directory on your station, [add your existing
 
 * [How To Write Proper Git Commit Messages](https://medium.com/@steveamaza/how-to-write-a-proper-git-commit-message-e028865e5791)
 
+<p>&nbsp;</p>
+
 # Git ignore
 
 ### [.gitignore for macOS](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)
@@ -142,6 +144,7 @@ Network Trash Folder
 Temporary Items
 .apdisk
 ```
+
 
 
 <p>&nbsp;</p>
