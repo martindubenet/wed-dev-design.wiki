@@ -118,16 +118,15 @@ Install these by other
 
 1. [Alfred](https://www.alfredapp.com/)
 1. [Magnet](https://magnet.crowdcafe.com/)
-1. [Paste Plain Text](https://apps.apple.com/ca/app/paste-plain-text/id1407015686?mt=12) : Pasting clipboard copied text as plain text
+1. [Paste Plain Text](https://apps.apple.com/ca/app/paste-plain-text/id1407015686?mt=12) : Pasting clipboard copied text as plain text, available right from the top menu bar.
 1. [PDFpen](https://pdfpen.com/pdfpen/) **$** : _(available within [SetApp](https://setapp.com/) package)_.
-1. [Sensei](https://sensei.app/) **$** : All in one Mac system overview that comes with the included [Trim Enabler](https://cindori.org/trimenabler/) app that allow SSD disc maintenance.
-1. [Paste Plain Text](https://apps.apple.com/us/app/paste-plain-text/id1407015686?mt=12) : Clear formatting from text as you copy it in the clipboard.
 
 ### Worth mentionning apps
 
 * [ApoloOne](https://apps.apple.com/us/app/apolloone-photo-video-viewer/id1044484672?mt=12) photoviewer.
 * [Gemini](https://macpaw.com/gemini) : Find and manage file duplicatas on your station.
-* [iStat Menus](https://bjango.com/mac/istatmenus/) **$** : Minimalistic Mac system overview. (_See **Sensei** above for a more advance app_)
+* [iStat Menus](https://bjango.com/mac/istatmenus/) **$** : Minimalistic Mac system overview. (_Or see **Sensei** below for a more advance app_)
+1. [Sensei](https://sensei.app/) **$** : All in one Mac system overview that comes with the included [Trim Enabler](https://cindori.org/trimenabler/) app that allow SSD disc maintenance.
 * [SetApp](https://setapp.com/) **$**.
 * [Spark](https://sparkmailapp.com/) **$** : Mail reader that includes TEAM CHATS associated with a "by email" silos.
 * [Tot](https://tot.rocks/) : Cloud note taking micro-app accross all Apple devices and support Markdown`.md` format. **$** on iOS.
