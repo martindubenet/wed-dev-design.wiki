@@ -7,8 +7,6 @@
 1. [**Homebrew**](https://brew.sh)
    * Step by step tutorial on « [_How to install Homebrew (and Python) on M1 Macs_](https://dev.to/kodebae/how-to-install-homebrew-and-other-packages-on-m1-macbook-4585) »
 
-----
-
 <p>&nbsp;</p>
 
 ## 💡 OS tips & tricks
