@@ -1,16 +1,11 @@
-## For Apple’s 2020 Silicon M1 ARM processor
+## Required for development on Apple’s 2020 Silicon M1 ARM processor
 
-### First install _Rosetta 2_
-
-> _Installing Rosetta 2 is required for backward compatibility of Intel generation softwares on new Apple Silicon_ M1 _processor._
-
-* To install Rosetta 2 copy/paste the following command within the **Terminal** : `softwareupdate --install-rosetta`
-
-### Then install _Homebrew_
-
-* https://brew.sh/
-
-> Step by step tutorial on « [_How to install Homebrew (and Python) on M1 Macs_](https://dev.to/kodebae/how-to-install-homebrew-and-other-packages-on-m1-macbook-4585) »
+1. [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
+   * To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal :<br>`xcode-select --install`
+1. **Rosetta 2**
+   * To install Rosetta 2 copy/paste the following command within the **Terminal** :<br>`softwareupdate --install-rosetta`
+1. [**Homebrew**](https://brew.sh)
+   * Step by step tutorial on « [_How to install Homebrew (and Python) on M1 Macs_](https://dev.to/kodebae/how-to-install-homebrew-and-other-packages-on-m1-macbook-4585) »
 
 ----
 
@@ -107,12 +102,7 @@ Toggle Terminal shell from Terminal :
 
 ### Required apps for web developers
 
-Install these by other
 
-1. [Xcode](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
-   * To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal :<br>`xcode-select --install`
-1. [Homebrew](https://brew.sh/) : Package Manager for macOS (or Linux)<br>**!!! IMPORTANT !!!** For new *M1 Mac* [use the following instructions to install Homebrew using a custom **Terminal Rosetta**](https://5balloons.info/correct-way-to-install-and-use-homebrew-on-m1-macs/).
-1. [MAMP _free version_](https://www.mamp.info/en/mac/) : Easy to set web solution for localhosted projects development. Ideal for Wordpress.
 
 ### Recommended apps
 
@@ -124,9 +114,12 @@ Install these by other
 ### Worth mentionning apps
 
 * [ApoloOne](https://apps.apple.com/us/app/apolloone-photo-video-viewer/id1044484672?mt=12) photoviewer.
-* [Gemini](https://macpaw.com/gemini) : Find and manage file duplicatas on your station.
-* [iStat Menus](https://bjango.com/mac/istatmenus/) **$** : Minimalistic Mac system overview. (_Or see **Sensei** below for a more advance app_)
-1. [Sensei](https://sensei.app/) **$** : All in one Mac system overview that comes with the included [Trim Enabler](https://cindori.org/trimenabler/) app that allow SSD disc maintenance.
+* [Gemini](https://macpaw.com/gemini) **$** : Find and manage file duplicatas on your station.
 * [SetApp](https://setapp.com/) **$**.
 * [Spark](https://sparkmailapp.com/) **$** : Mail reader that includes TEAM CHATS associated with a "by email" silos.
-* [Tot](https://tot.rocks/) : Cloud note taking micro-app accross all Apple devices and support Markdown`.md` format. **$** on iOS.
+* [Tot](https://tot.rocks/) **$** on iOS, Free on macOS : Cloud note taking micro-app accross all Apple devices and support Markdown`.md` format.
+
+Mac system overview :
+
+* [iStat Menus](https://bjango.com/mac/istatmenus/) **$** : Minimalistic Mac system overview. (_Or see **Sensei** below for a more advance app_)
+* [Sensei](https://sensei.app/) **$** : All in one Mac system overview that comes with the included [Trim Enabler](https://cindori.org/trimenabler/) app that allow SSD disc maintenance.
