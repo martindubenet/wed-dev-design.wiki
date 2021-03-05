@@ -9,6 +9,8 @@
 
 ----
 
+<p>&nbsp;</p>
+
 ## 💡 OS tips & tricks
 
 Alternative key combinations on « _**Canadian French - CSA**_ » language keyboard.
