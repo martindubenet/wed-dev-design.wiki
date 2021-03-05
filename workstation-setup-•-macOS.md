@@ -1,3 +1,19 @@
+## For Apple’s 2020 Silicon M1 ARM processor
+
+### First install _Rosetta 2_
+
+> _Installing Rosetta 2 is required for backward compatibility of Intel generation softwares on new Apple Silicon_ M1 _processor._
+
+* To install Rosetta 2 copy/paste the following command within the **Terminal** : `softwareupdate --install-rosetta`
+
+### Then install _Homebrew_
+
+* https://brew.sh/
+
+> Step by step tutorial on « [_How to install Homebrew (and Python) on M1 Macs_](https://dev.to/kodebae/how-to-install-homebrew-and-other-packages-on-m1-macbook-4585) »
+
+----
+
 ## 💡 OS tips & tricks
 
 Alternative key combinations on « _**Canadian French - CSA**_ » language keyboard.
@@ -52,12 +68,6 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
    * `Locations ➥ ✅ External disks`
 1. Finder Preferences ➥ Advanced:
    * `✅ Show all filename extensions`
-
-### Rosetta 2
-
-> _Installing Rosetta 2 is required for backward compatibility of Intel generation softwares on new Apple Silicon_ M1 _processor._
-
-* To install Rosetta 2 copy/paste the following command within the **Terminal** : `softwareupdate --install-rosetta`
 
 ### System preferences
 
