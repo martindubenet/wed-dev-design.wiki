@@ -1,15 +1,26 @@
 Download [NodeJS](https://nodejs.org/en/download/)
 
-> _To update to latest [npm](https://www.npmjs.com/get-npm) version :_ `npm install npm@latest -g`
+# npm (_Node Package Management_)
+
+* _To update to latest [npm](https://www.npmjs.com/get-npm) version :_ `npm install npm@latest -g`<br>
+* _To launch NPM in a project :_ `npm init`
+
+NodeJS includs _NPM_ but these are two different applications. _NPM_ is known to be the best **package management system for javascript** but it is not the only option for doing so. **Yarn**, **Webpack**
+
+> « _Best package management system for javascript_ », « _Open-source_ » and « _Great community_ » are the key factors why developers consider **npm**;<br>Whereas « _Most powerful bundler_ », « _Built-in dev server with livereload_ » and « _Can handle all types of assets_ » are the primary reasons why **Webpack** is favored.
+
+1. _NPM_ keeps track of all the packages and their versions and allows the developer to easily update or remove these dependencies.
+1. Yarn is a superset of _NPM_ that solves many problems the later has.
+1. [NPM vs Webpack](https://stackshare.io/stackups/npm-vs-webpack)
 
 # Start a project
 
 This example is for a new Wordpress Theme
 
 1. `cd /wp-content/theme/{MY_THEME}`
-2. `npm init`
-3. `npm install {-g} {PACKAGE_NAME}`
-4. `npm install`
+1. `npm init`
+1. `npm install {-g} {PACKAGE_NAME}`
+1. `npm install`
 
 ### « _You must install peer dependencies yourself_ »
 If you get this type of message: « `npm WARN {this} requires a peer of {whatever} but none is installed. You must install peer dependencies yourself.` » it simply means that you are missing `{whatever}` in your « package.json➥`devDependencies` ». To fix this simply use the following syntaxe:
