@@ -5,18 +5,19 @@
 | Command | Description | Example |
 | :---: | --- | --- |
 | `~/` | Root of the active user | `cd ~/Sites/` |
-| `&&` | « AND » : _Combine two command on one line._ | `cd c: && cd /c/wamp64/www/` |
+| `&&` | « AND » : _Combine two command on one line._ | `cd c: && cd /c/` |
 | `cd` | « Change Directory&#160;»&#160;: _Moving to a different driver or folder._ | Win: `cd /c/`<br>Mac: `cd /Volumes/Macintosh HD/`|
 | `mkdir`| « Make Directory&#160;»&#160;: _Creating a new folder_. | `mkdir NewFolder` |
 | `mv` | « [Move](https://www.macworld.com/article/2080814/master-the-command-line-copying-and-moving-files.html)&#160;» one or multiple files or folders. Allowing to rename at the same time. | `mv ~/Desktop/NewFile.txt /Volumes/USB Drive/AnyFolder`
 | `touch` | Creating a new file | `touch NewFile.txt` |
 
-| Description | Change directory to another disk |
-| --- | --- |
-| macOS / Linux | `cd /Volumes/usbT7r/Projects/www/` |
-| Windows | `cd c: && cd /c/wamp64/www/` |
+### Change directory to another disk
 
-> Read more about « [_Volumes_](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS#volumes) » for macOS.
+| OS | CLI | Notes |
+| --- | --- | -- |
+| macOS / Linux | `cd /Volumes/usbT7r/Projects/www/` | _Read more about «_ [/Volumes](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS#volumes) _» for macOS._ |
+| Windows | `cd c: && cd /c/wamp64/www/` | _Windows requires to do it in two steps; First declare on what Drive, then where on that Drive._ |
+
 
 ### Useful sequence of commands
 
