@@ -2,7 +2,7 @@
 
 ## Reminder
 
-| Command | Description | Example |
+| Command | Description | CLI example |
 | :---: | --- | --- |
 | `~/` | Root of the active user | `cd ~/Sites/` |
 | `&&` | « AND » : _Combine two command on one line._ | `cd c: && cd /c/` |
@@ -13,7 +13,7 @@
 
 ### Change directory to another disk
 
-| OS | CLI | Example |
+| OS | Description | CLI example |
 | --- | --- | -- |
 | macOS | _On Linux OS the term «_ [Volumes](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS#volumes) _» refers to «_ Drives _» for Windows, as a disk on the computer._ | `cd /Volumes/usbT7r/Projects/www/` |
 | Windows | _Windows requires to do it in two steps; First declare on what Drive, then where on that Drive._ | `cd c: && cd /c/wamp64/www/` |
