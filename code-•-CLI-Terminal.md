@@ -13,10 +13,10 @@
 
 ### Change directory to another disk
 
-| OS | CLI | Notes |
+| OS | CLI | Example |
 | --- | --- | -- |
-| macOS | `cd /Volumes/usbT7r/Projects/www/` | _Read more about «_ [/Volumes](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS#volumes) _» for macOS._ |
-| Windows | `cd c: && cd /c/wamp64/www/` | _Windows requires to do it in two steps; First declare on what Drive, then where on that Drive._ |
+| macOS | _On Linux OS the term «_ [Volumes](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS#volumes) _» refers to «_ Drives _» for Windows, as a disk on the computer._ | `cd /Volumes/usbT7r/Projects/www/` |
+| Windows | _Windows requires to do it in two steps; First declare on what Drive, then where on that Drive._ | `cd c: && cd /c/wamp64/www/` |
 
 
 ### Useful sequence of commands
