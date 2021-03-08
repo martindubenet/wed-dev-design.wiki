@@ -11,6 +11,19 @@
 
 ## 💡 OS tips & tricks
 
+### Volumes
+
+In the Mac/Unix operating systems we refer to **Volumes** instead of **Drives** as we do on Windows PC.
+
+| Terms | Windows | macOS / Linux |
+| :--: | :--- | :--- |
+| Hard disk | Drive | Volume |
+| Default disk | `C:\` | `/Volumes/Macintosh HD` |
+
+> _How to move files or folders using the_ [Linux `mv` command](https://www.computerhope.com/unix/umv.htm).
+
+### Keyboard and shurtcuts
+
 Alternative key combinations on « _**Canadian French - CSA**_ » language keyboard.
 
 | Opening bracket | Characters | Closing bracket |
