@@ -11,9 +11,12 @@
 | `mv` | « [Move](https://www.macworld.com/article/2080814/master-the-command-line-copying-and-moving-files.html)&#160;» one or multiple files or folders. Allowing to rename at the same time. | `mv ~/Desktop/NewFile.txt /Volumes/USB Drive/AnyFolder`
 | `touch` | Creating a new file | `touch NewFile.txt` |
 
-| Description | Command in macOS | Same command in Windows |
-| --- | --- | --- |
-| Change disk | `cd /Volumes/usbT7r/Projects/www/` |  `cd c: && cd /c/wamp64/www/` |
+| Description | Change directory to another disk |
+| --- | --- |
+| macOS / Linux | `cd /Volumes/usbT7r/Projects/www/` |
+| Windows | `cd c: && cd /c/wamp64/www/` |
+
+> Read more about « [_Volumes_](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS#volumes) » for macOS.
 
 ### Useful sequence of commands
 
