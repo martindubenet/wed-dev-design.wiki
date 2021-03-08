@@ -13,7 +13,7 @@
 
 ### Volumes
 
-In the Mac/Unix operating systems we refer to **Volumes** instead of **Drives** as we do on Windows PC.
+In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drives**_ as we do on Windows PC.
 
 | Terms | Windows | macOS / Linux |
 | :--: | :--- | :--- |
