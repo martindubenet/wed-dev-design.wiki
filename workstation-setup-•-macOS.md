@@ -77,6 +77,11 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
 1. Finder Preferences ➥ Advanced:
    * `✅ Show all filename extensions`
 
+### Photo library preferences
+
+1. [Move your Photos library to save space on your Mac](https://support.apple.com/en-ca/HT201517)
+1. [Designate a System Photo Library in Photos](https://support.apple.com/en-ca/HT204414)
+
 ### System preferences
 
 * System Preferences ➥ Sharing ➥ **Computer name**.
