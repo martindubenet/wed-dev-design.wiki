@@ -1,3 +1,5 @@
+> **CLI** : _Command Line Interface_
+
 ## Reminder
 
 | Command | Description | Example |
@@ -7,6 +9,7 @@
 | `&&` | « AND » : _Combine two command on one line._ | `cd c: && cd /c/wamp64/www/` |
 | `mkdir`| Make Directory&#160;: _Creating a new folder_. | `mkdir NewFolder` |
 | `touch` | Creating a new file | `touch NewFile.txt` |
+| `mv` | [Move](https://www.macworld.com/article/2080814/master-the-command-line-copying-and-moving-files.html) one or multiple files or folders. Allowing to rename at the same time. | `mv ~/Desktop/MyFile.rtf /Volumes/Backup/MyFolder`
 
 | Description | Command in macOS | Same command in Windows |
 | --- | --- | --- |
