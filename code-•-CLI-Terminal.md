@@ -5,7 +5,7 @@
 | Command | Description | Example |
 | :---: | --- | --- |
 | `~/` | Root of the active user | `cd ~/Sites/` |
-| `&&` | « AND » : _Combine two command on one line._ | Win: `cd c: && cd /c/wamp64/www/`<br>Mac: `cd /Volumes/ssdT7r/Projects/www/` |
+| `&&` | « AND » : _Combine two command on one line._ | `cd c: && cd /c/wamp64/www/` |
 | `cd` | « Change Directory&#160;»&#160;: _Moving to a different driver or folder._ | Win: `cd /c/`<br>Mac: `cd /Volumes/Macintosh HD/`|
 | `mkdir`| « Make Directory&#160;»&#160;: _Creating a new folder_. | `mkdir NewFolder` |
 | `mv` | « [Move](https://www.macworld.com/article/2080814/master-the-command-line-copying-and-moving-files.html)&#160;» one or multiple files or folders. Allowing to rename at the same time. | `mv ~/Desktop/NewFile.txt /Volumes/USB Drive/AnyFolder`
@@ -13,7 +13,7 @@
 
 | Description | Command in macOS | Same command in Windows |
 | --- | --- | --- |
-| Change disk | `cd /Volumes` |  `cd c:` |
+| Change disk | `cd /Volumes/usbT7r/Projects/www/` |  `cd c: && cd /c/wamp64/www/` |
 
 ### Useful sequence of commands
 
