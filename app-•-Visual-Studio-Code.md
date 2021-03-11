@@ -30,7 +30,7 @@
 From top menu bar: File > Preferences > Settings
 
 * Windows : `%APPDATA%\Code\User\settings.json`
-* MacOS : `$HOME/Library/Application Support/Code/User/settings.json`
+* MacOS : `~/Library/Application Support/Code/User/settings.json`
 
 ### User Settings
 ```
