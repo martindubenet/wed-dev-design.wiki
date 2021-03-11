@@ -153,6 +153,7 @@ From top menu bar: File > Preferences > Settings
 1. [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server)
 1. [SVG Preview](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.svg-preview)
 1. [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
+1. [Wordpress Snippets](https://marketplace.visualstudio.com/items?itemName=wordpresstoolbox.wordpress-toolbox)
 1. [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
 
 ### CSS preprocessors
@@ -195,7 +196,6 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 
 1. [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
 1. [Twig Language 2](https://marketplace.visualstudio.com/items?itemName=mblode.twig-language-2)
-1. [Wordpress Snippets](https://marketplace.visualstudio.com/items?itemName=wordpresstoolbox.wordpress-toolbox)
 
 
 ### To develop on local server
