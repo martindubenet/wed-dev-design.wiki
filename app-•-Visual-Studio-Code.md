@@ -194,7 +194,7 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 #### PHP
 
 1. [PHP Intellisense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
-1. [Twig](https://marketplace.visualstudio.com/items?itemName=whatwedo.twig)
+1. [Twig Language 2](https://marketplace.visualstudio.com/items?itemName=mblode.twig-language-2)
 
 
 ### To develop on local server
