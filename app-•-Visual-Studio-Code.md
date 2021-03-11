@@ -34,12 +34,16 @@ From top menu bar: File > Preferences > Settings
 
 ### User Settings
 ```
+// USER SETTINGS
 {
+    "css.lint.ieHack": "warning",
     "editor.autoClosingBrackets": "always",
     "editor.codeLens": false,
     "editor.fontSize": 16,
     "editor.formatOnSave": true,
-    "editor.insertSpaces": false,  // false = tabs
+    "editor.insertSpaces": false, // false = tabs
+    "editor.parameterHints.enabled": true,
+    "editor.quickSuggestions": true,
     "editor.renderControlCharacters": true,
     "editor.renderIndentGuides": true,
     "editor.tabSize": 4,
@@ -47,7 +51,11 @@ From top menu bar: File > Preferences > Settings
     "editor.wordWrap": "on",
     "editor.wordWrapColumn": 40,
     "editor.wrappingIndent": "deepIndent",
-    "emmet.triggerExpansionOnTab": true,
+    "emmet.showSuggestionsAsSnippets": true,
+    "emmet.triggerExpansionOnTab": false,
+    "emmet.excludeLanguages": [
+        "markdown"
+    ],
     "explorer.confirmDragAndDrop": true,
     "files.defaultLanguage": "activeEditorLanguage",
     "files.saveConflictResolution": "askUser",
@@ -56,7 +64,7 @@ From top menu bar: File > Preferences > Settings
     "html.format.wrapLineLength": 4,
     "terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe",
     "window.zoomLevel": 1,
-    "workbench.colorTheme": "Visual Studio 2019 Dark",
+    "workbench.colorTheme": "Visual Studio Dark",
     "workbench.preferredDarkColorTheme": "Default Dark+",
     "workbench.startupEditor": "newUntitledFile",
     "workbench.tree.indent": 30,
@@ -66,13 +74,51 @@ From top menu bar: File > Preferences > Settings
     // php in vs code (native)
     "php.validate.enable": true,
     "php.suggest.basic": true, //wampserver64 v.3.2.2.2
-    // plugin Auto Close Tag
+    "php.executablePath": "/Applications/MAMP/bin/php/php7.0.12/bin/php",
+    // extension name: `Auto Close Tag`
     "auto-close-tag.SublimeText3Mode": true,
-    // plugin Beautify
+    "auto-close-tag.activationOnLanguage": [
+        "xml",
+        "php",
+        "blade",
+        "ejs",
+        "jinja",
+        "javascript",
+        "javascriptreact",
+        "typescript",
+        "typescriptreact",
+        "plaintext",
+        "markdown",
+        "vue",
+        "liquid",
+        "erb",
+        "lang-cfml",
+        "cfml",
+        "HTML (EEx)",
+        "HTML (Eex)",
+        "HTML",
+        "plist"
+    ],
+    // extension name: `Beautify`
     "beautify.language": {
-        "css": ["css", "scss"]
+        "css": [
+            "css",
+            "scss"
+        ]
     },
-    "php.validate.executablePath": "C:/wamp64/bin/php/php7.4.9/php.exe"
+    // extension name: `Live Sass Compiler`
+    "liveSassCompile.settings.formats": [
+        {
+            "format": "expanded",
+            "extensionName": ".css",
+            "savePath": "~/../css/"
+        },
+        {
+            "format": "compressed",
+            "extensionName": ".min.css",
+            "savePath": "~/../css/"
+        }
+    ]
 }
 ```
 
