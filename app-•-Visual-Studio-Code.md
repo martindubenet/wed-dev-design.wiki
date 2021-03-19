@@ -126,6 +126,7 @@ From top menu bar: File > Preferences > Settings
 
 > _To install an extension use the shortcut_ **Ctrl**+**Shift**+**P**.
 
+1. [Alphabetical Sorter](https://marketplace.visualstudio.com/items?itemName=ue.alphabetical-sorter)
 1. [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
 1. [AutoFileName](https://marketplace.visualstudio.com/items?itemName=JerryHong.autofilename)
 1. [beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
