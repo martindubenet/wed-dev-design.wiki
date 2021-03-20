@@ -26,6 +26,8 @@ git init
 Chronological steps to manage files (_when everything goes OK_)
 
 ```
+git clone git@…
+
 git stash
 git pull -r origin master
 git stash pop
