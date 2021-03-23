@@ -22,6 +22,13 @@ This example is for a new Wordpress Theme
 1. `npm install {-g} {PACKAGE_NAME}`
 1. `npm install`
 
+### Getting an ERROR !?
+
+If you get an error message about **Access Rights** (on macOS probebly) copy/paste the following line. You can read more here : « [_How to fix the "Missing write access" error when using npm_](https://flaviocopes.com/npm-fix-missing-write-access-error/) ».
+```
+sudo chown -R $USER /usr/local/lib/node_modules
+```
+
 ### « _You must install peer dependencies yourself_ »
 If you get this type of message: « `npm WARN {this} requires a peer of {whatever} but none is installed. You must install peer dependencies yourself.` » it simply means that you are missing `{whatever}` in your « package.json➥`devDependencies` ». To fix this simply use the following syntaxe:
 
