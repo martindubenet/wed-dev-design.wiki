@@ -275,11 +275,13 @@ The following setup, recommanded for WORKSPACE SETTINGS of a Wordpress Theme dev
     ],
     "liveSassCompile.settings.excludeList": [ 
         "**/node_modules/**",
-        ".vscode/**",
         "**/wp-admin/**",
-        "**/wp-includes/**",
+        "**/wp-content/plugins/**",
         "**/wp-content/themes/twenty**/**",
-        "**/wp-content/themes/**/style.css"
+        "**/wp-content/themes/**/style.css",
+        "**/wp-includes/**",
+        ".vscode/**",
+        "._**"
     ]
 }
 ```
