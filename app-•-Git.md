@@ -32,7 +32,7 @@ git stash
 git pull -r origin master
 git stash pop
 git status
-git add .
+git add -f .
 git commit -m 'my comment here'
 git push -u origin master
 git log
