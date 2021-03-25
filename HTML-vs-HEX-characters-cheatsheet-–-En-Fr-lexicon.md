@@ -257,8 +257,10 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ➦ | `&#10150;` | 27a6 | Heavy black curved up right arrow | Grosse flèche grasse arrondie pointant en haut à droite ||
 | ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur ||
 | ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur ||
-| ↦ | `&#8614;` | 21a6 | Tab key, right indentation | Touche de tabulation vers la droite ||
-| ↤ | `&#8612;` | 21a4 | Tab key, left indentation | Touche de tabulation vers la gauche ||
+| ↥ | `&#8613;` | 21a5 | Arrow from Bottom bar to Top | Flèche de la bar du bas vers le haut ||
+| ↦ | `&#8614;` | 21a6 | Arrow from Left bar to Right. Tab key, right indentation | Flèche de la bar de gauche vers la droite. Touche de tabulation vers la droite ||
+| ↧ | `&#8615;` | 21a7 | Arrow from Top bar to Bottom | Flèche de la bar du haut vers le bas ||
+| ↤ | `&#8612;` | 21a4 | Arrow from Right bar to Left. Tab key, left indentation | Flèche de la bar de droite vers la gauche. Touche de tabulation vers la gauche ||
 | ▲ | `&#9660;` | 25b2 | Big carret Up, Black Up-pointing triangle | Pointe vers le haut ||
 | ▼ | `&#9660;` | 25bc | Big carret Down, Black Down-pointing triangle | Pointe vers le bas ||
 | ▴ | `&#9652;` | 25b4 | Carret to Top, Black Top-pointing small triangle | Pointe vers le haut | [fa](https://fontawesome.com/icons/caret-up?style=solid) |
