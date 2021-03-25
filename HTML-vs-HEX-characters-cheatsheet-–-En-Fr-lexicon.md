@@ -265,6 +265,10 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ▸ | `&#9656;` | 25b8 | Carret to Right, Black Right-pointing small triangle | Pointe vers la droite | [fa](https://fontawesome.com/icons/caret-right?style=solid) |
 | ▾ | `&#9662;` | 25be | Carret to Down, Black Bottom-pointing small triangle | Pointe vers le bas | [fa](https://fontawesome.com/icons/caret-down?style=solid) |
 | ◂ | `&#9666;` | 25c2 | Carret to Left, Black Left-pointing small triangle | Pointe vers la gauche | [fa](https://fontawesome.com/icons/caret-left?style=solid) |
+| ⬆ | `&#11014;` | 2b06 | Upwards heavy black arrow | Grosse flèche pointant vers le haut ||
+| ⮕ | `&#11157;` | 2b95 | Rightwards heavy black arrow | Grosse flèche pointant vers la droite ||
+| ⬇ | `&#11015;` | 2b07 | Downwards heavy black arrow | Grosse flèche pointant vers le bas ||
+| ⬅ | `&#11013;` | 2b05 | Leftwards heavy black arrow | Grosse flèche pointant vers la gauche ||
 
 ## Mathematical characters
 
