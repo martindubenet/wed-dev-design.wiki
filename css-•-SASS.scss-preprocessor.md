@@ -1,3 +1,7 @@
+> _[LibSASS](https://sass-lang.com/blog/libsass-is-deprecated) is now depricated in favor of [Dart Sass](https://sass-lang.com/dart-sass)._
+
+----
+
 | preprocessor | prefix | mixin declaration | mixin usage |
 | :---: | :---: | :---: | :---: |
 | **sass** | `$` | `@mixin my-mixin(){…}` | `@includ my-mixin();` |
