@@ -3,6 +3,12 @@
 | **sass** | `$` | `@mixin my-mixin(){…}` | `@includ my-mixin();` |
 | [less](/martindubenet/wed-dev/wiki/css-•-LESS-preprocessor) | `@` | `.my-mixin(){…}` | `@my-mixin();` |
 
+A common practice is to compile SASS and Javascript sources files within a « **/dist** » repository.
+
+| Originals | Compiled |
+| :--- | :--- |
+| `/src/sass/`<br>`/src/javascript/` | `/dist/css/`<br>`/dist/js/` |
+
 # Migration tool
 
 https://sass-lang.com/documentation/cli/migrator
