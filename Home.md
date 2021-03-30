@@ -5,7 +5,7 @@
 
 <p>&nbsp;</p>
 
-## _Welcome to my Wed Dev & Design wiki!_
+# _Welcome to personnal notes regarding <q>_Wed Dev & Design_</q> !_
 
 Find in the sidebar menu a list of all my precious documents regarding stuff that I use for developing websites
 
