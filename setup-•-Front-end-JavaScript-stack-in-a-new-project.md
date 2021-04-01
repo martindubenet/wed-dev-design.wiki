@@ -4,6 +4,8 @@
 
 <p>&nbsp;</p>
 
+# 1. [_Import and Export ES Modules in Node.js using TypeScript with Babel Compilation_](https://www.devextent.com/import-es-modules-in-nodejs-with-typescript-and-babel/)
+
 ## Set the « package.json »
 
 ### Install _Sass_ and _Clean CSS_ packages
@@ -74,7 +76,7 @@ Copy/Paste the following options for compiling your Sass and JS:
 
 Create **the repository** where all the originals (_uncompiled_) files for developpers and create two empty files, one for exporting (helpers) and the other for importing (index) errors :
 
-### Export and Import ES Modules
+### Export and Import ES Modules from within the `/src`
 
 ```
 mkdir src && cd src
@@ -102,7 +104,9 @@ main();
 ```
 > _It is important to note that the file imported must end with a « `.js` » file extension rather than a « `.ts` » file extension. This is because when the code is eventually compiled the ES Module code will then be a JavaScript file._
 
-### Run ES Modules in NodeJS
+## The distributed repository 
+
+### Run ES Modules in NodeJS to compile in `/dist`
 
 Open and edit the main `package.json` file, look for the `script {}` properties and replace the line `"test": "echo \"Error: no test specified\" && exit 1"` by the block :
 ```
@@ -113,6 +117,24 @@ Open and edit the main `package.json` file, look for the `script {}` properties 
     "build-typecheck": "npm run typecheck && npm run build",
     "start": "npm run build-typecheck && node ./dist/index.js"
 ```
+
+Since the JavaScript code is being output to a folder named `/dist` the `"main"` property value from within the `package.json` file should be changed<br>from `"main": "index.js"` to :
+```
+"main": "./dist/index.js"
+```
+
+#### The commands
+
+| command | description
+| :--- | :---
+| `npm run build` | This will remove the old files from the `/dist` folder and compile the TypeScript source code with Babel, however no typechecking errors will be indicated and Babel may fail to compile the code if there are errors present.<br>To resolve this an additional script "typecheck" is included that will pass the TypeScript source code through the TypeScript compiler, and if there are errors present, they will be output to the console. Since the tsconfig.json settings include the "noEmit" property the typecheck command won't output any JavaScript code.
+| `npm run build-typecheck` | This will sequentially run the "typecheck" command and then if there are no errors present as a result of the TypeScript compilation with the TypeScript compiler, the "build" command will be executed, invoking the Babel compiler and generating JavaScript code that can be run by Node.js in ES Module format.
+| `npm run start` | Run the compiled JavaScript code
+
+<p>&nbsp;</p>
+
+# 2. [_Use the Dart Sass JavaScript Implementation to Compile SASS with Node.js_](https://www.devextent.com/dart-sass-javascript-implementation-npm-compile-sass/)
+
 
 
 <p>&nbsp;</p>
