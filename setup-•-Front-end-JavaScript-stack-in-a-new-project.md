@@ -2,7 +2,11 @@
 
 > https://nodejs.org/en/download/
 
-First to compile SASS `.scss` files based on [DART Sass](https://sass-lang.com/blog/libsass-is-deprecated) and [ES Modules (for including Babel)](https://www.devextent.com/import-es-modules-in-nodejs-with-typescript-and-babel/).
+We will compile _SASS_ `.scss` files to `.css` using [_DART Sass_](https://sass-lang.com/blog/libsass-is-deprecated) and _ES Modules_, for including _Babel_ compiler in your project.
+
+```
+npm install cross-env @babel/cli @babel/core @babel/preset-env @babel/preset-typescript rimraf typescript --save
+```
 
 Refer to this tutorial : 
 
