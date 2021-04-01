@@ -24,8 +24,8 @@ For converting Google's `.webp` file format go here : http://telegraphics.com.au
 
 ### General Options
 
-* ✅ &nbsp; Auto-Update Open Documents
-* ✅ &nbsp; Disable the Home Screen
+* ✅ &nbsp; Auto-Update Open File-based Documents
+* ⬜ &nbsp; Auto show the Home Screen
 * ✅ &nbsp; Use Legacy « New Document » Interface
 * ⬜ &nbsp; Skip Transform when Placing
 * ✅ &nbsp; Use Legacy Free Transform
@@ -34,7 +34,24 @@ For converting Google's `.webp` file format go here : http://telegraphics.com.au
 * ✅ &nbsp; Export Clipboard
 * ✅ &nbsp; Resize Image During Place
 * ✅ &nbsp; Always Create Smart Objects when Placing
+
+
 * ✅ &nbsp; Preset Syncing
+
+### Interface ➥ Options
+
+* ✅ &nbsp; Show Channels in Color
+
+### Workplace ➥ Options
+
+* ✅ &nbsp; Open Documents as Tabs
+* ✅ &nbsp; Enable Floating Document Windows Docking
+
+### Tools
+
+* ✅ &nbsp; Show Tooltips
+* ⬜ &nbsp; Show Rich Tooltips
+* ⬜ &nbsp; Zoom with Scroll Wheel
 
 ### Transparency & Gamut
 
@@ -43,6 +60,10 @@ For converting Google's `.webp` file format go here : http://telegraphics.com.au
 ### Units & Rulers
 
 * Rulers + Types : Select **Pixels**
+
+### Plugins
+
+* ✅ &nbsp; Enable Developer Mode
 
 <p>&nbsp;</p>
 
