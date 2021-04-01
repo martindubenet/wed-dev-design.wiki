@@ -80,7 +80,7 @@ Create **the repository** where all the originals (_uncompiled_) files for devel
 
 ```
 mkdir src && cd src
-touch helpers.ts index.ts
+touch helpers.ts index.ts && cd ../
 ```
 Copy/Paste the following basic function to catch and export any error.
 ##### `/scr/helpers.ts`
@@ -115,7 +115,7 @@ Open and edit the main `package.json` file, look for the `script {}` properties 
     "build": "npm run clean && npm run compile",
     "typecheck": "tsc --p .",
     "build-typecheck": "npm run typecheck && npm run build",
-    "start": "npm run build-typecheck && node ./dist/index.js"
+    "jsstart": "npm run build-typecheck && node ./dist/index.js"
 ```
 
 Since the JavaScript code is being output to a folder named `/dist` the `"main"` property value from within the `package.json` file should be changed<br>from `"main": "index.js"` to :
@@ -123,19 +123,71 @@ Since the JavaScript code is being output to a folder named `/dist` the `"main"`
 "main": "./dist/index.js"
 ```
 
-#### The commands
-
-| command | description
-| :--- | :---
-| `npm run build` | This will remove the old files from the `/dist` folder and compile the TypeScript source code with Babel, however no typechecking errors will be indicated and Babel may fail to compile the code if there are errors present.<br>To resolve this an additional script "typecheck" is included that will pass the TypeScript source code through the TypeScript compiler, and if there are errors present, they will be output to the console. Since the tsconfig.json settings include the "noEmit" property the typecheck command won't output any JavaScript code.
-| `npm run build-typecheck` | This will sequentially run the "typecheck" command and then if there are no errors present as a result of the TypeScript compilation with the TypeScript compiler, the "build" command will be executed, invoking the Babel compiler and generating JavaScript code that can be run by Node.js in ES Module format.
-| `npm run start` | Run the compiled JavaScript code
-
 <p>&nbsp;</p>
 
 # 2. [_Use the Dart Sass JavaScript Implementation to Compile SASS with Node.js_](https://www.devextent.com/dart-sass-javascript-implementation-npm-compile-sass/)
 
+## Compile with Dart Sass
 
+In the same project root folder create a new file that will contain the entry point for the Node.js process that will carry out the SASS compilation.
+```
+touch index.js
+```
+Copy/Paste
+##### `/index.js`
+```
+import sass from "sass";
+import { promisify } from "util";
+const sassRenderPromise = promisify(sass.render);
+
+async function main() {
+	const styleResult = await sassRenderPromise({
+		file: `${process.cwd()}/styles.scss`,
+	});
+
+	console.log(styleResult.css.toString());
+}
+main();
+```
+> _This makes working with the asynchronous API of the sass npm package more manageable because it allows for the use of async/await syntax._
+
+Now the main function contains the code to compile the styles.scss file into CSS. In order to run this code add the following line in the `package.json` file, within the already existing `script {…}` properties :
+```
+"csstart": "node index.js"
+```
+
+
+## The commands
+
+| `$ command` | description
+| :--- | :---
+| **npm&nbsp;run&nbsp;build** | This will remove the old files from the `/dist` folder and compile the TypeScript source code with Babel, however no typechecking errors will be indicated and Babel may fail to compile the code if there are errors present.<br>To resolve this an additional script "typecheck" is included that will pass the TypeScript source code through the TypeScript compiler, and if there are errors present, they will be output to the console. Since the tsconfig.json settings include the "noEmit" property the typecheck command won't output any JavaScript code.
+| **npm&nbsp;run&nbsp;build-typecheck** | This will sequentially run the "typecheck" command and then if there are no errors present as a result of the TypeScript compilation with the TypeScript compiler, the "build" command will be executed, invoking the Babel compiler and generating JavaScript code that can be run by Node.js in ES Module format.
+| **npm&nbsp;run&nbsp;jsstart** | Run the compiled JavaScript code
+| **npm&nbsp;run&nbsp;csstart** | Process the Sass files to CSS
+
+<p>&nbsp;</p>
+
+# 3. [_Compile SASS with npm_](https://www.devextent.com/npm-compile-sass/)
+
+> _Node-Sass parameters are available for [Command Line Interface (CLI)](https://github.com/sass/node-sass#command-line-interface)_
+
+This is a basic set-up
+##### `/package.json`
+```
+{
+  "name": "npmcompilesass",
+  "scripts": {
+    "compile-styles": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 styles.scss dist/styles.css",
+    "css-minify": "cleancss --level 1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/styles.min.css dist/styles.css",
+    "process-styles": "npm run compile-styles && npm run css-minify"
+  },
+  "devDependencies": {
+    "clean-css-cli": "^4.3.0",
+    "node-sass": "^4.12.0"
+  }
+}
+```
 
 <p>&nbsp;</p>
 
