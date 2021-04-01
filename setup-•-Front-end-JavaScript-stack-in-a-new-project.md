@@ -46,7 +46,7 @@ Copy/Paste the following compiler options in that new file:
 	"exclude": ["node_modules/**/*", "dist/**/*"]
 }
 ```
-> To know more available configuration options for the TypeScript go to [typescriptlang.org/tsconfig](https://www.typescriptlang.org/tsconfig)
+> Pay attention to the line `"include": ["src/**/*.ts"]` above where we set the sources reposity to be used as « `src/` ». To know more available configuration options for the TypeScript go to [typescriptlang.org/tsconfig](https://www.typescriptlang.org/tsconfig)
 
 ### Set Babel
 
