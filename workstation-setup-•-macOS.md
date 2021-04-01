@@ -7,6 +7,8 @@
 1. [**Homebrew**](https://brew.sh)
    * Step by step tutorial on « [_How to install Homebrew (and Python) on M1 Macs_](https://dev.to/kodebae/how-to-install-homebrew-and-other-packages-on-m1-macbook-4585) »
 
+> Useful tutorial about how to [_open anything in _VS Code_ using a MacOS Quick Action_](https://www.jimbobbennett.io/open-anything-in-vs-code-using-a-macos-quick-action/)
+
 <p>&nbsp;</p>
 
 ## 💡 OS tips & tricks
