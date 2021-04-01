@@ -16,7 +16,7 @@ Edit your `package.json` file to add the following line under the `"name"` decla
 ```
 
 ### More packages
-Some additional npm packages to carry out the compilation and type checking processes:
+Some additional npm packages to carry out the compilation and type checking processes: [**Babel**](https://babeljs.io/) for generating clean, optimized and compiled JavaScript code, [**cross-env**](https://www.npmjs.com/package/cross-env) to have a single command without worrying about setting or using the environment variable properly for the Windows or Linux/MacOS platforms, [**rimraf**](https://www.npmjs.com/package/rimraf) the UNIX command `rm -rf` for node and [**TypeScript**](https://www.typescriptlang.org/) adds optional types to JavaScript that support tools for large-scale JavaScript applications for any browser, for any host, on any OS.
 ```
 npm install cross-env @babel/cli @babel/core @babel/preset-env @babel/preset-typescript rimraf typescript --save
 ```
@@ -51,19 +51,20 @@ Copy/Paste the following compiler options in that new file:
 ```
 touch .babelrc.json
 ```
-Copy/Paste the following options for compiling your Sass:
+Copy/Paste the following options for compiling your Sass and JS:
 ##### `.babelrc.json`
 ```
 {
-  "presets": [
-    ["@babel/preset-env", { "modules": false, "targets": { "node": true } }],
-    ["@babel/preset-typescript"]
-  ],
-  "ignore": ["node_modules"],
-  "comments": false,
-  "minified": true
+	"presets": [
+		["@babel/preset-env", { "modules": false, "targets": { "node": true } }],
+		["@babel/preset-typescript"]
+	],
+	"ignore": ["node_modules"],
+	"comments": false,
+	"minified": true
 }
 ```
+> In the above example there are two extra [babel settings](https://babeljs.io/docs/en/options) included that instruct the Babel compiler to remove any **comments** in the source code and **minify** the JavaScript output.
 
 <p>&nbsp;</p>
 
