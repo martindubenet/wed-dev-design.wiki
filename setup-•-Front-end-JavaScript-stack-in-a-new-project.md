@@ -4,7 +4,39 @@
 
 <p>&nbsp;</p>
 
-# 1. [_Import and Export ES Modules in Node.js using TypeScript with Babel Compilation_](https://www.devextent.com/import-es-modules-in-nodejs-with-typescript-and-babel/)
+# 1. [_Compile SASS with npm_](https://www.devextent.com/npm-compile-sass/)
+
+Initiate npm using CLI
+```
+npm init
+npm install node-sass clean-css-cli --save-dev
+mkdir dist src
+```
+Expected structure at the root of your project:
+```
+/dist/
+/src/
+/package.json
+```
+> _Node-Sass parameters are available for [Command Line Interface (CLI)](https://github.com/sass/node-sass#command-line-interface)_
+
+Copy/Paste the following scripts within your existing `"scripts":{}` block.
+##### `/package.json`
+```
+  "scripts": {
+    "scss": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 styles.scss dist/styles.css",
+    "css-minify": "cleancss --level 1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/styles.min.css dist/styles.css",
+    "process-styles": "npm run compile-styles && npm run css-minify"
+  }
+```
+| `$ command` | description
+| :--- | :---
+| **npm&nbsp;run&nbsp;scss** | This script is responsible for both compiling the SCSS into css output (`process-styles`) and minifying it for optimal use (`css-minify`).
+
+
+<p>&nbsp;</p>
+
+# 2a. [_Import and Export ES Modules in Node.js using TypeScript with Babel Compilation_](https://www.devextent.com/import-es-modules-in-nodejs-with-typescript-and-babel/)
 
 ## Set the « package.json »
 
@@ -125,7 +157,7 @@ Since the JavaScript code is being output to a folder named `/dist` the `"main"`
 
 <p>&nbsp;</p>
 
-# 2. [_Use the Dart Sass JavaScript Implementation to Compile SASS with Node.js_](https://www.devextent.com/dart-sass-javascript-implementation-npm-compile-sass/)
+# 2b. [_Use the Dart Sass JavaScript Implementation to Compile SASS with Node.js_](https://www.devextent.com/dart-sass-javascript-implementation-npm-compile-sass/)
 
 ## Compile with Dart Sass
 
@@ -166,34 +198,12 @@ Now the main function contains the code to compile the styles.scss file into CSS
 | **npm&nbsp;run&nbsp;jsstart** | Run the compiled JavaScript code
 | **npm&nbsp;run&nbsp;csstart** | Process the Sass files to CSS
 
-<p>&nbsp;</p>
-
-# 3. [_Compile SASS with npm_](https://www.devextent.com/npm-compile-sass/)
-
-> _Node-Sass parameters are available for [Command Line Interface (CLI)](https://github.com/sass/node-sass#command-line-interface)_
-
-This is a basic set-up
-##### `/package.json`
-```
-{
-  "name": "npmcompilesass",
-  "scripts": {
-    "compile-styles": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 styles.scss dist/styles.css",
-    "css-minify": "cleancss --level 1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/styles.min.css dist/styles.css",
-    "process-styles": "npm run compile-styles && npm run css-minify"
-  },
-  "devDependencies": {
-    "clean-css-cli": "^4.3.0",
-    "node-sass": "^4.12.0"
-  }
-}
-```
 
 <p>&nbsp;</p>
 
 ## Refer to this set of tutorials : 
-
-1. https://www.devextent.com/import-es-modules-in-nodejs-with-typescript-and-babel/
-1. https://www.devextent.com/dart-sass-javascript-implementation-npm-compile-sass/
-1. https://www.devextent.com/npm-compile-sass/
+1. Sass files only : https://www.devextent.com/npm-compile-sass/
+1. Javascript files :
+   1. https://www.devextent.com/import-es-modules-in-nodejs-with-typescript-and-babel/
+   1. https://www.devextent.com/dart-sass-javascript-implementation-npm-compile-sass/
 
