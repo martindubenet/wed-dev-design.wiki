@@ -10,7 +10,8 @@ Initiate npm using CLI
 ```
 npm init
 npm install node-sass clean-css-cli --save-dev
-mkdir dist src
+mkdir dist src && cd src
+touch styles.scss && cd ../
 ```
 Expected structure at the root of your project:
 ```
