@@ -2,6 +2,8 @@
 
 > https://nodejs.org/en/download/
 
+<p>&nbsp;</p>
+
 ## Set the « package.json »
 
 ### Install _Sass_ and _Clean CSS_ packages
@@ -65,6 +67,16 @@ Copy/Paste the following options for compiling your Sass and JS:
 }
 ```
 > In the above example there are two extra [babel settings](https://babeljs.io/docs/en/options) included that instruct the Babel compiler to remove any **comments** in the source code and **minify** the JavaScript output.
+
+<p>&nbsp;</p>
+
+## The sources
+
+Create the repository where all the originals (_uncompiled_) files for developpers :
+
+```
+mkdir src
+```
 
 <p>&nbsp;</p>
 
