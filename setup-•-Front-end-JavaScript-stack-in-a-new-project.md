@@ -106,13 +106,14 @@ main();
 
 Open and edit the main `package.json` file, look for the `script {}` properties and replace the line `"test": "echo \"Error: no test specified\" && exit 1"` by the block :
 ```
-"test": "echo \"Error: no test specified\,
+"test": "echo \"Error: no test specified\" && exit 1",
     "compile": "cross-env-shell babel src -d dist --source-maps --extensions '.ts'",
     "build": "npm run clean && npm run compile",
     "typecheck": "tsc --p .",
     "build-typecheck": "npm run typecheck && npm run build",
     "start": "npm run build-typecheck && node ./dist/index.js"
 ```
+
 
 <p>&nbsp;</p>
 
