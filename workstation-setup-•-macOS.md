@@ -61,7 +61,7 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
    1. `[Shift]+[⌘]+[6]` : Captures the MacBook Pro _Touch Bar_.
 
 > _By default the screenshuts are saved within_ `~/Documents/Screenshots/` _as_ `Screen Shot YYYY-MM-DD at HH.MM.SEC.png`. _[How to change where screenshots are saved on macOS](https://www.macrumors.com/how-to/change-screenshots-folder/)_
-
+### Open With
 Useful tutorial about how to [_open anything in **VS Code** using a MacOS **Quick Action**_](https://www.jimbobbennett.io/open-anything-in-vs-code-using-a-macos-quick-action/).
 
 <p>&nbsp;</p>
