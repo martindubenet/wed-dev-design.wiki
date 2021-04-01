@@ -7,7 +7,6 @@
 1. [**Homebrew**](https://brew.sh)
    * Step by step tutorial on « [_How to install Homebrew (and Python) on M1 Macs_](https://dev.to/kodebae/how-to-install-homebrew-and-other-packages-on-m1-macbook-4585) »
 
-> Useful tutorial about how to [_open anything in _VS Code_ using a MacOS Quick Action_](https://www.jimbobbennett.io/open-anything-in-vs-code-using-a-macos-quick-action/)
 
 <p>&nbsp;</p>
 
@@ -62,6 +61,8 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
    1. `[Shift]+[⌘]+[6]` : Captures the MacBook Pro _Touch Bar_.
 
 > _By default the screenshuts are saved within_ `~/Documents/Screenshots/` _as_ `Screen Shot YYYY-MM-DD at HH.MM.SEC.png`. _[How to change where screenshots are saved on macOS](https://www.macrumors.com/how-to/change-screenshots-folder/)_
+
+Useful tutorial about how to [_open anything in **VS Code** using a MacOS **Quick Action**_](https://www.jimbobbennett.io/open-anything-in-vs-code-using-a-macos-quick-action/).
 
 <p>&nbsp;</p>
 
