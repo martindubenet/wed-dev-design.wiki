@@ -29,7 +29,7 @@ At the root of the project, at the same level as your `package.json` file, creat
 touch tsconfig.json
 ```
 Copy/Paste the following compiler options in that new file:
-##### `tsconfig.json`
+##### `/tsconfig.json`
 ```
 {
 	"compilerOptions": {
@@ -46,7 +46,7 @@ Copy/Paste the following compiler options in that new file:
 	"exclude": ["node_modules/**/*", "dist/**/*"]
 }
 ```
-> Pay attention to the line `"include": ["src/**/*.ts"]` above where we set the sources reposity to be used as « `src/` ». To know more available configuration options for the TypeScript go to [typescriptlang.org/tsconfig](https://www.typescriptlang.org/tsconfig)
+> _Pay attention to the line `"include": ["src/**/*.ts"]` above where we set the _sources reposity_ to be used as « `src/` ». To know more available configuration options for the TypeScript go to [typescriptlang.org/tsconfig](https://www.typescriptlang.org/tsconfig)_
 
 ### Set Babel
 
@@ -54,7 +54,7 @@ Copy/Paste the following compiler options in that new file:
 touch .babelrc.json
 ```
 Copy/Paste the following options for compiling your Sass and JS:
-##### `.babelrc.json`
+##### `/.babelrc.json`
 ```
 {
 	"presets": [
@@ -66,16 +66,52 @@ Copy/Paste the following options for compiling your Sass and JS:
 	"minified": true
 }
 ```
-> In the above example there are two extra [babel settings](https://babeljs.io/docs/en/options) included that instruct the Babel compiler to remove any **comments** in the source code and **minify** the JavaScript output.
+> _In the above example there are two extra [babel settings](https://babeljs.io/docs/en/options) included that instruct the Babel compiler to remove any **comments** in the source code and **minify** the JavaScript output._
 
 <p>&nbsp;</p>
 
-## The sources
+## The sources reposity
 
-Create the repository where all the originals (_uncompiled_) files for developpers :
+Create **the repository** where all the originals (_uncompiled_) files for developpers and create two empty files, one for exporting (helpers) and the other for importing (index) errors :
+
+### Export and Import ES Modules
 
 ```
-mkdir src
+mkdir src && cd src
+touch helpers.ts index.ts
+```
+Copy/Paste the following basic function to catch and export any error.
+##### `/scr/helpers.ts`
+```
+function log(value: string) {
+	console.log(value);
+}
+
+export { log };
+```
+Copy/Paste the following code to import and print the errors as logs in the file.
+##### `/scr/index.ts`
+```
+import { log } from "./helpers.js";
+
+function main() {
+	log("testing the modules");
+}
+
+main();
+```
+> _It is important to note that the file imported must end with a « `.js` » file extension rather than a « `.ts` » file extension. This is because when the code is eventually compiled the ES Module code will then be a JavaScript file._
+
+### Run ES Modules in NodeJS
+
+Open and edit the main `package.json` file, look for the `script {}` properties and replace the line `"test": "echo \"Error: no test specified\" && exit 1"` by the block :
+```
+"test": "echo \"Error: no test specified\,
+    "compile": "cross-env-shell babel src -d dist --source-maps --extensions '.ts'",
+    "build": "npm run clean && npm run compile",
+    "typecheck": "tsc --p .",
+    "build-typecheck": "npm run typecheck && npm run build",
+    "start": "npm run build-typecheck && node ./dist/index.js"
 ```
 
 <p>&nbsp;</p>
