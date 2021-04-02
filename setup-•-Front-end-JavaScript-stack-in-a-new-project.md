@@ -6,20 +6,26 @@
 
 # 1. [_Compile SASS with npm_](https://www.devextent.com/npm-compile-sass/)
 
+> _Note that this first method rely on `node-sass` which is built on top of the [depricated **LibSass**](https://sass-lang.com/blog/libsass-is-deprecated). Therefor it would be wize to use the second method (#2a and #2b below)_
+
 Initiate npm using CLI
 ```
 npm init
 npm install node-sass clean-css-cli --save-dev
-mkdir dist dist/css dist/img dist/img/logo dist/js src src/sass && cd src/sass
-touch theme.scss _theme-variables.scss && cd ../../
+mkdir dist dist/css dist/img dist/img/logo dist/js src src/sass vendor && cd src/sass
+touch theme.scss _theme-layout.scss _theme-mixins.scss _theme-variables.scss && cd ../../
 ```
-Expected structure at the root of your project:
+
+Expected structure from the root of your project:
 ```
 /dist/css/
-/dist/img/
+/dist/img/logo/
 /dist/js/
+/src/sass/_theme-layout.scss
+/src/sass/_theme-mixins.scss
 /src/sass/_theme-variables.scss
 /src/sass/theme.scss
+/vendor/
 /package.json
 ```
 
@@ -28,8 +34,8 @@ Copy/Paste the 4 following scripts within your existing `"scripts":{}` block. If
 ##### `/package.json`
 ```
   "scripts": {
-    "wsass": "node-sass --watch --output-style expanded --source-map true --source-map-contents true --precision 6 src/sass/theme.scss dist/css/theme.css",
-    "compile-sass": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 src/sass/theme.scss dist/css/theme.css",
+    "wsass": "node-sass --watch --output-style expanded --source-map true --source-map-contents true src/sass/theme.scss dist/css/theme.css",
+    "compile-sass": "node-sass --output-style expanded --source-map true --source-map-contents true src/sass/theme.scss dist/css/theme.css",
     "minify-css": "cleancss -O1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/css/theme.min.css dist/css/theme.css",
     "commit-sass": "npm run compile-sass && npm run minify-css"
   }
