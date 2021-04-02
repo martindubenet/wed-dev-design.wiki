@@ -1,13 +1,20 @@
 ## Required for development on Apple’s 2020 Silicon M1 ARM processor
 
-1. [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
-   * To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal :<br>`xcode-select --install`
-1. **Rosetta 2**
-   * To install Rosetta 2 copy/paste the following command within the **Terminal** :<br>`softwareupdate --install-rosetta`
-1. [**Homebrew**](https://brew.sh)
-   * Step by step tutorial on « [_How to install Homebrew (and Python) on M1 Macs_](https://dev.to/kodebae/how-to-install-homebrew-and-other-packages-on-m1-macbook-4585) »
-   * [Dart Sass](https://sass-lang.com/dart-sass) : `brew install sass/sass/sass`
-   * [Git](https://git-scm.com/downloads) : `brew install git`
+#1 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
+
+> To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal :<br>`xcode-select --install`
+
+#2 **Rosetta 2**
+
+> To install Rosetta 2 copy/paste the following command within the **Terminal** :<br>`softwareupdate --install-rosetta`
+
+#3 [**Homebrew**](https://brew.sh)
+
+Step by step tutorial on « [_How to install Homebrew (and Python) on M1 Macs_](https://dev.to/kodebae/how-to-install-homebrew-and-other-packages-on-m1-macbook-4585) ». Once Brew is installed, use it to install the following ones:
+
+* [Dart Sass](https://sass-lang.com/dart-sass) : `brew install sass/sass/sass`
+* [Git](https://git-scm.com/downloads) : `brew install git`
+
 
 
 <p>&nbsp;</p>
