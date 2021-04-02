@@ -25,8 +25,8 @@ Copy/Paste the following scripts within your existing `"scripts":{}` block.
 ##### `/package.json`
 ```
   "scripts": {
-    "scss": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 styles.scss dist/styles.css",
-    "css-minify": "cleancss --level 1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/styles.min.css dist/styles.css",
+    "scss": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 src/sass/styles.scss dist/css/styles.css",
+    "css-minify": "cleancss --level 1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/css/styles.min.css dist/css/styles.css",
     "process-styles": "npm run compile-styles && npm run css-minify"
   }
 ```
