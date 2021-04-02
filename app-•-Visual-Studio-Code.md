@@ -2,6 +2,8 @@
 
 ### <https://code.visualstudio.com/>
 
+<p>&nbsp;</p>
+
 ## Shortcuts
 
 [Keyboard Shortcuts Reference](https://code.visualstudio.com/docs/customization/keybindings#_keyboard-shortcuts-reference)
@@ -9,7 +11,6 @@
 1. Windows: <https://go.microsoft.com/fwlink/?linkid=832145>
 1. Mac OS : <https://go.microsoft.com/fwlink/?linkid=832143>
 1. Linux: <https://go.microsoft.com/fwlink/?linkid=832144>
-
 
 | (en-US) key combination | Comments | Logitech K800 fr-CA |
 | --- | --- | --- |
@@ -24,6 +25,12 @@
 | `Ctrl`+`Alt`+`↓` _-or-_ `↑` | Insert cursor Above _-or-_ Below |
 | `Alt`+`↓` _-or-_ `↑` | Move line Up _-or-_ Down |
 | `Shift`+`Alt`+`↓` _-or-_ `↑` | Copy line Up _-or-_ Down |
+
+### Emmet abbreviations
+
+https://docs.emmet.io/cheat-sheet/
+
+<p>&nbsp;</p>
 
 ## Settings.json
 
@@ -231,6 +238,8 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 
 1. [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 1. [IIS Express](https://marketplace.visualstudio.com/items?itemName=warren-buckley.iis-express)
+
+<p>&nbsp;</p>
 
 ## Extension Settings
 
