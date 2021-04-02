@@ -10,13 +10,16 @@ Initiate npm using CLI
 ```
 npm init
 npm install node-sass clean-css-cli --save-dev
-mkdir dist src && cd src
-touch styles.scss && cd ../
+mkdir dist dist/css dist/img dist/img/logo dist/js src src/sass && cd src/sass
+touch theme.scss _theme-variables.scss && cd ../../
 ```
 Expected structure at the root of your project:
 ```
-/dist/
-/src/
+/dist/css/
+/dist/img/
+/dist/js/
+/src/sass/_theme-variables.scss
+/src/sass/theme.scss
 /package.json
 ```
 > _Node-Sass parameters are available for [Command Line Interface (CLI)](https://github.com/sass/node-sass#command-line-interface)_
@@ -25,14 +28,14 @@ Copy/Paste the following scripts within your existing `"scripts":{}` block.
 ##### `/package.json`
 ```
   "scripts": {
-    "scss": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 src/sass/styles.scss dist/css/styles.css",
-    "css-minify": "cleancss --level 1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/css/styles.min.css dist/css/styles.css",
+    "sassit": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 src/sass/theme.scss dist/css/theme.css",
+    "css-minify": "cleancss --level 1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/css/theme.min.css dist/css/theme.css",
     "process-styles": "npm run compile-styles && npm run css-minify"
   }
 ```
 | `$ command` | description
 | :--- | :---
-| **npm&nbsp;run&nbsp;scss** | This script is responsible for both compiling the SCSS into css output (`process-styles`) and minifying it for optimal use (`css-minify`).
+| **npm&nbsp;run&nbsp;sassit** | This script is responsible for both compiling the SCSS into css output (`process-styles`) and minifying it for optimal use (`css-minify`).
 
 
 <p>&nbsp;</p>
