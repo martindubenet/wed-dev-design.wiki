@@ -23,7 +23,8 @@ Expected structure at the root of your project:
 /package.json
 ```
 
-Copy/Paste the following scripts within your existing `"scripts":{}` block.
+Copy/Paste the 4 following scripts within your existing `"scripts":{}` block. If you already have content within your script just add a coma `,` at the end before pasting those lines under the existing ones.
+
 ##### `/package.json`
 ```
   "scripts": {
@@ -36,7 +37,7 @@ Copy/Paste the following scripts within your existing `"scripts":{}` block.
 | `$ command` | description
 | :--- | :---
 | **npm&nbsp;run&nbsp;wsass** | Everytime you save an edited `.scss` file, this script recompile all Sass files to (_unminified_) CSS.
-| **npm&nbsp;run&nbsp;commit-sass** | Run this script BEFORE comitting your changes to git. This script is responsible for both **compiling the SCSS** into CSS output (`compile-styles`) **AND minifying it** for optimal use (`css-minify`).
+| **npm&nbsp;run&nbsp;commit-sass** | Run this script BEFORE comitting your changes to git. This script is responsible for both **compiling the SCSS** into CSS output (`compile-sass`) **AND minifying it** for optimal use (`minify-css`).
 
 > _Press « `[Ctrl]+[Z]` » to exit the `--watch` script in your Terminal._
 
