@@ -136,7 +136,6 @@ From top menu bar: File > Preferences > Settings
 1. [Alphabetical Sorter](https://marketplace.visualstudio.com/items?itemName=ue.alphabetical-sorter)
 1. [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
 1. [AutoFileName](https://marketplace.visualstudio.com/items?itemName=JerryHong.autofilename)
-1. [beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
 1. [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
 1. [Bootstrap 3 Snippets](https://marketplace.visualstudio.com/items?itemName=wcwhitehead.bootstrap-3-snippets)
 1. [browserSync plugin](https://marketplace.visualstudio.com/items?itemName=jeremyrajan.browsersync) requires [BrowserSync script](https://www.browsersync.io) installed globally.
@@ -160,6 +159,7 @@ From top menu bar: File > Preferences > Settings
 1. [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
 1. [Placeholder Images](https://marketplace.visualstudio.com/items?itemName=JakeWilson.vscode-placeholder-images)
 1. [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server)
+1. [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 1. [SVG Preview](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.svg-preview)
 1. [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
 1. [Wordpress Snippets](https://marketplace.visualstudio.com/items?itemName=wordpresstoolbox.wordpress-toolbox)
