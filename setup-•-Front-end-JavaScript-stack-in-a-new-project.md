@@ -22,7 +22,6 @@ Expected structure at the root of your project:
 /src/sass/theme.scss
 /package.json
 ```
-> _Node-Sass parameters are available for [Command Line Interface (CLI)](https://github.com/sass/node-sass#command-line-interface)_
 
 Copy/Paste the following scripts within your existing `"scripts":{}` block.
 ##### `/package.json`
@@ -40,6 +39,10 @@ Copy/Paste the following scripts within your existing `"scripts":{}` block.
 | **npm&nbsp;run&nbsp;commit-sass** | Run this script BEFORE comitting your changes to git. This script is responsible for both **compiling the SCSS** into CSS output (`compile-styles`) **AND minifying it** for optimal use (`css-minify`).
 
 > _Press « `[Ctrl]+[Z]` » to exit the `--watch` script in your Terminal._
+
+Both [node-sass](https://www.npmjs.com/package/node-sass) and [clean-css-cli](https://www.npmjs.com/package/clean-css-cli) parameters are available for _Command Line Interface_ (CLI):
+* https://github.com/sass/node-sass#command-line-interface
+* https://github.com/jakubpawlowicz/clean-css-cli#cli-options
 
 
 <p>&nbsp;</p>
