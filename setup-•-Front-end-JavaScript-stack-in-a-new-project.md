@@ -28,14 +28,18 @@ Copy/Paste the following scripts within your existing `"scripts":{}` block.
 ##### `/package.json`
 ```
   "scripts": {
-    "sassit": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 src/sass/theme.scss dist/css/theme.css",
-    "css-minify": "cleancss --level 1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/css/theme.min.css dist/css/theme.css",
-    "process-styles": "npm run compile-styles && npm run css-minify"
+    "wsass": "node-sass --watch --output-style expanded --source-map true --source-map-contents true --precision 6 src/sass/theme.scss dist/css/theme.css",
+    "compile-sass": "node-sass --output-style expanded --source-map true --source-map-contents true --precision 6 src/sass/theme.scss dist/css/theme.css",
+    "minify-css": "cleancss -O1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/css/theme.min.css dist/css/theme.css",
+    "commit-sass": "npm run compile-sass && npm run minify-css"
   }
 ```
 | `$ command` | description
 | :--- | :---
-| **npm&nbsp;run&nbsp;sassit** | This script is responsible for both compiling the SCSS into css output (`process-styles`) and minifying it for optimal use (`css-minify`).
+| **npm&nbsp;run&nbsp;wsass** | Everytime you save an edited `.scss` file, this script recompile all Sass files to (_unminified_) CSS.
+| **npm&nbsp;run&nbsp;commit-sass** | Run this script BEFORE comitting your changes to git. This script is responsible for both **compiling the SCSS** into CSS output (`compile-styles`) **AND minifying it** for optimal use (`css-minify`).
+
+> _Press « `[Ctrl]+[Z]` » to exit the `--watch` script in your Terminal._
 
 
 <p>&nbsp;</p>
