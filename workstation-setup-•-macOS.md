@@ -6,6 +6,8 @@
    * To install Rosetta 2 copy/paste the following command within the **Terminal** :<br>`softwareupdate --install-rosetta`
 1. [**Homebrew**](https://brew.sh)
    * Step by step tutorial on « [_How to install Homebrew (and Python) on M1 Macs_](https://dev.to/kodebae/how-to-install-homebrew-and-other-packages-on-m1-macbook-4585) »
+   * [Dart Sass](https://sass-lang.com/dart-sass) : `brew install sass/sass/sass`
+   * [Git](https://git-scm.com/downloads) : `brew install git`
 
 
 <p>&nbsp;</p>
