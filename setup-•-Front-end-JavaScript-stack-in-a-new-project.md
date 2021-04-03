@@ -34,16 +34,17 @@ Copy/Paste the 4 following scripts within your existing `"scripts":{}` block. If
 ##### `/package.json`
 ```
   "scripts": {
-    "wsass": "node-sass --watch --output-style expanded --source-map true --source-map-contents true src/sass/theme.scss dist/css/theme.css",
-    "compile-sass": "node-sass --output-style expanded --source-map true --source-map-contents true src/sass/theme.scss dist/css/theme.css",
-    "minify-css": "cleancss -O1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/css/theme.min.css dist/css/theme.css",
-    "commit-sass": "npm run compile-sass && npm run minify-css"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "watch-sass": "node-sass --watch --output-style expanded --source-map true --source-map-contents true src/sass/theme.scss dist/css/theme.css",
+    "_compile-sass": "node-sass --output-style expanded --source-map true --source-map-contents true src/sass/theme.scss dist/css/theme.css",
+    "_minify-css": "cleancss -O1 --format breaksWith=lf --source-map --source-map-inline-sources --output dist/css/theme.min.css dist/css/theme.css",
+    "commit-sass": "npm run _compile-sass && npm run _minify-css"
   }
 ```
 | `$ command` | description
 | :--- | :---
-| **npm&nbsp;run&nbsp;wsass** | Everytime you save an edited `.scss` file, this script recompile all Sass files to (_unminified_) CSS.
-| **npm&nbsp;run&nbsp;commit-sass** | Run this script BEFORE comitting your changes to git. This script is responsible for both **compiling the SCSS** into CSS output (`compile-sass`) **AND minifying it** for optimal use (`minify-css`).
+| **npm&nbsp;run&nbsp;watch-sass** | Everytime you save an edited `.scss` file, this script recompile all Sass files to (_unminified_) CSS.
+| **npm&nbsp;run&nbsp;commit-sass** | Run this script BEFORE comitting your changes to git. This script is responsible for both **compiling the SCSS** into CSS output (`_compile-sass`) **AND minifying it** for optimal use (`_minify-css`).
 
 > _Press « `[Ctrl]+[Z]` » to exit the `--watch` script in your Terminal._
 
