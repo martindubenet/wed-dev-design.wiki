@@ -32,6 +32,15 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 
 > _How to move files or folders using the_ [Linux `mv` command](https://www.computerhope.com/unix/umv.htm).
 
+
+### Batch renaming files or folders from _Finder_
+
+1. Select one or multiple files or folders,
+1. `[Ctrl]+[Click]`,
+1. Select « _**Rename**_ » from the contextual menu.
+
+> See [advanced renaming options from this 2018 tutorial](https://tidbits.com/2018/06/28/macos-hidden-treasures-batch-rename-items-in-the-finder/)
+
 ### Keyboard and shurtcuts
 
 Alternative key combinations on « _**Canadian French - CSA**_ » language keyboard.
