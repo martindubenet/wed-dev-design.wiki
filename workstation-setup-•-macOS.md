@@ -39,7 +39,7 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 1. `[Ctrl]+[Click]`,
 1. Select « _**Rename**_ » from the contextual menu.
 
-> See [advanced renaming options from this 2018 tutorial](https://tidbits.com/2018/06/28/macos-hidden-treasures-batch-rename-items-in-the-finder/)
+> See [_renaming options and examples_](https://tidbits.com/2018/06/28/macos-hidden-treasures-batch-rename-items-in-the-finder/).
 
 ### Keyboard and shurtcuts
 
