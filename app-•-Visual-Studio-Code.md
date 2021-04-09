@@ -12,16 +12,17 @@
 1. Mac OS : <https://go.microsoft.com/fwlink/?linkid=832143>
 1. Linux: <https://go.microsoft.com/fwlink/?linkid=832144>
 
-| (en-US) key combination | Comments | Logitech K800 fr-CA |
-| --- | --- | --- |
-| `Ctrl`+`K` + `Ctrl`+`C` | Comment line: Add|
-| `Ctrl`+`K` + `Ctrl`+`U` | Comment line: Remove |
-| `Ctrl`+`/` | Comment line: Toggle | `Ctrl`+`é` |
+| (en-US) key combination | Comments | Logitech K800 fr-CA
+| --- | --- | ---
+| `Ctrl`+`K` + `Ctrl`+`C` | Comment line: Add
+| `Ctrl`+`K` + `Ctrl`+`U` | Comment line: Remove
+| `Ctrl`+`/` | Comment line: Toggle | `Ctrl`+`é`
 | `Shift`+`Alt`+`A` | Comment block: Toggle | `Ctrl`+`é`
 
-| Key combination | Jumping/Moving code lines | Logitech K800 fr-CA |
-| --- | --- | --- |
-| `Ctrl`+`Shift`+`\` | Jump to matching bracket | `Ctrl`+`Shift`+`<` |
+| Key combination | Jumping/Moving code lines | Logitech K800 fr-CA
+| --- | --- | ---
+| `Ctrl`+`G` | Jump to line number |
+| `Ctrl`+`Shift`+`\` | Jump to matching bracket | `Ctrl`+`Shift`+`<`
 | `Ctrl`+`Alt`+`↓` _-or-_ `↑` | Insert cursor Above _-or-_ Below |
 | `Alt`+`↓` _-or-_ `↑` | Move line Up _-or-_ Down |
 | `Shift`+`Alt`+`↓` _-or-_ `↑` | Copy line Up _-or-_ Down |
