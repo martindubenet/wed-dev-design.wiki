@@ -67,7 +67,7 @@ $form-border: f.$input-border; // forms.$input-border with a custom namespace
 
 # BEM my SCSS
 
-How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SASS preprocessor stylesheets
+How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SASS preprocessor stylesheets. Here is a real world tutorial from [CSS-Tricks](https://css-tricks.com/using-sass-control-scope-bem-naming/).
 
 ### HTML
 
