@@ -31,8 +31,12 @@ Components are comment modules that are reused within your document. But they of
 > * Windows : `C:\Users\%USERNAME%\AppData\Local\Packages\Adobe.CC.XD_adky2gkssdxte\LocalState\`
 > * Mac OS : `~/Library/Application\ Support/Adobe/Adobe\ XD/`
 
+1. [Calendar](https://www.paolobiagini.com/plugins-for-adobe-xd/#Calendar)
+1. [Data Populator](https://www.datapopulator.com/adobe-xd/)
 1. [Grids Plus](https://sugarsweetapps.com/grids-plus/)
+1. [Google Sheets Plugin](https://googlesheetsforadobexd.impekable.com/)
 1. [Maps generator](https://github.com/boopeshmahendran/AdobeXD-maps/)
+1. [UI Faces](https://uifaces.co/adobe-xd-plugin)
 1. [VizzyCharts](https://www.vizzycharts.com/)
 
 <p>&nbsp;</p>
