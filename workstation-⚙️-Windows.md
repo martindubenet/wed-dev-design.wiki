@@ -46,6 +46,10 @@ If you don't see the « _Open file location_ », try the follwing methods:
 
 > _Windows Start_ menu ➥ Right-click the app ➥ _Create a shortcut_ ➥ **Drag&Drop** the shortcut to ➥ « Programs\Startup » folder from step #1
 
+### Step 3 : Create a Shortcut then _Drag&Drop_
+
+_Drag&Drop_ it in your opened **Startup** repository.
+
 <p>&nbsp;</p>
 
 # Advance Settings
