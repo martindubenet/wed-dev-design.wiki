@@ -1,14 +1,19 @@
-# Material Design
+# Material design system
 
-### Color webapp
+* [Design](https://material.io/design)
+* [Components](https://material.io/components?platform=web)
+* [Font icons](https://fonts.google.com/icons)
 
-* https://material.io/resources/color/#!/?view.left=0&view.right=0
+## Apps
 
+* [Color webapp](https://material.io/resources/color/#!/?view.left=0&view.right=0)
+
+----
 <p>&nbsp;</p>
 
-# Angular
+# Material for Angular
 
-## [Components](https://material.angular.io/components/categories)
+## [Angular Components](https://material.angular.io/components/categories)
 
 1. [`mat-autocomplete`](https://material.angular.io/components/autocomplete/overview) is a normal text input enhanced by a panel of suggested options.
 1. [`matBadge`](https://material.angular.io/components/badge/overview) are small status descriptors for UI elements.
