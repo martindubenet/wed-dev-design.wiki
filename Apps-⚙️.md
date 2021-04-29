@@ -1,3 +1,7 @@
+[Bitwarden](https://bitwarden.com/download/) password manager.
+
+<p>&nbsp;</p>
+
 # Useful workstation tools
 
 > _**[Focus To-Do: Pomodoro](https://www.focustodo.cn)**_ is a very useful, full featured and multi platform task tracking application developped by « _Super Element_ ». Available on [Microsoft Store](https://www.microsoft.com/store/productId/9N8GPB2TK8GB), [iOS App Store](https://apps.apple.com/us/app/focus-to-do-focus-timer-tasks/id966057213) and many [other OS and devices](https://www.focustodo.cn/#products).
