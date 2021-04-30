@@ -6,8 +6,8 @@
 
 ## Apps
 
-* [_Color_ webapp](https://material.io/resources/color/#!/?view.left=0&view.right=0)
-* [_Material Icons Cheatsheet_ project](https://github.com/Shanfan/material-icons-cheatsheet)
+* [Color](https://material.io/resources/color/#!/?view.left=0&view.right=0) public webapp,
+* [Material Icons Cheatsheet](https://github.com/Shanfan/material-icons-cheatsheet) open webapp.
 
 ----
 <p>&nbsp;</p>
