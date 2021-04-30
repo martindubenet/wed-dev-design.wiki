@@ -15,8 +15,8 @@
 | ✅ | Show/Hide Rulers Across All Documents || ∅ | Scale corners ||
 | ✅ | Anti-aliased Artwork || ∅ | Scale strokes & effects ||
 | ∅ | Select Same Tint % || ✅ | Enable content aware defaults ||
-| ∅ | Show The Home Screen When No Documents Are Open | ||||
-| ∅ | Use legacy « File New » interface | ||||
+| ∅ | Show The Home Screen When No Documents Are Open || ∅ | Honor Scale on PDF Import ||
+| ∅ | Use legacy « File New » interface || ✅ | Zoom with Mouse Wheel ||
 | ∅ | Use Preview Bounds | ||||
 | ✅ | Display Print Size at 100% Zoom | ||||
 | ✅ | Append \[Converted\] Upon Opening Legacy Files | ||||
