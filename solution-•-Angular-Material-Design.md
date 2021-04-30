@@ -6,8 +6,8 @@
 
 ## Apps
 
-* [Color](https://material.io/resources/color/#!/?view.left=0&view.right=0) public webapp,
-* [Material Icons Cheatsheet](https://github.com/Shanfan/material-icons-cheatsheet) open webapp to use icon as font on my OS.
+* « [Color](https://material.io/resources/color/#!/?view.left=0&view.right=0) » public webapp,
+* « [Material Icons Cheatsheet](https://github.com/Shanfan/material-icons-cheatsheet) » open webapp to use icon as font on my OS.
 
 ----
 <p>&nbsp;</p>
