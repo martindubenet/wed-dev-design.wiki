@@ -4,20 +4,20 @@
 * [Components](https://material.io/components?platform=web)
 * [Font icons](https://fonts.google.com/icons)
 
-## Font icons
-
-Download the `.ttf` font files from Github and install
-
-* https://github.com/google/material-design-icons/blob/master/font/MaterialIcons-Regular.ttf
-
-> After downloading `MaterialIcons-Regular.ttf`, install it on your workstation.
-> **If you are not a super-admin of your workstation** ask your IT colleague to do it for you.
+> _There is NO official (easy) method of installing_ « Material Icons » _as a system font on my workstation.<br>So far the only method I found is relying the the github project_ « [Material Icons Cheatsheet](https://github.com/Shanfan/material-icons-cheatsheet) » _to allow me to use Material Icons font-face within [Adobe XD](/martindubenet/wed-dev/wiki/app-•-Adobe-XD), [Axure RP](https://www.axure.com/), [Sketch](https://www.sketch.com/), [Illustrator](/martindubenet/wed-dev/wiki/app-•-Adobe-Illustrator) etc..._
 
 ## Apps
 
 * « [Color](https://material.io/resources/color/#!/?view.left=0&view.right=0) » public webapp,
 * « [Material Icons Cheatsheet](https://github.com/Shanfan/material-icons-cheatsheet) » open webapp to use icon as font on my OS.
 
+## Material UI kits
+
+* https://www.adobe.com/ca/products/xd/features/ui-kits.html
+
+## Inspiration and Studies
+
+* https://material.io/design/material-studies/rally.html
 ----
 <p>&nbsp;</p>
 
