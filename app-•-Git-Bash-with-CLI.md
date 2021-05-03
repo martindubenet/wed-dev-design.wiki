@@ -64,6 +64,7 @@ git config --global core.autocrlf false
 
 | command line | description |
 | --- | --- |
+| `git clone --filter=blob:none`&nbsp;_url..._ | [...](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/)_the initial git clone will download all reachable commits and trees, and only download the blobs for commits when you do a git checkout. This includes the first checkout inside the git clone operation._ [...](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/) |
 | `git stash` | Discard all local changes, but save them for possible re-use later by running `git stash pop` command line. |
 | `git checkout -- <file>` | Discarding local changes (permanently) to a specific file. |
 | `git reset --hard` | Discard ALL local changes to ALL files permanently. |
