@@ -36,6 +36,7 @@ Components are comment modules that are reused within your document. But they of
 1. [Grids Plus](https://sugarsweetapps.com/grids-plus/)
 1. [Google Sheets Plugin](https://googlesheetsforadobexd.impekable.com/)
 1. [Maps generator](https://github.com/boopeshmahendran/AdobeXD-maps/)
+1. [Stark](https://xd.adobe.com/landing/plugin-download/en/desktop.html?pluginId=6cbf275e) : Color contrast checker.
 1. [UI Faces](https://uifaces.co/adobe-xd-plugin)
 1. [VizzyCharts](https://www.vizzycharts.com/)
 
