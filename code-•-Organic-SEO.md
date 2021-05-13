@@ -1,3 +1,35 @@
+## Rich snippets &amp; Schemas
+
+### Testing Tools
+
+1. Facebook’s [Open Graph Protocol debugger](https://developers.facebook.com/tools/debug/)
+1. Google Search’s [Structured Data debugger](https://search.google.com/structured-data/testing-tool/u/0/)
+
+### Google Search
+
+#### [Understand how structured data works](https://developers.google.com/search/docs/guides/intro-structured-data)
+
+Googlebots looks for structured data that it finds on webpages to understand the content of that page, as well as to gather information about the web and the world in general.
+
+1. [Google Search Galleries](https://developers.google.com/search/docs/guides/search-gallery) for top search results.
+1. [Register your domain](https://search.google.com/search-console/welcome) on Google Search Console.
+
+### Facebook’s _Open Graph Protocol_ (`og`) meta tags
+
+Most content is shared to Facebook as a URL, so it's important that you mark up your website with Open Graph tags to take control over how your content appears on Facebook.
+
+* https://ogp.me/
+
+### W3C meta tags
+
+| tag | seo value | html | usage | specifications
+| :---: | :--- | :---: | :--- | :---
+| **Description** | ★★★★★ | `<meta name="description" content="…">` | _Describe the content of the page where the URL is pointing_ | Only the first 136 characters will be consider by search engines bots.
+| **Keywords** | ★☆☆☆☆ | `<meta name="keywords" content="keyword1, keyword2">` | _Describe the content of the page where the URL is pointing_ | Only the first 136 characters will be consider by search engines bots.
+
+
+<p>&nbsp;</p>
+
 ## HTML semantics
 
 1. The `<title>` and `<h1>` of the page should contain the same words (but can differ in phrasing).
@@ -6,9 +38,9 @@
 1. Set heading tags hierarchy according to semantic analyses and style them according to mockups using class: [`<h3 class="h1">`](https://getbootstrap.com/docs/4.0/content/typography/#headings).
 1. Use HTML5 structural tags on proper containers: `<header>` VS `<main>` VS `<footer>` ; `<section>` within `<article>`, `<aside>` for sidebars and `<nav>` for site's navigation menus.
 
-## Basic Facebook's _Open Graph Protocol_ within the `<head>`
 
-*
+
+<p>&nbsp;</p>
 
 ## `rel` attributes for SEO
 
