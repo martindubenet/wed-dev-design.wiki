@@ -5,11 +5,13 @@
 1. Facebook’s [Open Graph Protocol debugger](https://developers.facebook.com/tools/debug/)
 1. Google Search’s [Structured Data debugger](https://search.google.com/structured-data/testing-tool/u/0/)
 
-### Google Search
+### _Schema_ for Search Engines
+
+* https://schema.org/
 
 #### [Understand how structured data works](https://developers.google.com/search/docs/guides/intro-structured-data)
 
-Googlebots looks for structured data that it finds on webpages to understand the content of that page, as well as to gather information about the web and the world in general.
+Google’s, Bing’s and other bots looks for structured data that it finds on webpages to understand the content of that page, as well as to gather information about the web and the world in general.
 
 1. [Google Search Galleries](https://developers.google.com/search/docs/guides/search-gallery) for top search results.
 1. [Register your domain](https://search.google.com/search-console/welcome) on Google Search Console.
