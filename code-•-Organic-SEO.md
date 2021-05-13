@@ -20,13 +20,13 @@ Most content is shared to Facebook as a URL, so it's important that you mark up 
 
 * https://ogp.me/
 
-### W3C meta tags
+### W3C metas
 
 | tag | seo value | html | usage | specifications
 | :---: | :---: | :--- | :--- | :---
-| **Description** | ★★★★★ | `<meta name="description" content="…">` | _Describe the content of the page where the URL is pointing_ | Only the first 136 characters will be consider by search engines bots.
-| **Keywords** | ★☆☆☆☆ | `<meta name="keywords" content="keyword1, keyword2">` | _Describe the content of the page where the URL is pointing_ | Only the first 136 characters will be consider by search engines bots.
-
+| **Description** tag | ★★★★★ | `<meta name="description" content="…">` | _Describe the content of the page where the URL is pointing_ | Only the first 136 characters will be consider by search engines bots.
+| Images **Alternative** attribute | ★★★★★ | `<img alt="…">` | _Describe for blind reader bots what the image is about. This attributes is the **best return on investement** (ROI) to get proper ranking in search results._ | …
+| **Keywords** tag | ★☆☆☆☆ | `<meta name="keywords" content="keyword1, keyword2">` | _A register of important terms used on the page_ | Each term must be seperated by a comma. Words with Latin accented characters (_French, Spanish, etc._) must be encoded in html format to make sure that they don't get transformed when saved within a database.
 
 <p>&nbsp;</p>
 
