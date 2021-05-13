@@ -72,7 +72,8 @@ npm install --save-dev "{whatever}"
 # Great npm packages
 
 * [bootstrap](https://www.npmjs.com/package/bootstrap)
-* [cli-real-favicon](https://www.npmjs.com/package/cli-real-favicon) replicates the webapp functionalities of [RealFaviconGenerator.net](https://realfavicongenerator.net/) from within your project.
-* [concat](https://www.npmjs.com/package/concat) to Concatenate multiple files into one.
 * [fontawesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free)
+* [clean-css-cli](https://www.npmjs.com/package/clean-css-cli) CSS optimizer for Node.
+* [cli-real-favicon](https://www.npmjs.com/package/cli-real-favicon) generates a multiplatform favicon with [RealFaviconGenerator](https://realfavicongenerator.net/).
+* [concat](https://www.npmjs.com/package/concat) to Concatenate multiple files into one.
 * [node-sass](https://www.npmjs.com/package/node-sass) but install it globally : `npm install -g node-sass`.
