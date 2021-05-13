@@ -41,7 +41,8 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 
 > See [_renaming options and examples_](https://tidbits.com/2018/06/28/macos-hidden-treasures-batch-rename-items-in-the-finder/).
 
-### Keyboard and shurtcuts
+
+### Keyboard
 
 Alternative key combinations on « _**Canadian French - CSA**_ » language keyboard.
 
@@ -57,6 +58,8 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
 | `[⌥ Alt]+[^]` | ` | _code symbol_|
 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
+
+### [Mac Shortcuts](https://support.apple.com/en-us/HT201236)
 
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
