@@ -23,7 +23,7 @@ Most content is shared to Facebook as a URL, so it's important that you mark up 
 ### W3C meta tags
 
 | tag | seo value | html | usage | specifications
-| :---: | :--- | :---: | :--- | :---
+| :---: | :---: | :--- | :--- | :---
 | **Description** | ★★★★★ | `<meta name="description" content="…">` | _Describe the content of the page where the URL is pointing_ | Only the first 136 characters will be consider by search engines bots.
 | **Keywords** | ★☆☆☆☆ | `<meta name="keywords" content="keyword1, keyword2">` | _Describe the content of the page where the URL is pointing_ | Only the first 136 characters will be consider by search engines bots.
 
