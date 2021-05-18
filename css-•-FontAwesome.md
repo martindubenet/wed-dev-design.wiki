@@ -32,7 +32,7 @@ Add the following CSS class within the DOM of the document to style it according
 
 <p>&nbsp;</p>
 
-## Extending FontAwesome's mixins within my SCSS
+## Extending FontAwesome’s mixins within my SCSS
 
 Download latest FontAwesome librairy using they're [NPM package manager](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers) : `npm install --save @fortawesome/fontawesome-free`.
 
@@ -83,11 +83,11 @@ This is my customized version of `~/@fortawesome/fontawesome-pro/scss/fontawesom
 //@import "~/@fortawesome/fontawesome-pro/scss/duotone";  // fad
 ```
 
-## Extending FontAwesome's within my SCSS files
+## Extending FontAwesome’s within my SCSS files
 
 ### How to `@extend`
 
-Here's an example of that extend FA's mixins and classes within our custom Sass file.
+Here’s an example of that extend FA’s mixins and classes within our custom Sass file.
 
 > _You can view the end result in this [CodePen page](https://codepen.io/martindubenet/pen/EJKWvY?editors=1100)_
 ```
