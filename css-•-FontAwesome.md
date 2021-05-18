@@ -90,6 +90,8 @@ This is my customized version of `~/@fortawesome/fontawesome-pro/scss/fontawesom
 Here’s an example of that extend FA’s mixins and classes within our custom Sass file.
 
 > _You can view the end result in this [CodePen page](https://codepen.io/martindubenet/pen/EJKWvY?editors=1100)_
+
+###### SCSS
 ```
 // local variables
 $iconSize: 2rem;
@@ -154,7 +156,7 @@ i {
 
 This example is based on [Bootstrap (v.4) Alerts](https://getbootstrap.com/docs/4.0/components/alerts/).
 
-### HTML
+###### HTML
 ```
 <div class="alert alert-warning with-icon">
     <i></i>
@@ -162,7 +164,7 @@ This example is based on [Bootstrap (v.4) Alerts](https://getbootstrap.com/docs/
 </div>
 ```
 
-### SCSS
+###### SCSS
 ```
 @charset "UTF-8";
 @import "_import.fontawesome5.scss";
