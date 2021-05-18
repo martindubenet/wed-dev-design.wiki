@@ -83,9 +83,76 @@ This is my customized version of `~/@fortawesome/fontawesome-pro/scss/fontawesom
 //@import "~/@fortawesome/fontawesome-pro/scss/duotone";  // fad
 ```
 
-## Use FontAwesome's within my SCSS files
+## Extending FontAwesome's within my SCSS files
 
-This example is based on [Bootstrap Alerts](https://getbootstrap.com/docs/4.0/components/alerts/).
+### How to `@extend`
+
+Here's an example of that extend FA's mixins and classes within our custom Sass file.
+
+> _You can view the end result in this [CodePen page](https://codepen.io/martindubenet/pen/EJKWvY?editors=1100)_
+```
+// local variables
+$iconSize: 2rem;
+$li_verticalPadding: 1rem;
+//
+
+/*
+* ITALIC TAG
+* Relying on `<i>` tags in the DOM, as proposed by FontAwesome.
+*/
+i {
+  font-style: normal;
+  display: inline-block;
+  text-align: center;
+  font-size: $iconSize;
+}
+.icon,
+.i-icon>i {
+  &:before {
+    //
+    @include fa-icon;
+    @extend .fas;
+    font-weight: 900; // known bug fix related
+  }
+}
+/* 
+* BACKGROUND ICONS
+* Works on any block containers within the DOM
+*/
+.bg-icon {
+  padding: $li_verticalPadding 0 $li_verticalPadding ($iconSize + 0.25rem);
+  background-color: #eee;
+  &:before {
+    font-size: $iconSize;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    margin-top: -(($iconSize /2) + ($li_verticalPadding /2));
+    //
+    @include fa-icon;
+    @extend .fas;
+  }
+}
+/* 
+* MAPPING CUSTOM CLASS to FA
+* Use literal ready nomenclature for your class names
+*/
+.ico-user-rating-true,
+.ico-bug-false,
+.ico-evaluation-good {
+  &:not(.i-icon),
+  &.i-icon>i{
+    &:before {
+      content: fa-content($fa-var-thumbs-up);
+    }
+  }
+}
+```
+> _You can view the end result in this [CodePen page](https://codepen.io/martindubenet/pen/EJKWvY?editors=1100)_
+
+### Bootstrap alert components
+
+This example is based on [Bootstrap (v.4) Alerts](https://getbootstrap.com/docs/4.0/components/alerts/).
 
 ### HTML
 ```
