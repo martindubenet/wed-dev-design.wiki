@@ -85,6 +85,10 @@ _Drag&Drop_ it in your opened **Startup** repository.
 1. ❌ Uncheck _**Hide extensions for known file types**_
 1. ✅ Check _**Expand to open folder**_
 
+## Manage de _Sleep Modes_
+
+* _System Settings_ ➥ _Define power buttons and define password protection_ ➥ When I close the lid : **Sleep**.
+
 <p>&nbsp;</p>
 
 # Win10 issues
