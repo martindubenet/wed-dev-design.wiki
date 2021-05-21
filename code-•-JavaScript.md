@@ -1,5 +1,6 @@
 ### Ressources
 * [Native properties and methods objects](https://www.w3schools.com/jsref/dom_obj_all.asp) to access the DOM.
+* [Using .find() and .some()](https://link.medium.com/sF4khWzmrgb)
 
 <p>&nbsp;</p>
 
