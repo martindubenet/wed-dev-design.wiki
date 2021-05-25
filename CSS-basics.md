@@ -11,6 +11,21 @@ selector {
 }
 ```
 
+
+<p>&nbsp;</p>
+
+## Utility classes
+
+Parfois nommés «_**helper classes**_», les _**utility classes**_ sont très performants non seulement pour la rapidité du **rendu du _DOM_** (ou «_page loading_»), mais aussi pour la productivité des développeurs. Cette méthode utilise une multitude de micro-class CSS explicites, à fonction unique, sur l’élément dans le DOM. De par leur nomenclature « _human readable_ » le dévelopeur n’a pas à fouiller dans les stylesheets pour comprendre le style associé à ces micro-class.
+
+### Tail Wind library
+
+> _A utility-first CSS framework packed with classes like `flex`, `pt-4`, `text-center` and `rotate-90` that can be composed to build any design, directly in your markup._
+
+* [tailwindcss.com](https://tailwindcss.com/)
+
+
+
 <p>&nbsp;</p>
 
 ## Useful links
@@ -31,7 +46,11 @@ selector {
 | flexbox | https://css-tricks.com/snippets/css/a-guide-to-flexbox/ |
 | overflow-x, overflow-y | https://css-tricks.com/popping-hidden-overflow/ |
 
-## CSS tricks I keep forgetting
+
+
+<p>&nbsp;</p>
+
+## Stuff I keep forgetting
 
 ### Font shorthand
 
