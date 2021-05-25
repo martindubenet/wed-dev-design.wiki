@@ -16,7 +16,7 @@ selector {
 
 ## Utility classes
 
-Parfois nommés «_**helper classes**_», les _**utility classes**_ sont très performants non seulement pour la rapidité du **rendu du _DOM_** (ou «_page loading_»), mais aussi pour la productivité des développeurs. Cette méthode utilise une multitude de micro-class CSS explicites, à fonction unique, sur l’élément dans le DOM. De par leur nomenclature « _human readable_ » le dévelopeur n’a pas à fouiller dans les stylesheets pour comprendre le style associé à ces micro-class.
+Utility classes (sometimes referred to as «_helper classes_») help you work within the constraints of a system instead of littering your stylesheets with arbitrary values. They make it easy to be consistent with color choices, spacing, typography, shadows, and everything else that makes up a well-engineered design system. […Read more](https://tailwindcss.com/docs/utility-first)
 
 ### Tail Wind library
 
