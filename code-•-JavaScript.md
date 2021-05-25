@@ -20,3 +20,7 @@ Create the DIV element dynamically to work around GTM
     document.body.appendChild(chatDiv);
 </script>
 ```
+
+## Libraries
+
+* https://github.com/alpinejs/alpine
