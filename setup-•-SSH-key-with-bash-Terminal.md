@@ -16,7 +16,7 @@ C:\Users\YOUR_USERNAME\.ssh
 
 > _First make sur that you have the access rights to view **System files**._
 
-If you don't have an « .ssh » folder on your workstation, here the Bash Terminal command lines to create it:
+If you don't have an « .ssh » folder on your workstation, here's the Bash Terminal command lines to create it:
 
 ```
 cd ~/
