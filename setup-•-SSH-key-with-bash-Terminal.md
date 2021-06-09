@@ -37,5 +37,5 @@ ssh-keygen -o
 * Go to your account settings, go to `Profile` > `Settings` > `SSH Keys`:
   * **BitBucket** : https://bitbucket.org/account/ > `Security / SSH keys`
   * **GitHub** : https://github.com/settings/keys
-  * **GitLab** : https://gitlab.com/profile/keys/
+  * **GitLab** : https://gitlab.com/profile/keys/ > `Profile / Edit profile / SSH Keys`
 * Click on « **_Add a new key_** », give it a name according to your workstation like « _office pc_ », then **paste** the content of your key then save it.
