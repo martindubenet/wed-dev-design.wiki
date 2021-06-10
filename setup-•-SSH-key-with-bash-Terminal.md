@@ -16,6 +16,7 @@ C:\Users\YOUR_USERNAME\.ssh
 
 > _First make sur that you have the access rights to view **System files**._
 
+#### Step 1
 If you don't have an « .ssh » folder on your workstation, here's the Bash Terminal command lines to create it:
 
 ```
@@ -23,10 +24,16 @@ cd ~/
 mkdir .rss && cd .rss
 ```
 
-Then generate the two SSH required files « `id_rsa` » and « `id_rsa.pub` » : 
+#### Step 2
+
+Then generate the two SSH required files « `id_rsa` » and « `id_rsa.pub` » using one of the two command lines : 
 
 ```
 ssh-keygen -o
+```
+Or
+```
+ssh-keygen -t rsa -b 2048 -C "<comment>"
 ```
 
 > _The **password is optional**. If you don't want to provide one simple click « Enter » when the command ask to provide one._
