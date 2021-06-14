@@ -1,3 +1,65 @@
+# VS2019
+
+* [_Say hello to the new Visual Studio terminal!_](https://devblogs.microsoft.com/visualstudio/say-hello-to-the-new-visual-studio-terminal/)
+
+<p>&nbsp;</p>
+
+# CODING TIPS
+
+## Using Web Compiler
+
+For an obscure reason one of the project that I'm working on requires to **run Visual Studio As Administrator** for the extension to be enable.
+
+BUILD short cut is `shift` + `alt` + `Y`
+
+![Build menu](https://raw.githubusercontent.com/madskristensen/WebCompiler/master/art/build-menu.png)
+
+## SHORTCUTS
+
+> Cheatsheet of ALL shorcuts http://visualstudioshortcuts.com/2017/
+
+Tab navigation within Main Menu Bar
+
+1. `alt` : Turn hotkeys visible for easy navigation,
+2. then press `whatever letter` : Opens the contextual window.
+
+Box Selection & Multiline Text Editing
+
+* `shift` + `alt` = Box selection
+* `shift`+ `alt` + `arrow down/up` = multi-line box selection
+
+Uppercase to Lowercase (majuscules VS minuscules)
+
+* `Ctrl` + `U`
+* `Ctrl` + `shift` + `U`
+
+Formating and/or Tab indexing files automatically
+
+* Combination of `Ctrl` + `K` then `D`.
+
+Search & Replace
+
+* `Ctrl` + `,` = Quick search
+* `Ctrl` + `F` = Search within file,
+* `Ctrl` + `shift` + `F` = Search in the entire solution.
+
+# OPTIONS (Preferences)
+
+## Launch PoEdit app when opening a `.po` file
+
+To force Visual Studio 2015 to launch PoEdit when clicking on a “.po” files it first needs to exist as a tool within Visual Studio echosystem. Then it is just a matter of setting it as the default editor of `.po` files.
+
+1) Set PoEdit as an External Tool
+
+![Set PoEdit as External Tools within Visual Studio 2015](http://i.imgur.com/Qo9ohCj.png)
+
+2) Set PoEdit as default editor for .po files within Visual Studio 2015
+
+![Set PoEdit app as default editor for po files within Visual Studio 2015](http://i.imgur.com/FHpxArK.jpg)
+
+
+<p>&nbsp;</p>
+
 # Installation
 
 ## TOOLS OPTIONS
@@ -66,55 +128,3 @@ An excellent source of reference is the obsolete plugin [Web Essentials 2017](ht
 * [Multiline Search and Replace](https://marketplace.visualstudio.com/items?itemName=PeterMacej.MultilineSearchandReplace)
 * [Web Compiler](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.WebCompiler)
 
-# CODING TIPS
-
-## Using Web Compiler
-
-For an obscure reason one of the project that I'm working on requires to **run Visual Studio As Administrator** for the extension to be enable.
-
-BUILD short cut is `shift` + `alt` + `Y`
-
-![Build menu](https://raw.githubusercontent.com/madskristensen/WebCompiler/master/art/build-menu.png)
-
-## SHORTCUTS
-
-> Cheatsheet of ALL shorcuts http://visualstudioshortcuts.com/2017/
-
-Tab navigation within Main Menu Bar
-
-1. `alt` : Turn hotkeys visible for easy navigation,
-2. then press `whatever letter` : Opens the contextual window.
-
-Box Selection & Multiline Text Editing
-
-* `shift` + `alt` = Box selection
-* `shift`+ `alt` + `arrow down/up` = multi-line box selection
-
-Uppercase to Lowercase (majuscules VS minuscules)
-
-* `Ctrl` + `U`
-* `Ctrl` + `shift` + `U`
-
-Formating and/or Tab indexing files automatically
-
-* Combination of `Ctrl` + `K` then `D`.
-
-Search & Replace
-
-* `Ctrl` + `,` = Quick search
-* `Ctrl` + `F` = Search within file,
-* `Ctrl` + `shift` + `F` = Search in the entire solution.
-
-# OPTIONS (Preferences)
-
-## Launch PoEdit app when opening a `.po` file
-
-To force Visual Studio 2015 to launch PoEdit when clicking on a “.po” files it first needs to exist as a tool within Visual Studio echosystem. Then it is just a matter of setting it as the default editor of `.po` files.
-
-1) Set PoEdit as an External Tool
-
-![Set PoEdit as External Tools within Visual Studio 2015](http://i.imgur.com/Qo9ohCj.png)
-
-2) Set PoEdit as default editor for .po files within Visual Studio 2015
-
-![Set PoEdit app as default editor for po files within Visual Studio 2015](http://i.imgur.com/FHpxArK.jpg)
