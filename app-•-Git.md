@@ -39,9 +39,9 @@ git log
 ```
 
 ### Git configurations
-
-* `~/.gitconfig`
+Ci-joint* `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
+* macOS: `/Volumes/Macintosh HD/Users/<UserName>/.gitconfig`
 
 #### Where is located my Git.exe on my computer?
 
