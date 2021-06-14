@@ -78,6 +78,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | 📁 | `&#128193;` | 1f4c1 | File folder, Repository | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
 | 📂 | `&#128194;` | 1f4c2 | Opened file folder, Opened repository | Dossier ouvert, Répertoire ouvert | [fa](https://fontawesome.com/icons/folder-open?style=solid) |
 | 📄 | `&#128196;` | 1f4c4 | A unique file document | Un fichier unique | [fa](https://fontawesome.com/v5.15/icons/file?style=solid) |
+| 🖼 | `&#128444;` | 1f5bc | A picture (or image) type of file document | Un fichier de type image ou photographie | [fa](https://fontawesome.com/v5.15/icons/image?style=regular)
 | 📎 | `&#128206;` | 1f4ce | Paperclip, Attachment | Trombonne, Pièce jointe | [fa](https://fontawesome.com/icons/paperclip) |
 | 🔍 | `&#x1f50d;` | 1f50d | Search, Magifying glass | Recherche, loupe | [fa](https://fontawesome.com/icons/search?style=solid) |
 | ⏰ | `&#9200;` | 23f0 | Alarm clock | Réveille matin | [fa](https://fontawesome.com/icons/alarm-clock?style=solid) |
