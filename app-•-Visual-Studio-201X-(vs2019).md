@@ -1,7 +1,18 @@
 # VS2019
 
-* [_The **PowerShell** you know and love now with a side of Visual Studio_](https://devblogs.microsoft.com/visualstudio/the-powershell-you-know-and-love-now-with-a-side-of-visual-studio/)
+
+### Adding **Bash** to the list of available shells within new Terminal:
+1. Tools ➥ Options
+1. Options window ➥ Environment ➥ Terminal ➥ **Add**
+   1. Name: `Bash`
+   1. Shell location: `C:\Program Files\Git\bin\bash.exe`
+   1. Arguments: `--login -1`
+
+### More about new features:
+
+* [How can I use a git bash terminal profile in Visual Studio 2019?](https://stackoverflow.com/questions/62109412/how-can-i-use-a-git-bash-terminal-profile-in-visual-studio-2019)
 * [_Say hello to the new Visual Studio **terminal**!_](https://devblogs.microsoft.com/visualstudio/say-hello-to-the-new-visual-studio-terminal/)
+* [_The **PowerShell** you know and love now with a side of Visual Studio_](https://devblogs.microsoft.com/visualstudio/the-powershell-you-know-and-love-now-with-a-side-of-visual-studio/)
 
 <p>&nbsp;</p>
 
