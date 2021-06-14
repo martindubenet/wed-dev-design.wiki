@@ -1,7 +1,7 @@
 # VS2019
 
-* [_The PowerShell you know and love now with a side of Visual Studio_](https://devblogs.microsoft.com/visualstudio/the-powershell-you-know-and-love-now-with-a-side-of-visual-studio/)
-* [_Say hello to the new Visual Studio terminal!_](https://devblogs.microsoft.com/visualstudio/say-hello-to-the-new-visual-studio-terminal/)
+* [_The **PowerShell** you know and love now with a side of Visual Studio_](https://devblogs.microsoft.com/visualstudio/the-powershell-you-know-and-love-now-with-a-side-of-visual-studio/)
+* [_Say hello to the new Visual Studio **terminal**!_](https://devblogs.microsoft.com/visualstudio/say-hello-to-the-new-visual-studio-terminal/)
 
 <p>&nbsp;</p>
 
