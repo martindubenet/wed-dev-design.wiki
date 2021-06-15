@@ -38,6 +38,11 @@ git push -u origin master
 git log
 ```
 
+#### Create a branch
+```
+git checkout -b <MY_BRANCH_NAME>
+```
+
 ### Git configurations
 Ci-joint* `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
