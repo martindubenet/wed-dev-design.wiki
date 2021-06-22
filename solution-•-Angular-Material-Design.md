@@ -30,10 +30,29 @@
   🗁 Web ↴
     📁 node_modules/
     🗁 src ↴
-      📁 app/
+      🗁 app ↴
+        🗁 features ↴
+          🗁 template01 ↴
+            🗁 pageA_example ↴
+              📄 pageA.template01.html
+              📄 pageA.template01.scss
+              📄 pageA.template01.ts
+            🗁 pageB ↴
+              📄 pageB.template01.html
+              📄 pageB.template01.scss
+              📄 pageB.template01.ts
+          🗁 template02/ 🗁 pageX ↴
+              📄 pageX.template02.html
+              📄 pageX.template02.scss
+              📄 pageX.template02.ts
+        🗁 shared ↴
+          🗁 components ↴
+            🗁 helper ↴
+              🗁 ellipsis-title ↴
+                📄 ellipsis-title.directive.ts
       🗁 assets ↴
-        🗁 config/
-        🗁 data/
+        📁 config/
+        📁 data/
         🗁 fonts ↴
           📁 FivoSans/
         📁 icons /
