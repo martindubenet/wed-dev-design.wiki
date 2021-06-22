@@ -21,6 +21,92 @@
 ----
 <p>&nbsp;</p>
 
+# Font-end architecture
+
+```
+  📁 Api/
+  📁 Scripts/
+  📁 Terraform/
+  🗁 Web ↴
+    📁 node_modules/
+    🗁 src ↴
+      📁 app/
+      🗁 assets ↴
+        🗁 config/
+        🗁 data/
+        🗁 fonts ↴
+          📁 FivoSans/
+        📁 icons /
+        🗁 images ↴
+          🗁 dashboard ↴
+            🖼 logo_modex_branches.svg
+          🗁 global ↴
+            🖼 add_icon.svg
+            🖼 chevron_right_icon.svg
+            🖼 logo_direxyon.png
+            🖼 logo_modex.svg
+            🖼 processus.svg
+          🗁 home ↴
+            🖼 home_background.png
+            🖼 logo_microsoft.png
+          🗁 layout ↴
+            🗁 toolbar-menu ↴
+              🖼 help_icon.svg
+              🖼 search_icon.svg
+              🖼 setting_icon.svg
+              🖼 tenant_switch_icon.svg
+              🖼 user_icon.svg
+      🗁 locale ↴
+        🗁 app ↴
+          📄 en.json
+          📄 fr.json
+        🗁 template_example ↴
+          📄 en.json
+          📄 fr.json
+      🗁 styles ↴
+        🗁 app ↴
+          📄 _mixins.scss
+          📄 _utils.scss
+          📄 _variables.scss
+        🗁 components ↴
+          🗁 cards/ 📄 _cards.scss
+          🗁 dialogs/ 📄 _dialogs.scss
+          🗁 grid/ 📄 _grid.scss
+          🗁 inputs/ 📄 _inputs.scss
+          🗁 layout/ 📄 _layout.scss
+        🗁 themes ↴
+          📄 _default.scss
+          📄 _whitelabel-example.scss
+        📄 _app.scss
+      🗁 tests/
+        🗁 data/ 📄 spreadsheets.ts
+        📁 mocks/
+    📄 .browserslistrc
+    📄 .dockerignore
+    📄 .editorconfig
+    📄 .eslintrc.json
+    📄 .gitignore
+    📄 .prettierignore
+    📄 .prettierrc
+    📄 angular.json
+    📄 chrome.json
+    📄 karma.config.js
+    📄 package-lock.json
+    📄 package.json
+    📄 README.md
+    📄 tsconfig.app.json
+    📄 tsconfig.json
+    📄 tsconfig.spec.json
+```
+
+## Sass.scss
+
+| context | shorthand | replaces
+| :--- | :--- | :--- 
+| Loading **node_modules** within Sass | `@import "~any-module/…` | `@import "../../node_modules/any-module/…`
+
+<p>&nbsp;</p>
+
 # Material for Angular
 
 ## [Angular Components](https://material.angular.io/components/categories)
