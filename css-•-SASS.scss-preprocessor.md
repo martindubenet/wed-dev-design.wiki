@@ -163,7 +163,7 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 ### Animated transition with ease
 
 ```
-@mixin anim($speed: 0.3, $attr: all, $animStyle: ease) {
+@mixin anim ($speed: 0.3, $attr: all, $animStyle: ease) {
     $speed_s: $speed + s; //string interpolation as seconds
     //
     -webkit-transition: $attr $speed_s $animStyle;
@@ -175,7 +175,7 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 
 ### Background size with vendor prefix
 ```
-@mixin bg-size($value: 100%) {
+@mixin bg-size ($value: 100%) {
     -webkit-background-size: $value;
     -moz-background-size: $value;
     -o-background-size: $value;
@@ -186,7 +186,7 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 ### CSS arrows
 
 ```
-@mixin arrow-setup($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
+@mixin arrow-setup ($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
     display: inline-block;
     width: $size;
     height: $size;
@@ -215,7 +215,7 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 ### Background « Barber style » stripped gradient
 
 ```
-@mixin backgroundStriped($color1: transparent, $color2: rgba(255, 255, 255, 0.25)) {
+@mixin backgroundStriped ($color1: transparent, $color2: rgba(255, 255, 255, 0.25)) {
     background-image: repeating-linear-gradient(-45deg, $color1 0rem, $color1 1.5rem, $color2 1.5rem, $color2 3rem);
 }
 ```
