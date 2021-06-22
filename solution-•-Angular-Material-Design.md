@@ -76,8 +76,8 @@
           📄 fr.json
       🗁 styles ↴
         🗁 app ↴
+          📄 _abstracts.scss
           📄 _mixins.scss
-          📄 _utils.scss
           📄 _variables.scss
         🗁 components ↴
           🗁 cards/ 📄 _cards.scss
@@ -85,6 +85,9 @@
           🗁 grid/ 📄 _grid.scss
           🗁 inputs/ 📄 _inputs.scss
           🗁 layout/ 📄 _layout.scss
+        🗁 layout ↴
+          📄 _master.scss
+          📄 _utils.scss
         🗁 themes ↴
           📄 _default.scss
           📄 _whitelabel-example.scss
