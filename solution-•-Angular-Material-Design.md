@@ -38,24 +38,16 @@
           📁 FivoSans/
         📁 icons /
         🗁 images ↴
-          🗁 dashboard ↴
-            🖼 logo_modex_branches.svg
-          🗁 global ↴
-            🖼 add_icon.svg
-            🖼 chevron_right_icon.svg
-            🖼 logo_direxyon.png
-            🖼 logo_modex.svg
-            🖼 processus.svg
-          🗁 home ↴
-            🖼 home_background.png
-            🖼 logo_microsoft.png
-          🗁 layout ↴
-            🗁 toolbar-menu ↴
-              🖼 help_icon.svg
-              🖼 search_icon.svg
-              🖼 setting_icon.svg
-              🖼 tenant_switch_icon.svg
-              🖼 user_icon.svg
+          🖼 pixel.png
+          🗁 theme ↴
+            🖼 background-texture__day.jpg
+            🖼 background-texture__night.jpg
+          🗁 logo ↴
+            🖼 app.logo.svg
+            🖼 app.icon.svg
+            🖼 company.logo.svg
+            🖼 company.icon.svg
+            🖼 microsoft.icon.svg
       🗁 locale ↴
         🗁 app ↴
           📄 en.json
@@ -77,10 +69,16 @@
         🗁 themes ↴
           📄 _default.scss
           📄 _whitelabel-example.scss
-        📄 _app.scss
+        📄 _imports.scss
       🗁 tests/
         🗁 data/ 📄 spreadsheets.ts
         📁 mocks/
+      🖼 favicon.ico
+      📄 index.html
+      📄 main.ts
+      📄 polyfills.ts
+      📄 styles.scss
+      📄 test.ts
     📄 .browserslistrc
     📄 .dockerignore
     📄 .editorconfig
@@ -99,7 +97,9 @@
     📄 tsconfig.spec.json
 ```
 
-## Sass.scss
+## CSS.scss
+
+styles.min.css = styles.scss ➥ @import "styles/_imports.scss" ➥ @import ("fonts.googleapi.com", required ~node_modules, "styles/app/*.scss", "styles/themes/*.scss", "styles/layout/*.scss", "styles/components/*.scss"
 
 | context | shorthand | replaces
 | :--- | :--- | :--- 
