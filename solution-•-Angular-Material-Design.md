@@ -84,7 +84,6 @@
           🗁 dialogs/ 📄 _dialogs.scss
           🗁 grid/ 📄 _grid.scss
           🗁 inputs/ 📄 _inputs.scss
-          🗁 layout/ 📄 _layout.scss
         🗁 layout ↴
           📄 _master.scss
           📄 _utils.scss
