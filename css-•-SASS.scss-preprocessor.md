@@ -31,6 +31,8 @@ a{ color: variables.$primary; }
 $btn-color: $color; // buttons.$color without a namespace
 $form-border: f.$input-border; // forms.$input-border with a custom namespace
 ```
+
+
 <p>&nbsp;</p>
 
 ## Useful functions reminder
