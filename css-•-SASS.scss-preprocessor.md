@@ -13,14 +13,14 @@ A common practice is to compile SASS and Javascript sources files within a « **
 | :--- | :--- |
 | `/src/sass/`<br>`/src/javascript/` | `/dist/css/`<br>`/dist/js/` |
 
-# Migration tool
+## Migration tool
 
 https://sass-lang.com/documentation/cli/migrator
 
 1. `npm install -g sass-migrator`
 1. assign the migration name to a specific file: `sass-migrator module style.scss`.
 
-## Importing via new module
+### Importing via new module
 
 ```
 @use '_variables.scss';
@@ -31,6 +31,13 @@ a{ color: variables.$primary; }
 $btn-color: $color; // buttons.$color without a namespace
 $form-border: f.$input-border; // forms.$input-border with a custom namespace
 ```
+
+## Important logic of `!default`
+
+Adding `!default` at the end of a Sass variable means that this variable is likely to be redefined later in the cascade of the imported files, in which case the other declared variable will be prioritized regardless of its position in the reading cascade logic.
+
+Using this declaration is highly recommended as it is a counter part of using the `!important` declaration which generates many nightmares at maintenance and is bad for CSS reading performance.
+
 
 
 <p>&nbsp;</p>
