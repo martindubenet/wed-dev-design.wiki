@@ -65,6 +65,7 @@ Search for those chains of characters to find conflicts within files.
 >>>>>>>
 ```
 
+
 <p>&nbsp;</p>
 
 # Git server providers
