@@ -41,5 +41,5 @@ cd c: && cd /c/wamp64/www/
 
 Move to my MAMP document root repository on my remote disk
 ```
-cd /Volumes && cd RedT7/Projects/Web
+cd /Volumes && cd usbT7r/Projects/Web
 ```
