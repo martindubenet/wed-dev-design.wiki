@@ -89,6 +89,12 @@ _Drag&Drop_ it in your opened **Startup** repository.
 
 * _System Settings_ ➥ _Define power buttons and define password protection_ ➥ When I close the lid : **Sleep**.
 
+### My git repositories
+
+````
+cd c: && cd /c/wamp64/www/
+````
+
 <p>&nbsp;</p>
 
 # Win10 issues
