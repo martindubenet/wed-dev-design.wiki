@@ -101,6 +101,12 @@ Useful tutorial about how to [_open anything in **VS Code** using a MacOS **Quic
 1. Finder Preferences ➥ Advanced:
    * `✅ Show all filename extensions`
 
+### My git repositories
+
+````
+cd /Volumes/usbT7r/Projects/www/
+````
+
 ### Photo library preferences
 
 1. [Move your Photos library to save space on your Mac](https://support.apple.com/en-ca/HT201517)
