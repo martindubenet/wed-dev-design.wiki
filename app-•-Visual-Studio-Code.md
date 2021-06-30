@@ -54,6 +54,7 @@ From top menu bar: File > Preferences > Settings
     "editor.quickSuggestions": true,
     "editor.renderControlCharacters": true,
     "editor.renderIndentGuides": true,
+    "editor.suggest.preview": true,
     "editor.tabSize": 4,
     "editor.renderWhitespace": "boundary",
     "editor.wordWrap": "on",
