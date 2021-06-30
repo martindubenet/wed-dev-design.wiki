@@ -1,20 +1,26 @@
-## Check your Windows version
+### Check your Windows version
 
 1. [Windows logo key] + [R],
 1. type **winver**,
 1. Select **OK**
 
-## Enable Linux subsystem on Windows 10
+### Enable Linux subsystem on Windows 10
 
 > ### [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)<br>
 > 1. Start **PowerShell as administrator**<br>
 > 1. Copy/Paste this in it `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
 
-### Other features from Linux within Windows 
+#### Other features from Linux within Windows 
 
 1. [How to Enable the Linux Bash Shell in Windows 10](https://www.laptopmag.com/articles/use-bash-shell-windows-10) !! obsolete !!
 
-## Access « _Environment Variables_ »
+#### My git repositories
+
+````
+cd c: && cd /c/wamp64/www/
+````
+
+### Access « _Environment Variables_ »
 
 1. From Windows Start menu, launch « CMD ».
 2. Type the command line « `sysdm.cpl` » then press enter.
@@ -22,17 +28,17 @@
 4. Click on the tab « **Advance System Setting** ».
 5. Click on the button « _Environment Variables_ » (_Variables d'environnement_).
 
-## Add Apps to run at Start-up
+### Add Apps to run at Start-up
 
 * [Change which apps run automatically at startup in Windows 10](https://support.microsoft.com/en-us/help/4026268/windows-10-change-startup-apps)
 
-### Step 1 : Go to your _Startup_ folder
+#### Step 1 : Go to your _Startup_ folder
 
 ```
 C:\Users\YOUR_USER_NAME\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
 ```
 
-### Step 2 : Find the `*.exe` file location
+#### Step 2 : Find the `*.exe` file location
 
 From there two options available depending if your application was installed via the « Microsoft Store's **INSTALL** » button or a traditional local executable installer file (_.exe_). The main difference being that with the later it is more easy to find the `*.exe` file using the following method to find:
 
@@ -46,7 +52,7 @@ If you don't see the « _Open file location_ », try the follwing methods:
 
 > _Windows Start_ menu ➥ Right-click the app ➥ _Create a shortcut_ ➥ **Drag&Drop** the shortcut to ➥ « Programs\Startup » folder from step #1
 
-### Step 3 : Create a Shortcut then _Drag&Drop_
+#### Step 3 : Create a Shortcut then _Drag&Drop_
 
 _Drag&Drop_ it in your opened **Startup** repository.
 
@@ -54,7 +60,7 @@ _Drag&Drop_ it in your opened **Startup** repository.
 
 # Advance Settings
 
-## Enable _Super Admin_ access rights
+### Enable _Super Admin_ access rights
 
 > _https://www.maketecheasier.com/activate-super-administrator-account-windows/_
 
@@ -62,7 +68,7 @@ _Drag&Drop_ it in your opened **Startup** repository.
 1. Once the command prompt has been opened, enter the following command `Net user administrator /active:yes` then press the Enter.
 1. Once you are done playing with the super administrator account, it is always a good idea to disable it: `Net user administrator /active:no`.
 
-## Change _Input Language_ or _Keyboard Layout_ using keyboard shortcut in Windows 10
+### Change _Input Language_ or _Keyboard Layout_ using keyboard shortcut in Windows 10
 
 1. Windows **Start**.
 1. **Settings**.
@@ -75,7 +81,7 @@ _Drag&Drop_ it in your opened **Startup** repository.
 1. Click the button **Change Key Sequence**.
 1. Choose your preferred shortcut sequence.
 
-## Folder View Options
+### Folder View Options
 
 1. Open a FILE EXPLORER window.
 1. Look for the VIEW tab, last on right of the other FILE EXPLORER MENU.
@@ -85,25 +91,24 @@ _Drag&Drop_ it in your opened **Startup** repository.
 1. ❌ Uncheck _**Hide extensions for known file types**_
 1. ✅ Check _**Expand to open folder**_
 
-## Manage de _Sleep Modes_
+### Manage de _Sleep Modes_
 
 * _System Settings_ ➥ _Define power buttons and define password protection_ ➥ When I close the lid : **Sleep**.
 
-### My git repositories
 
-````
-cd c: && cd /c/wamp64/www/
-````
+
 
 <p>&nbsp;</p>
 
-# Win10 issues
+## Win10 issues
 
 * [Update drivers in Windows 10](https://support.microsoft.com/en-us/help/4028443/windows-10-update-drivers)
 
+
+
 <p>&nbsp;</p>
 
-# Microsoft Store
+## Microsoft Store
 
 1. [Mouse Locator](https://www.microsoft.com/en-ca/p/mouse-locator/9n09pqjf082q)
 1. [Pure Text](https://www.microsoft.com/en-ca/p/puretext/9pkjv6319qtl)
