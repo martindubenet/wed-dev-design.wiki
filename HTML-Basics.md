@@ -5,13 +5,13 @@
 Instead of polluting the HTML with **invalid _HREF_ attribute** values like `href="#"` or `href="javascript:…"`, since it is a styling issue you should use a W3 valid workaround. I’m not a fan of selecting something based on a negative approach at such a high level but in this case the CSS pseudo-class `:not()` is literally what we are trying to achieve, selecting all link that don't have HREF (without referring to a specific class in the DOM).
 
 ```html
-<a role="button" aria-pressed="false">Underlined + Pointer</a>
 <a role="button" aria-pressed="false" class="btn">Pointer</a>
+<a role="button" aria-pressed="false">Underlined + Pointer</a>
 
 ```
 ```css
-a[role="button"]:not([href]):not(.btn) { text-decoration: underline; }
 a[role="button"]:not([href]) { cursor: pointer; }
+a[role="button"]:not([href]):not(.btn) { text-decoration: underline; }
 ```
 
 ### `tabindex`
