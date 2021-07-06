@@ -6,14 +6,23 @@
 
 Instead of polluting the HTML with **invalid _HREF_ attribute** values like `href="#"` or `href="javascript:…"` in order to show a pointer cursor, since **this is a styling issue**, you should use a [W3 valid HTML markup](https://www.w3.org/TR/wai-aria-practices-1.1/examples/button/button.html#rps_label):
 ```html
-<a role="button" tabindex="0" aria-pressed="false" class="btn">Pointer</a>
-<a role="button" tabindex="0" aria-pressed="false">Underlined + Pointer</a>
+<a role="button" tabindex="0" aria-pressed="false" class="btn">
+    Pointer
+</a>
+<a role="button" tabindex="0" aria-pressed="false"> 
+    Underlined + Pointer
+</a>
 
 ```
 To make it look clickable rely on this CSS:
 ```css
-a[role="button"][tabindex="0"] { cursor: pointer; }
-a[role="button"][tabindex="0"][aria-pressed="false"]:not(.btn) { text-decoration: underline; }
+a[role="button"][tabindex="0"] {
+    cursor: pointer;
+    text-decoration: none;
+}
+a[role="button"][tabindex="0"][aria-pressed="false"]:not(.btn) {
+    text-decoration: underline;
+}
 ```
 I’m not a fan of selecting something based on a negative approach at such a high level but in this case the CSS pseudo-class `:not()` is literally what we are trying to achieve; Selecting all link that don't have HREF (without referring to a specific class in the DOM).
 
