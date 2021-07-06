@@ -6,8 +6,8 @@
 
 Instead of polluting the HTML with **invalid _HREF_ attribute** values like `href="#"` or `href="javascript:…"` in order to show a pointer cursor, since **this is a styling issue**, you should use a [W3 valid HTML markup](https://www.w3.org/TR/wai-aria-practices-1.1/examples/button/button.html#rps_label):
 ```html
-<a role="button" aria-pressed="false" tabindex="0" class="btn">Pointer</a>
-<a role="button" aria-pressed="false" tabindex="0">Underlined + Pointer</a>
+<a role="button" tabindex="0" aria-pressed="false" class="btn">Pointer</a>
+<a role="button" tabindex="0" aria-pressed="false">Underlined + Pointer</a>
 
 ```
 To make it look clickable rely on this CSS:
