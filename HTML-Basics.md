@@ -24,7 +24,6 @@ a[role="button"][tabindex="0"][aria-pressed="false"]:not(.btn) {
     text-decoration: underline;
 }
 ```
-I’m not a fan of selecting something based on a negative approach at such a high level but in this case the CSS pseudo-class `:not()` is literally what we are trying to achieve; Selecting all link that don't have HREF (without referring to a specific class in the DOM).
 
 
 <p>&nbsp;</p>
