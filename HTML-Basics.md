@@ -1,27 +1,36 @@
-# Usefull markup that is used often
+> _Usefull and valid HTML markup that should be used more often_
 
-### Anchor links without `href` : _How to make it look clickable?_
+<p>&nbsp;</p>
 
-Instead of polluting the HTML with **invalid _HREF_ attribute** values like `href="#"` or `href="javascript:…"`, since it is a styling issue you should use a W3 valid workaround. I’m not a fan of selecting something based on a negative approach at such a high level but in this case the CSS pseudo-class `:not()` is literally what we are trying to achieve, selecting all link that don't have HREF (without referring to a specific class in the DOM).
+## Valid anchors and controllers without an `href` attribute
 
+Instead of polluting the HTML with **invalid _HREF_ attribute** values like `href="#"` or `href="javascript:…"` in order to show a pointer cursor, since **this is a styling issue**, you should use a [W3 valid HTML markup](https://www.w3.org/TR/wai-aria-practices-1.1/examples/button/button.html#rps_label):
 ```html
-<a role="button" aria-pressed="false" class="btn">Pointer</a>
-<a role="button" aria-pressed="false">Underlined + Pointer</a>
+<a role="button" aria-pressed="false" tabindex="0" class="btn">Pointer</a>
+<a role="button" aria-pressed="false" tabindex="0">Underlined + Pointer</a>
 
 ```
+To make it look clickable rely on this CSS:
 ```css
 a[role="button"]:not([href]) { cursor: pointer; }
 a[role="button"]:not([href]):not(.btn) { text-decoration: underline; }
 ```
+I’m not a fan of selecting something based on a negative approach at such a high level but in this case the CSS pseudo-class `:not()` is literally what we are trying to achieve; Selecting all link that don't have HREF (without referring to a specific class in the DOM).
 
-### `tabindex`
+
+<p>&nbsp;</p>
+
+## `tabindex`
 
 The tabindex attribute allow a manipulation of the **focus** on DOM elements using **tab key** `[↦]` on the keyboard.
 
 1. Google Developers fundamentals ➥ Focus order : [tabindex](https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex)
 1. Mozilla Developers ➥ Global attribute : [tabindex](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/tabindex)
 
-### `accesskey`
+
+<p>&nbsp;</p>
+
+## `accesskey`
 
 This attribute allow us to set a **keyboard shortcut** combination associated with the browser that we use. See each [browser’s shortcut on Wikipedia](https://en.wikipedia.org/wiki/Access_key) for a reference.
 
