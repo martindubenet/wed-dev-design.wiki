@@ -7,10 +7,10 @@
 Instead of polluting the HTML with **invalid _HREF_ attribute** values like `href="#"` or `href="javascript:…"` in order to show a pointer cursor, since **this is a styling issue**, you should use a [W3 valid HTML markup](https://www.w3.org/TR/wai-aria-practices-1.1/examples/button/button.html#rps_label):
 ```html
 <a role="button" tabindex="0" aria-pressed="false" class="btn">
-    Pointing cursor button
+    Pointing cursor buttons
 </a>
 <a role="button" tabindex="0" aria-pressed="false"> 
-    Underlined + Pointing cursor link
+    Underlined + Pointing cursor links
 </a>
 
 ```
