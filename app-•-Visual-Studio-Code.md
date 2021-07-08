@@ -12,20 +12,22 @@
 1. Mac OS : <https://go.microsoft.com/fwlink/?linkid=832143>
 1. Linux: <https://go.microsoft.com/fwlink/?linkid=832144>
 
-| (en-US) key combination | Comments | Logitech K800 fr-CA
-| --- | --- | ---
-| `Ctrl`+`K` + `Ctrl`+`C` | Comment line: Add
-| `Ctrl`+`K` + `Ctrl`+`U` | Comment line: Remove
-| `Ctrl`+`/` | Comment line: Toggle | `Ctrl`+`é`
-| `Shift`+`Alt`+`A` | Comment block: Toggle | `Ctrl`+`é`
+> _Keys reference are all (**en-US**)_
 
-| Key combination | Jumping/Moving code lines | Logitech K800 fr-CA
-| --- | --- | ---
-| `Ctrl`+`G` | Jump to line number |
-| `Ctrl`+`Shift`+`\` | Jump to matching bracket | `Ctrl`+`Shift`+`<`
-| `Ctrl`+`Alt`+`↓` _-or-_ `↑` | Insert cursor Above _-or-_ Below |
-| `Alt`+`↓` _-or-_ `↑` | Move line Up _-or-_ Down |
-| `Shift`+`Alt`+`↓` _-or-_ `↑` | Copy line Up _-or-_ Down |
+| Windows keys | MacOS keys | Comments | Logitech K800 fr-CA
+| --- | --- | --- | ---
+| [`Ctrl`+`K`] + [`Ctrl`+`C`] | [`⌘Cmd`+`K`] + [`⌘Cmd`+`C`] | Comment line: Add
+| [`Ctrl`+`K`] + [`Ctrl`+`U`] | [`⌘Cmd`+`K`] + [`⌘Cmd`+`U`] | | Comment line: Remove
+| `Ctrl`+`/` | `⌘`+`/` | Comment line: Toggle | `Ctrl`+`é`
+| `Shift`+`Alt`+`A` | `Shift`+`⌥Alt`+`A` | Comment block: Toggle | `Ctrl`+`é`
+
+| Windows keys | MacOS keys | Jumping/Moving code lines | Logitech K800 fr-CA
+| --- | --- | --- | ---
+| `Ctrl`+`G` | `↑`+`G` | Jump to line number |
+| `Ctrl`+`Shift`+`\` | `⌘Cmd`+`Shift`+`\` | Jump to matching bracket | `Ctrl`+`Shift`+`<`
+| `Ctrl`+`Alt`+[`↓`_-or-_`↑`] | `⌘Cmd`+`⌥Alt`+[`↓`_-or-_`↑`] | Insert cursor Above _-or-_ Below |
+| `Alt`+[`↓`_-or-_`↑`] | `⌥Alt`+[`↓`_-or-_`↑`] | Move line Up _-or-_ Down |
+| `Shift`+`Alt`+[`↓`_-or-_`↑`] | `Shift`+`⌥Alt`+[`↓`_or_`↑`] | Copy line Up _-or-_ Down |
 
 ### Emmet abbreviations
 
