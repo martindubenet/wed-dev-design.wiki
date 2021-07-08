@@ -16,9 +16,9 @@
 
 | Windows keys | MacOS keys | Comments | Logitech K800 fr-CA
 | --- | --- | --- | ---
-| [`Ctrl`+`K`] + [`Ctrl`+`C`] | [`⌘Cmd`+`K`] + [`⌘Cmd`+`C`] | Comment line: Add
-| [`Ctrl`+`K`] + [`Ctrl`+`U`] | [`⌘Cmd`+`K`] + [`⌘Cmd`+`U`] | | Comment line: Remove
-| `Ctrl`+`/` | `⌘`+`/` | Comment line: Toggle | `Ctrl`+`é`
+| [`Ctrl`+`K`] + [`Ctrl`+`C`] | [`⌘Cmd`+`K`] + [`⌘Cmd`+`C`] | Comment line: Add |
+| [`Ctrl`+`K`] + [`Ctrl`+`U`] | [`⌘Cmd`+`K`] + [`⌘Cmd`+`U`] | Comment line: Remove |
+| `Ctrl`+`/` | `⌘Cmd`+`/` | Comment line: Toggle | `Ctrl`+`é`
 | `Shift`+`Alt`+`A` | `Shift`+`⌥Alt`+`A` | Comment block: Toggle | `Ctrl`+`é`
 
 | Windows keys | MacOS keys | Jumping/Moving code lines | Logitech K800 fr-CA
