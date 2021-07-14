@@ -10,8 +10,9 @@
 
 #### Apps
 
-* « [Color](https://material.io/resources/color/#!/?view.left=0&view.right=0) » public webapp,
+* « [Color Tool](https://material.io/resources/color/) » public webapp to test colors,
 * « [Material Icons Cheatsheet](https://github.com/Shanfan/material-icons-cheatsheet) » a webapp to use icon as font on my OS.
+* « [Mat Theme Generator](https://www.nikhilwalvekar.com/ng-mat-theme-generator/) » private webapp to generate a custom theme.
 
 #### Material UI kits
 
@@ -184,7 +185,7 @@ This is a library by itself. It has it's own set of components derived from _Mat
 ```
 
 
-### Theming guide
+## Theming guide
 
 * https://material.angular.io/guide/theming
 
@@ -195,3 +196,12 @@ In Angular Material, a theme is created by composing multiple palettes. In parti
 1. A **warn** palette: colors used to convey error state.
 1. A **foreground** palette: colors for text and icons.
 1. A **background** palette: colors used for element backgrounds.
+
+
+<p>&nbsp;</p>
+
+### Dark mode
+
+References: https://zoaibkhan.com/blog/angular-material-dark-mode-in-3-steps/
+
+1. Add a custom Angular-Material theme
