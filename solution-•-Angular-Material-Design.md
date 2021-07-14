@@ -69,7 +69,15 @@ This is a library by itself. It has it's own set of components derived from _Mat
 
 ### CSS.scss
 
-styles.min.css = styles.scss ➥ @import "styles/_imports.scss" ➥ @import ("fonts.googleapi.com", required ~node_modules, "styles/app/*.scss", "styles/themes/*.scss", "styles/layout/*.scss", "styles/components/*.scss"
+* `style.min.css` is a compiled and minified CSS file generated from `style.scss`,
+   * `style.scss` contains all the imports for the solution : `@import "styles/_imports.scss"`
+      * `styles/_imports.scss`contains:
+         1. `@import "fonts.googleapi.com";`
+         1. required `~node_modules`,
+         1. `@import "styles/app/_*.scss";`
+         1. `@import "styles/themes/_*.scss";`
+         1. `@import "styles/layout/_*.scss";`
+         1. `@import "styles/components/_*.scss";`
 
 | context | shorthand | replaces
 | :--- | :--- | :--- 
@@ -82,72 +90,72 @@ styles.min.css = styles.scss ➥ @import "styles/_imports.scss" ➥ @import ("fo
   📁 Api/
   📁 Scripts/
   📁 Terraform/
-  🗁 Web ↴
+  📂 Web ↴
     📁 node_modules/
-    🗁 src ↴
-      🗁 app ↴
-        🗁 features ↴
-          🗁 template01 ↴
-            🗁 pageA_example ↴
+    📂 src ↴
+      📂 app ↴
+        📂 features ↴
+          📂 template01 ↴
+            📂 pageA_example ↴
               📄 pageA.template01.html
               📄 pageA.template01.scss
               📄 pageA.template01.ts
-            🗁 pageB ↴
+            📂 pageB ↴
               📄 pageB.template01.html
               📄 pageB.template01.scss
               📄 pageB.template01.ts
-          🗁 template02/ 🗁 pageX ↴
+          📂 template02/ 🗁 pageX ↴
               📄 pageX.template02.html
               📄 pageX.template02.scss
               📄 pageX.template02.ts
-        🗁 shared ↴
-          🗁 components ↴
-            🗁 helper ↴
-              🗁 ellipsis-title ↴
+        📂 shared ↴
+          📂 components ↴
+            📂 helper ↴
+              📂 ellipsis-title ↴
                 📄 ellipsis-title.directive.ts
-      🗁 assets ↴
+      📂 assets ↴
         📁 config/
         📁 data/
-        🗁 fonts ↴
+        📂 fonts ↴
           📁 FivoSans/
         📁 icons /
-        🗁 images ↴
+        📂 images ↴
           🖼 pixel.png
-          🗁 theme ↴
+          📂 theme ↴
             🖼 background-texture__day.jpg
             🖼 background-texture__night.jpg
-          🗁 logo ↴
+          📂 logo ↴
             🖼 app.logo.svg
             🖼 app.icon.svg
             🖼 company.logo.svg
             🖼 company.icon.svg
             🖼 microsoft.icon.svg
-      🗁 locale ↴
-        🗁 app ↴
+      📂 locale ↴
+        📂 app ↴
           📄 en.json
           📄 fr.json
-        🗁 template_example ↴
+        📂 template_example ↴
           📄 en.json
           📄 fr.json
-      🗁 styles ↴
-        🗁 app ↴
+      📂 styles ↴
+        📂 app ↴
           📄 _abstracts.scss
           📄 _mixins.scss
           📄 _variables.scss
-        🗁 components ↴
-          🗁 cards/ 📄 _cards.scss
-          🗁 dialogs/ 📄 _dialogs.scss
-          🗁 grid/ 📄 _grid.scss
-          🗁 inputs/ 📄 _inputs.scss
-        🗁 layout ↴
+        📂 components ↴
+          📂 cards/ 📄 _cards.scss
+          📂 dialogs/ 📄 _dialogs.scss
+          📂 grid/ 📄 _grid.scss
+          📂 inputs/ 📄 _inputs.scss
+        📂 layout ↴
           📄 _master.scss
           📄 _utils.scss
-        🗁 themes ↴
+        📂 themes ↴
           📄 _default.scss
           📄 _whitelabel-example.scss
         📄 _imports.scss
-      🗁 tests/
-        🗁 data/ 📄 spreadsheets.ts
+      📂 tests/
+        📂 data/ 📄 spreadsheets.ts
         📁 mocks/
       🖼 favicon.ico
       📄 index.html
