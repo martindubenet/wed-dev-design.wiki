@@ -143,10 +143,9 @@ This is a library by itself. It has it's own set of components derived from _Mat
           📄 _mixins.scss
           📄 _variables.scss
         📂 components ↴
-          📂 cards/ 📄 _cards.scss
-          📂 dialogs/ 📄 _dialogs.scss
-          📂 grid/ 📄 _grid.scss
-          📂 inputs/ 📄 _inputs.scss
+          📄 _alerts.scss
+          📄 _cards.scss
+          📄 _modals.scss
         📂 layout ↴
           📄 _master.scss
           📄 _utils.scss
