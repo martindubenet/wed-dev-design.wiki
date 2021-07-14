@@ -172,9 +172,9 @@ styles.min.css = styles.scss ➥ @import "styles/_imports.scss" ➥ @import ("fo
 ```
 
 
-### Guides
+### Theming guide
 
-#### [Theming guide](https://material.angular.io/guide/theming)
+* https://material.angular.io/guide/theming
 
 In Angular Material, a theme is created by composing multiple palettes. In particular, a theme consists of:
 
