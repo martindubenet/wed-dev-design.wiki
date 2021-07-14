@@ -140,18 +140,21 @@ This is a library by itself. It has it's own set of components derived from _Mat
       📂 styles ↴
         📂 app ↴
           📄 _abstracts.scss
+          📄 _colors.default.scss
+          📄 _colors.brand-foo.scss
           📄 _mixins.scss
           📄 _variables.scss
         📂 components ↴
           📄 _alerts.scss
           📄 _cards.scss
+          📄 _info-tooltip.scss
           📄 _modals.scss
         📂 layout ↴
           📄 _master.scss
           📄 _utils.scss
         📂 themes ↴
           📄 _default.scss
-          📄 _whitelabel-example.scss
+          📄 _brand-foo.scss
         📄 _imports.scss
       📂 tests/
         📂 data/ 📄 spreadsheets.ts
