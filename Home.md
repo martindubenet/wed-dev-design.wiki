@@ -1,13 +1,13 @@
-<p>&nbsp;</p>
-
 > **Common quote characters&nbsp;:**&nbsp; <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kbd title="Latin « apostrophe » character">’</kbd> &nbsp;<span title="&amp;mdash;">—</span>&nbsp; <kbd title="Mathematical double quotes for coding">"…"</kbd> _vs_ <kbd title="English double quotes">“…”</kbd> _vs_ <kbd title="French double quotes">« … »</kbd>.&nbsp;
 > _View my complete [**HTML Characters cheatsheet**](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon#lexicon) for more_.
 
 <p>&nbsp;</p>
 
-# _Welcome to personnal notes regarding <q>_Wed Dev & Design_</q> !_
+# _Welcome to personnal notes regarding «Wed Dev & Design»_
 
-Find in the sidebar menu a list of all my precious documents regarding stuff that I use for developing websites
+> Navigate the sidebar menu to find a list of all my precious documents regarding stuff that I use for my projects
+
+<p>&nbsp;</p>
 
 ### More document and ressources hosted on my websites:
 
