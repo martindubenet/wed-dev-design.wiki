@@ -53,6 +53,10 @@ For converting Google's `.webp` file format go here : http://telegraphics.com.au
 * ⬜ &nbsp; Show Rich Tooltips
 * ⬜ &nbsp; Zoom with Scroll Wheel
 
+### File Handling ➥ Cloud Documents Local Working Directory
+
+* Choose Directory : Select your **SSD external drive volume**
+
 ### Transparency & Gamut
 
 * Choose a lighter grid color
