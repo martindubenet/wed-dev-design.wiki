@@ -69,9 +69,17 @@ For converting Google's `.webp` file format go here : http://telegraphics.com.au
 
 * ✅ &nbsp; Enable Developer Mode
 
+
+
 <p>&nbsp;</p>
 
 ## Step-by-Step guide to solve irritants from predefined Preferences
+
+### Error message «_Scratch disks are full_»
+
+* Adobe recommandation to troubleshoot scratch disk issue:
+   * https://helpx.adobe.com/photoshop/kb/troubleshoot-scratch-disk-is-full.html
+   * https://community.adobe.com/t5/photoshop-ecosystem-discussions/p-photoshop-won-t-open-because-scratch-disks-are-full/m-p/8284758/page/5
 
 ### Stay with legacy settings
 
