@@ -1,3 +1,7 @@
+# [Gadsbyjs.com](https://gadsbyjs.com)
+
+> Overview: [_**The Modern Way To Build The Web**_ (gatsby-one-pager.pdf)](https://gatsbyjs.org/gatsby-one-pager.pdf)
+
 Gatsby is kind off a front-end solution based on ReactJS/NodeJS to generate static HTML sites out of data sources from any kind (database, json files, etc.).
 
 ## References
@@ -6,6 +10,7 @@ Gatsby is kind off a front-end solution based on ReactJS/NodeJS to generate stat
 * From [Gatsby Youtube Channel](https://www.youtube.com/channel/UCjnp770qk7ujOq8Q9wiC82w):
    * [_Introducing Gatsby Themes_](https://www.youtube.com/watch?v=wX84vXBpMR8) by Christopher Biscardi helps understanding the under the hood issues of coding for Gatsby.
    * [_Power of Positioning: Selling Gatsby to Clients_](https://www.youtube.com/watch?v=B-9sZWwsTkI) : Great to understand the benefits.
+
 
 ### Useful links
 
