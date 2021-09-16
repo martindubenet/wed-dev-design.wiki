@@ -1,8 +1,12 @@
 # [Gadsbyjs.com](https://gadsbyjs.com)
 
-> Overview: [_**The Modern Way To Build The Web**_ (gatsby-one-pager.pdf)](https://gatsbyjs.org/gatsby-one-pager.pdf)
+>  _Gatsby is kind off a front-end solution based on ReactJS/NodeJS to generate static HTML sites out of data sources from any kind (database, json files, etc.)._
 
-Gatsby is kind off a front-end solution based on ReactJS/NodeJS to generate static HTML sites out of data sources from any kind (database, json files, etc.).
+Overview: [_**The Modern Way To Build The Web**_ (gatsby-one-pager.pdf)](https://gatsbyjs.org/gatsby-one-pager.pdf)
+
+
+
+<p>&nbsp;</p>
 
 ## References
 
