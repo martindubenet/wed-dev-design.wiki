@@ -55,7 +55,9 @@ Both [node-sass](https://www.npmjs.com/package/node-sass) and [clean-css-cli](ht
 
 <p>&nbsp;</p>
 
-# 2a. [_Import and Export ES Modules in Node.js using TypeScript with Babel Compilation_](https://www.devextent.com/import-es-modules-in-nodejs-with-typescript-and-babel/)
+# 2a. [_Import and Export ECMAScript (_ES_) Modules in Node.js using TypeScript with Babel Compilation_](https://www.devextent.com/import-es-modules-in-nodejs-with-typescript-and-babel/)
+
+> Learn more about [ES modules: A cartoon deep-dive](https://hacks.mozilla.org/2018/03/es-modules-a-cartoon-deep-dive/)
 
 ## Set the « package.json »
 
