@@ -388,7 +388,7 @@ Dart Sass CLI command lines :
 {
   "name": "myTheme",
   "version": "1.0.0",
-  "description": "Front-end stack for my wordpress theme",
+  "description": "Front-end stack for custom wordpress theme",
   "author": "",
   "license": "ISC",
   "main": "dist/js/theme.js",
