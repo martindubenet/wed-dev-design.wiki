@@ -378,10 +378,10 @@ My stylesheet repositories :
 * myTheme/**package.json**
 
 Dart Sass CLI command lines : 
-* [`--watch`](https://sass-lang.com/documentation/cli/dart-sass#watch) tells Sass to keep on re-compiling CSS files everytime the OS detects that you **save a changed file**.
-* [`--style=compressed`](https://sass-lang.com/documentation/cli/dart-sass#style) tells Sass to minify when exported as css file.
 * [`--embed-sources`](https://sass-lang.com/documentation/cli/dart-sass#embed-sources) tells Sass to generate the «`*.css.map`» file that allow the browsers web inspecters to traceback the lines numbers.
 * [`--quiet`](https://sass-lang.com/documentation/cli/dart-sass#quiet) tells Sass not to emit any warnings.
+* [`--style=compressed`](https://sass-lang.com/documentation/cli/dart-sass#style) tells Sass to minify when exported as css file.
+* [`--watch`](https://sass-lang.com/documentation/cli/dart-sass#watch) tells Sass to keep on re-compiling CSS files everytime the OS detects that you **save a changed file**.
 
 ### package.json
 ```
@@ -397,8 +397,8 @@ Dart Sass CLI command lines :
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "watch-sass": "sass --watch src/sass:dist/css --style=compressed --embed-sources",
-    "compile-sass": "sass src/sass:dist/css --style=compressed --embed-sources --quiet"
+    "watch-sass": "sass src/sass:dist/css --embed-sources --style=compressed --watch",
+    "compile-sass": "sass src/sass:dist/css --embed-sources --style=compressed --quiet"
   }
 }
 ```
