@@ -367,3 +367,38 @@ Use Text Shadow as wrapping border around text
     text-shadow: -1px -1px 0 $borderCorlor, 1px -1px 0 $borderCorlor, -1px 1px 0 $borderCorlor, 1px 1px 0 $borderCorlor;
 }
 ```
+
+## Compiling Sass to CSS
+
+A bunch of application plugins exist to compile Sass and SCSS files for small personnal tasks but if your are developing an important project with colegues the standard is to set-up an **npm** `package.json` file from where you will set scripts to either update you CSS files as you save your Sass files or executing simply _compiling all_ before doing your `git commit`.
+
+My stylesheet repositories :
+* myTheme/**dist/css**/myTheme.css
+* myTheme/**src/sass**/myTheme.scss
+* myTheme/**package.json**
+
+Dart Sass CLI command lines : 
+* [`--watch`](https://sass-lang.com/documentation/cli/dart-sass#watch) tells Sass to keep on re-compiling CSS files everytime the OS detects that you **save a changed file**.
+* [`--style=compressed`](https://sass-lang.com/documentation/cli/dart-sass#style) tells Sass to minify when exported as css file.
+* [`--embed-sources`](https://sass-lang.com/documentation/cli/dart-sass#embed-sources) tells Sass to generate the «`*.css.map`» file that allow the browsers web inspecters to traceback the lines numbers.
+* [`--quiet`](https://sass-lang.com/documentation/cli/dart-sass#quiet) tells Sass not to emit any warnings.
+
+### package.json
+```
+{
+  "name": "myTheme",
+  "version": "1.0.0",
+  "description": "Front-end stack for my wordpress theme",
+  "author": "",
+  "license": "ISC",
+  "main": "dist/js/theme.js",
+  "devDependencies": {
+    "sass": "^1.42.1"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "watch-sass": "sass --watch src/sass:dist/css --style=compressed --embed-sources",
+    "compile-sass": "sass src/sass:dist/css --style=compressed --embed-sources --quiet"
+  }
+}
+```
