@@ -89,7 +89,7 @@ Go to menu Window > Shapes then click at the top right of the panel that opens a
 
 Since version 2020 the default stack of Shapes has been replaced by « `Boats`, `Flowers`, `Leaf Trees` and `Wild Animals` ». To
 
-### How to disable layer selection on click
+### Disable layer selection on click
 
 ![Auto-select](https://i.stack.imgur.com/3Ms4U.png)
 
@@ -117,6 +117,20 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 ## Tips and Tricks
 
 For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you to use it immediately after applying a brush or filter. If you do anything else this option is disabled and appears as grayed out.
+
+### Warp a sticker on a cylinder shaped bottle [youtube](https://www.youtube.com/watch?v=UOe4WWmujRw)
+
+![Imgur](https://i.imgur.com/fwBOCfI.png)
+
+1. Copy/paste the sticker on a new seperated layer,
+1. Right click on the sticker layer an choose `Convert to Smart Object` from the contextual menu,
+1. Select the _Smart Object_ > menu `Edit` > `Free Transform (⌘T)`,
+1. Press `[⌘ Command]+Click` on the handle points to align the corner of the sticker so it match the perspective of the cylinder,
+1. From the top **Warp** menu bar, click on the «_Switch between Free Transform and Warp modes_» icon<br>![Imgur](https://i.imgur.com/rryFOGR.png)
+1. Select the `Warp: Arch` mode from the list,
+1. Again adjust by clicking on the appropriate handle point,
+1. Then from the **Warp** menu bar, choose `Custom` so all the handles are available for you to add a bit more curving effect for a more realistic morphin of the sticker on a round surface.
+1. Now explore the effect of the different layer types. The «_Hard light_» should be a good choice to allow some light from the bottle to shine trough the sticker thin paper.
 
 ### Select and mask hair
 
