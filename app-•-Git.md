@@ -68,7 +68,7 @@ Search for those chains of characters to find conflicts within files.
 
 <p>&nbsp;</p>
 
-# Git server providers
+## Git server providers
 
 provider | pros/cons
 --- | ---
@@ -80,7 +80,7 @@ provider | pros/cons
 
 <p>&nbsp;</p>
 
-# Git set-up (_by GitHub_)
+## Git set-up (_by GitHub_)
 
 ### Config your Git using [Terminal](/martindubenet/wed-dev/wiki/app-•-Git-Bash)
 
@@ -97,19 +97,35 @@ provider | pros/cons
 
 If the directory already exist on the server, [clone the GitHub repository using the command line](https://help.github.com/articles/cloning-a-repository/).
 
+1. Copy the line «`git remote add origin ….git`» within your Terminal.
+1. `git push -u origin master`
+
 #### From PC to _Github server_
 
 If you already created the (_new_) directory on your station, [add your existing project (_directory_) to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/).
 
+1. Open Terminal from within your project's repository.
+1. `git init`
+1. Create a new `.gitignore` file at the root of the project.
+1. `git commit -am 'start'`
+1. `git add .`
+1. `git commit -m 'initiate project'`
+1. Go to your GitHub account : https://github.com/
+1. Create your new repository **named EXACTLY according to your local repository**.
+1. Once the repository is generated Github will give you a step-by-step instruction. Just copy the command line «`git remote add origin ….git`» and paste it in your Terminal.
+1. `git push -u origin master`
+1. _Done!_
+
+
 <p>&nbsp;</p>
 
-# Tips & Ticks
+## Tips & Ticks
 
 * [How To Write Proper Git Commit Messages](https://medium.com/@steveamaza/how-to-write-a-proper-git-commit-message-e028865e5791)
 
 <p>&nbsp;</p>
 
-# Git ignore
+## Git ignore
 
 ### [.gitignore for macOS](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)
 
@@ -157,7 +173,7 @@ Temporary Items
 
 <p>&nbsp;</p>
 
-# Great tutorials
+## Great tutorials
 
 ### Atlassian
 
