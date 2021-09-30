@@ -18,9 +18,11 @@ NodeJS includs _NPM_ but these are two different applications. _NPM_ is known to
 This example is for a new Wordpress Theme
 
 1. `cd /wp-content/theme/{MY_THEME}`
-1. `npm init`
+1. `npm init -y`
 1. `npm install {-g} {PACKAGE_NAME}`
 1. `npm install`
+
+> _Note: At the 2nd command line above, the «_`-y`_» stands for «answer yes to all questions»_
 
 ### Getting an ERROR !?
 
