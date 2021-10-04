@@ -2,20 +2,35 @@
 
 | context | code |
 | :--- | :---
-| Static compiled v.5.1.1 | `<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap-grid.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">`
+| Default compiled v.5.1.1 | `<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap-grid.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">`
 | Imported from [npm bootstrap](https://www.npmjs.com/package/bootstrap) | `@import '../../node_modules/bootstrap/scss/_bootstrap-grid.scss'`
 
+### Breakpoints
 
-<p>&nbsp;</p>
+_Default values_
+
+| Description | sass maps | xs | sm | md | lg | xl | xxl
+| :--- | :--- | :--: | :--: | :--: | :--: | :--: | :--: 
+| Viewport pixels size | `$grid-breakpoints` | 0 ≥ 575.9 | 576 ≥ 767.9 | 768 ≥ 991.9 | 992 ≥ 1199 | 1200 ≥ 1399 | 1400 ≥ ∞
+| Containers width | `$container-max-widths` | Elastic | 540px | 720px | 960px | 1140px | 1320px
+
 
 ## Sass
 
+### Variables
+
+* [Columns and gutters](https://getbootstrap.com/docs/5.1/layout/grid/#grid-tiers)
+   * `$grid-columns: 12 !default;`
+   * `$grid-gutter-width: 1.5rem !default;`
+* [Maps](https://getbootstrap.com/docs/5.1/layout/grid/#grid-tiers)
+   * `$grid-breakpoints: (…);`
+   * `$container-max-widths: (…);`
+
 ### Mixins
 
-* `.example { @include make-container(); }`
-
-| Sass mixin | CSS |
+| Sass mixin | Compiled CSS (_default values_) |
 | :--- | :--- |
+| @include make-container(); | padding-right: var(--bs-gutter-x, 0.75rem);<br>padding-left: var(--bs-gutter-x, 0.75rem);<br>margin-right: auto;<br>margin-left: auto;
 | @include media-breakpoint-**up**(sm) { … } | @media (**min**-width: 576px) { … } |
 | @include media-breakpoint-**down**(sm) { … } | @media (**max**-width: 575.9px) { … } | 
 | @include media-breakpoint-**only**(sm) { … } | @media (min-width: 576px) **and** (max-width: 767.9px) { … } |
