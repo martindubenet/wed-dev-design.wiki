@@ -9,11 +9,13 @@ Default compiled Bootstrap Grid (v.5.1.1) available from CDN:
 | :--- | :--- | :--: | :--: | :--: | :--: | :--: | :--: 
 | Default variables values | - | `0` | `576px` | `768px` | `992px` | `1200px` | `1400px`
 | Viewport pixels size | `$grid-breakpoints` | 0 ≥ 575.9 | 576 ≥ 767.9 | 768 ≥ 991.9 | 992 ≥ 1199.9 | 1200 ≥ 1399.9 | 1400 ≥ ∞
-| Container’s width | `$container-max-widths` | Elastic | 540px | 720px | 960px | 1140px | 1320px
+| Container’s row inner width | `$container-max-widths` | Elastic | 540px | 720px | 960px | 1140px | 1320px
 
 <p>&nbsp;</p>
 
 ## Sass
+
+> _[Bootstrap documentation](https://getbootstrap.com/docs/5.1/customize/sass/)_
 
 ### Imported from [npm bootstrap](https://www.npmjs.com/package/bootstrap)
 
