@@ -18,13 +18,6 @@ Default values :
 1. `xl`&nbsp; = 1200px,
 1. `xxl` = 1400px
 
-### Mixins for media queries
-
-| Sass mixin | CSS |
-| :--- | :--- |
-| @include media-breakpoint-**up**(sm) { … } | @media (**min**-width: 576px) { … } |
-| @include media-breakpoint-**down**(sm) { … } | @media (**max**-width: 575.9px) { … } | 
-| @include media-breakpoint-**only**(sm) { … } | @media (min-width: 576px) **and** (max-width: 767.9px) { … } |
 
 ## Utility class
 
