@@ -62,6 +62,20 @@ Utility classes (sometimes referred to as «_helper classes_») help you work wi
 }
 ```
 
+### Flex display
+
+* [_A Complete Guide to Flexbox_](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) from css-tricks,
+* [_Flex cheatsheet_](https://yoksel.github.io/flex-cheatsheet/) from yoksel.github.
+
+| Term | Description |
+| :--- | :---
+| The flow of items VS containers | **_Main_ = Horizontal** (X) axis, left (`main-start`) to right (`main-end`),<br>**_Cross_ = Vertical** (Y) axis, top (`cross-start`) to bottom (`cross-end`).<br>[Via as diagram](https://css-tricks.com/wp-content/uploads/2018/11/00-basic-terminology.svg).
+| `display: flex;` | Required on parent container
+| `justify-content: center;` | Aligns on the **main (X)** axis, just like `text-align:center`.
+| `align-items: stretch;` | Force to fill the available height on the **cross (Y)** axis.
+| `align-self: flex-end;` | Sets a specific item to an distinct position at the bottom where the others are somewhere else.
+
+
 ### Accesskey attribute layout
 
 This attribute allow us to set a **keyboard shortcut** combination associated with the browser that we use. See each [browser’s shortcut on Wikipedia](https://en.wikipedia.org/wiki/Access_key) for a reference. **Bootstrap** use it as a feature of their [v.5 documentation](https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements). See [how they integrated it](https://i.imgur.com/ysKvUeF.png).
