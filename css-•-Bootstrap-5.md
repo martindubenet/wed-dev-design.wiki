@@ -3,10 +3,40 @@
 
 # Bootstrap v.5
 
-* **Documentation :** https://getbootstrap.com/docs/5.1/
-* **File structure :** https://getbootstrap.com/docs/5.1/customize/sass/#file-structure
-* **Grid breakpoints :** https://getbootstrap.com/docs/5.1/layout/breakpoints
-* **Grid breakpoints medias queries :** https://getbootstrap.com/docs/5.1/layout/breakpoints/#media-queries
+1. **Documentation :** https://getbootstrap.com/docs/5.1/
+1. **File structure :** https://getbootstrap.com/docs/5.1/customize/sass/#file-structure
+1. **Grid breakpoints :** https://getbootstrap.com/docs/5.1/layout/breakpoints
+1. **Grid breakpoints medias queries :** https://getbootstrap.com/docs/5.1/layout/breakpoints/#media-queries
+
+## Utility classes
+> _https://getbootstrap.com/docs/5.1/utilities/_
+
+1. [Background](https://getbootstrap.com/docs/5.1/utilities/background/)
+1. [Borders](https://getbootstrap.com/docs/5.1/utilities/borders/)
+1. [Colors](https://getbootstrap.com/docs/5.1/utilities/colors/)
+1. [Display](https://getbootstrap.com/docs/5.1/utilities/display/)
+1. [Flex](https://getbootstrap.com/docs/5.1/utilities/flex/)
+   1. `d-flex`, `d-md-flex`, `d-inline-flex`.
+   1. `flex-row`, `flex-row-reverse`, `flex-column`, `flex-md-column`.
+   1. `justify-content-center`, `justify-content-md-start`.
+   1. `align-content-around`, `align-content-stretch`.
+   1. `align-items-center`, `align-items-stretch`.
+   1. `align-self-stretch`.
+   1. `flex-fill`.
+   1. `flex-grow-0`, `flex-md-shrink-1`.
+   1. `flex-nowrap`, `flex-wrap-reverse`.
+   1. `order-first`, `order-md-last`, `order-xl-0`.
+1. [Float](https://getbootstrap.com/docs/5.1/utilities/float/)
+1. [Interactions](https://getbootstrap.com/docs/5.1/utilities/interactions/)
+1. [Opacity](https://getbootstrap.com/docs/5.1/utilities/opacity/)
+1. [Overflow](https://getbootstrap.com/docs/5.1/utilities/overflow/)
+1. [Position](https://getbootstrap.com/docs/5.1/utilities/position/)
+1. [Shadows](https://getbootstrap.com/docs/5.1/utilities/shadows/)
+1. [Sizing](https://getbootstrap.com/docs/5.1/utilities/sizing/)
+1. [Spacing](https://getbootstrap.com/docs/5.1/utilities/spacing/)
+1. [Text](https://getbootstrap.com/docs/5.1/utilities/text/)
+1. [Vertical-align](https://getbootstrap.com/docs/5.1/utilities/vertical-align/)
+1. [Visibility](https://getbootstrap.com/docs/5.1/utilities/visibility/)
 
 ## New `xxl` Grid Breakpoints
 
