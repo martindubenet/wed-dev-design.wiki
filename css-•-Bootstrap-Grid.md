@@ -11,6 +11,8 @@ Default compiled Bootstrap Grid (v.5.1.1) available from CDN:
 | Viewport pixels size | `$grid-breakpoints` | 0 ≥ 575.9 | 576 ≥ 767.9 | 768 ≥ 991.9 | 992 ≥ 1199.9 | 1200 ≥ 1399.9 | 1400 ≥ ∞
 | Container’s row inner width | `$container-max-widths` | Elastic | 540px | 720px | 960px | 1140px | 1320px
 
+> _`xxl` breakpoints is available **by default** only since [v.5](/martindubenet/wed-dev/wiki/css-%E2%80%A2-Bootstrap-5)_
+
 <p>&nbsp;</p>
 
 ## Sass
