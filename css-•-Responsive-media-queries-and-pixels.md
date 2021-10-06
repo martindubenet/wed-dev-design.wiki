@@ -46,5 +46,5 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 ## References:
 
 * [_Designer's guide to DPI_](https://www.sebastien-gabriel.com/designers-guide-to-dpi/) by Sébastien Gabriel.
-* [YesViz.com](https://yesviz.com/devices/)
+* [YesViz.com](https://yesviz.com/)
 * Wikipedia's [_Computer display standard_](https://en.wikipedia.org/wiki/Computer_display_standard).
