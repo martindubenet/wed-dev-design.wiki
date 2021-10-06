@@ -17,7 +17,7 @@ Default compiled Bootstrap Grid (v.5.1.1) available from CDN:
 
 ## Sass
 
-> _[Bootstrap documentation](https://getbootstrap.com/docs/5.1/customize/sass/)_
+It does create a bigger file to load but extending Bootstrap variables and mixins within our own Sass gives us a lot more tools to work faster while making sure that all the same colors and fonts are used throughout the app.
 
 ### Imported from [npm bootstrap](https://www.npmjs.com/package/bootstrap)
 
@@ -34,9 +34,12 @@ Default compiled Bootstrap Grid (v.5.1.1) available from CDN:
 
 ### Mixins
 
-| Sass mixin | Compiled CSS (_default values_) |
+> Bootstrap's [**Grid with Sass**](https://getbootstrap.com/docs/5.1/layout/grid/#sass) documentation is more complete. The following Sass mixins are just a quick reminder of common options.
+
+| [Sass mixin](https://getbootstrap.com/docs/5.1/layout/grid/#mixins) | Compiled CSS (_default values_) |
 | :--- | :--- |
 | @include make-container(); | padding-right: var(--bs-gutter-x, 0.75rem);<br>padding-left: var(--bs-gutter-x, 0.75rem);<br>margin-right: auto;<br>margin-left: auto;
+| @include make-col(); |
 | @include media-breakpoint-**up**(sm) { … } | @media (**min**-width: 576px) { … } |
 | @include media-breakpoint-**down**(sm) { … } | @media (**max**-width: 575.9px) { … } | 
 | @include media-breakpoint-**only**(sm) { … } | @media (min-width: 576px) **and** (max-width: 767.9px) { … } |
