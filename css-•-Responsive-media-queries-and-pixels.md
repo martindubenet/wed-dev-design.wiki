@@ -23,7 +23,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 | 🖥 32in Pro XDR Display (Retina 6K) | 6016 x 3384
 | 🖥 32in iMac Pro 5K (UHD+) | 5120 × 2880
 | 🖥 27in UHD 4K [LG monitor](https://www.lg.com/ca_en/desktop-monitors/lg-27UL550-W) | 3840 x 2160 | 1860
-| 💻 [16in Macbook Pro](https://yesviz.com/devices/macbookpro-16-2019/#dp) | 3072px | 1536 | 226dpi | 2.26
+| 💻 [16in Macbook Pro](https://yesviz.com/devices/macbookpro-16-2019/#dp) | 3072 x 1920 | 1536 | 226dpi | 2.26
 | 💻 [13in Macbook Air](https://yesviz.com/devices/macbookair-2018-13/) | 2560 x 1600 | 1280 | 113dpi | 2
 | [iPad Air 4 (2020)](https://yesviz.com/devices/ipad-air-2020/) | 1640 x 2360 | 820 x 1180 | 264dpi | 2
 | [iPad Mini](https://yesviz.com/devices/ipad-mini-2019/) | 1536 x 2048 | 768 x 1024 | 324dpi | 2
