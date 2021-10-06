@@ -7,17 +7,17 @@
 1. [`-webkit-min-device-pixel-ratio`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/-webkit-device-pixel-ratio) is a non-standard property for both **Google Chrome** and **Apple Safari** (mobile and regular) browsers. It rely on absolute values.
 1. [`orientation`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation) is usefull for mobile devices (only), allowing to fix granular layout issues. Options are either `portrait` or `landscape`.
 
+#### TVs, mobiles and computer screens
+
+As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globalstats.php) the common large computer screens size to target would be the **1920 x 1080** of 1080i HDTVs.
+
 ```
 @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) { 
     /* 4K/UHD/Retina specific stuff here */
 }
 ```
 
-#### TVs, mobiles and computer screens
-
-As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globalstats.php) the common large computer screens size to target would be the **1920 x 1080** of 1080i HDTVs.
-
-| Device | Resolution (width) | Browser viewport (px) | [DPI](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) | Pixel ratio
+| Device | Resolution (px) | Browser viewport (px) | [DPI](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) | Pixel ratio
 | :--- | :---: | :---: | :---: | :---:
 | 🖥 UHD 8K | 7680 × 4320
 | 🖥 32in Pro XDR Display (Retina 6K) | 6016 x 3384
@@ -33,11 +33,11 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 | [iPhone SE (2020)](https://yesviz.com/devices/iphone-se-2020/) | 750 x 1334 | 375 x 667 | 326dpi | 2
 | [Pixel 4 XL](https://yesviz.com/devices/google-pixel-4-xl/) | 1440 x 3040 | 412 x 869 | 537dpi | 3.5
 | [Pixel 5](https://yesviz.com/devices/google-pixel-5/) | 1080 x 2340 | 393 x 851 | 432dpi | 2.75
-| [Pixel 2](https://www.webmobilefirst.com/en/devices/google-pixel-2/) | 4K | 412 x 732 |-| 2.625
+| [Pixel 2](https://www.webmobilefirst.com/en/devices/google-pixel-2/) |-| 412 x 732 |-| 2.625
 
 > For displaying contents **within web browsers** we rely ONLY on the viewport values. Not the physical screen resolution of the device itself.
 
-| TV resolution | Device viewport | [DPI](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI)
+| TV standards | Resolution (px) | [DPI](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI)
 | :--- | :---: | :---:
 | 📺 UHD 4K | 3840 x 2160 | 140dpi
 | 📺 HDTV 1080i | 1920 x 1080 | 72dpi
