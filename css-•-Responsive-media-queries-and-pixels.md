@@ -27,13 +27,13 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 | 💻 [13in Macbook Air](https://yesviz.com/devices/macbookair-2018-13/) | 2560 x 1600 | 1280 | 113dpi | 2
 | [iPad Air 4 (2020)](https://yesviz.com/devices/ipad-air-2020/) | 1640 x 2360 | 820 x 1180 | 264dpi | 2
 | [iPad Mini](https://yesviz.com/devices/ipad-mini-2019/) | 1536 x 2048 | 768 x 1024 | 324dpi | 2
-| 📱[iPhone 12 Pro Max](https://yesviz.com/devices/iphone-12-pro-max/) | 1284 x 2778 | 428 x 926 | 458dpi | 3
-| 📱[iPhone 12](https://yesviz.com/devices/iphone-12/) | 1170 x 2532 | 390 x 844 | 460dpi  | 3
-| 📱[iPhone 12 Mini](https://yesviz.com/devices/iphone-12-mini/) | 1080 x 2340 | 360 x 780 | 476dpi | 3
-| 📱[iPhone SE (2020)](https://yesviz.com/devices/iphone-se-2020/) | 750 x 1334 | 375 x 667 | 326dpi | 2
-| 📱[Pixel 4 XL](https://yesviz.com/devices/google-pixel-4-xl/) | 1440 x 3040 | 412 x 869 | 537dpi | 3.5
-| 📱[Pixel 5](https://yesviz.com/devices/google-pixel-5/) | 1080 x 2340 | 393 x 851 | 432dpi | 2.75
-| 📱[Pixel 2](https://www.webmobilefirst.com/en/devices/google-pixel-2/) | 4K | 412 x 732 |-| 2.625
+| [iPhone 12 Pro Max](https://yesviz.com/devices/iphone-12-pro-max/) | 1284 x 2778 | 428 x 926 | 458dpi | 3
+| [iPhone 12](https://yesviz.com/devices/iphone-12/) | 1170 x 2532 | 390 x 844 | 460dpi  | 3
+| [iPhone 12 Mini](https://yesviz.com/devices/iphone-12-mini/) | 1080 x 2340 | 360 x 780 | 476dpi | 3
+| [iPhone SE (2020)](https://yesviz.com/devices/iphone-se-2020/) | 750 x 1334 | 375 x 667 | 326dpi | 2
+| [Pixel 4 XL](https://yesviz.com/devices/google-pixel-4-xl/) | 1440 x 3040 | 412 x 869 | 537dpi | 3.5
+| [Pixel 5](https://yesviz.com/devices/google-pixel-5/) | 1080 x 2340 | 393 x 851 | 432dpi | 2.75
+| [Pixel 2](https://www.webmobilefirst.com/en/devices/google-pixel-2/) | 4K | 412 x 732 |-| 2.625
 
 > For displaying contents **within web browsers** we rely ONLY on the viewport values. Not the physical screen resolution of the device itself.
 
