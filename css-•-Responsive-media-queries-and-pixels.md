@@ -50,6 +50,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 | 💻 [13in Macbook Air](https://yesviz.com/devices/macbookair-2018-13/) | 2560 x 1600 | 1280 | 113dpi | 2
 | [iPad Air 4 (2020)](https://yesviz.com/devices/ipad-air-2020/) | 1640 x 2360 | 820 x 1180 | 264dpi | 2
 | [iPad Mini](https://yesviz.com/devices/ipad-mini-2019/) | 1536 x 2048 | 768 x 1024 | 324dpi | 2
+| [Pixel C (2015)](https://yesviz.com/devices/google-pixel-c/) | 2560 x 1800 | 1280 x 900 | 308dpi | 2
 | [iPhone 12 Pro Max](https://yesviz.com/devices/iphone-12-pro-max/) | 1284 x 2778 | 428 x 926 | 458dpi | 3
 | [iPhone 12](https://yesviz.com/devices/iphone-12/) | 1170 x 2532 | 390 x 844 | 460dpi  | 3
 | [iPhone 12 Mini](https://yesviz.com/devices/iphone-12-mini/) | 1080 x 2340 | 360 x 780 | 476dpi | 3
