@@ -15,13 +15,13 @@
 
 #### TVs, mobiles and computer screens
 
-As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globalstats.php) the 
+As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globalstats.php) the common large computer screens size to target would be the **1920 x 1080** of 1080i HDTVs.
 
 | Device | Resolution (width) | Browser viewport (px) | [DPI](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) | Pixel ratio
 | :--- | :---: | :---: | :---: | :---:
 | UHD 8K | 7680 × 4320
-| 32in Pro XDR Display (Retina 6K) | 6016 x 3384 |
-| 32in iMac Pro 5K (UHD+)
+| 32in Pro XDR Display (Retina 6K) | 6016 x 3384
+| 32in iMac Pro 5K (UHD+) | 5120 × 2880
 | 27in UHD 4K [LG monitor](https://www.lg.com/ca_en/desktop-monitors/lg-27UL550-W) | 3840 x 2160 | 1860
 | [16in Macbook Pro](https://yesviz.com/devices/macbookpro-16-2019/#dp) | 3072px | 1536 | 226dpi | 2.26
 | [13in Macbook Air](https://yesviz.com/devices/macbookair-2018-13/) | 2560 x 1600 | 1280 | 113dpi | 2
@@ -34,7 +34,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 | [Pixel 4 XL](https://yesviz.com/devices/google-pixel-4-xl/) | 1440 x 3040 | 412 x 869 | 537dpi | 3.5
 | [Pixel 5](https://yesviz.com/devices/google-pixel-5/) | 1080 x 2340 | 393 x 851 | 432dpi | 2.75
 
-> For displaying contents **within web browsers** we rely ONLY on the viewport values. Not the [physical screen resolution of the device itself](https://en.wikipedia.org/wiki/Computer_display_standard).
+> For displaying contents **within web browsers** we rely ONLY on the viewport values. Not the physical screen resolution of the device itself.
 
 | TV resolution | Device viewport | [DPI](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI)
 | :--- | :---: | :---:
@@ -43,4 +43,8 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 | HDTV 720p | 1280 x 720 | 72dpi
 | TV 480p | 640 x 480 | 72dpi
 
+## References:
 
+* [_Designer's guide to DPI_](https://www.sebastien-gabriel.com/designers-guide-to-dpi/) by Sébastien Gabriel.
+* [YesViz.com](https://yesviz.com/devices/)
+* Wikipedia's [_Computer display standard_](https://en.wikipedia.org/wiki/Computer_display_standard).
