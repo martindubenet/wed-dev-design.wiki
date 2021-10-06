@@ -3,7 +3,7 @@
 ### CSS properties
 
 1. `min-width`/`max-width` is the basic media query to use. It gets the job done.
-1. [`min-resolution`](https://developer.mozilla.org/en-US/docs/Web/CSS/resolution) is the official W3C approved property that rely on **dpi** values.
+1. [`min-resolution`](https://developer.mozilla.org/en-US/docs/Web/CSS/resolution) is the official W3C approved property that rely on [**dpi**](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) values.
 1. [`-webkit-min-device-pixel-ratio`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/-webkit-device-pixel-ratio) is a non-standard property for both **Google Chrome** and **Apple Safari** (mobile and regular) browsers. It rely on absolute values.
 1. [`orientation`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation) is usefull for mobile devices (only), allowing to fix granular layout issues. Options are either `portrait` or `landscape`.
 
