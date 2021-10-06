@@ -17,6 +17,8 @@ Default compiled Bootstrap Grid (v.5.1.1) available from CDN:
 
 ## Sass
 
+> https://getbootstrap.com/docs/5.1/customize/sass/
+
 It does create a bigger file to load but extending Bootstrap variables and mixins within our own Sass gives us a lot more tools to work faster while making sure that all the same colors and fonts are used throughout the app.
 
 ### Imported from [npm bootstrap](https://www.npmjs.com/package/bootstrap)
@@ -34,7 +36,7 @@ It does create a bigger file to load but extending Bootstrap variables and mixin
 
 ### Mixins
 
-> Bootstrap's [**Grid with Sass**](https://getbootstrap.com/docs/5.1/layout/grid/#sass) documentation is more complete. The following Sass mixins are just a quick reminder of common options.
+> https://getbootstrap.com/docs/5.1/layout/grid/#sass
 
 | [Sass mixin](https://getbootstrap.com/docs/5.1/layout/grid/#mixins) | Compiled CSS (_default values_) |
 | :--- | :--- |
