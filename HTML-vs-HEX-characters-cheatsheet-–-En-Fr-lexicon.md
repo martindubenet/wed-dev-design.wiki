@@ -328,6 +328,7 @@ Lettres accentuées couramment utilisées en français
 
 ## Find more unicode characters
 
+1. https://unicode-table.com/en/
 1. Wikipedia's [Box drawing characters](https://en.wikipedia.org/wiki/Box-drawing_character).
 1. Wikipedia's [List of XML and HTML character entity references](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references).
 1. [**fileformat.info** ➥ Search Unicode](https://www.fileformat.info/info/unicode/char/search.htm) or this [list of symbols](https://www.fileformat.info/info/unicode/category/So/list.htm).
