@@ -7,9 +7,32 @@
 1. [`-webkit-min-device-pixel-ratio`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/-webkit-device-pixel-ratio) is a non-standard property for both **Google Chrome** and **Apple Safari** (mobile and regular) browsers. It rely on absolute values.
 1. [`orientation`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation) is usefull for mobile devices (only), allowing to fix granular layout issues. Options are either `portrait` or `landscape`.
 
-#### TVs, mobiles and computer screens
-
 As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globalstats.php) the common large computer screens size to target would be the **1920 x 1080** of 1080i HDTVs.
+
+**Mobile first:**
+```
+/* Phones */
+@media screen and (min-device-width: 320px) { … }
+@media screen and (min-device-width: 600px) and (orientation: landscape) { … }
+
+/* Tablets */
+@media screen and (min-device-width: 800px) and (orientation: portrait) { … }
+@media screen and (min-device-width: 1024px) and (orientation: landscape) { … }
+
+/* Laptops */
+@media screen and (min-device-width: 1024px) { … }
+
+/* Desktops */
+@media screen and (min-device-width: 1200px) { … }
+
+/* Large desktops */
+@media screen and (min-device-width: 1800px) { … }
+
+/* Printers */
+@media print { … }
+```
+
+### Viewport sizes by device
 
 ```
 @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) { 
@@ -22,7 +45,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 | 🖥 UHD 8K | 7680 × 4320
 | 🖥 32in Pro XDR Display (Retina 6K) | 6016 x 3384
 | 🖥 32in iMac Pro 5K (UHD+) | 5120 × 2880
-| 🖥 27in UHD 4K [LG monitor](https://www.lg.com/ca_en/desktop-monitors/lg-27UL550-W) | 3840 x 2160 | 1860
+| 🖥 27in UHD 4K [LG monitor](https://www.lg.com/ca_en/desktop-monitors/lg-27UL550-W) | 3840 x 2160 | 1860 | ~140dpi | ~2
 | 💻 [16in Macbook Pro](https://yesviz.com/devices/macbookpro-16-2019/#dp) | 3072 x 1920 | 1536 | 226dpi | 2.26
 | 💻 [13in Macbook Air](https://yesviz.com/devices/macbookair-2018-13/) | 2560 x 1600 | 1280 | 113dpi | 2
 | [iPad Air 4 (2020)](https://yesviz.com/devices/ipad-air-2020/) | 1640 x 2360 | 820 x 1180 | 264dpi | 2
@@ -39,7 +62,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 
 | TV standards | Resolution (px) | PPI
 | :--- | :---: | :---:
-| 📺 UHD 4K | 3840 x 2160 | 140dpi
+| 📺 UHD 4K | 3840 x 2160 | ~140dpi
 | 📺 HDTV 1080i | 1920 x 1080 | 72dpi
 | 📺 HDTV 720p | 1280 x 720 | 72dpi
 | 📺 TV 480p | 640 x 480 | 72dpi
