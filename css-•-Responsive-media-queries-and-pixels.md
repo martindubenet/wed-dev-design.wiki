@@ -39,7 +39,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 
 | TV resolution | Device viewport | [DPI](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI)
 | :--- | :---: | :---:
-| 📺 UHD 4K | 3840 x 2160
+| 📺 UHD 4K | 3840 x 2160 | 140dpi
 | 📺 HDTV 1080i | 1920 x 1080 | 72dpi
 | 📺 HDTV 720p | 1280 x 720 | 72dpi
 | 📺 TV 480p | 640 x 480 | 72dpi
