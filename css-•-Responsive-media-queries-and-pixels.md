@@ -3,7 +3,7 @@
 ### CSS properties
 
 1. `min-width`/`max-width` is the basic media query to use. It gets the job done.
-1. [`min-resolution`](https://developer.mozilla.org/en-US/docs/Web/CSS/resolution) is the official W3C approved property that rely on [**dpi**](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) values.
+1. [`min-resolution`](https://developer.mozilla.org/en-US/docs/Web/CSS/resolution) is the official W3C approved property that rely on [**dpi**](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) units used to refer to [PPI (_Pixels Per Inch_)](https://www.sebastien-gabriel.com/designers-guide-to-dpi/).
 1. [`-webkit-min-device-pixel-ratio`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/-webkit-device-pixel-ratio) is a non-standard property for both **Google Chrome** and **Apple Safari** (mobile and regular) browsers. It rely on absolute values.
 1. [`orientation`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation) is usefull for mobile devices (only), allowing to fix granular layout issues. Options are either `portrait` or `landscape`.
 
@@ -17,7 +17,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 }
 ```
 
-| Device | Resolution (px) | Browser viewport (px) | [DPI](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) | Pixel ratio
+| Device | Resolution (px) | Browser viewport (px) | PPI | Pixel ratio
 | :--- | :---: | :---: | :---: | :---:
 | 🖥 UHD 8K | 7680 × 4320
 | 🖥 32in Pro XDR Display (Retina 6K) | 6016 x 3384
@@ -37,7 +37,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 
 > For displaying contents **within web browsers** we rely ONLY on the viewport values. Not the physical screen resolution of the device itself.
 
-| TV standards | Resolution (px) | [DPI](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI)
+| TV standards | Resolution (px) | PPI
 | :--- | :---: | :---:
 | 📺 UHD 4K | 3840 x 2160 | 140dpi
 | 📺 HDTV 1080i | 1920 x 1080 | 72dpi
