@@ -17,7 +17,7 @@
 
 As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globalstats.php) the 
 
-| Device | Resolution (width) | Browser viewport (px) | DPI | Pixel ratio
+| Device | Resolution (width) | Browser viewport (px) | [DPI](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) | Pixel ratio
 | :--- | :---: | :---: | :---: | :---:
 | UHD 8K | 7680×4320
 | Apple Pro XDR Display | Retina 6K |
@@ -32,7 +32,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 
 > For displaying contents **within web browsers** we rely ONLY on the viewport values. Not the [physical screen resolution of the device itself](https://en.wikipedia.org/wiki/Computer_display_standard).
 
-| Screens | Resolution | Device viewport | DPI | Pixel ratio
+| Screens | Resolution | Device viewport | [DPI](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) | Pixel ratio
 | :--- | :---: | :---: | :---: | :---:
 | UHD | 4K | 3840 x 2160 |-|-
 | UHD Blu-ray | Ultra-Wide 4K | 3840×1600 |-|-
