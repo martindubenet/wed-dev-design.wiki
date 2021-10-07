@@ -1,13 +1,13 @@
 > **Common quote characters&nbsp;:**&nbsp; <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kbd title="Latin « apostrophe » character">’</kbd> &nbsp;<span title="&amp;mdash;">—</span>&nbsp; <kbd title="Mathematical double quotes for coding">"…"</kbd> _vs_ <kbd title="English double quotes">“…”</kbd> _vs_ <kbd title="French double quotes">« … »</kbd>.&nbsp;
 > _View my complete [**HTML Characters cheatsheet**](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon#lexicon) for more_.
 
-<p>&nbsp;</p>
+&nbsp;
 
-# _Welcome to personnal notes regarding «Wed Dev & Design»_
+## _Welcome to personnal notes regarding «Wed Dev & Design»_
 
 > Navigate the sidebar menu to find a list of all my precious documents regarding stuff that I use for my projects
 
-<p>&nbsp;</p>
+&nbsp;
 
 ### More document and ressources hosted on my websites:
 
@@ -21,9 +21,11 @@
 * [`#datavis` technologies](http://biovisualize.github.io/try-datavis-now/_book/chapter-2/web-technologies.html)
 * [D3 design philosophy](http://biovisualize.github.io/try-datavis-now/_book/chapter-3/)
 
+&nbsp;
+
 ## Lexicon
 
-### Design lexicon
+### Web design lexicon
 
 * **Atomic CSS** is a method of coding CSS that uses multiple inline generic CSS class as values to render the element within an HTML `style` attribute. This method offers a fast integration time and the best page download performance at the cost of maintenance since each element needs to be edited one-by-one when change requests comes in.
 * **Atomic Design** consist of (1) _Atoms_, (2) _Molecules_, (3) _Organisms_, (4) _Templates_ and (5) _Pages_ concurrently working together to create effective interface design systems. †Atomic design is not a linear process, but rather a mental model to help us think of our UIs (_User Interfaces_) as both a cohesive whole and a collection of parts at the same time.
@@ -37,7 +39,19 @@
 * †**MVC** is the accronyme of _**Modal Viewer Controller**_. This model or "pattern" is commonly used by developers for coding modern user interfaces. It provides the fundamental pieces for designing a program and/or a web application using object-oriented programming, since the different models, views, and controllers can be treated as objects and reused within an application. 
 _MVC_ was first described way back in 1979, before the "www" era when there was no concept of web applications. The architecture used today for web applications is an adaptation of the original pattern.
 
-### Scrum lexicon
+### Roles
+
+> Design flow: Product owner ➥ Information architect ➥ UX Desig ➥ UI Design ➥ Front-end developer ➥ 📦 
+
+* **Designer** is a creative role mastering visual communications to better render contents to users.
+   * **UX Designer** is an ergonomic and/or cognitive science specialist that layouts how a user is expected to navigate witnin an entire web site or application. After validating with front-end developers they usually render grayed out mockups with specifications and requirements for developpers.
+* **Developer** is mastering scripted languages for developping coded solutions for managing datas issues. Mathematicals been the backbone of all scripts, _web developers_ usually are Cartesian minded people.
+   * **Back-end Developer**
+   * **Front-end Developer** is above all a «_developper_».  to rendering content to the users (_front-end_). Since the only only scripting language that can be executed JavaScript.
+* **Information Architect (_AI_)** analytic individues that first digest customers (and/or _product owners_) needs then goes trough all contents to regroup them. From there they validate the value of those contents with metrics📊 from _Search Engin Specialists_ [(_SEO_) specialists](https://en.wikipedia.org/wiki/Search_engine_optimization) and _UX Designers_.
+* **Integrator** (_web integrator_)
+
+### Scrum
 
 Refer to the official [_Glossary of Scrum Terms_ available on Scrum.org](https://www.scrum.org/resources/scrum-glossary)
 
