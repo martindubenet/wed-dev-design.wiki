@@ -18,7 +18,7 @@
 
 * **Atomic Design** consist of (1) _Atoms_, (2) _Molecules_, (3) _Organisms_, (4) _Templates_ and (5) _Pages_ concurrently working together to create effective interface design systems. †Atomic design is not a linear process, but rather a mental model to help us think of our UIs (_User Interfaces_) as both a cohesive whole and a collection of parts at the same time.
 
-* **Data Visualization** discipline is about designing **infographics** or **interactive charts** out of analysis by [data-driven journalisme (_DDJ_)](https://en.wikipedia.org/wiki/Data_journalism) to emphasis on details that humans can’t process without a big volume of data. 
+* **Data Visualization** discipline involves designing **infographics** or **interactive charts** out of analysis by [data-driven journalisme (_DDJ_)](https://en.wikipedia.org/wiki/Data_journalism) to emphasis on details that humans can’t see without filtering out a large volume of data. 
 
 * **Design Sprint**† is a creative methodology inspired by the _Agile Scrum_ approach of breaking down big stories as small doable tasks where is _Design Sprint_ is oriented toward isolating the fondamental problem to solve using ideas that are developped and prototyped as a team within a limited time frame (usually five days).
 
