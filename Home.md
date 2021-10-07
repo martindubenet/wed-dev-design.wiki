@@ -30,7 +30,7 @@
 * †**Design Sprint** is a creative methodology inspired by the _Agile Scrum_ approach of breaking down big stories as small doable tasks where is _Design Sprint_ is oriented toward isolating the fondamental problem to solve using ideas that are developped and prototyped as a team within a limited time frame (usually five days). 
 * †**Design System** is a collection of reusable components, guided by clear standards, that can be assembled together to build any number of applications.
 * **Pattern Library** (and/or Style Guide) is a collection of the assets and components you use to build a digital product.
-* **Slot** is a window within a content that contains a duplicated part of content or code (known as _partials_ in .NET, modules or widgets).
+* **Slot** is a window within a content that contains or includes a duplicated part of content or code (known as _partials_ in .NET, modules, widgets or _content fragment_).
 * **Template** is a reusable page layout. Not to be confused with the [&lt;template&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) HTML tag,
 * **UI** is the accronyme of _**User Interface**_ which is the graphical aspect of a digital product.
 * **UX** is the accronyme of _**User Experience**_ which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_.
