@@ -76,7 +76,7 @@ Refer to the official [_Glossary of Scrum Terms_ available on Scrum.org](https:/
 
 ### Data Visualization
 
-This discipline is about designing **infographics** or **interactive charts** out of analysis by ([_data-driven journalisme_ (DDJ)](https://en.wikipedia.org/wiki/Data_journalism) to emphasis on details that humans can’t process without a big volume of data. 
+This discipline is about designing **infographics** or **interactive charts** out of analysis by [data-driven journalisme (_DDJ_)](https://en.wikipedia.org/wiki/Data_journalism) to emphasis on details that humans can’t process without a big volume of data. 
 
 #### `D3.js`
  
