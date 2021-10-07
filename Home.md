@@ -41,15 +41,17 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 ### Roles
 
-> Design flow: Product owner ➥ Information architect ➥ UX Desig ➥ UI Design ➥ Front-end developer ➥ 📦 
+> **Design flow:** 📊Product owner ➥ Information architect ➥ UX Desig ➥ Copywriter ➥ UI Design ➥ Integrator ➥ Webmaster ➥ 📦+📊<br>
+> **Development flow:** 📊Product owner ➥ Information architect ➥ Back-end dev ➥ UX Desig ➥ Front-end dev ➥ 📦+📊<br>
+> **Wordpress flow:** 📊Customer ➥ Theme designer ➥ Webmaster ➥ 📦+📊
 
 * **Designer** is a creative role mastering visual communications to better render contents to users.
    * **UX Designer** is an ergonomic and/or cognitive science specialist that layouts how a user is expected to navigate witnin an entire web site or application. After validating with front-end developers they usually render grayed out mockups with specifications and requirements for developpers.
 * **Developer** is mastering scripted languages for developping coded solutions for managing datas issues. Mathematicals been the backbone of all scripts, _web developers_ usually are Cartesian minded people.
-   * **Back-end Developer**
-   * **Front-end Developer** is above all a «_developper_».  to rendering content to the users (_front-end_). Since the only only scripting language that can be executed JavaScript.
-* **Information Architect (_AI_)** analytic individues that first digest customers (and/or _product owners_) needs then goes trough all contents to regroup them. From there they validate the value of those contents with metrics📊 from _Search Engin Specialists_ [(_SEO_) specialists](https://en.wikipedia.org/wiki/Search_engine_optimization) and _UX Designers_.
-* **Integrator** (_web integrator_)
+   * **Back-end Developer** masters scripting languages for database that gets **executed on a server** (_back-end_).
+   * **Front-end Developer** is above all a «_developper_» that masters scripting languages **rendered by the servers** (_front-end_) that executes on the users devices. JavaScript been the only script that is supported on all devices, since mobile devices revolution, this script language evolved as frameworks (NodeJS/npm, Angular, React, VueJS, etc…) on which the (mobile and web) applications are executed.
+* **Information Architect (_AI_)** analytic individues that first digest customers (and/or _product owners_) needs then goes trough all contents to regroup them. From there they validate the value of those contents with **metrics📊** from Search Engin Specialists [(_SEO_) specialists](https://en.wikipedia.org/wiki/Search_engine_optimization) and _UX Designers_.
+* **Integrator** (_web integrator_) are translating UI mockups in HTML markup for the web browsers. They are W3C evangelists and accessibility ([_WCAG_](https://www.w3.org/WAI/standards-guidelines/wcag/)) specialist. They master HTML CSS/Sass and use JavaScript for UI but rely on a Front-end developer to set-up JavaScript frameworks for him to use.
 
 ### Scrum
 
