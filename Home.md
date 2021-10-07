@@ -72,9 +72,9 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 > _See every arrows_ (➥) _below as nodes of communication where ideas and comments are exchange. The more you have, the better the end product gets._
 
-* **Design flow** : Owner ➥ IA ➥ Copywriter ➥ UX ➥ Copywriter ➥ UI ➥ Integrator ➥ Webmaster ➥ 📦+📊<br>
-* **Development flow** : Owner ➥ IA ➥ Analyst programmer ➥ Back-end dev ➥ UX Desig ➥ Front-end dev ➥ Webmaster ➥ 📦+📊<br>
-* **Wordpress flow** (_for comparaison purpose_) : Owner ➥ Theme designer ➥ Webmaster ➥ 📦+📊
+* **Design** : Owner ➥ IA ➥ Copywriter ➥ UX ➥ Copywriter ➥ UI ➥ Integrator ➥ Webmaster ➥ 📦+📊<br>
+* **Development** : Owner ➥ IA ➥ Analyst programmer ➥ Back-end dev ➥ UX Desig ➥ Front-end dev ➥ Webmaster ➥ 📦+📊<br>
+* **Wordpress** (_for comparaison purpose_) : Owner ➥ Theme designer ➥ Webmaster ➥ 📦+📊
 
 
 ### Scrum
