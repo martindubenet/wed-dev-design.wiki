@@ -32,11 +32,11 @@
 
 * **Template** is a reusable page layout. A matrix for an internet layout. Not to be confused with the [&lt;template&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) HTML tag.
 
-* **UI** is the accronyme of _**User Interface**_ which is the graphical aspect of a digital product.
+* **UI** is the accronyme of «_**User Interface**_» which is the graphical aspect of a digital product.
 
-* **UX** is the accronyme of _**User Experience**_ which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_. It is the equivalence of [_Customer Experience_ (CX)](https://en.wikipedia.org/wiki/Customer_experience) but for the internet context.
+* **UX** is the accronyme of «_**User Experience**_» which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_. It is the equivalence of [_Customer Experience_ (CX)](https://en.wikipedia.org/wiki/Customer_experience) but for the internet context.
 
-* **MVC**† is the accronyme of _**Modal Viewer Controller**_. This model or "pattern" is commonly used by developers for coding modern user interfaces. It provides the fundamental pieces for designing a program and/or a web application using object-oriented programming, since the different models, views, and controllers can be treated as objects and reused within an application. 
+* **MVC**† is the accronyme of «_**Modal Viewer Controller**_». This model or "pattern" is commonly used by developers for coding modern user interfaces. It provides the fundamental pieces for designing a program and/or a web application using object-oriented programming, since the different models, views, and controllers can be treated as objects and reused within an application. 
 _MVC_ was first described way back in 1979, before the "www" era when there was no concept of web applications. The architecture used today for web applications is an adaptation of the original pattern.
 
 
