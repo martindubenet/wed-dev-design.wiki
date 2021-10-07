@@ -7,19 +7,6 @@
 
 > Navigate the sidebar menu to find a list of all my precious documents regarding stuff that I use for my projects
 
-&nbsp;
-
-### More document and ressources hosted on my websites:
-
-* http://1idweb.com/doc/cheatsheet/
-
-### Relevant links
-
-##### Data Visualization with `D3.js`
- 
-* [Learning `#datavis` with the community](http://biovisualize.github.io/try-datavis-now/_book/chapter-1/learning-datavis.html)
-* [`#datavis` technologies](http://biovisualize.github.io/try-datavis-now/_book/chapter-2/web-technologies.html)
-* [D3 design philosophy](http://biovisualize.github.io/try-datavis-now/_book/chapter-3/)
 
 &nbsp;
 
@@ -80,5 +67,21 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 ### Scrum
 
 Refer to the official [_Glossary of Scrum Terms_ available on Scrum.org](https://www.scrum.org/resources/scrum-glossary)
+
+&nbsp;
+
+## More document and ressources
+
+* http://1idweb.com/doc/cheatsheet/
+
+### Data Visualization
+
+This discipline is about designing **infographics** or **interactive charts** out of analysis by ([_data-driven journalisme_ (DDJ)](https://en.wikipedia.org/wiki/Data_journalism) to emphasis on details that humans can’t process without a big volume of data. 
+
+#### `D3.js`
+ 
+* [Learning `#datavis` with the community](http://biovisualize.github.io/try-datavis-now/_book/chapter-1/learning-datavis.html)
+* [`#datavis` technologies](http://biovisualize.github.io/try-datavis-now/_book/chapter-2/web-technologies.html)
+* [D3 design philosophy](http://biovisualize.github.io/try-datavis-now/_book/chapter-3/)
 
 > † : _This definition was copy/pasted from Wikipedia_
