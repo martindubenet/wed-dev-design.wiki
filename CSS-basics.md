@@ -62,6 +62,15 @@ Utility classes (sometimes referred to as «_helper classes_») help you work wi
 }
 ```
 
+#### Upper case
+
+```
+text-transform: uppercase;
+text-transform: lowercase;
+text-transform: capitalize;
+text-transform: none;
+```
+
 ### Flex display
 
 * [_A Complete Guide to Flexbox_](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) from css-tricks,
