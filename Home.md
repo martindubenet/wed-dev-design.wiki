@@ -53,7 +53,7 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 ### Roles
 
-* **Designer** is a creative role mastering visual communications to better render contents to users. With the ability to capture and digest people’s desires and style trends, they tends to be sociable peoples.
+* **Designer** is a creative role mastering visual communications to better render contents to users. With the ability to capture and digest people’s desires and style trends, they tends to be sociable individuals.
 
    * **UX designer** is an ergonomic and/or cognitive science specialist that layouts how a user is expected to navigate witnin an entire web site or application. After validating with front-end developers they usually render grayed out mockups with specifications and requirements for developpers. They tends to be rational cartesian minded designers.
    * **UI designer** is a graphic designer for the web. They know design trends and use them to render layouts that are pleasent for the users. They create moodboards, icons, SVG images, decide the proper fonts and apply color themes and graphical styles to images.
