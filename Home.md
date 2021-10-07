@@ -45,17 +45,13 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 * **Designer** is a creative role mastering visual communications to better render contents to users.
    * **UX designer** is an ergonomic and/or cognitive science specialist that layouts how a user is expected to navigate witnin an entire web site or application. After validating with front-end developers they usually render grayed out mockups with specifications and requirements for developpers.
-   * **UI designer** is a graphic designer for the web. They know design trends and use them to render layouts that are pleasent for the users. They create moodboards and apply color themes and graphical styles to images.
-   * **Animation designer**, or **Motion designer**, is a niche that sites between UX and UI. They used to be about [Flash animation](https://en.wikipedia.org/wiki/Adobe_Flash) but since mobiles devices killed that technologie now rely on JavaScript 
-
+   * **UI designer** is a graphic designer for the web. They know design trends and use them to render layouts that are pleasent for the users. They create moodboards, icons, SVG images, decide the proper fonts and apply color themes and graphical styles to images.
+   * **Animation designer**, or **Motion designer**, is a niche that sites between UX and UI. They used to be about [Flash ActionScript](https://fr.wikipedia.org/wiki/ActionScript) specialists but since mobiles devices killed that technologie their expertise evolved to ecmascript (JavaScript) for rendering animated SVG images accross all devices and browsers
 * **Developer** (_web developer_) is mastering scripted languages for developping coded solutions for managing datas issues. Mathematicals been the backbone of all scripts, _web developers_ usually are Cartesian minded people. All developper’s scripts are subject to unitary testing for solution stability.
-   * **Back-end developer** masters scripting languages for/from database that gets **executed on a server** (_back-end_).
-   * **Front-end developer** is above all a «_developper_» that masters scripting languages **rendered by the servers** (_front-end_) that executes on the users devices. 
-
-
-
+   * **Back-end developer** masters scripting languages for/from database that gets **executed on a server** (_back-end_). Languages like .Net, Java, PHP, Python or Perl among others.
+   * **Front-end developer** is above all a «_developper_». As so he also masters scripting languages but the ones that **rendered by the servers** (_front-end_), frameworks like among others NodeJS/npm, Angular, React or VueJS, that executes on the users devices.
 * **Information Architect (_AI_)** analytic individues that first digest owner’s (customers and/or product owners) needs then goes trough all contents to regroup them. From there they validate the value of those contents with **metrics📊** from Search Engin Specialists [(_SEO_) specialists](https://en.wikipedia.org/wiki/Search_engine_optimization) and _UX Designers_.
-* **Integrator** (_web integrator_) are translating UI mockups in HTML markup for the web browsers. They are W3C accessibility ([_WCAG_](https://www.w3.org/WAI/standards-guidelines/wcag/)) and organic SEO specialist. They master HTML CSS/Sass, for responsive layout accros different devices screens, and use JavaScript for UI (jQuery) but rely on a Front-end devs to set-up JavaScript frameworks for them to use in a solution. Their JavaScript lines do NOT pass by unitary testing as long as it does not put the solution stability on jeopardy.
+* **Integrator** (_web integrator_) are translating UI mockups in HTML markup for the web browsers. They are W3C accessibility ([_WCAG_](https://www.w3.org/WAI/standards-guidelines/wcag/)) and organic SEO specialist. They master HTML, CSS/Sass for responsive layout accros different devices screens, SVG image coding, and use JavaScript for UI (jQuery) but rely on a Front-end devs to set-up JavaScript frameworks for them to use in a solution. Their JavaScript lines do NOT pass by unitary testing as long as it does not put the solution stability on jeopardy.
 
 #### Flow examples
 
