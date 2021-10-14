@@ -5,6 +5,7 @@
 ## Valid anchors and controllers without an `href` attribute
 
 Instead of polluting the HTML with **invalid _HREF_ attribute** values like `href="#"` or `href="javascript:…"` in order to show a pointer cursor, since **this is a styling issue**, you should use a [W3 valid HTML markup](https://www.w3.org/TR/wai-aria-practices-1.1/examples/button/button.html#rps_label):
+
 ```html
 <a role="button" tabindex="0" aria-pressed="false" class="btn">
     Pointing cursor buttons
@@ -14,7 +15,9 @@ Instead of polluting the HTML with **invalid _HREF_ attribute** values like `hre
 </a>
 
 ```
+
 To make it look clickable rely on this CSS:
+
 ```css
 a[role="button"][tabindex="0"] {
     cursor: pointer;
@@ -52,7 +55,7 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 
 ### Tables data grids
 
-```
+```html
 <table role="grid" cellpadding="0" cellspacing="0" align="center">
     <caption>Describe what this table is about</caption>
     <thead>
