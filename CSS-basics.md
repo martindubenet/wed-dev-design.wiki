@@ -2,7 +2,7 @@
 
 ![CSS lexicon](https://i.imgur.com/34J0msJ.png)
 
-```
+```css
 :root {
   --value: #FEFEFE;
 }
@@ -56,7 +56,7 @@ Utility classes (sometimes referred to as «_helper classes_») help you work wi
 
 `font-size` and `font-family` are the minimum requirement for the shorthand to work, otherwise it'll just be a syntax error and do nothing.
 
-```
+```css
 * {
     font:  font-style  font-variant  font-weight  font-size/line-height  font-family;
 }
@@ -64,7 +64,7 @@ Utility classes (sometimes referred to as «_helper classes_») help you work wi
 
 #### Upper case
 
-```
+```css
 text-transform: uppercase;
 text-transform: lowercase;
 text-transform: capitalize;
@@ -89,7 +89,7 @@ text-transform: none;
 
 This attribute allow us to set a **keyboard shortcut** combination associated with the browser that we use. See each [browser’s shortcut on Wikipedia](https://en.wikipedia.org/wiki/Access_key) for a reference. **Bootstrap** use it as a feature of their [v.5 documentation](https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements). See [how they integrated it](https://i.imgur.com/ysKvUeF.png).
 
-```
+```css
 *[accesskey] {
     position: relative;
 }
@@ -112,7 +112,7 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 
 ### At root
 
-```
+```css
 @at-root #{&} { … }
 ```
 * https://sass-lang.com/documentation/at-rules/at-root
@@ -120,7 +120,7 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 
 ### At media queries
 
-```
+```css
 // Responsive breakpoint values based on Bootstrap Grid
 @media screen (min-width: 320px) { … } // mobile phone first but including ALL other screen devices
 @media only screen and (max-width: 575px) { … } // mobile phone only (excluding giant phones in landscape orientation)
@@ -161,7 +161,7 @@ To generate a `<br>` effect within a `content` string you need :
 1. Set `white-space: pre;`.
 2. Use the escaping character `\A` as a break line character.
 
-```
+```css
 .css-text:after {
     content: 'First row \A second row';
     white-space: pre;
@@ -172,7 +172,7 @@ To generate a `<br>` effect within a `content` string you need :
 
 The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to pointer events
 
-```
+```css
 .disabled,
 *[disabled] {
     pointer-events: none;
@@ -181,13 +181,13 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 ```
 
 
-### Quotation marks for latin characters
+### Quotation marks for latin characters (_Sass lines_)
 
 > _The language pseudo selector_ [`:lang`](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang) _is very useful for styling multi-lingual websites. It takkle the two first characters set in the parent HTML attribute (or meta) `lang` anywhere in the DOM structure. If any it reads all up to the (HTML5 required)_ `<html lang="fr-CA">` _declaration. The best of all, we don't need to replicate the DOM structure within our CSS alowing for a much cleaner stylesheet code._
 
 French and Spanish commonly use a different set opening/closing character for quotation marks: ` «&nbsp; `…` &nbsp;» ` instead of ` “ `…` ” `.
 
-```
+```sass
 q {
 	&:before {
 		content: '\201c';
@@ -212,7 +212,7 @@ q {
 
 * https://css-tricks.com/snippets/css/css-box-shadow/
 
-```
+```css
 * {
     box-shadow:   x  y  blurRadius  spreadRadius  hexColor;
     text-shadow:  x  y  blurRadius  hexColor;
@@ -223,7 +223,7 @@ q {
 
 This is very useful on tight `<thead>` layout where you can't trunkate titles. Simply aligning them vertically saves you so much space on a row!
 
-```
+```css
 writing-mode: vertical-lr;
 
 // default is
@@ -231,11 +231,11 @@ writing-mode: initial;
 ```
 
 
-### Triangle shapes
+### Triangle shapes (_Sass lines_)
 
 * https://css-tricks.com/the-shapes-of-css/
 
-```
+```sass
 // var
 $cssTriangleDimension: 100px;
 
@@ -281,9 +281,9 @@ $cssTriangleDimension: 100px;
 ```
 
 
-### Remove glowing on clicked controls in Chrome (and Webkit)
+### Remove glowing on clicked controls in Chrome and Webkit (_Sass lines_)
 
-```
+```sass
 a,
 button {
     &:focus {
@@ -302,15 +302,8 @@ To assign background colors SVGs use the `fill` property. This is supported for 
 
 This works for inline SVG and JavaScript injected SVGs. **But NOT for CSS** ~{ background-image: url(*.svg) }~
 
-```
-svg.icon {
-	background-color: transparent;
-	//
-	path {
-		fill: Red;
-	}
-	.any {
-		fill: transparent;
-	}
-}
+```css
+svg.icon { background-color: transparent; }
+svg.icon path { fill: Red; }
+svg.icon .any { fill: transparent; }
 ```
