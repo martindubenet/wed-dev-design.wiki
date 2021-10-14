@@ -1,14 +1,5 @@
 &#91;&nbsp; [Bootstrap v.4.4](/martindubenet/wed-dev/wiki/css-%E2%80%A2-Bootstrap-4.4) &nbsp;&#93;&#91;&nbsp; [Bootstrap v.5](https://github.com/martindubenet/wed-dev/wiki/css-%E2%80%A2-Bootstrap-5) &nbsp;&#93;&#91;&nbsp; _Grid &amp; Breakpoints_ &nbsp;&#93;
 
-## CDN for Grid only
-
-Default compiled Bootstrap Grid (v.5.1.1) available from CDN ready to be copy/pasted within your HTML `<head>`:
-
-```html
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap-grid.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
-```
-
-&nbsp;
 
 ## Breakpoints (_default values_)
 
@@ -57,3 +48,14 @@ It does create a bigger file to load but extending Bootstrap variables and mixin
 
 * `.example { @extend .row !optional; }`
 * `.example { @extend .col !optional; }`
+
+
+&nbsp;
+
+## CDN for Grid only
+
+Default compiled Bootstrap Grid (v.5.1.1) available from CDN ready to be copy/pasted within your HTML `<head>`:
+
+```html
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap-grid.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+```
