@@ -22,7 +22,7 @@ https://sass-lang.com/documentation/cli/migrator
 
 ### Importing via new module
 
-```
+```sass
 @use '_variables.scss';
 @use 'buttons' as *; // the star removes any namespace
 @use 'forms' as f;
@@ -40,7 +40,7 @@ Using this declaration is highly recommended as it is a counter part of using th
 
 
 
-<p>&nbsp;</p>
+&nbsp;
 
 ## Useful functions reminder
 
@@ -72,7 +72,9 @@ Using this declaration is highly recommended as it is a counter part of using th
 | [To lower case](https://sass-lang.com/documentation/modules/string#to-lower-case) | `to-lower-case($example)` | `string.to-lower-case($example)` |
 | [Unique ID](https://sass-lang.com/documentation/modules/string#unique-id) | `unique-id()` | `string.unique-id()` |
 
-<p>&nbsp;</p>
+
+
+&nbsp;
 
 # BEM my SCSS
 
@@ -80,27 +82,31 @@ How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SAS
 
 ### HTML
 
-    <p class="main-style">Main style example</p>
-    <p class="main-style--variant-style">Variant style example</p>
-    <div class="main-style">
-        <p class="main-style__child-style">Child within main style example</p>
-    </div>
+```html
+<p class="main-style">Main style example</p>
+<p class="main-style--variant-style">Variant style example</p>
+<div class="main-style">
+    <p class="main-style__child-style">Child within main style example</p>
+</div>
+```
 
 ### How does it translate in SASS.scss
 
-    .main-style {
-        color: gray;
-        //
-        &--variant-style {
-            color: orange;
-        }
-        &__child-style {
-            color: blue;
-        }
+```sass
+.main-style {
+    color: gray;
+    //
+    &--variant-style {
+        color: orange;
     }
+    &__child-style {
+        color: blue;
+    }
+}
+```
 
 
-<p>&nbsp;</p>
+&nbsp;
 
 # Use interpolation to parse variables
 
@@ -108,7 +114,7 @@ How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SAS
 
 ## To parse a [quoted string](https://sass-lang.com/documentation/interpolation#quoted-strings)
 
-```
+```sass
 $img-path-to-assets: '../img';
 background-image: url(#{$img-path-to-assets}/logo.png)
 ```
@@ -147,13 +153,13 @@ background-image: url(#{$img-path-to-assets}/logo.png)
     }
 
 
-<p>&nbsp;</p>
+&nbsp;
 
 # Looping through an array with `@each`
 
 This loop is to assign any color from Bootstrap Theme to a custom call
 
-```
+```sass
 @each $themeColor, $value in $theme-colors {
     .link-hover--#{$themeColor} {
         @include hover-focus(){
@@ -163,13 +169,14 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 }
 ```
 
-<p>&nbsp;</p>
+
+&nbsp;
 
 # Useful mixins
 
 ### Animated transition with ease
 
-```
+```sass
 @mixin anim ($speed: 0.3, $attr: all, $animStyle: ease) {
     $speed_s: $speed + s; //string interpolation as seconds
     //
@@ -181,7 +188,8 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 ```
 
 ### Background size with vendor prefix
-```
+
+```sass
 @mixin bg-size ($value: 100%) {
     -webkit-background-size: $value;
     -moz-background-size: $value;
@@ -192,7 +200,7 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 
 ### CSS arrows
 
-```
+```sass
 @mixin arrow-setup ($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
     display: inline-block;
     width: $size;
@@ -221,7 +229,7 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 
 ### Background « Barber style » stripped gradient
 
-```
+```sass
 @mixin backgroundStriped ($color1: transparent, $color2: rgba(255, 255, 255, 0.25)) {
     background-image: repeating-linear-gradient(-45deg, $color1 0rem, $color1 1.5rem, $color2 1.5rem, $color2 3rem);
 }
@@ -229,7 +237,7 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 
 ### Dimensions shorthand
 
-```
+```sass
 @mixin dimensions ($width: 1px, $height: 1px ) {
     width: $width;
     height: $height;
@@ -240,7 +248,7 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 
 Original post : [« _SASS function loop for headings h1, h2, h3, h4, h5, h6_ » by Alex](https://guwii.com/bytes/sass-function-loop-headings-h1h2h3h4h5h6/)
 
-```
+```sass
 @function headingTags ($from: 1, $to: 6) {
     @if $from == $to {
         @return 'h#{$from}';
@@ -252,7 +260,7 @@ Original post : [« _SASS function loop for headings h1, h2, h3, h4, h5, h6_ » 
 ```
 
 Usage
-```
+```sass
 #{headings(1,6)} {
     color: white;
 }
@@ -264,11 +272,22 @@ Clean fallback (not a hack) for IE (previous to Edge) browsers
 
 Kendo script adds a class to identify the browsers on the html tag : `<html class="k-ie k-ie11">`. This mixins rely on that browser detection script.
 
-```
+```sass
 @mixin cssVar_ie_fallback($css_property, $default_value, $ie_value: $default_value) {
     #{$css_property}: $default_value;
     html.k-ie & {
         #{$css_property}: $ie_value;
+    }
+}
+```
+
+### Responsive media queries
+
+```sass
+// media queries
+@mixin responsive_media($attr: min-width, $breakpoint: 320px) {
+    @media screen and ($attr: $breakpoint) {
+        @content;
     }
 }
 ```
@@ -279,7 +298,7 @@ Style input's placeholders to make it look different when not filled. Expending 
 
 > Author: www.stackoverflow.com/questions/20773665/fail-to-change-placeholder-color-with-bootstrap-3
 
-```
+```sass
 @mixin placeholder_fontStyleColor ($style: normal, $color: #ccc) {
     // Old Safari and Chrome
     &::-webkit-input-placeholder {
@@ -316,7 +335,7 @@ Style input's placeholders to make it look different when not filled. Expending 
 * Default ratio is 16:9 but can be set to whatever required.
 * Requirement: Can only contain ONE of either <img>, <iframe>, <object> or <video> tags and nothing else.
 
-```
+```sass
 @mixin fixedRatio_toChild ( $ratioX: 16, $ratioY: 9, $framePadding: 0 ) {
     position: relative;
     display: flex;
@@ -362,7 +381,7 @@ Style input's placeholders to make it look different when not filled. Expending 
 
 Use Text Shadow as wrapping border around text
 
-```
+```sass
 @mixin textShadow_asBorder ($borderCorlor: black ) {
     text-shadow: -1px -1px 0 $borderCorlor, 1px -1px 0 $borderCorlor, -1px 1px 0 $borderCorlor, 1px 1px 0 $borderCorlor;
 }
@@ -384,7 +403,7 @@ Dart Sass CLI command lines :
 * [`--watch`](https://sass-lang.com/documentation/cli/dart-sass#watch) tells Sass to keep on re-compiling CSS files everytime the OS detects that you **save a changed file**.
 
 ### package.json
-```
+```json
 {
   "name": "myTheme",
   "version": "1.0.0",
