@@ -1,5 +1,9 @@
-> _[LibSASS](https://sass-lang.com/blog/libsass-is-deprecated) is now depricated in favor of [Dart Sass](https://sass-lang.com/dart-sass)._
-
+> _[LibSASS](https://sass-lang.com/blog/libsass-is-deprecated) is now depricated in favor of [Dart Sass](https://sass-lang.com/dart-sass).<br>Run [`npm i dart-sass --save-dev`](https://www.npmjs.com/package/dart-sass)_
+```json
+  "devDependencies": {
+    "sass": "^1.42.1"
+  },
+```
 ----
 
 | preprocessor | prefix | mixin declaration | mixin usage |
@@ -396,7 +400,7 @@ My stylesheet repositories :
 * myTheme/**src/sass**/myTheme.scss
 * myTheme/**package.json**
 
-Dart Sass CLI command lines : 
+### Dart Sass CLI command lines : 
 * [`--embed-sources`](https://sass-lang.com/documentation/cli/dart-sass#embed-sources) tells Sass to generate the «`*.css.map`» file that allow the browsers web inspecters to traceback the lines numbers.
 * [`--quiet`](https://sass-lang.com/documentation/cli/dart-sass#quiet) tells Sass not to emit any warnings.
 * [`--style=compressed`](https://sass-lang.com/documentation/cli/dart-sass#style) tells Sass to minify when exported as css file.
