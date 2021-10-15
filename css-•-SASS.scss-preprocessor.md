@@ -288,10 +288,19 @@ Kendo script adds a class to identify the browsers on the html tag : `<html clas
 ### Responsive media queries
 
 ```sass
-// media queries
-@mixin responsive_media($attr: min-width, $breakpoint: 320px) {
-    @media screen and ($attr: $breakpoint) {
-        @content;
+/**
+ * Responsive media queries
+ * `@include responsive_media(min-width, 1200px, false)`
+ */
+@mixin responsive_media( $attr: min-width, $breakpoint: 320px, $mediaPrint: false ) {
+    @if $mediaPrint {
+        @media print and ($attr: $breakpoint) {
+            @content;
+        }
+    } @else {
+        @media screen and ($attr: $breakpoint) {
+            @content;
+        }
     }
 }
 ```
