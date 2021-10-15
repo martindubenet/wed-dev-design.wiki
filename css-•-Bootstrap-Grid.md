@@ -44,6 +44,27 @@ It does create a bigger file to load but extending Bootstrap variables and mixin
 | @include media-breakpoint-**down**(sm) { … } | @media (**max**-width: 575.9px) { … } | 
 | @include media-breakpoint-**only**(sm) { … } | @media (min-width: 576px) **and** (max-width: 767.9px) { … } |
 
+```sass
+// bootstrap v.5
+.example {
+    @include media-breakpoint-down(sm) {
+        @include make-col(12);
+    }
+    @include media-breakpoint-up(sm) {
+        @include make-col(6);
+    }
+}
+// bootstrap v.4
+.example {
+    @include media-breakpoint-down(sm) {
+        @include make-col(12);
+    }
+    @include media-breakpoint-up(sm) {
+        @include make-col(6);
+    }
+}
+```
+
 ### Extending class
 
 * `.example { @extend .row !optional; }`
