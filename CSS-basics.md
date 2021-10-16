@@ -73,7 +73,8 @@ text-transform: none;
 
 ### Flex display
 
-* [_A Complete Guide to Flexbox_](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) from css-tricks,
+> CSS-Tricks [_Complete Guide to Flexbox_](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) is a must read.
+
 * [_Flex cheatsheet_](https://yoksel.github.io/flex-cheatsheet/) from yoksel.github.
 
 | Term | Description |
@@ -87,7 +88,7 @@ text-transform: none;
 
 ### Grids
 
-The new [`fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) is pretty useful for creating grids via _grid_ property.
+> CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/complete-guide-grid/) is an other must read for this subject. Also they have an [introduction to `fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) that is pretty useful for creating grids via _grid_ property.
 
 ```css
 .container-example {
