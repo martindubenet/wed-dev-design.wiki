@@ -95,9 +95,10 @@ text-transform: none;
     display: grid;
     grid-column-gap: 1rem;
     grid-template-columns: [title] 50% [definition] 50%;
-    /* responsive: above photo size */
+    /* Responsive: above photo size */
     @media (min-width: 480px) {
         grid-template-columns: [title] 30rem [definition] auto;
+    }
 }
 ```
 ```html
