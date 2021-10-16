@@ -95,7 +95,8 @@ text-transform: none;
     display: grid;
     grid-column-gap: 1rem;
     grid-template-columns: [title] 50% [definition] 50%;
-    /* Responsive: above photo size */
+
+    /* Responsive for above phone size (optional) */
     @media (min-width: 480px) {
         grid-template-columns: [title] 30rem [definition] auto;
     }
@@ -202,7 +203,7 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
     cursor: auto;
 }
 ```
-
+\
 
 ### Quotation marks for latin characters (_Sass lines_)
 
