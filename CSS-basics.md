@@ -85,6 +85,18 @@ text-transform: none;
 | `align-self: flex-end;` | Sets a specific item to an distinct position at the bottom where the others are somewhere else.
 
 
+### Grids
+
+The new [`fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) is pretty useful for creating grids via _grid_ property.
+
+```css
+.container-example {
+  display: grid;
+  grid-template-columns: 250px repeat(12, 1fr);
+  grid-column-gap: 10px;
+}
+```
+
 ### Accesskey attribute layout
 
 This attribute allow us to set a **keyboard shortcut** combination associated with the browser that we use. See each [browser’s shortcut on Wikipedia](https://en.wikipedia.org/wiki/Access_key) for a reference. **Bootstrap** use it as a feature of their [v.5 documentation](https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements). See [how they integrated it](https://i.imgur.com/ysKvUeF.png).
