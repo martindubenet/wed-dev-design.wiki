@@ -102,7 +102,8 @@ text-transform: none;
     }
 }
 /* reset margins of dt and dd */
-dl.display-grig dt+dd, dl.display-grig dd+dt { margin-top:0; } dl.display-grig dd { margin-bottom:0; margin-left:0; }
+dl.display-grig dt+dd, dl.display-grig dd+dt { margin-top:0; }
+dl.display-grig dd { margin-bottom:0; margin-left:0; }
 ```
 ```html
 <dl class="display-grid">
