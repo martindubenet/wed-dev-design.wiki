@@ -91,11 +91,20 @@ text-transform: none;
 > CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/complete-guide-grid/) is an other must read for this subject. Also they have an [introduction to `fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) that is pretty useful for creating grids via _grid_ property.
 
 ```css
-.container-example {
-  display: grid;
-  grid-template-columns: 250px repeat(12, 1fr);
-  grid-column-gap: 10px;
+.display-grid {
+    display: grid;
+    grid-column-gap: 1rem;
+    grid-template-columns: [title] 50% [definition] 50%;
+    /* responsive: above photo size */
+    @media (min-width: 480px) {
+        grid-template-columns: [title] 30rem [definition] auto;
 }
+```
+```html
+<dl class="display-grid">
+    <dt>Label</dt>
+    <dd>Value</dd>
+</dl>
 ```
 
 ### Accesskey attribute layout
