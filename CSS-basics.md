@@ -93,14 +93,16 @@ text-transform: none;
 ```css
 .display-grid {
     display: grid;
+    grid-row-gap: 1rem;
     grid-column-gap: 1rem;
     grid-template-columns: [title] 50% [definition] 50%;
-
     /* Responsive for above phone size (optional) */
     @media (min-width: 480px) {
         grid-template-columns: [title] 30rem [definition] auto;
     }
 }
+/* reset margins of dt and dd */
+dl.display-grig dt+dd, dl.display-grig dd+dt { margin-top:0; } dl.display-grig dd { margin-bottom:0; margin-left:0; }
 ```
 ```html
 <dl class="display-grid">
