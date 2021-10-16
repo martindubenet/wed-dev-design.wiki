@@ -1,6 +1,6 @@
 > _Usefull and valid HTML markup that should be used more often_
 
-<p>&nbsp;</p>
+&nbsp;
 
 ## Valid anchors and controllers without an `href` attribute
 
@@ -29,7 +29,7 @@ a[role="button"][tabindex="0"][aria-pressed="false"]:not(.btn) {
 ```
 
 
-<p>&nbsp;</p>
+&nbsp;
 
 ## `tabindex`
 
@@ -39,7 +39,7 @@ The tabindex attribute allow a manipulation of the **focus** on DOM elements usi
 1. Mozilla Developers ➥ Global attribute : [tabindex](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/tabindex)
 
 
-<p>&nbsp;</p>
+&nbsp;
 
 ## `accesskey`
 
@@ -49,9 +49,10 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 
 ![How Bootstrap layed out `accesskey` instructions for their users](https://i.imgur.com/ysKvUeF.png)
 
-<p>&nbsp;</p>
 
-# Vanilla markup ready for copy/pasting
+&nbsp;
+
+## Vanilla markup ready for copy/pasting
 
 ### Tables data grids
 
@@ -80,3 +81,20 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
     </tbody>
 </table>
 ```
+
+
+&nbsp;
+
+## References
+
+* [Dive Into HTML5](http://diveintohtml5.info/)
+* 1idweb Sandboxes
+   * [type-html5](http://1idweb.com/doc/sandbox/type-html5.php)
+   * [type-xhtml-trans](http://1idweb.com/doc/sandbox/type-xhtml-trans.html)
+   * [type-html4](https://1idweb.com/doc/sandbox/type-html4.shtml)
+   * [email-XHTML](https://1idweb.com/doc/sandbox/email-XHTML.html)
+
+
+&nbsp;
+
+&nbsp;
