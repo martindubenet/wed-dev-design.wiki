@@ -151,6 +151,7 @@ From top menu bar: File > Preferences > Settings
 1. [Emmet Live](https://marketplace.visualstudio.com/items?itemName=ysemeniuk.emmet-live) : Expand your [_Emmet abbreviation_](https://docs.emmet.io/abbreviations/) dynamically while typing. Trigger it using `[F1]` > `Emmet Live`.
 1. [Formatting Toggle](https://marketplace.visualstudio.com/items?itemName=tombonnike.vscode-status-bar-format-toggle)
 1. [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple) : Directly _Open_, _Edit_ and _Save_ files live on the server.
+1. [Remote SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) by Microsoft : Open any folder on a remote machine using SSH and take advantage of VS Code's full feature set.
 1. [gettext](https://marketplace.visualstudio.com/items?itemName=mrorz.language-gettext) : Adds syntax highlight to `.po`, `.pot` and `.potx` files.
 1. [HEX-to-RGBA](https://marketplace.visualstudio.com/items?itemName=dakshmiglani.hex-to-rgba) : Allows designers to easily convert selected Hex Code to RGBA on VSCode.
 1. [Highlight Matching Tag](https://marketplace.visualstudio.com/items?itemName=vincaslt.highlight-matching-tag)
