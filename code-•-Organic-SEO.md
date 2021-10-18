@@ -22,6 +22,13 @@ Most content is shared to Facebook as a URL, so it's important that you mark up 
 
 * https://ogp.me/
 
+| tag | required or not | html | specifications
+| :--- | :---: | :--- | :--- 
+| **Title** | Y👍 | `<meta property="og:title" content="The Title" />` |
+| **Image** | Y👍 | `<meta property="og:image" content="https://domain.com/post/featured-image.jpg" />` |
+| **Type** | Y👍 | `<meta property="og:type" content="product.wine" />` |
+| **URL** | Y👍 | `<meta property="og:url" content="https://www.vignoble-leblanc.ca/bouteilles-de-vin/pas-complique/" />` |
+
 ### W3C metas
 
 | tag | seo value | html | usage | specifications
