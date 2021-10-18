@@ -1,22 +1,28 @@
-## Rich snippets &amp; Schemas
-
-### Testing Tools
+## Testing Tools
 
 1. Facebook’s _Open Graph Protocol_ [Sharing Debugger](https://developers.facebook.com/tools/debug/)
 1. Google Search’s [Structured Data debugger](https://search.google.com/structured-data/testing-tool/u/0/)
 
-### _Schema_ for Search Engines
+
+
+&nbsp;
+
+## _Schema_ for Search Engines
 
 * https://schema.org/
 
-#### [Understand how structured data works](https://developers.google.com/search/docs/guides/intro-structured-data)
+### [Understand how structured data works](https://developers.google.com/search/docs/guides/intro-structured-data)
 
 Google’s, Bing’s and other bots looks for structured data that it finds on webpages to understand the content of that page, as well as to gather information about the web and the world in general.
 
 1. [Google Search Galleries](https://developers.google.com/search/docs/guides/search-gallery) for top search results.
 1. [Register your domain](https://search.google.com/search-console/welcome) on Google Search Console.
 
-### Facebook’s _Open Graph Protocol_ (`og`) meta tags
+
+
+&nbsp;
+
+## Facebook’s _Open Graph Protocol_ (`og`) meta tags
 
 Most content is shared to Facebook as a URL, so it's important that you mark up your website with Open Graph tags to take control over how your content appears on Facebook.
 
@@ -32,7 +38,13 @@ Most content is shared to Facebook as a URL, so it's important that you mark up 
 | **Type** | N👎 | `<meta property="og:type" content="product.wine" />` |
 | **URL** | N👎 | `<meta property="og:url" content="https://www.vignoble-leblanc.ca/bouteilles-de-vin/pas-complique/" />` | Useful if your content is duplicated accros your sitemap.
 
-### W3C metas
+
+
+&nbsp;
+
+## W3C metas
+
+> _Basics HTML requirements for WCAG._
 
 | tag | seo value | html | usage | specifications
 | :---: | :---: | :--- | :--- | :---
