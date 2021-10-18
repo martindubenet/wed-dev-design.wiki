@@ -16,14 +16,14 @@
 }
 
 /* Then applying it */
-selector {
+.selector {
   color: var(--value);
   background: var(--value) url(image.png) center center;
 }
 ```
 
 
-<p>&nbsp;</p>
+&nbsp;
 
 ## Utility classes
 
@@ -148,12 +148,22 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 }
 ```
 
-### At root
+### At root rule (_sass_)
 
-```css
-@at-root #{&} { … }
+> _This rule causes everything within it to be interpolated at the root of the document instead of using the normal nesting. We can NOT nest multiple an `@at-rule [Reference](https://sass-lang.com/documentation/at-rules/at-root)_
+
+```scss
+/* scss */
+.selector {
+  @at-root .parent #{&} { … }
+  @at-root .sibling#{&} { … }
+  @at-root #{&} .child { … }
+}
+/* compiled css */
+.parent .selector { … }
+.selector.sibling { … }
+.selector .child { … }
 ```
-* https://sass-lang.com/documentation/at-rules/at-root
 
 
 ### At media queries
@@ -200,7 +210,7 @@ To generate a `<br>` effect within a `content` string you need :
 2. Use the escaping character `\A` as a break line character.
 
 ```css
-.css-text:after {
+.selector:after {
     content: 'First row \A second row';
     white-space: pre;
 }
@@ -251,7 +261,7 @@ q {
 * https://css-tricks.com/snippets/css/css-box-shadow/
 
 ```css
-* {
+.selector {
     box-shadow:   x  y  blurRadius  spreadRadius  hexColor;
     text-shadow:  x  y  blurRadius  hexColor;
 }
@@ -328,6 +338,9 @@ button {
         outline: none;
     }
 }
+```
+```css
+a:focus, button:focus { outline: none; }
 ```
 
 
