@@ -2,17 +2,26 @@
 
 ![CSS lexicon](https://i.imgur.com/34J0msJ.png)
 
+## CSS variables `var()`
 > _Since [**Dart Sass** compiler is the standard](https://sass-lang.com/documentation/breaking-changes/css-vars), interpolation is required for parsing Sass variables as CSS `var()`_
 
+
+&nbsp;
+
 ```css
+/* First declaring the var */
 :root {
-  --value: #FEFEFE;      /* css */
-  --value: #{$sass_var}; /* scss */
+  --value: #FEFEFE;      /* example.css */
+  --value: #{$sass_var}; /* example.scss */
 }
+
+/* Then applying it */
 selector {
-  property: var(--value);
+  color: var(--value);
+  background: var(--value) url(image.png) center center;
 }
 ```
+
 
 <p>&nbsp;</p>
 
