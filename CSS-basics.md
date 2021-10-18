@@ -148,7 +148,7 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 }
 ```
 
-### At root rule (_sass_)
+### At root rule ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
 > _This rule causes everything within it to be interpolated at the root of the document instead of using the normal nesting. We can NOT nest multiple an `@at-rule [Reference](https://sass-lang.com/documentation/at-rules/at-root)_
 
@@ -229,7 +229,7 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 ```
 \
 
-### Quotation marks for latin characters (_Sass lines_)
+### Quotation marks for latin characters ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
 > _The language pseudo selector_ [`:lang`](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang) _is very useful for styling multi-lingual websites. It takkle the two first characters set in the parent HTML attribute (or meta) `lang` anywhere in the DOM structure. If any it reads all up to the (HTML5 required)_ `<html lang="fr-CA">` _declaration. The best of all, we don't need to replicate the DOM structure within our CSS alowing for a much cleaner stylesheet code._
 
@@ -279,7 +279,7 @@ writing-mode: initial;
 ```
 
 
-### Triangle shapes (_Sass lines_)
+### Triangle shapes ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
 * https://css-tricks.com/the-shapes-of-css/
 
@@ -329,7 +329,7 @@ $cssTriangleDimension: 100px;
 ```
 
 
-### Remove glowing on clicked controls in Chrome and Webkit (_Sass lines_)
+### Remove glowing on clicked controls in Chrome and Webkit ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
 ```sass
 a,
