@@ -1,8 +1,16 @@
+## Dart (~libSass~)
 > _[LibSASS](https://sass-lang.com/blog/libsass-is-deprecated) is now depricated in favor of [Dart Sass](https://sass-lang.com/dart-sass).<br>Run [`npm i dart-sass --save-dev`](https://www.npmjs.com/package/dart-sass)_
 ```json
   "devDependencies": {
     "sass": "^1.42.1"
   },
+```
+> _Since _Dart_ compiler is the standard [interpolation is required](https://sass-lang.com/documentation/breaking-changes/css-vars) for parsing Sass variables as CSS `var()`_
+```sass
+:root {
+  --value: #FEFEFE;      /* example.css */
+  --value: #{$sass_var}; /* example.scss */
+}
 ```
 ----
 
@@ -123,38 +131,26 @@ $img-path-to-assets: '../img';
 background-image: url(#{$img-path-to-assets}/logo.png)
 ```
 
-## At Root interpolation
+## At Root rule interpolation
 
-« @at-root » to combine a unique class to different HTML tags at the same time.
-
-### Distinctive HTML tags examples
+> _This rule causes everything within it to be interpolated at the root of the document instead of using the normal nesting. We can NOT nest multiple an `@at-rule [Reference](https://sass-lang.com/documentation/at-rules/at-root)_
 
 **SCSS vs CSS**
+```css
+.selector {                          .selector {
+    background: gray;                      background: gray;
+    //                                }
+    @at-root .parent #{&} {           .selector .thisClass { 
+        background: blue;                  background: blue;
+    }                                 }
+    @at-root .sibling#{&} {           .sibling.selector {
+        background: green;                 background: green;
+    }                                 }
+    @at-root #{&} .child {            .selector .child {
+        background: red;                   background: red;
+    }                                 }
+}
 
-    .thisClass {                          .thisClass {
-        background: gray;                      background: gray;
-        //                                }
-        @at-root a#{&} {                  a.thisClass { 
-            background: blue;                  background: blue;
-        }                                 }
-        @at-root div#{&} {                div.thisClass {
-            background: black;                 background: black;
-        }                                 }
-    }
-
-### Different contexts
-
-**SCSS vs CSS**
-
-    a {                                   a {
-        text-decoration: underline;           text-decoration: underline;
-        //                                }
-        @at-root header #{&},             header a,
-        @at-root footer #{&},             footer a,
-        @at-root .teaser #{&} {           .teaser a {
-            text-decoration: none;            text-decoration: none;
-        }                                 }
-    }
 
 
 &nbsp;
