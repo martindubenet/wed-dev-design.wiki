@@ -32,7 +32,7 @@ Most content is shared to Facebook as a URL, so it's important that you mark up 
 
 | tag | required or not | html | specifications
 | :--- | :---: | :--- | :--- 
-| **App Id** | Y👍 | `fb:app_id` |
+| **app_id** | Y👍 | `<meta property="fb:app_id" content="395450240451647" />` | You needs to register (1st) as a developer, then (2nd) your site's domain as one of your apps. Only then you will find the `app_id` key in [your apps landing page](https://developers.facebook.com/apps/). 
 | **Title** | Y👍 | `<meta property="og:title" content="The Title" />` |
 | **Image** | Y👍 | `<meta property="og:image" content="https://domain.com/post/featured-image.jpg" />` | [Minimum required is 1200x600](https://developers.facebook.com/docs/sharing/webmasters/images/)
 | **Type** | N👎 | `<meta property="og:type" content="product.wine" />` |
