@@ -36,7 +36,7 @@ Most content is shared to Facebook as a URL, so it's important that you mark up 
 | **Title** | Y👍 | `<meta property="og:title" content="The Title" />` |
 | **Image** | Y👍 | `<meta property="og:image" content="https://domain.com/post/featured-image.jpg" />` | [Minimum required is 1200x600](https://developers.facebook.com/docs/sharing/webmasters/images/)
 | **Type** | N👎 | `<meta property="og:type" content="product.wine" />` |
-| **URL** | N👎 | `<meta property="og:url" content="https://www.vignoble-leblanc.ca/bouteilles-de-vin/pas-complique/" />` | Useful if your content is duplicated accros your sitemap.
+| **URL** | N👎 | `<meta property="og:url" content="https://www.vignoble-leblanc.ca/bouteilles-de-vin/pas-complique/" />` | Like the `rel` attribute for SEO this is seful if your content is duplicated accros your sitemap.
 
 
 
