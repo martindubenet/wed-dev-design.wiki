@@ -2,7 +2,7 @@
 
 ### Testing Tools
 
-1. Facebook’s [Open Graph Protocol debugger](https://developers.facebook.com/tools/debug/)
+1. Facebook’s _Open Graph Protocol_ [Sharing Debugger](https://developers.facebook.com/tools/debug/)
 1. Google Search’s [Structured Data debugger](https://search.google.com/structured-data/testing-tool/u/0/)
 
 ### _Schema_ for Search Engines
@@ -21,13 +21,16 @@ Google’s, Bing’s and other bots looks for structured data that it finds on w
 Most content is shared to Facebook as a URL, so it's important that you mark up your website with Open Graph tags to take control over how your content appears on Facebook.
 
 * https://ogp.me/
+* https://developers.facebook.com/docs/sharing/webmasters/getting-started/basic-link
+* [Facebook Bot](https://developers.facebook.com/docs/sharing/bot)
 
 | tag | required or not | html | specifications
 | :--- | :---: | :--- | :--- 
+| **App Id** | Y | 
 | **Title** | Y👍 | `<meta property="og:title" content="The Title" />` |
-| **Image** | Y👍 | `<meta property="og:image" content="https://domain.com/post/featured-image.jpg" />` |
-| **Type** | Y👍 | `<meta property="og:type" content="product.wine" />` |
-| **URL** | Y👍 | `<meta property="og:url" content="https://www.vignoble-leblanc.ca/bouteilles-de-vin/pas-complique/" />` |
+| **Image** | Y👍 | `<meta property="og:image" content="https://domain.com/post/featured-image.jpg" />` | [Minimum required is 1200x600](https://developers.facebook.com/docs/sharing/webmasters/images/)
+| **Type** | N👎 | `<meta property="og:type" content="product.wine" />` |
+| **URL** | N👎 | `<meta property="og:url" content="https://www.vignoble-leblanc.ca/bouteilles-de-vin/pas-complique/" />` |
 
 ### W3C metas
 
@@ -37,7 +40,9 @@ Most content is shared to Facebook as a URL, so it's important that you mark up 
 | Images **Alternative** attribute | ★★★★★ | `<img alt="…">` | _Describe for blind reader bots what the image is about. This attributes is the **best return on investement** (ROI) to get proper ranking in search results._ | …
 | **Keywords** tag | ★☆☆☆☆ | `<meta name="keywords" content="keyword1, keyword2">` | _A register of important terms used on the page_ | Each term must be seperated by a comma. Words with Latin accented characters (_French, Spanish, etc._) must be encoded in html format to make sure that they don't get transformed when saved within a database.
 
-<p>&nbsp;</p>
+
+
+&nbsp;
 
 ## HTML semantics
 
@@ -49,7 +54,7 @@ Most content is shared to Facebook as a URL, so it's important that you mark up 
 
 
 
-<p>&nbsp;</p>
+&nbsp;
 
 ## `rel` attributes for SEO
 
