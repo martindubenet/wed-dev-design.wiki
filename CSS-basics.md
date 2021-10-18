@@ -2,15 +2,17 @@
 
 ![CSS lexicon](https://i.imgur.com/34J0msJ.png)
 
+> _Since [**Dart Sass** compiler is the standard](https://sass-lang.com/documentation/breaking-changes/css-vars), interpolation is required for parsing Sass variables as CSS `var()`_
+
 ```css
 :root {
-  --value: #FEFEFE;
+  --value: #FEFEFE;      /* css */
+  --value: #{$sass_var}; /* scss */
 }
 selector {
   property: var(--value);
 }
 ```
-
 
 <p>&nbsp;</p>
 
