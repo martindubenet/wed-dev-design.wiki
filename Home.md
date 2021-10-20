@@ -1,7 +1,6 @@
 # ![wiki tab](https://i.imgur.com/kZQieDi.png) _Web Dev &amp; Design_
-![autoportrait](https://i.imgur.com/L2Ee6L6.png)
-
-> _Welcome to my shared personnal notes. Navigate the **sidebar menu** to find all my precious documents. Search for keywords._<br>
+> ![autoportrait](https://i.imgur.com/L2Ee6L6.png)<br>
+> _Welcome to my shared personnal notes. Navigate the **sidebar menu** to find all my precious documents. Search for keywords._
 
 &nbsp;
 
