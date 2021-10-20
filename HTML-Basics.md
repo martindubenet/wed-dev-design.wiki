@@ -77,8 +77,6 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 
 ### HTML5 document
 
-This markup contains Bootstrap (5.1.3) and an image placeholder
-
 ```html
 <!DOCTYPE html>
 <html lang="en">
