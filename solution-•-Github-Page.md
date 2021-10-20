@@ -12,7 +12,7 @@ But nothing stops you from hacking this logic and using the repository to publis
 
 This will generate a new branch on your repository. Meaning from now on you will have the branch `master` and the branch `gh-pages`.
 
-> To view the landing page paste this path after your repository name in the URL of the broser: [`/blob/gh-pages/index.md`](/blob/gh-pages/index.md)
+> To view the landing page paste this path after your repository name in the URL of the broser: [`/blob/gh-pages/index.md`](/martindubenet/wed-dev-design/blob/gh-pages/index.md)
 
 
 
