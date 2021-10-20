@@ -28,6 +28,27 @@ a[role="button"][tabindex="0"][aria-pressed="false"]:not(.btn) {
 }
 ```
 
+&nbsp;
+
+## `mailto`
+
+Clicking on a `href="mailto:someone@example.com"` launch the user's default email application as set on his device and starts un new E-mail addressed to «_someone@example.com_».
+
+But we can also code other parameters using those `mailto` like in this example:
+```
+<a href="mailto:someone@example.com?cc=someoneelse@example.com, another@example.com&bcc=lastperson@theirsite.com&subject=Big%20News&body=Body-goes-here">Click to Email</a>
+```
+1. Seperators:
+   1. `?` : Required as the first seperator.
+   1. `&` : Seperates any additionnal parameter after the first one.
+   1. `, ` : Comma + white-space seperates an array of emails.
+   1. `%20` : Replace white spaces in URLs.
+1. Fields
+   1. `cc=` : **CC** (_Carbon Copy_).
+   1. `bbc=` : **BCc** (_Blind Carbon Copy_) or **CCi** in French.
+   1. `subject=` : **Subject**.
+   1. `body=` : **Email body**.
+
 
 &nbsp;
 
