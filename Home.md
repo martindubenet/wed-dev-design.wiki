@@ -5,8 +5,8 @@
 
 ## _Welcome to personnal notes regarding «Wed Dev & Design»_
 
-> Navigate the sidebar menu to find a list of all my precious documents regarding stuff that I use for my projects
-
+> ![wiki tab](https://i.imgur.com/kZQieDi.png) Navigate the sidebar menu to find a list of all my precious documents regarding stuff that I use for my projects<br>
+> ![autoportrait](https://i.imgur.com/L2Ee6L6.png)
 
 &nbsp;
 
