@@ -1,12 +1,10 @@
-Common quote characters : <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kbd title="Latin « apostrophe » character">’</kbd> &nbsp;<span title="&amp;mdash;">—</span>&nbsp; <kbd title="Mathematical double quotes for coding">"…"</kbd> _vs_ <kbd title="English double quotes">“…”</kbd> _vs_ <kbd title="French double quotes">« … »</kbd>.&nbsp; View my complete [HTML Characters cheatsheet](/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon#lexicon) for more.
-
-&nbsp;
-
 ## _Welcome to my shared personnal notes_
 
 > ![wiki tab](https://i.imgur.com/kZQieDi.png) Navigate the **sidebar menu** to find all my precious documents. Search for keywords.<br>
 > ![autoportrait](https://i.imgur.com/L2Ee6L6.png)
 
+----
+Common quote characters : <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kbd title="Latin « apostrophe » character">’</kbd> &nbsp;<span title="&amp;mdash;">—</span>&nbsp; <kbd title="Mathematical double quotes for coding">"…"</kbd> _vs_ <kbd title="English double quotes">“…”</kbd> _vs_ <kbd title="French double quotes">« … »</kbd>.&nbsp; View my complete [HTML Characters cheatsheet](/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon#lexicon) for more.
 
 &nbsp;
 
