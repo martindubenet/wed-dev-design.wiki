@@ -166,10 +166,10 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 ```
 
 
-### At media queries
+### At media queries (_for responsive break points_)
 
 ```css
-// Responsive breakpoint values based on Bootstrap Grid
+// Breakpoint values based on Bootstrap Grid
 @media screen (min-width: 320px) { … } // mobile phone first but including ALL other screen devices
 @media only screen and (max-width: 575px) { … } // mobile phone only (excluding giant phones in landscape orientation)
 @media screen (min-width: 576px) { … } // mobile tablets and others
