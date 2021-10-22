@@ -21,6 +21,13 @@ npm -v
 1. Yarn is a superset of _NPM_ that solves many problems the later has.
 1. [NPM vs Webpack](https://stackshare.io/stackups/npm-vs-webpack)
 
+## npm common parameters
+
+| parameter | title | description |
+| :--- | :--- | :---
+| `--save`  | Save this dependancy | _This package is core dependency for the solution. **It is required** on the server either for **build scripts** or simply for the solution to **run on the servers**._
+| `--save-dev` | Saves as development dependancy | _This package is required **for developpers work stations ONLY**. It is not required to run the solution on the server so no need to push on the servers._
+
 # Start a project
 
 This example is for a new Wordpress Theme
@@ -54,8 +61,8 @@ npm install --save-dev "{whatever}"
 
 * `npm install --save-dev bootstrap` : Install [bootstrap](https://www.npmjs.com/package/bootstrap) in my project.
 * `npm install --save-dev @fortawesome/fontawesome-free`: Install [FontAwesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free) in my project.
-* `npm install --save-dev concat` : Install [concat](https://www.npmjs.com/package/concat) in my project.
-* `npm install --save-dev node-sass` : Install [node-sass](https://www.npmjs.com/package/node-sass/v/4.11.0) globally
+* `npm install --save-dev concat` : Install [concat](https://www.npmjs.com/package/concat) in your project as a developpement dependancy.
+* `npm install --save-dev dart-sass` : Install [Dar Sasssass](https://www.npmjs.com/package/dart-sass) in your project as a developpement dependancy.
 
 ***
 
