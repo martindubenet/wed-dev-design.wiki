@@ -241,7 +241,7 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
     cursor: auto;
 }
 ```
-\
+
 
 ### Quotation marks for latin characters ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
