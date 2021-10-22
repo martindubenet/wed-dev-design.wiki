@@ -203,7 +203,7 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 
 ### Line breaks
 
-In HTML we rely on either on _white space character_ (`&nbsp;`), `<br>` or `<pre>…</pre>` tags to control rendering of text containing line breaks. But since _responsive design_ is a thing it is safer to rely on CSS to manage those special rendering requests within `@media{}` queries.
+In HTML we rely on either the _white space character_ (`&nbsp;`) or `<br>` and/or `<pre>…</pre>` tags to control rendering of text requiring controled line breaks. But since _responsive design_ is a thing it is safer to rely on CSS to manage those special rendering requests within `@media{}` queries.
 
 #### No wrap
 
