@@ -201,8 +201,20 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 * https://cloud.google.com/speech-to-text/docs/best-practices
 * http://www.moreawesomeweb.com/demos/speech_translate.html
 
+### Line breaks
 
-### Break line within CSS content
+In HTML we rely on either `<br>` or `<pre>…</pre>` tags to control rendering of text containing line breaks.
+
+#### No wrap
+
+```css
+white-space: nowrap;   /* brutal one liner */
+white-space: pre;      /* keeps tabing and/or white space. Same as HTML <pre> tag. */
+white-space: normal;   /* revert */
+```
+> _In depricated HTML formats we use to rely on the HTML tag `<nobr>…</nobr>` to force the rendering of text as a one liner like (at the risk of breaking the layout) `nowrap` does in CSS. So it makes sense to use this nomenclature as a **utility class** in your stylesheets :_ `.nobr{ white-space: nowrap; }`.
+
+#### Break line within CSS content
 
 To generate a `<br>` effect within a `content` string you need :
 
@@ -215,6 +227,8 @@ To generate a `<br>` effect within a `content` string you need :
     white-space: pre;
 }
 ```
+
+
 
 ### Disable a Click Event
 
