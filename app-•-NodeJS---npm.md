@@ -1,11 +1,19 @@
-Download [NodeJS](https://nodejs.org/en/download/)
+# NodeJS
+
+NodeJS includs _NPM_ but these are two different applications. _NPM_ is known to be the best **package management system for javascript** but it is not the only option for doing so. **Yarn**, **Webpack**
+
+**Download [NodeJS](https://nodejs.org/en/download/)**
+
+**Check your versions**
+```bash
+node -v
+npm -v
+```
 
 # npm (_Node Package Management_)
 
 * _To update to latest [npm](https://www.npmjs.com/get-npm) version :_ `npm install npm@latest -g`<br>
 * _To launch NPM in a project :_ `npm init`
-
-NodeJS includs _NPM_ but these are two different applications. _NPM_ is known to be the best **package management system for javascript** but it is not the only option for doing so. **Yarn**, **Webpack**
 
 > « _Best package management system for javascript_ », « _Open-source_ » and « _Great community_ » are the key factors why developers consider **npm**;<br>Whereas « _Most powerful bundler_ », « _Built-in dev server with livereload_ » and « _Can handle all types of assets_ » are the primary reasons why **Webpack** is favored.
 
