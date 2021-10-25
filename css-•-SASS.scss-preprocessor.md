@@ -175,6 +175,8 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 
 This is useful to replicate a common macro style accros many contexts without duplicating it everytime. Simply declare it once **ABOVE** then paste that style where you need it **later in the cascade**.
 
+> _Useful for extending Bootstrap class (ex.: `.sr-only`) within your own projet stylesheets._
+
 ```sass
 .common-style {
     font-weight: bold;
