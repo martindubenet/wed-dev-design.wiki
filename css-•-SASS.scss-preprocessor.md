@@ -169,10 +169,25 @@ This loop is to assign any color from Bootstrap Theme to a custom call
 }
 ```
 
+&nbsp;
+
+## Extending class
+
+This is useful to replicate a common macro style accros many contexts without duplicating it everytime. Simply declare it once **ABOVE** then paste that style where you need it **later in the cascade**.
+
+```sass
+.common-style {
+    font-weight: bold;
+    color: white;
+}
+.example {
+    @extend .common-style !optional;
+}
+```
 
 &nbsp;
 
-# Useful mixins
+## Useful mixins
 
 ### Animated transition with ease
 
