@@ -52,7 +52,12 @@ Most content is shared to Facebook as a URL, so it's important that you mark up 
 | Images **Alternative** attribute | ★★★★★ | `<img alt="…">` | _Describe for blind reader bots what the image is about. This attributes is the **best return on investement** (ROI) to get proper ranking in search results._ | …
 | **Keywords** tag | ★☆☆☆☆ | `<meta name="keywords" content="keyword1, keyword2">` | _A register of important terms used on the page_ | Each term must be seperated by a comma. Words with Latin accented characters (_French, Spanish, etc._) must be encoded in html format to make sure that they don't get transformed when saved within a database.
 
+## Other metas
 
+| tag | seo value | html | usage | specifications
+| :---: | :---: | :--- | :--- | :---
+| Place name | ★☆☆☆☆ | `<meta name="geo.placename" content="Saint-Anicet"/>`
+| Latitude and Longitude | ★☆☆☆☆ | `<meta name="geo.position" content="45,1412416,-74,3448606">`
 
 &nbsp;
 
