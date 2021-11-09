@@ -11,7 +11,7 @@
 | :---: | --- | --- | :---: | --- | --- |
 | ∅ | Disable Auto Add/Delete || ✅ | Double click To isolate ||
 | ∅ | Use Precise Cursors || ∅ | Use Japanese crop marks ||
-| ✅ | Show Tool Tips || ✅ | Transform pattern tiles ||
+| ∅ | Show Tool Tips || ✅ | Transform pattern tiles ||
 | ✅ | Show/Hide Rulers Across All Documents || ∅ | Scale corners ||
 | ✅ | Anti-aliased Artwork || ∅ | Scale strokes & effects ||
 | ∅ | Select Same Tint % || ✅ | Enable content aware defaults ||
