@@ -36,7 +36,7 @@ Common quote characters : <kbd title="Mathematical single quote for coding">'</k
 
 * **Angular** is a framework developed by Google for building **user interfaces (UI)**.
    * **AngularJS** is a JavaScript based framework released in 2010. We can refer to it as «_Angular version 1_».
-   * **Angular** is a TypeScript based framework. Launch in 2016 as «_Angular 2+_», contrary to the name may suggest it was a complete make-over of the previous version. This as it’s own UI library, [_Angular Material Design_](/martindubenet/wed-dev-design/wiki/solution-•-Angular-Material-Design), branched from Google’s [_Material Design_](https://material.io/design)
+   * **Angular** is a TypeScript based web framework. Launch in 2016 as «_Angular 2+_», contrary to the name may suggest it was a complete make-over of the previous version. This as it’s own UI library, [_Angular Material Design_](/martindubenet/wed-dev-design/wiki/solution-•-Angular-Material-Design), branched from Google’s [_Material Design_](https://material.io/design)
 
 * **ECMAScript 2015**, also known as «_ECMAScript 6_» (_ES6_), is the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Its class allows the developers to instantiate an object using the new operator, using an arrow function, in case it doesn’t need to use function keyword to define the function, also return keyword can be avoided to fetch the computer value.
 
@@ -47,11 +47,11 @@ Common quote characters : <kbd title="Mathematical single quote for coding">'</k
 * **MVC**† is the accronyme of «_**Modal Viewer Controller**_». This model or "pattern" is commonly used by developers for coding modern user interfaces. It provides the fundamental pieces for designing a program and/or a web application using object-oriented programming, since the different models, views, and controllers can be treated as objects and reused within an application. 
 _MVC_ was first described way back in 1979, before the "www" era when there was no concept of web applications. The architecture used today for web applications is an adaptation of the original pattern.
 
-* **React** is a JavaScript framework for building **user interfaces (UI)**.
+* **React** is a free open-sourced JavaScript framework for building **user interfaces (UI)** components. It is maintained by Facebook and a community of individual developers and companies. React is only concerned with state management and rendering that state to the DOM, so creating React applications usually requires the use of additional libraries for routing, as well as certain client-side functionality.
 
 * **TypeScript**, developped by Google, is a typed programming language that relies on NodeJS to run a build process that translate it to JavaScript.
 
-* **Vue** is a JavaScript framework developed by Facebook for building **user interfaces (UI)**. Known to have a less steep learning curve than the other two (_React_ and _Angular_), Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects.
+* **Vue** is a JavaScript framework developed Evan You in 2013 after he experienced coding with _AngularJS_ for building **user interfaces (UI)**. Known to have a **less steep learning curve** than the other two main JavaScript frameworks (_React_ and _Angular_), Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects.
 
 * **Single-Page Application (_SPA_)** is a web application or website that interacts with the user by dynamically rewriting parts of the current page with new data from the web server whithout the user noticing a reload of the entire page. The goal is faster transitions that make a better user experience (UX) by feeling faster therefore more natural.
 
