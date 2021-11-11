@@ -9,6 +9,7 @@ Common quote characters : <kbd title="Mathematical single quote for coding">'</k
 
 
 ## Lexicon
+&#91;&nbsp; _Design wording_  &nbsp;&#93;&#91;&nbsp; [Front-end development](#front-end-development-lexicon)  &nbsp;&#93;&#91;&nbsp; [Roles wording](#roles-wording)  &nbsp;&#93;&#91;&nbsp; [Agile]() &nbsp;&#93;
 
 ### Design wording
 
@@ -91,9 +92,12 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 * **Wordpress** (_for comparaison purpose_) : Owner ➥ Theme designer ➥ Webmaster ➥ 📦
 
 
-### Scrum
+### Agile
 
-Refer to the official [_Glossary of Scrum Terms_ available on Scrum.org](https://www.scrum.org/resources/scrum-glossary)
+* **Kanban** is a [lean method](https://en.wikipedia.org/wiki/Lean_software_development) to manage and improve work across human systems based on a board view. Work is pulled as capacity permits, rather than work being pushed into the process when requested. Making this method more appropriate in a make-over project where a new UX or logic is implemented in an already existing application resulting in an unstable solution during the development process.
+
+* **Scrum** is a lightweight, iterative and incremental method for developing, delivering, and sustaining complex products. It is designed to break a small teams work into goals that can be completed within **time-boxed iterations**, called «_Sprints_», no longer than one month and most commonly two weeks. Refer to the official [_Glossary of Scrum Terms_ available on Scrum.org](https://www.scrum.org/resources/scrum-glossary) for more info.
+
 
 &nbsp;
 
