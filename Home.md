@@ -33,7 +33,7 @@ Common quote characters : <kbd title="Mathematical single quote for coding">'</k
 * **UX** is the accronyme of «_**User Experience**_» which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_. It is the equivalence of [_Customer Experience_ (CX)](https://en.wikipedia.org/wiki/Customer_experience) but for the internet context.
 
 
-### Front-end development wording
+### Front-end development lexicon
 
 * **Angular** is a framework developed by Google for building **user interfaces (UI)**.
    * **AngularJS** is a JavaScript based framework released in 2010. We can refer to it as «_Angular version 1_».
