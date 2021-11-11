@@ -32,13 +32,14 @@ Common quote characters : <kbd title="Mathematical single quote for coding">'</k
 
 * **UX** is the accronyme of «_**User Experience**_» which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_. It is the equivalence of [_Customer Experience_ (CX)](https://en.wikipedia.org/wiki/Customer_experience) but for the internet context.
 
+
 ### Front-end development wording
 
 * **Angular** is a framework developed by Google for building **user interfaces (UI)**.
    * **AngularJS** is a JavaScript based framework released in 2010. We can refer to it as «_Angular version 1_».
    * **Angular** is a TypeScript based web framework. Launch in 2016 as «_Angular 2+_», contrary to the name may suggest it was a complete make-over of the previous version. This as it’s own UI library, [_Angular Material Design_](/martindubenet/wed-dev-design/wiki/solution-•-Angular-Material-Design), branched from Google’s [_Material Design_](https://material.io/design)
 
-* **ECMAScript 2015**, also known as «_ECMAScript 6_» (_ES6_), is the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Its class allows the developers to instantiate an object using the new operator, using an arrow function, in case it doesn’t need to use function keyword to define the function, also return keyword can be avoided to fetch the computer value.
+* **ES6 (_ECMAScript 6_)**, officially known as «_ECMAScript 2015_», is the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented (OOJS)_](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
 
 * **JavaScript** is a (the only) scripted language that can be executed on a user’s device. It is universally supported by all browsers on any devices, from computers to mobile phones. JavaScript evolved as frameworks (NodeJS/npm, Angular, React, VueJS, etc…) on which the modern (mobile and web) applications are executed. _TypeScript is a superset of the JavaScript language._
 
