@@ -48,6 +48,8 @@ Common quote characters : <kbd title="Mathematical single quote for coding">'</k
 * **MVC**† is the accronyme of «_**Modal Viewer Controller**_». This model or "pattern" is commonly used by developers for coding modern user interfaces. It provides the fundamental pieces for designing a program and/or a web application using object-oriented programming, since the different models, views, and controllers can be treated as objects and reused within an application. 
 _MVC_ was first described way back in 1979, before the "www" era when there was no concept of web applications. The architecture used today for web applications is an adaptation of the original pattern.
 
+* **Node** is an application designed to build JavaScript based scalable network applications. It can be executed locally on a developers workstation or remotly on a server via a task manager like _Jenkins_. It is the cornerstone of modern JavaScript libraries and frameworks.
+
 * **React** is a free open-sourced JavaScript framework for building **user interfaces (UI)** components. It is maintained by Facebook and a community of individual developers and companies. React is only concerned with state management and rendering that state to the DOM, so creating React applications usually requires the use of additional libraries for routing, as well as certain client-side functionality.
 
 * **TypeScript**, developped by Google, is a typed programming language that relies on NodeJS to run a build process that translate it to JavaScript.
