@@ -39,9 +39,11 @@ Common quote characters : <kbd title="Mathematical single quote for coding">'</k
    * **AngularJS** is a JavaScript based framework released in 2010. We can refer to it as «_Angular version 1_».
    * **Angular** is a TypeScript based web framework. Launch in 2016 as «_Angular 2+_», contrary to the name may suggest it was a complete make-over of the previous version. This as it’s own UI library, [_Angular Material Design_](/martindubenet/wed-dev-design/wiki/solution-•-Angular-Material-Design), branched from Google’s [_Material Design_](https://material.io/design)
 
+* **CSS (_Cascading Style Sheets_)** is a style sheet language used for describing the user interface (UI) of a document written in a markup language such as HTML. The CSS specifications are maintained by the World Wide Web Consortium (W3C).
+
 * **ES6 (_ECMAScript 6_)**, officially known as «_ECMAScript 2015_», is the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented (OOJS)_](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
 
-* **JavaScript** is a (the only) scripted language that can be executed on a user’s device. It is universally supported by all browsers on any devices, from computers to mobile phones. JavaScript evolved as frameworks (NodeJS/npm, Angular, React, VueJS, etc…) on which the modern (mobile and web) applications are executed. _TypeScript is a superset of the JavaScript language._
+* **JavaScript** is a (the only) scripted language that can be executed on a user’s device. It is universally supported by all browsers on any devices, from computers to mobile phones. JavaScript evolved as frameworks (NodeJS/npm, Angular, React, VueJS, etc…) on which the modern (mobile and web) applications are executed. Alongside HTML and CSS, JavaScript is one of the core technologies of the World Wide Web. (_TypeScript_ is a superset of the JavaScript language)
 
 * **jQuery**, created in 2006, is a fast, small, and feature-rich library that simplify JavaScript coding learning curve. Victim of its success with junior developers it has fallen out of favor with industry professionals. Since [ECMAScript 2015](https://www.w3schools.com/js/js_es6.asp) is supported by modern browsers, this library should be avoided as much as possible for performance concerns.
 
@@ -55,6 +57,8 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 * **TypeScript**, developped by Google, is a typed programming language that relies on NodeJS to run a build process that translate it to JavaScript.
 
 * **Vue** is a JavaScript framework developed Evan You in 2013 after he experienced coding with _AngularJS_ for building **user interfaces (UI)**. Known to have a **less steep learning curve** than the other two main JavaScript frameworks (_React_ and _Angular_), Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects.
+
+* **Sass** is a preprocessor scripting language for style sheets that requires to be compiled into CSS files.
 
 * **Single-Page Application (_SPA_)** is a web application or website that interacts with the user by dynamically rewriting parts of the current page with new data from the web server whithout the user noticing a reload of the entire page. The goal is faster transitions that make a better user experience (UX) by feeling faster therefore more natural.
 
