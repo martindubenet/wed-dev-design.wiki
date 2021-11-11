@@ -58,7 +58,7 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 * **Vue** is a JavaScript framework developed Evan You in 2013 after he experienced coding with _AngularJS_ for building **user interfaces (UI)**. Known to have a **less steep learning curve** than the other two main JavaScript frameworks (_React_ and _Angular_), Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects.
 
-* **Sass** is a preprocessor scripting language for style sheets that requires to be compiled into CSS files.
+* **Sass** is a preprocessor scripting language for style sheets that requires to be compiled into CSS files to be interpreted by the web browsers.
 
 * **Single-Page Application (_SPA_)** is a web application or website that interacts with the user by dynamically rewriting parts of the current page with new data from the web server whithout the user noticing a reload of the entire page. The goal is faster transitions that make a better user experience (UX) by feeling faster therefore more natural.
 
