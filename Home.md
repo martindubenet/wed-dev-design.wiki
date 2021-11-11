@@ -62,6 +62,9 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 * **Single-Page Application (_SPA_)** is a web application or website that interacts with the user by dynamically rewriting parts of the current page with new data from the web server whithout the user noticing a reload of the entire page. The goal is faster transitions that make a better user experience (UX) by feeling faster therefore more natural.
 
+* **Webpack** is an open-source JavaScript module bundler based on (and requiring) the _Node_ app. It is used to define rules, plugins, etc…, for a project allowing web developers to use a modular approach for their web application development.
+
+
 ### Roles wording
 
 * **Designer** is a creative role mastering visual communications to better render contents to users. With the ability to capture and digest people’s desires and style trends, they tends to be sociable individuals.
