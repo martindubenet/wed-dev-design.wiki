@@ -22,8 +22,6 @@ Common quote characters : <kbd title="Mathematical single quote for coding">'</k
 
 * **Design System**† is a collection of reusable components, guided by clear standards, that can be assembled together to build any number of applications.
 
-* **JavaScript** is a (the only) scripted language that can be executed on a user’s device. It is universally supported by all browsers on any devices, from computers to mobile phones. JavaScript evolved as frameworks (NodeJS/npm, Angular, React, VueJS, etc…) on which the modern (mobile and web) applications are executed. _TypeScript is a superset of the JavaScript language._
-
 * **Pattern Library** (and/or Style Guide) is a collection of the assets and components you use to build a digital product.
 
 * **Slot** is a window within a content that contains or includes a duplicated part of content or code (known as _partials_ in .NET, modules, widgets or _content fragment_).
@@ -34,11 +32,30 @@ Common quote characters : <kbd title="Mathematical single quote for coding">'</k
 
 * **UX** is the accronyme of «_**User Experience**_» which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_. It is the equivalence of [_Customer Experience_ (CX)](https://en.wikipedia.org/wiki/Customer_experience) but for the internet context.
 
+### Front-end development wording
+
+* **Angular** is a framework developed by Google for building **user interfaces (UI)**.
+   * **AngularJS** is a JavaScript based framework released in 2010. We can refer to it as «_Angular version 1_».
+   * **Angular** is a TypeScript based framework. Launch in 2016 as «_Angular 2+_», contrary to the name may suggest it was a complete make-over of the previous version. This as it’s own UI library, [_Angular Material Design_](/martindubenet/wed-dev-design/wiki/solution-•-Angular-Material-Design), branched from Google’s [_Material Design_](https://material.io/design)
+
+* **ECMAScript 2015**, also known as «_ECMAScript 6_» (_ES6_), is the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Its class allows the developers to instantiate an object using the new operator, using an arrow function, in case it doesn’t need to use function keyword to define the function, also return keyword can be avoided to fetch the computer value.
+
+* **JavaScript** is a (the only) scripted language that can be executed on a user’s device. It is universally supported by all browsers on any devices, from computers to mobile phones. JavaScript evolved as frameworks (NodeJS/npm, Angular, React, VueJS, etc…) on which the modern (mobile and web) applications are executed. _TypeScript is a superset of the JavaScript language._
+
+* **jQuery**, created in 2006, is a fast, small, and feature-rich library that simplify JavaScript coding learning curve. Victim of its success with junior developers it has fallen out of favor with industry professionals. Since [ECMAScript 2015](https://www.w3schools.com/js/js_es6.asp) is supported by modern browsers, this library should be avoided as much as possible for performance concerns.
+
 * **MVC**† is the accronyme of «_**Modal Viewer Controller**_». This model or "pattern" is commonly used by developers for coding modern user interfaces. It provides the fundamental pieces for designing a program and/or a web application using object-oriented programming, since the different models, views, and controllers can be treated as objects and reused within an application. 
 _MVC_ was first described way back in 1979, before the "www" era when there was no concept of web applications. The architecture used today for web applications is an adaptation of the original pattern.
 
+* **React** is a JavaScript framework for building **user interfaces (UI)**.
 
-### Roles
+* **TypeScript**, developped by Google, is a typed programming language that relies on NodeJS to run a build process that translate it to JavaScript.
+
+* **Vue** is a JavaScript framework developed by Facebook for building **user interfaces (UI)**. Known to have a less steep learning curve than the other two (_React_ and _Angular_), Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects.
+
+* **Single-Page Application (_SPA_)** is a web application or website that interacts with the user by dynamically rewriting parts of the current page with new data from the web server whithout the user noticing a reload of the entire page. The goal is faster transitions that make a better user experience (UX) by feeling faster therefore more natural.
+
+### Roles wording
 
 * **Designer** is a creative role mastering visual communications to better render contents to users. With the ability to capture and digest people’s desires and style trends, they tends to be sociable individuals.
 
