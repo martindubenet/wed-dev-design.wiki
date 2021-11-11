@@ -94,7 +94,9 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 ### Agile
 
-* **Kanban** is a [lean method](https://en.wikipedia.org/wiki/Lean_software_development) to manage and improve work across human systems based on a board view. Work is pulled as capacity permits, rather than work being pushed into the process when requested. Making this method more appropriate in a make-over project where a new UX or logic is implemented in an already existing application resulting in an unstable solution during the development process.
+is a popular framework used to implement agile and DevOps software development.
+
+* **Kanban** is a popular [lean method](https://en.wikipedia.org/wiki/Lean_software_development) used to implement agile and DevOps software development based on a [board view](https://www.atlassian.com/agile/kanban/boards). Work is pulled as capacity permits, rather than work being pushed into the process when requested. Making this method more appropriate in a make-over project where a new UX or logic is implemented in an already existing application resulting in an unstable solution during the development process.
 
 * **Scrum** is a lightweight, iterative and incremental method for developing, delivering, and sustaining complex products. It is designed to break a small teams work into goals that can be completed within **time-boxed iterations**, called «_Sprints_», no longer than one month and most commonly two weeks. Refer to the official [_Glossary of Scrum Terms_ available on Scrum.org](https://www.scrum.org/resources/scrum-glossary) for more info.
 
