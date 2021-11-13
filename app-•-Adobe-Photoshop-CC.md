@@ -12,7 +12,6 @@
 ### Dealing with the WebPShop (`*.webp`) file format
 
 > _https://developers.google.com/speed/webp : WebP is a modern image format maintain by Google to provides superior lossless and lossy compression for images on the web._<br>
-> _Also available for front-end development on projects via [npm webp-converter](https://www.npmjs.com/package/webp-converter)_
 
 #### Install the plugin for Photoshop
 
@@ -27,7 +26,9 @@
       1. Drag it in `C:\Program Files\Adobe\Adobe Photoshop 2022\Plug-ins\`,
 1. Launch Photoshop.
 
-<p>&nbsp;</p>
+> _Also available for front-end development on projects via [npm webp-converter](https://www.npmjs.com/package/webp-converter)._
+
+&nbsp;
 
 ## My Preferences
 
