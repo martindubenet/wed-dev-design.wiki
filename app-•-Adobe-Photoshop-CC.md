@@ -11,20 +11,21 @@
 
 ### Dealing with the WebPShop (`*.webp`) file format
 
-For converting Google's `.webp` file format go here : http://telegraphics.com.au/sw/product/WebPFormat.
+> _https://developers.google.com/speed/webp : WebP is a modern image format maintain by Google to provides superior lossless and lossy compression for images on the web._<br>
+> _Also available for front-end development on projects via [npm webp-converter](https://www.npmjs.com/package/webp-converter)_
 
 #### Install the plugin for Photoshop
 
-From the [GitHub project](https://github.com/webmproject/WebPShop):
-1. Mac OSX instructions :
-   1. Download the `.zip` file
-   1. Extract the `*.plugin` file from the .zip,
-   1. Drag it in `/Applications/Adobe Photoshop/Plug-ins/`,
-   1. Launch Photoshop.
-1. Windows instructions :
-   1. Download the `*.8bi` file,
-   1. Drag it in `C:\Program Files\Adobe\Adobe Photoshop 2021\Plug-ins\`.
-   1. Launch Photoshop.
+1. Go to the [**WebPShop project on GitHub**](https://github.com/webmproject/WebPShop),
+1. Download the file
+   1. On Mac OSX:
+      1. Download the `.zip` file
+      1. Extract the `*.plugin` file from the .zip,
+      1. Drag it in `/Applications/Adobe Photoshop 2022/Plug-ins/`,
+   1. On Windows :
+      1. Download the `*.8bi` file,
+      1. Drag it in `C:\Program Files\Adobe\Adobe Photoshop 2022\Plug-ins\`,
+1. Launch Photoshop.
 
 <p>&nbsp;</p>
 
