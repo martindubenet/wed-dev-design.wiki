@@ -94,3 +94,4 @@ npm install --save-dev "{whatever}"
 * [cli-real-favicon](https://www.npmjs.com/package/cli-real-favicon) generates a multiplatform favicon with [RealFaviconGenerator](https://realfavicongenerator.net/).
 * [concat](https://www.npmjs.com/package/concat) to Concatenate multiple files into one.
 * [node-sass](https://www.npmjs.com/package/node-sass) but install it globally : `npm install -g node-sass`.
+* [webp-converter](https://www.npmjs.com/package/webp-converter) to convert `base64`, `gif`, `png`, `jpg` image files to or from `*.webp`. images.
