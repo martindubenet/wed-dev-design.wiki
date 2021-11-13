@@ -19,7 +19,7 @@ From the [GitHub project](https://github.com/webmproject/WebPShop):
 1. Mac OSX instructions :
    1. Download the `.zip` file
    1. Extract the `*.plugin` file from the .zip,
-   1. Drag it in `Applications/Adobe Photoshop/Plug-ins/`,
+   1. Drag it in `/Applications/Adobe Photoshop/Plug-ins/`,
    1. Launch Photoshop.
 1. Windows instructions :
    1. Download the `*.8bi` file,
