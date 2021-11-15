@@ -204,25 +204,25 @@ This is useful to replicate a common macro style accros many contexts without du
 ### Animations
 
 ```sass
-@mixin anim_opacity( $speed:1, $keyframe:blink, $animStyle:infinite ) {
+@mixin anim_opacity( $speed:1, $keyFrameName:blink, $animStyle:infinite ) {
     $speed_s: $speed + s;
     //
-    @keyframes #{$keyframe} {
+    @keyframes #{$keyFrameName} {
           0% { opacity: 1; }
         100% { opacity: 0; }
     }
-    animation: $keyframe $speed_s $animStyle;
+    animation: $keyFrameName $speed_s $animStyle;
 }
 ```
 ```sass
-@mixin anim_rotate90($speed:1, $keyframe:spin, $animStyle:infinite) {
+@mixin anim_rotate90($speed:1, $keyFrameName:spin, $animStyle:infinite) {
     $speed_s: $speed + s;
     //
-    @keyframes #{$keyframe} {
+    @keyframes #{$keyFrameName} {
           0% { transform: rotate(0deg); }
         100% { transform: rotate(90deg); }
     }
-    animation: $keyframe $speed_s $animStyle;
+    animation: $keyFrameName $speed_s $animStyle;
 }
 ```
 
