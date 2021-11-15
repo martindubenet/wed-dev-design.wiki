@@ -191,7 +191,7 @@ This is useful to replicate a common macro style accros many contexts without du
 
 ## Useful mixins
 
-### Animated transition with ease
+### Animated transition
 
 ```sass
 @mixin anim ($speed: 0.3, $attr: all, $animStyle: ease) {
@@ -201,6 +201,31 @@ This is useful to replicate a common macro style accros many contexts without du
     -moz-transition: $attr $speed_s $animStyle;
     -o-transition: $attr $speed_s $animStyle;
     transition: $attr $speed_s $animStyle;
+}
+```
+
+### Animations
+
+```sass
+@mixin anim_blink( $keyframe, $speed:1 ) {
+    $speed_s: $speed + s;
+    //
+    @keyframes #{$keyframe} {
+          0% { opacity: 1; }
+        100% { opacity: 0; }
+    }
+    animation: $keyframe $speed_s infinite;
+}
+```
+```sass
+@mixin anim_rotate90($keyframe: spin, $speed: 1) {
+    $speed_s: $speed + s;
+    //
+    @keyframes #{$keyframe} {
+          0% { transform: rotate(0deg); }
+        100% { transform: rotate(90deg); }
+    }
+    animation: $keyframe $speed_s infinite;
 }
 ```
 
