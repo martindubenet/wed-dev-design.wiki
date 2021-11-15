@@ -194,20 +194,17 @@ This is useful to replicate a common macro style accros many contexts without du
 ### Animated transition
 
 ```sass
-@mixin anim ($speed: 0.3, $attr: all, $animStyle: ease) {
+@mixin anim($speed:0.3, $toWhat:all, $animStyle:ease) {
     $speed_s: $speed + s; //string interpolation as seconds
     //
-    -webkit-transition: $attr $speed_s $animStyle;
-    -moz-transition: $attr $speed_s $animStyle;
-    -o-transition: $attr $speed_s $animStyle;
-    transition: $attr $speed_s $animStyle;
+    transition: $toWhat $speed_s $animStyle;
 }
 ```
 
 ### Animations
 
 ```sass
-@mixin anim_opacity( $speed:1, $keyframe:blink, $animStyle: infinite ) {
+@mixin anim_opacity( $speed:1, $keyframe:blink, $animStyle:infinite ) {
     $speed_s: $speed + s;
     //
     @keyframes #{$keyframe} {
@@ -218,7 +215,7 @@ This is useful to replicate a common macro style accros many contexts without du
 }
 ```
 ```sass
-@mixin anim_rotate90($speed: 1, $keyframe: spin, $animStyle: infinite) {
+@mixin anim_rotate90($speed:1, $keyframe:spin, $animStyle:infinite) {
     $speed_s: $speed + s;
     //
     @keyframes #{$keyframe} {
