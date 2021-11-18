@@ -1,5 +1,5 @@
 * `C:\Program Files (x86)\Google\Chrome\Application\` **chrome.exe**
-* URL to password settings : chrome://settings/passwords
+* URL to password settings : `chrome://settings/passwords`
 
 ## Force Chrome to show `http` and `www.` in the adress bar
 
