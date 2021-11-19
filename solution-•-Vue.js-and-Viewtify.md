@@ -14,5 +14,16 @@
    * Examples : [Markdown editor](https://v3.vuejs.org/examples/markdown.html) / [Grid component](https://v3.vuejs.org/examples/grid-component.html) / [Tree view](https://v3.vuejs.org/examples/tree-view.html), [SVG graph](https://v3.vuejs.org/examples/svg.html)
 > [Migrating from v2 to v3](https://v3.vuejs.org/guide/migration/introduction.html)
 
+## Native Vue Components
+
+### Props
+
+Props are custom HTML attributes that we can register on our components, which allow us to pass data to our components.
+
+#### camelCase (or PascalCase) vs kebab-case
+
+**HTML** attribute names are **NOT case-sensitive**, so browsers will interpret any uppercase characters as lowercase. That means when you’re using in-DOM templates, camelCased prop names need to use their kebab-cased (hyphen-delimited) equivalents.
+
+> _calmelCase vs PascalCase : The later starts with a capital letter._
 
 # Vuetify
