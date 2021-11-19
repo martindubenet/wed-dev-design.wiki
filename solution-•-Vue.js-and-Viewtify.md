@@ -16,7 +16,7 @@
 
 ## Native Vue Components
 
-### Props
+### [Props](https://vuejs.org/v2/guide/components-props.html)
 
 Props are custom HTML attributes that we can register on our components, which allow us to pass data to our components.
 
