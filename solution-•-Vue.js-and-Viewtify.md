@@ -68,6 +68,13 @@ export default {
 </style>
 ```
 
+## Form
+
+v-model
+
+
+&nbsp;
+
 # Vuetify
 
 * [Features guide](https://vuetifyjs.com/en/introduction/why-vuetify/#feature-guides)
