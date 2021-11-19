@@ -26,4 +26,15 @@ Props are custom HTML attributes that we can register on our components, which a
 
 > _calmelCase vs PascalCase : The later starts with a capital letter._
 
+#### Types of Props
+
+1. tring
+1. Number
+1. Boolean
+1. Array
+1. Object
+1. Date
+1. Function
+1. Symbol
+
 # Vuetify
