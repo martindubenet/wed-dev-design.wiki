@@ -6,7 +6,7 @@
    * [Guide](https://vuejs.org/v2/guide/)
    * [Style guide](https://vuejs.org/v2/style-guide/)
    * [Cookbook](https://vuejs.org/v2/cookbook/)
-   * Examples : [Mardown editor](https://vuejs.org/v2/examples/index.html) / [Grid component](https://vuejs.org/v2/examples/grid-component.html), [Tree view](https://vuejs.org/v2/examples/tree-view.html), [SVG graph](https://vuejs.org/v2/examples/svg.html)
+   * Examples : [Mardown editor](https://vuejs.org/v2/examples/index.html) / [Grid component](https://vuejs.org/v2/examples/grid-component.html) / [Tree view](https://vuejs.org/v2/examples/tree-view.html), [SVG graph](https://vuejs.org/v2/examples/svg.html)
 * Version 3 :
    * [Guide](https://v3.vuejs.org/guide/)
    * [Style guide](https://v3.vuejs.org/style-guide/)
