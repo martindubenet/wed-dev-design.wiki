@@ -37,6 +37,37 @@ Props are custom HTML attributes that we can register on our components, which a
 1. Function
 1. Symbol
 
+## Example `FileName.vue`
+```js
+<!-- eslint-disable @intlify/vue-i18n/no-raw-text -->
+<template>
+  <div class="container">
+    <h3>{{ stringExample }}</h3>
+  </div>
+</template>
+
+<script>
+export default {
+  name: "FileName",
+  
+  props: {
+    stringExample: {
+      type: String,
+      default: "This is a string example",
+    },
+  },
+};
+</script>
+
+<style lang="scss" scoped>
+.container {
+  h3 {
+    color: red;
+  }
+}
+</style>
+```
+
 # Vuetify
 
 * [Features guide](https://vuetifyjs.com/en/introduction/why-vuetify/#feature-guides)
