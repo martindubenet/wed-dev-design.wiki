@@ -28,7 +28,7 @@ Props are custom HTML attributes that we can register on our components, which a
 
 #### Types of Props
 
-1. tring
+1. String
 1. Number
 1. Boolean
 1. Array
@@ -38,3 +38,5 @@ Props are custom HTML attributes that we can register on our components, which a
 1. Symbol
 
 # Vuetify
+
+* [Features guide](https://vuetifyjs.com/en/introduction/why-vuetify/#feature-guides)
