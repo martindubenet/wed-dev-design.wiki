@@ -219,18 +219,18 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
-| ✔ | `&#10004;` | 2714 | `state=True`, Approved, Successful status, Done, Heavy check mark | Crochet, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check) |
-| ☑ | `&#9745;` | 2611 | Checked square, Check marked, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
-| ☒ | `&#9746;` | 2612 | X marked square, Selected | Case côchée, Option cochée sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Times-square) |
-| ☐ | `&#9744;` | 2610 | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
+| 🔘 | `&#128280;` | 1f518 | Radio button control | Contrôle de type bouton radio | [fa](https://fontawesome.com/icons?d=gallery&q=Dot-circle) |
 | ⬜ | `&#11036;` | 2b1c | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
+| ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
+| ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | [fa](https://fontawesome.com/icons?d=gallery&q=Times-square) |
+| ☑ | `&#9745;` | 2611 | Checked square, Check marked, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
+| ✔ | `&#10004;` | 2714 | `state=True`, Approved, Successful status, Done, Heavy check mark | Crochet, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check) |
 | ✘ | `&#10008;` | 2718 | Sign here, Strike out, Cross out | Signez ici, Biffer, Raturer | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
 | ❌ | `&#10060;` | 274c | `state=False`, Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
-| ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | [fa](https://fontawesome.com/icons?d=gallery&q=Times-square) |
+| ☐ | `&#9744;` | 2610 | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
+| ☒ | `&#9746;` | 2612 | X marked square, Selected | Case côchée, Option cochée sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Times-square) |
 | ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée | [fa](https://fontawesome.com/icons?d=gallery&q=Times-circle) |
 | ⊙ | `&#8857;` | 2299 | Circled dot | Point encerclé, Option non sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video&s=regular) |
-| 🔘 | `&#128280;` | 1f518 | Radio button control | Contrôle de type bouton radio | [fa](https://fontawesome.com/icons?d=gallery&q=Dot-circle) |
 | ⦿ | `&#10687;` | 29bf | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Dot-circle) |
 | ⌾ | `&#9022;` | 233e | Circle JOT, Unselected radio button, functional symbol | Boulet vide encerclé, Option non-sélectionnée ||
 | ⌽ | `&#9021;` | 233d | Circled vertical bar, Reverse functional symbol |  
