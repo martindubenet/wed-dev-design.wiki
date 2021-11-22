@@ -34,14 +34,14 @@ Props are custom HTML attributes that we can register on our components, which a
 
 #### Types of Props
 
-1. String
-1. Number
-1. Boolean
-1. Array
-1. Object
-1. Date
-1. Function
-1. Symbol
+1. **_Array_**
+1. **_Boolean_**
+1. _Date_
+1. _Function_
+1. _Number_
+1. **_Object_**
+1. **_String_**
+1. _Symbol_.
 
 ## Example `FileName.vue`
 ```js
