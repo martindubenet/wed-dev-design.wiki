@@ -54,7 +54,7 @@ Props are custom HTML attributes that we can register on our components, which a
 
 <script>
 export default {
-  name: "FileName",
+  name: "exampleFinedd",
   
   props: {
     stringExample: {
