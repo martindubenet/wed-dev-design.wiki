@@ -8,8 +8,8 @@
       * Mustache [`{{ * }}` and `v-*` interpolations](https://vuejs.org/v2/guide/syntax.html#Interpolations) for templating,
       * [`v-bind`, `v-if`, `v-on:*` and other directives](https://vuejs.org/v2/guide/syntax.html#Directives),
       * [`v-on:click`, `v-on:submit`](https://vuejs.org/v2/guide/syntax.html#Dynamic-Arguments) and other event [modifiers like `event.preventDefault()`](https://vuejs.org/v2/guide/syntax.html#Modifiers),
-      * [`computed:{}`](https://vuejs.org/v2/guide/computed.html#Basic-Example) and [`watch:{}`](https://vuejs.org/v2/guide/computed.html#Computed-vs-Watched-Property) properties,
-      * [Watchers](https://vuejs.org/v2/guide/computed.html#Watchers)
+      * [`computed:{}`](https://vuejs.org/v2/guide/computed.html#Basic-Example) and [basic `watch:{}`](https://vuejs.org/v2/guide/computed.html#Computed-vs-Watched-Property) properties,
+      * [Complex `watch:{}`](https://vuejs.org/v2/guide/computed.html#Watchers)
    * [Style guide](https://vuejs.org/v2/style-guide/)
    * [Cookbook](https://vuejs.org/v2/cookbook/)
    * Examples : [Mardown editor](https://vuejs.org/v2/examples/index.html) / [Grid component](https://vuejs.org/v2/examples/grid-component.html) / [Tree view](https://vuejs.org/v2/examples/tree-view.html), [SVG graph](https://vuejs.org/v2/examples/svg.html)
