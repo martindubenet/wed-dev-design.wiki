@@ -1,13 +1,13 @@
-| https://www.atlassian.com/software/confluence/templates |
-| :---: |
-
 > Link to « [_submit my custom template to be part of **Confluence Template Gallery**_](https://community.atlassian.com/t5/Confluence-discussions/Your-Name-Here-Submit-a-Confluence-Template/td-p/1255521) »
 
-****
+&nbsp;
 
-## « Companion », the stand alone app
+## Templates
 
-* [Administering the Atlassian Companion App](https://confluence.atlassian.com/doc/administering-the-atlassian-companion-app-958456281.html)
+* https://www.atlassian.com/software/confluence/templates
+
+
+&nbsp;
 
 ## Macros 
 
