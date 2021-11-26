@@ -4,6 +4,7 @@
 
 | Command | Description | CLI example
 | :---: | --- | ---
+| `pwd` | The full path to your home directory
 | `~/` | Root of the active user | `cd ~/Sites/`
 | `&&` | « AND » : _Combine two command on one line._ | `cd c: && cd /c/`
 | `cd` | « Change Directory&#160;»&#160;: _Moving to a different driver or folder._ | Win: `cd /c/`<br>Mac: `cd /Volumes/Macintosh HD/`
