@@ -25,6 +25,12 @@ Parameters to delay the execution of JavaScript when within the **head tag** : `
 
 New variables in JavaScript are declared using one of three keywords: `let`, `const`, or `var`. The first two been more modern (part of ES6) and precise are a *Best Practices* while `var`, who is NOT obsolete but just not a good practice, was traditionally the only way to declare a variable in JavaScript. A variable declared with the `var` keyword is available from the function it is declared in.
 
+| variable | editable | level | description | efficiency
+| :---: | :---: | :---: | :---  | :---:
+| **`const`** |❌| Block | It allows you to declare variables whose values are never intended to change (within its original scope). | ★★★
+| **`let`** |✔| Block | The declared variable is available from the block it is enclosed in. | ★★☆
+| **`var`** |✔| Function | It is also the most common declarative keyword because it dates back from the beginnings of JS. It does not have the restrictions that the other two keywords have. | ★☆☆
+
 1. **`const` (_constance_)** is the default block-level variable declaration. It allows you to declare variables whose values are never intended to change (within its original scope).
 1. **`let`** is a block-level editable variable. The declared variable is available from the block it is enclosed in.
 1. **`var`** is a function-level editable variable. It is also the most common declarative keyword because it dates back from the beginnings of JS. It does not have the restrictions that the other two keywords have.
