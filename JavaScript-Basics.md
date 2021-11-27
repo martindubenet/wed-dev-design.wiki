@@ -35,10 +35,10 @@ We use these variable statements only the first time we declare a variable. Once
 
 ### Typographical convention
 
-1. **c**hamelCase ✔
-2. **P**ascalCase ❌
-3. snake_case ✔
-4. kebab-case ❌
+1. ★★★ **c**hamelCase
+1. ★★☆ snake_case
+1. ★☆☆ **P**ascalCase
+1. ☆☆☆ kebab-case ❌
 
 All tho *PascalCase* is NOT an error, Good Practice is to **start with a lower chamelCase** _character since Uppercase refers to a class.
 
