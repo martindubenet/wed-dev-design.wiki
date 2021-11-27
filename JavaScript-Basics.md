@@ -1,3 +1,5 @@
+### DOM tricks
+
 #### Query selector
 
 ```html
@@ -9,7 +11,7 @@
 
 #### When DOM is ready
 
-Parameters to delay the execution of JavaScript when within the **head tag** : `sync difer`
+Parameters to delay the execution of JavaScript declared within the **head tag** of an HTML document : `sync difer`
 
 ```html
 <head>
