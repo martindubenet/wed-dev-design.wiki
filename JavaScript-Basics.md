@@ -13,7 +13,7 @@ Parameters to delay the execution of JavaScript when within the **head tag** : `
 
 ```html
 <head>
-    <script src="..." sync defer></script>
+    <script src="…" sync defer></script>
 </head>
 ```
 
@@ -43,14 +43,12 @@ const thirdVariable     = true; // default
 
 ### Naming convention
 
-1. chamelCase ✔
-2. PascalCase ❌
+1. **c**hamelCase ✔
+2. **P**ascalCase ❌
 3. snake_case✔
 4. kebab-case❌
 
-Use ***chamelCase***, All tho  ***PascalCase*** is NOT an error to name your variables. 
-
-> *All tho*  PascalCase *is NOT an error, Good Practice is to **start with a lower*** **chamelCase** *character since Uppercase refers to a class.*
+All tho *PascalCase* is NOT an error, Good Practice is to **start with a lower chamelCase** _character since Uppercase refers to a class.
 
 #### Prefixes: a > z
 
