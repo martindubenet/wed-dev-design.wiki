@@ -1,4 +1,4 @@
-#### querySelector
+#### Query selector
 
 ```html
 <script async defer>
