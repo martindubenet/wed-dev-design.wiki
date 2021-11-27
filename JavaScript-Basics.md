@@ -45,8 +45,8 @@ const thirdVariable     = true; // default
 
 1. **c**hamelCase ✔
 2. **P**ascalCase ❌
-3. snake_case✔
-4. kebab-case❌
+3. snake_case ✔
+4. kebab-case ❌
 
 All tho *PascalCase* is NOT an error, Good Practice is to **start with a lower chamelCase** _character since Uppercase refers to a class.
 
