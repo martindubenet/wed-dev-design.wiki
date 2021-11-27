@@ -21,7 +21,7 @@ Parameters to delay the execution of JavaScript when within the **head tag** : `
 
 ## Variables and Statements
 
-Semi-columns `{ }` are code blocks.
+> _Semi-columns `{ }` are code **blocks**._
 
 New variables in JavaScript are declared using one of three keywords: `let`, `const`, or `var`. The first two been more modern (part of ES6) and precise are a *Best Practices* while `var`, who is NOT obsolete but just not a good practice, was traditionally the only way to declare a variable in JavaScript. A variable declared with the `var` keyword is available from the function it is declared in.
 
