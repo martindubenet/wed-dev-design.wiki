@@ -62,18 +62,23 @@ From top menu bar: File > Preferences > Settings
     "editor.wordWrap": "on",
     "editor.wordWrapColumn": 40,
     "editor.wrappingIndent": "deepIndent",
-    "emmet.showSuggestionsAsSnippets": true,
-    "emmet.triggerExpansionOnTab": false,
     "emmet.excludeLanguages": [
         "markdown"
     ],
+    "emmet.showSuggestionsAsSnippets": true,
+    "emmet.triggerExpansionOnTab": true,
     "explorer.confirmDragAndDrop": true,
     "files.defaultLanguage": "activeEditorLanguage",
     "files.saveConflictResolution": "askUser",
     "git.autofetch": true,
     "git.fetchOnPull": true,
     "html.format.wrapLineLength": 4,
-    "terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe",
+    "terminal.integrated.profiles.windows": {
+        "Bash": {
+            //"source": "Git Bash",
+            "path": "C:\\Program Files\\Git\\bin\\bash.exe",
+         }
+    },
     "window.zoomLevel": 1,
     "workbench.colorTheme": "Visual Studio Dark",
     "workbench.preferredDarkColorTheme": "Default Dark+",
