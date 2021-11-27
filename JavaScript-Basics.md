@@ -1,12 +1,58 @@
-### Variables
+#### querySelector
 
-New variables in JavaScript are declared using one of three keywords: `let`, `const`, or `var`.
+<script async defer>
+    const p = document.querySelector('p');
+    console.log('p');
+</script>
 
-1. `let` allows you to declare block-level variables. The declared variable is available from the block it is enclosed in.
-1. `const` allows you to declare variables whose values are never intended to change. The variable is available from the block it is declared in.
-1. `var` is the most common declarative keyword. It does not have the restrictions that the other two keywords have. This is because it was traditionally the only way to declare a variable in JavaScript. A variable declared with the `var` keyword is available from the function it is declared in.
+#### When DOM is ready
 
-> If you declare a variable without assigning any value to it, its **type** is `undefined`.
+Parameters to delay the execution of JavaScript when within the <head> : `sync difer`
+
+<head>
+    <script src="..." sync defer></script>
+</head>
+
+## Variables and Statements
+
+Semi-columns `{ }` are code blocks.
+
+New variables in JavaScript are declared using one of three keywords: `let`, `const`, or `var`. The first two been more modern (part of ES6) and precise are a *Best Practices* while `var`, who is NOT obsolete but just not a good practice, was traditionally the only way to declare a variable in JavaScript. A variable declared with the `var` keyword is available from the function it is declared in.
+
+1. **`const` (_constance_)** is the default block-level variable declaration. It allows you to declare variables whose values are never intended to change (within its original scope).
+1. **`let`** is a block-level editable variable. The declared variable is available from the block it is enclosed in.
+1. `var` is the most common declarative keyword because it dates back from the beginnings of JS. It does not have the restrictions that the other two keywords have.
+
+If you declare a variable without assigning any value to it, its **type** is `undefined`.
+
+We use these variable statements only the first time we declare a variable. Once it is declare just **refer to it by its name without the statement** as prefix.
+
+```js
+// function scoped
+var firstVariable       = 'A string example';
+// block scoped
+let secondVariable      = 999;
+const thirdVariable     = true; // default
+```
+
+### Naming convention
+
+1. chamelCase ✔
+2. PascalCase ❌
+3. snake_case✔
+4. kebab-case❌
+
+Use ***chamelCase***, All tho  ***PascalCase*** is NOT an error to name your variables. 
+
+> *All tho*  PascalCase *is NOT an error, Good Practice is to **start with a lower*** **chamelCase** *character since Uppercase refers to a class.*
+
+#### Prefixes: a > z
+
+*Dolor signs* (`$`) and *Underscores* (`_`) are the only NOT alphabetical characters that can be used at the beginning of a variable name BUT you should NOT use them because every time a developer sees these two characters he/she refers to it as:
+
+1. ***Dolor signs*** (`$`) is used by the very popular [jQuery](https://jquery.com/).
+2. ***Underscores*** (`_`) is used by an other popular library called [LoDash](https://lodash.com/).
+
 
 &nbsp;
 
