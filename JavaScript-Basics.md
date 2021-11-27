@@ -53,7 +53,7 @@ All tho *PascalCase* is NOT an error, Good Practice is to **start with a lower c
 1. ***Dolor signs*** (`$`) is used by the very popular [jQuery](https://jquery.com/).
 2. ***Underscores*** (`_`) is used by an other popular library called [LoDash](https://lodash.com/).
 
-#### Résumé
+### Résumé
 
 ```js
 // Function scoped
