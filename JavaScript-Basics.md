@@ -31,10 +31,6 @@ New variables in JavaScript are declared using one of three keywords: `let`, `co
 | **`let`** |★★☆|✔| Block | The declared variable is available from the block it is enclosed in.
 | **`var`** |★☆☆|✔| Function | It is also the most common declarative keyword because it dates back from the beginnings of JS. It does not have the restrictions that the other two keywords have.
 
-1. **`const` (_constance_)** is the default block-level variable declaration. It allows you to declare variables whose values are never intended to change (within its original scope).
-1. **`let`** is a block-level editable variable. The declared variable is available from the block it is enclosed in.
-1. **`var`** is a function-level editable variable. It is also the most common declarative keyword because it dates back from the beginnings of JS. It does not have the restrictions that the other two keywords have.
-
 If you declare a variable without assigning any value to it, its **type** is `undefined`.
 
 We use these variable statements only the first time we declare a variable. Once it is declare just **refer to it by its name without the statement** as prefix.
