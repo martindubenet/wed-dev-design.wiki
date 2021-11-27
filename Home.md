@@ -9,14 +9,6 @@ Common quote characters : <kbd title="Mathematical single quote for coding">'</k
 ## Lexicon
 &#91;&nbsp; _Design wording_  &nbsp;&#93;&#91;&nbsp; [Front-end development](#front-end-development-lexicon)  &nbsp;&#93;&#91;&nbsp; [Roles wording](#roles-wording)  &nbsp;&#93;&#91;&nbsp; [Agile](#agile) &nbsp;&#93;
 
-### Typographical convention for coding
-
-| name | spaces | cases
-| :--- | :--- | :---
-| **chamelCase** | No white spaces | **First letter is lowercase**, the following words starts by uppercases.
-| **PascalCase** | No white spaces | All words starts with **uppercases**, including the first letter.
-| **snake_case** | White spaces are replaced by **underscores** (`_`) | All lowercases
-| **kebab-case** | White spaces are replaced by **hyphens** (`-`) | All lowercases
 
 ### Design wording
 
@@ -72,6 +64,14 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 * **Webpack** is an open-source JavaScript module bundler based on (and requiring) the _Node_ app. It is used to define rules, plugins, etc…, for a project allowing web developers to use a modular approach for their web application development.
 
+#### Typographical convention for coding
+
+| name | spaces | cases
+| :--- | :--- | :---
+| **chamelCase** | No white spaces | **First letter is lowercase**, the following words starts by uppercases.
+| **PascalCase** | No white spaces | All words starts with **uppercases**, including the first letter.
+| **snake_case** | White spaces are replaced by **underscores** (`_`) | All lowercases
+| **kebab-case** | White spaces are replaced by **hyphens** (`-`) | All lowercases
 
 ### Roles wording
 
