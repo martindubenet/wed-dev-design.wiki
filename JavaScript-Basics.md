@@ -33,14 +33,6 @@ If you declare a variable without assigning any value to it, its **type** is `un
 
 We use these variable statements only the first time we declare a variable. Once it is declare just **refer to it by its name without the statement** as prefix.
 
-```js
-// function scoped
-var firstVariable       = 'A string example';
-// block scoped
-let secondVariable      = 999;
-const thirdVariable     = true; // default
-```
-
 ### Naming convention
 
 1. **c**hamelCase ✔
@@ -57,6 +49,14 @@ All tho *PascalCase* is NOT an error, Good Practice is to **start with a lower c
 1. ***Dolor signs*** (`$`) is used by the very popular [jQuery](https://jquery.com/).
 2. ***Underscores*** (`_`) is used by an other popular library called [LoDash](https://lodash.com/).
 
+```js
+// Function scoped
+var functionVariable    = 'Old fashion editable variable';
+
+// Block scoped
+const blockVariable1    = true; // default
+let blockVariable2      = 'New editable variable';
+```
 
 &nbsp;
 
