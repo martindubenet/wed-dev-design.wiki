@@ -6,10 +6,17 @@
 
 Common quote characters : <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kbd title="Latin « apostrophe » character">’</kbd> &nbsp;<span title="&amp;mdash;">—</span>&nbsp; <kbd title="Mathematical double quotes for coding">"…"</kbd> _vs_ <kbd title="English double quotes">“…”</kbd> _vs_ <kbd title="French double quotes">« … »</kbd>.&nbsp; View my complete [HTML Characters cheatsheet](/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon#lexicon) for more.
 
-
-
 ## Lexicon
 &#91;&nbsp; _Design wording_  &nbsp;&#93;&#91;&nbsp; [Front-end development](#front-end-development-lexicon)  &nbsp;&#93;&#91;&nbsp; [Roles wording](#roles-wording)  &nbsp;&#93;&#91;&nbsp; [Agile](#agile) &nbsp;&#93;
+
+### Typographical convention for wording
+
+| name | spaces | cases
+| :--- | :--- | :---
+| **chamelCase** | No white spaces | **First letter is lowercase**, the following words starts by uppercases.
+| **PascalCase** | No white spaces | All words starts with **uppercases**, including the first letter.
+| **snake_case** | White spaces are replaced by **underscores** (`_`) | All lowercases
+| **kebab-case** | White spaces are replaced by **hyphens** (`-`) | All lowercases
 
 ### Design wording
 
