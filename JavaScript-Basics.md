@@ -1,17 +1,23 @@
 #### querySelector
 
+```html
 <script async defer>
     const p = document.querySelector('p');
     console.log('p');
 </script>
+```
 
 #### When DOM is ready
 
-Parameters to delay the execution of JavaScript when within the <head> : `sync difer`
+Parameters to delay the execution of JavaScript when within the **head tag** : `sync difer`
 
+```html
 <head>
     <script src="..." sync defer></script>
 </head>
+```
+
+&nbsp;
 
 ## Variables and Statements
 
