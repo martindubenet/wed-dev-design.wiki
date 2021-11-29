@@ -141,6 +141,11 @@ In mathematics _modulo_ is the **left over of a division**
 #### Not a number
 `NaN` : «_Not a Number_» is a (type) number!
 
+### Null -VS- Undefined types
+```js
+const undefinedVar;
+const nullVar = null;
+```
 
 
 &nbsp;
