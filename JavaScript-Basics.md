@@ -83,7 +83,7 @@ To know what type of a value (in web inspector console) just type `typeof`. (ex:
 1. [BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#bigint_type)
    * `n`
 1. [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#boolean_type)
-1. [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#symbol_type) (_new in ES2015_)
+1. [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#symbol_type) (_new in ES2015_) is a way to do unique identifier in JavaScript.
 1. [**Object**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#objects)
    * [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function)
    * [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
