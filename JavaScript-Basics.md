@@ -98,7 +98,7 @@ We can compose a **multi-line declaration** when incapsulated within back-tik ch
 Interpolation is when you put **a variable within a string**.
 
 #### Summary
-When within backticks a string can print an interpolation.
+When within backticks (instead of quotes) a string can print an interpolation.
 ```js
 let nameVar = 'Martin';
 const kindaDynamicVar = `Hello my name is ${ nameVar }. Nice to meet you.`;
