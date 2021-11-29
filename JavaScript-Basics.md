@@ -66,7 +66,7 @@ let blockVariable2      = 'New editable variable';
 
 &nbsp;
 
-## Types
+## #2. Types
 
 > _JavaScript programs manipulate values, and those values all belong to a **type**._
 >
@@ -88,6 +88,22 @@ let blockVariable2      = 'New editable variable';
    * [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
 1. [null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#null_type)
 1. [undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#undefined_type)
+
+### Strings type
+
+#### Backtick «`»
+We can compose a **multi-line declaration** when incapsulated within back-tik characters (instead of single or double quotes).
+
+#### Interpolation
+Interpolation is when you put **a variable within a string**.
+
+#### Summary
+When within backticks a string can print an interpolation.
+```js
+let nameVar = 'Martin';
+const kindaDynamicVar = `Hello my name is ${ nameVar }. Nice to meet you.`;
+```
+
 
 
 &nbsp;
