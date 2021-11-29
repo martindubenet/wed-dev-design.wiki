@@ -143,8 +143,8 @@ In mathematics _modulo_ is the **left over of a division**
 
 ### Null -VS- Undefined types
 ```js
-const undefinedVar;
-const nullVar = null;
+let undefinedVar;
+let nullVar = null;
 ```
 
 
