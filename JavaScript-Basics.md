@@ -74,12 +74,20 @@ let blockVariable2      = 'New editable variable';
 
 #### Common types:
 
-* **_Arrays_** are special a kind of object,
-* **_Functions_** are just a special type of object,
-* **_Strings_** are sequences of UTF-16 Unicode characters. At it's core a _string_ is an array composed of a simple set of alphanumeric Unicode character values. We can use _strings_ like _objects_. They have _methods_  that allow you to manipulate the string and access information about them.
-* _Numbers_
-   * **NaN** : _Not a Number_
-
+1. [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#number_type)
+   * `NaN` : _Not a Number_
+1. [BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#bigint_type)
+   * `n`
+1. [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#string_type) are sequences of UTF-16 Unicode characters. At it's core a _string_ is an array composed of a simple set of alphanumeric Unicode character values. We can use _strings_ like _objects_. They have _methods_  that allow you to manipulate the string and access information about them.
+1. [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#boolean_type)
+1. [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#symbol_type) (_new in ES2015_)
+1. [**Object**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#objects)
+   * [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function)
+   * [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+   * [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
+   * [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
+1. [null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#null_type)
+1. [undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#undefined_type)
 
 
 &nbsp;
