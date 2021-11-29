@@ -141,12 +141,16 @@ In mathematics _modulo_ is the **left over of a division**
 #### Not a number
 `NaN` : «_Not a Number_» is a (type) number!
 
+
 ### Null -VS- Undefined types
 ```js
 let undefinedVar;
 let nullVar = null;
 ```
 
+### Equals in Boolean type
+1. `===` : Checks that both **value** AND **type** are the sames.
+1. `==` : Checks ONLY the value.
 
 &nbsp;
 
