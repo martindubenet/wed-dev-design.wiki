@@ -107,6 +107,7 @@ const backtickedHtmlBlock = `
     <p>${backtickedString}</p>
   </div>
 `;
+document.body.innerHTML = backtickedHtmlBlock;
 ```
 
 
