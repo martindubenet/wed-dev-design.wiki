@@ -38,9 +38,27 @@ git push -u origin master
 git log
 ```
 
-#### Create a branch
+#### Branch
+
+Create a new local branch
+```bash
+git checkout -b <MY_NEW_BRANCH>
 ```
-git checkout -b <MY_BRANCH_NAME>
+
+You can switch between existing local branch using one of those to command
+```bash
+git checkout <EXISTING_LOCAL_BRANCH>
+git switch <EXISTING_LOCAL_BRANCH>
+```
+
+To delete a local branch
+1. Switch to an other branch,
+1. Then delete the branch
+```bash
+// soft delete (for merged branch)
+git branch --delete <EXISTING_LOCAL_BRANCH>
+// hard delete
+git branch -D <EXISTING_LOCAL_BRANCH>
 ```
 
 ### Git configurations
@@ -51,22 +69,20 @@ Ci-joint* `~/.gitconfig`
 #### Where is located my Git.exe on my computer?
 
 To know where your `git.exe` is located on your workstation type this:
-
-```
+```bash
 cd / && pwd -W
 ```
 
 ### Conflicts
 Search for those chains of characters to find conflicts within files.
-
-```
+```html
 <<<<<<< HEAD
 …
 >>>>>>>
 ```
 
 
-<p>&nbsp;</p>
+&nbsp;
 
 ## Git server providers
 
@@ -79,58 +95,22 @@ provider | pros/cons
 
 > _Need to set-up an **SSH key**!? [Follow my tutorial](https://github.com/martindubenet/wed-dev/wiki/setup-%E2%80%A2-SSH-key)_
 
-<p>&nbsp;</p>
 
-## Git set-up (_by GitHub_)
-
-### Config your Git using [Terminal](/martindubenet/wed-dev/wiki/app-•-Git-Bash)
-
-1. [First time Git set-up](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
-1. [Cache your GitHub password in Git](https://help.github.com/articles/caching-your-github-password-in-git/)
-
-### Set the repository : Sync local VS remote
-
-> _You can sync an existing repository to GitHub server or vice-versa but in any case GitHub recommend to first create the new repository online from the GitHub.com._
-> 
-> ![Create New Repository from Github menu](https://help.github.com/assets/images/help/repository/repo-create.png)
-
-#### From _Github server_ to PC
-
-If the directory already exist on the server, [clone the GitHub repository using the command line](https://help.github.com/articles/cloning-a-repository/).
-
-1. Copy the line «`git remote add origin ….git`» within your Terminal.
-1. `git push -u origin master`
-
-#### From PC to _Github server_
-
-If you already created the (_new_) directory on your station, [add your existing project (_directory_) to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/).
-
-1. Open Terminal from within your project's repository.
-1. `git init`
-1. Create a new `.gitignore` file at the root of the project.
-1. `git commit -am 'start'`
-1. `git add .`
-1. `git commit -m 'initiate project'`
-1. Go to your GitHub account : https://github.com/
-1. Create your new repository **named EXACTLY according to your local repository**.
-1. Once the repository is generated Github will give you a step-by-step instruction. Just copy the command line «`git remote add origin ….git`» and paste it in your Terminal.
-1. `git push -u origin master`
-1. _Done!_
-
-
-<p>&nbsp;</p>
+&nbsp;
 
 ## Tips & Ticks
 
 * [How To Write Proper Git Commit Messages](https://medium.com/@steveamaza/how-to-write-a-proper-git-commit-message-e028865e5791)
 
-<p>&nbsp;</p>
+
+
+&nbsp;
 
 ## Git ignore
 
 ### [.gitignore for macOS](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)
 
-```
+```bash
 # Folder view configuration files
 .DS_Store
 Desktop.ini
@@ -172,11 +152,49 @@ Temporary Items
 
 
 
-<p>&nbsp;</p>
+&nbsp;
 
-## Great tutorials
+## GitHub set-up
 
-### Atlassian
+### Config your Git using [Terminal](/martindubenet/wed-dev/wiki/app-•-Git-Bash)
+
+1. [First time Git set-up](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
+1. [Cache your GitHub password in Git](https://help.github.com/articles/caching-your-github-password-in-git/)
+
+### Set the repository : Sync local VS remote
+
+> _You can sync an existing repository to GitHub server or vice-versa but in any case GitHub recommend to first create the new repository online from the GitHub.com._
+> 
+> ![Create New Repository from Github menu](https://help.github.com/assets/images/help/repository/repo-create.png)
+
+#### From _Github server_ to PC
+
+If the directory already exist on the server, [clone the GitHub repository using the command line](https://help.github.com/articles/cloning-a-repository/).
+
+1. Copy the line «`git remote add origin ….git`» within your Terminal.
+1. `git push -u origin master`
+
+#### From PC to _Github server_
+
+If you already created the (_new_) directory on your station, [add your existing project (_directory_) to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/).
+
+1. Open Terminal from within your project's repository.
+1. `git init`
+1. Create a new `.gitignore` file at the root of the project.
+1. `git commit -am 'start'`
+1. `git add .`
+1. `git commit -m 'initiate project'`
+1. Go to your GitHub account : https://github.com/
+1. Create your new repository **named EXACTLY according to your local repository**.
+1. Once the repository is generated Github will give you a step-by-step instruction. Just copy the command line «`git remote add origin ….git`» and paste it in your Terminal.
+1. `git push -u origin master`
+1. _Done!_
+
+
+
+&nbsp;
+
+## Atlassian tutorial
 
 Atlassian offers a very well documented complete tutorial :
 
