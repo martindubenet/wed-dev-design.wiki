@@ -118,6 +118,13 @@ document.body.innerHTML = backtickedHtmlBlock;
 
 We can do maths right from within the web inspector console using `Math.…`. (ex: `Math.PI * myVarTypeNumber`)
 
+#### Round
+Rounds decimals to a specific number of digits. See [Stackoverflow about this](https://stackoverflow.com/questions/11832914/how-to-round-to-at-most-2-decimal-places-if-necessary)
+```js
+let myNumber = 99.5599
+Math.round(myNumber * 100) / 100
+//> 99.56
+```
 #### Floor -VS- Ceil
 ```js
 Math.floor(20.9999)
@@ -125,12 +132,12 @@ Math.floor(20.9999)
 Math.ceil(20.9999)
 //> 21
 ```
-#### Round
-Rounds decimals to a specific number of digits. See [Stackoverflow about this](https://stackoverflow.com/questions/11832914/how-to-round-to-at-most-2-decimal-places-if-necessary)
+#### Modulo operator `%`
+In mathematics _modulo_ is the **left over of a division**
 ```js
-let myNumber = 99.5599
-Math.round(myNumber * 100) / 100
-//> 99.56
+// 10 cyclists for 3 tandem bikes. How many won't ride?
+10 % 3
+//> 1
 ```
 
 &nbsp;
