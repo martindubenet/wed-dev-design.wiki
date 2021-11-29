@@ -38,7 +38,7 @@ git push -u origin master
 git log
 ```
 
-#### Branch
+### Branch
 
 Create a new local branch
 ```bash
