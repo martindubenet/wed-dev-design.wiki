@@ -72,9 +72,10 @@ Search for those chains of characters to find conflicts within files.
 
 provider | pros/cons
 --- | ---
-**[BitBucket.org](https://bitbucket.org/)** | Part of the Atlassian ecosy$tem.
-**[GitHub.com](https://github.com/)** | Now own by Microsoft. **_Free_ only public git repositories**. You have to pay 7$/month for access to private repositories.
-**[GitLab.com](https://gitlab.com/)** | the only one listed here with a **_FREE_ PRIVATE** git repository.
+[**BitBucket.org**](https://bitbucket.org/) | Part of the Atlassian ecosy$tem.
+[**GitLab.com**](https://gitlab.com/) | the only one listed here with a **_FREE_ PRIVATE** git repository.
+[**GitHub.com**](https://github.com/) | Now own by Microsoft. **_Free_ only public git repositories**. ~You have to pay 7$/month for~ (_now free_) access to private repositories.
+[**Azure DevOps**](https://azure.microsoft.com/en-us/services/devops/) | Microsoft cloud
 
 > _Need to set-up an **SSH key**!? [Follow my tutorial](https://github.com/martindubenet/wed-dev/wiki/setup-%E2%80%A2-SSH-key)_
 
