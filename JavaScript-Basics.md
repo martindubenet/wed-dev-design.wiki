@@ -78,11 +78,10 @@ To know what type of a value (in web inspector console) just type `typeof`. (ex:
 
 #### Common types:
 
+1. [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#string_type) are sequences of UTF-16 Unicode characters. At it's core a _string_ is an array composed of a simple set of alphanumeric Unicode character values. We can use _strings_ like _objects_. They have _methods_  that allow you to manipulate the string and access information about them.
 1. [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#number_type)
-   * `NaN` : _Not a Number_
 1. [BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#bigint_type)
    * `n`
-1. [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#string_type) are sequences of UTF-16 Unicode characters. At it's core a _string_ is an array composed of a simple set of alphanumeric Unicode character values. We can use _strings_ like _objects_. They have _methods_  that allow you to manipulate the string and access information about them.
 1. [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#boolean_type)
 1. [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#symbol_type) (_new in ES2015_)
 1. [**Object**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#objects)
@@ -139,6 +138,10 @@ In mathematics _modulo_ is the **left over of a division**
 10 % 3
 //> 1
 ```
+#### Not a number
+`NaN` : «_Not a Number_» is a (type) number!
+
+
 
 &nbsp;
 
