@@ -100,12 +100,13 @@ Interpolation is when you put **a variable within a string**.
 #### Summary
 When within backticks (instead of quotes) a string can print an interpolation.
 ```js
-let nameVar = 'Martin';
-const backtickedString = `Hello my name is ${nameVar}. I am ${2021 - 1971} years old.`;
-
-const backtickedHtml = `<div>
+let nameVar               = 'Martin';
+const backtickedString    = `Hello my name is ${nameVar}. I am ${2021 - 1971} years old.`;
+const backtickedHtmlBlock = `
+  <div>
     <p>${backtickedString}</p>
-  </div>`;
+  </div>
+`;
 ```
 
 
