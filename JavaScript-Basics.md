@@ -64,6 +64,8 @@ const blockVariable1    = true; // default
 let blockVariable2      = 'New editable variable';
 ```
 
+
+
 &nbsp;
 
 ## #2. Types
@@ -71,6 +73,8 @@ let blockVariable2      = 'New editable variable';
 > _JavaScript programs manipulate values, and those values all belong to a **type**._
 >
 > [developer.mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
+
+To know what type of a value (in web inspector console) just type `typeof`. (ex: `typeof thisValue`)
 
 #### Common types:
 
@@ -89,7 +93,7 @@ let blockVariable2      = 'New editable variable';
 1. [null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#null_type)
 1. [undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#undefined_type)
 
-### Strings type
+### String type
 
 #### Backtick «`»
 We can compose a **multi-line declaration** when incapsulated within back-tik characters (instead of single or double quotes).
@@ -110,7 +114,24 @@ const backtickedHtmlBlock = `
 document.body.innerHTML = backtickedHtmlBlock;
 ```
 
+### Number type
 
+We can do maths right from within the web inspector console using `Math.…`. (ex: `Math.PI * myVarTypeNumber`)
+
+#### Floor -VS- Ceil
+```js
+Math.floor(20.9999)
+//> 20
+Math.ceil(20.9999)
+//> 21
+```
+#### Round
+Rounds decimals to a specific number of digits. See [Stackoverflow about this](https://stackoverflow.com/questions/11832914/how-to-round-to-at-most-2-decimal-places-if-necessary)
+```js
+let myNumber = 99.5599
+Math.round(myNumber * 100) / 100
+//> 99.56
+```
 
 &nbsp;
 
