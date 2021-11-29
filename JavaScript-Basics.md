@@ -93,7 +93,7 @@ To know what type of a value (in web inspector console) just type `typeof`. (ex:
 ### String type
 
 #### Backtick «`»
-We can compose a **multi-line declaration** when incapsulated within back-tik characters (instead of single or double quotes).
+We can compose a **multi-line declaration** when incapsulated within _back-tick_ characters (instead of single or double quotes).
 
 #### Interpolation
 Interpolation is when you put **a variable within a string**.
