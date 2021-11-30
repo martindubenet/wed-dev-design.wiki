@@ -46,9 +46,8 @@ git config --global core.autocrlf false
    * Windows: `/c/Users/<UserName>/.gitconfig`
 1. If you have any, create the file
    * `touch .gitconfig`
-1. Entrer your new user name:
+1. Entrer your new user name and email:
    * `git config --global user.name ` MyName
-1. Enter your new email:
    * `git config --global user.email ` MyName@exemple.com
 1. Enter your **GitHub** profil:
    * `git config --global github.user ` MyUserName
