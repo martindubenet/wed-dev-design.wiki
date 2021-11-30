@@ -39,15 +39,25 @@ git config --global core.autocrlf false
 
 > Read more about this issue: _[Resolving Git line ending issues in WSL (resulting in many modified files)](https://code.visualstudio.com/docs/remote/troubleshooting#_resolving-git-line-ending-issues-in-wsl-resulting-in-many-modified-files)_.
 
-### Add custom Alias for my Git commands
-
-> _Main reason to create these alias is, by experience, the confusion between_ `git pull` _and_ `git push` _command lines when using the_ [**arrow up**] _button to navigate within your previous command lines._
+### Configure Git user name and email
 
 1. Look for the « **.gitconfig** » file at the root of your Windows Username.
    * `~/.gitconfig`
    * Windows: `/c/Users/<UserName>/.gitconfig`
 1. If you have any, create the file
    * `touch .gitconfig`
+1. Entrer your new user name:
+   * `git config --global user.name ` MyName
+1. Enter your new email:
+   * `git config --global user.email ` MyName@exemple.com
+1. Enter your **GitHub** profil:
+   * `git config --global github.user ` MyUserName
+   * `git config --global github.token ` MyUserToken
+
+### Add custom Alias for my Git commands
+
+> _Main reason to create these alias is, by experience, the confusion between_ `git pull` _and_ `git push` _command lines when using the_ [**arrow up**] _button to navigate within your previous command lines._
+
 1. **Via the Terminal** by copy/pasting the lines below (the last two are optional).
    1. `git config --global alias.get pull`
    1. `git config --global alias.chc checkout`
