@@ -1,10 +1,14 @@
-## Tricks
+## UX tricks
 
 ### Smooth scrolling
 This scrools to a particular set of coordinates within the document. ([_reference_](https://developer.mozilla.org/en-US/docs/Web/API/Window/scrollTo))
 ```js
 window.scrollTo({ top: 500, behavior: 'smooth' });
 ```
+
+&nbsp;
+
+## SEO tricks
 
 ### Google Tag Manager (_GTM_)
 
