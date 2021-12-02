@@ -63,8 +63,9 @@ git branch -D <EXISTING_LOCAL_BRANCH>
 
 ### Git merge
 
+The following scenario is merging `otherBranch` **within** my `checkedOutBranch`:
 ```bash
-git merge myBranch otherBranch
+git merge checkedOutBranch otherBranch
 ```
 
 ### Git configurations
