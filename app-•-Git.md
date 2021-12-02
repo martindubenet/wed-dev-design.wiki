@@ -61,6 +61,12 @@ git branch --delete <EXISTING_LOCAL_BRANCH>
 git branch -D <EXISTING_LOCAL_BRANCH>
 ```
 
+### Git merge
+
+```bash
+git merge myBranch otherBranch
+```
+
 ### Git configurations
 Ci-joint* `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
