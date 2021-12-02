@@ -68,7 +68,27 @@ let blockVariable2      = 'New editable variable';
 
 &nbsp;
 
-## #2. Types
+## #2. Objects
+
+Air quotes or sub-variables contains within an object:
+```js
+// In file.js
+const person = {
+  firstName: 'John';
+  lastName: 'Tremblay';
+  age: 50
+};
+// In console
+person.firstName
+//> John
+```
+
+
+
+
+&nbsp;
+
+## #X. Types
 
 > _JavaScript programs manipulate values, and those values all belong to a **type**._
 >
