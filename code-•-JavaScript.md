@@ -1,18 +1,15 @@
-### Ressources
-* [Native properties and methods objects](https://www.w3schools.com/jsref/dom_obj_all.asp) to access the DOM.
-* By the author [Étienne Talbot ](https://medium.com/@etiennetalbot):
-   * [Using .filter() .map() and .reduce()](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
-   * [Using .find() and .some()](https://medium.com/poka-techblog/simplify-your-javascript-use-some-and-find-f9fb9826ddfd)
+## Tricks
 
-<p>&nbsp;</p>
-
-## Basic block
-
+### Smooth scrolling
+This scrools to a particular set of coordinates within the document. ([_reference_](https://developer.mozilla.org/en-US/docs/Web/API/Window/scrollTo))
+```js
+window.scrollTo({ top: 500, behavior: 'smooth' });
 ```
-<script></scipt>
-```
+
+### Google Tag Manager (_GTM_)
+
 Create the DIV element dynamically to work around GTM
-```
+```html
 <script>
     var chatDiv = document.createElement('div');
     chatDiv.className = 'fb-customerchat';
@@ -21,6 +18,3 @@ Create the DIV element dynamically to work around GTM
 </script>
 ```
 
-## Libraries
-
-* https://github.com/alpinejs/alpine
