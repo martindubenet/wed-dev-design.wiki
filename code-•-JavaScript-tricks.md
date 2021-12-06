@@ -2,6 +2,20 @@
 
 # JavaScript Tricks
 
+## Performance
+
+### When DOM is ready
+Parameters to delay the execution of JavaScript declared within the **head tag** of an HTML document : `sync difer`
+
+```html
+<head>
+    <script src="…" sync defer></script>
+</head>
+```
+
+
+&nbsp;
+
 ## UX
 
 ### Smooth scrolling
@@ -9,6 +23,7 @@ This scrools to a particular set of coordinates within the document. ([_referenc
 ```js
 window.scrollTo({ top: 500, behavior: 'smooth' });
 ```
+
 
 &nbsp;
 
