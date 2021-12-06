@@ -2,6 +2,8 @@
 
 # JavaScript Tricks
 
+&nbsp;
+
 ## Performance
 
 ### When DOM is ready
