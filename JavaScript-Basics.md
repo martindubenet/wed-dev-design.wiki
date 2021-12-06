@@ -5,7 +5,7 @@
 
 &nbsp;
 
-# #1. JavaScript nomenclature
+## #1. JavaScript nomenclature
 
 Query selector
 ```html
