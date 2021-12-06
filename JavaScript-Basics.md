@@ -247,6 +247,13 @@ function nameOfFunction() {
 const globalVariable = nameOfFunction();
 ```
 
+### Parameters
+
+```js
+function person(colorName) {
+    return `The color is ${colorName}`;
+}
+```
 
 
 
