@@ -16,6 +16,17 @@
 
 ![git flow](https://i.imgur.com/U8UrVIM.png)
 
+### Git configurations
+Ci-joint* `~/.gitconfig`
+* Windows: `/c/Users/<UserName>/.gitconfig`
+* macOS: `/Volumes/Macintosh HD/Users/<UserName>/.gitconfig`
+
+#### Where is located my Git.exe on my computer?
+To know where your `git.exe` is located on your (_Windows_) workstation type this:
+```bash
+cd / && pwd -W
+```
+
 ### Initialise Git in my project
 ```bash
 cd MY_PROJECT
@@ -82,18 +93,6 @@ git branch -D <EXISTING_LOCAL_BRANCH>
 The following scenario is merging `otherBranch` **within** my local `checkedOutBranch`:
 ```bash
 git merge checkedOutBranch otherBranch
-```
-
-### Git configurations
-Ci-joint* `~/.gitconfig`
-* Windows: `/c/Users/<UserName>/.gitconfig`
-* macOS: `/Volumes/Macintosh HD/Users/<UserName>/.gitconfig`
-
-#### Where is located my Git.exe on my computer?
-
-To know where your `git.exe` is located on your workstation type this:
-```bash
-cd / && pwd -W
 ```
 
 ### Conflicts
