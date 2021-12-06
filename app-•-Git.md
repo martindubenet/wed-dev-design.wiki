@@ -40,9 +40,22 @@ git log
 
 ### [Branch](https://www.atlassian.com/git/tutorials/using-branches)
 
-Create a new local branch
+Switch to a new local branch
+```bash
+git switch -c <MY_NEW_BRANCH>
+```
+Switch to a new local branch
+```bash
+git switch -c <MY_NEW_BRANCH>
+```
+Checkout a new local branch
 ```bash
 git checkout -b <MY_NEW_BRANCH>
+```
+Pull a remote branch that does NOT exist on local
+```bash
+git fetch
+git checkout -b LOCAL_BRANCH origin/REMOTE_BRANCH
 ```
 
 You can switch between existing local branch using one of those to command
