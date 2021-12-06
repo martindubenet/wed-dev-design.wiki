@@ -1,3 +1,7 @@
+&#91;&nbsp; [JavaScript Basics](/martindubenet/wed-dev-design/wiki/JavaScript-Basics)  &nbsp;&#93;&#91;&nbsp; _JavaScript Tricks_ &nbsp;&#93;
+
+# JavaScript Tricks
+
 ## UX
 
 ### Smooth scrolling
