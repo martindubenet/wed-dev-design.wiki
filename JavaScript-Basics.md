@@ -279,6 +279,8 @@ function declaringFunction(anonymousFunction) {
 ```
 … This is because **functions are [hoisted](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)** and variables are NOT.
 
+> _Hoisting is JavaScript’s default behavior of moving declarations to the top._
+
 
 
 
