@@ -230,7 +230,9 @@ A particularity of JavaScript is the ability to pass functions within functions 
 
 A [_parameter_](https://developer.mozilla.org/en-US/docs/Glossary/Parameter) is a named variable passed into a function. Parameter variables are used to import [arguments](https://developer.mozilla.org/en-US/docs/Glossary/Argument) into functions.
 
-An _arguments_ can be a parameter. In this case it is implicitly passed just like the `this` parameter. It is a local variable accessible within all functions and contains an entry for each argument passed to that function. The arguments object is an array-like construct which can be used to access arguments passed to the function even if a matching parameter isn’t explicitly defined.
+**An _argument_ can be a parameter OR an object**
+
+In this case it is implicitly passed just like the `this` **parameter**. It is a local variable accessible within all functions and contains an entry for each argument passed to that function. The **arguments object** is an array-like construct which can be used to access arguments passed to the function even if a matching parameter isn’t explicitly defined.
 
 
 ```js
