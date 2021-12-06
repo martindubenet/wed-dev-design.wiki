@@ -269,7 +269,7 @@ function nameOfFunction(functionArgument) {
 }
 ```
 
-### Inception Expressions
+### Arrow function expression
 
 > [_Functions are first class citizen_](https://en.wikipedia.org/wiki/First-class_citizen)
 
@@ -296,7 +296,7 @@ function declaringFunction(anonymousFunction) {
 
 > _Hoisting is JavaScript’s default behavior of moving declarations to the top._
 
-#### Arrow functions `=>`
+#### The fat arrow `=>`, a function inception symbol
 
 > _In programming `=>` is called a **fat arrow** -VS- `->` are skinny arrow._<br>
 > _Some arrow functions use parentheses `()` while others use braces (_curly brackets_) `{}` . This key difference is that parentheses will **implicitly return** the last statement while **braces require an [explicit return](https://waylonwalker.com/explicit-vs-implicit-returns-in-javascript/)** statement._
