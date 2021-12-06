@@ -21,7 +21,7 @@ Parameters to delay the execution of JavaScript declared within the **head tag**
 
 &nbsp;
 
-# #1. JavaScript lexicon
+# #1. JavaScript nomenclature
 
 &nbsp;
 
