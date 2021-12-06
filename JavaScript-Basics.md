@@ -21,7 +21,11 @@ Parameters to delay the execution of JavaScript declared within the **head tag**
 
 &nbsp;
 
-## #1. Variables and Statements
+# #1. JavaScript lexicon
+
+&nbsp;
+
+## #1.1 Variables and Statements
 
 > _Semi-columns `{ }` are code **blocks**._
 
@@ -68,7 +72,7 @@ let blockVariable2      = 'New editable variable';
 
 &nbsp;
 
-## #2. Objects
+## #1.2. Objects
 
 Air quotes or sub-variables contains within an object:
 ```js
@@ -88,7 +92,7 @@ person.firstName
 
 &nbsp;
 
-## #X. Types
+## #1.3. Types
 
 > _JavaScript programs manipulate values, and those values all belong to a **type**._
 >
@@ -170,9 +174,12 @@ let nullVar = null;
 1. `===` : Checks that both **value** AND **type** are the sames.
 1. `==` : Checks ONLY the value.
 
+
+
+
 &nbsp;
 
-## Properties
+## #1.4. Properties
 
 > _Properties are the values associated with a JavaScript object._<br>
 > _A JavaScript object is a collection of unordered properties._<br>
@@ -190,7 +197,7 @@ Access nested objects using either _dot_ or brackets:
 
 &nbsp;
 
-## Methods
+## #1.5. Methods
 
 > _JavaScript methods are actions that can be performed on objects._<br>
 > _A JavaScript method is a property containing a function definition._<br>
@@ -210,7 +217,42 @@ To access an object method : `objectName.methodName()`
 
 &nbsp;
 
-## Ressources
+## #2. Functions
+
+> « _What hapens in a function stays in a function_ »
+
+## #2.1 Parameters and Arguments
+
+By default Function's variables are NOT accessible outside of the body of that function.
+To have access to the function results you have to:
+
+1. **Define** a `function`,
+1. **Name** the function,
+1. **Return** it from within the function body,
+1. **Call** (_or **Run**_) it from outside the function body,
+1. **Capture** the returned function as a new global variable.
+
+```js
+// Definition of the function
+function nameOfFunction() {
+    // Body of the function (or Block)
+    const functionVariable = 100 * 1.13;
+
+    return nameOfFunction;
+}
+
+// Capture the called function as a global variable
+const globalVariable = nameOfFunction();
+```
+
+
+
+
+
+
+&nbsp;
+
+## #. Ressources
 
 * [Native properties and methods objects](https://www.w3schools.com/jsref/dom_obj_all.asp) to access the DOM.
 * By the author [Étienne Talbot ](https://medium.com/@etiennetalbot):
