@@ -228,7 +228,20 @@ A particularity of JavaScript is the ability to pass functions within functions 
 1. _Parameters_ are variables listed as a part of the function definition.
 1. _Arguments_ are values passed to the function when it is invoked.
 
-The _arguments_ parameter is implicitly passed just like the `this` parameter. It is a local variable accessible within all functions and contains an entry for each argument passed to that function. The arguments object is an array-like construct which can be used to access arguments passed to the function even if a matching parameter isn’t explicitly defined.
+A [_parameter_](https://developer.mozilla.org/en-US/docs/Glossary/Parameter) is a named variable passed into a function. Parameter variables are used to import [arguments](https://developer.mozilla.org/en-US/docs/Glossary/Argument) into functions.
+
+An _arguments_ can be a parameter. In this case it is implicitly passed just like the `this` parameter. It is a local variable accessible within all functions and contains an entry for each argument passed to that function. The arguments object is an array-like construct which can be used to access arguments passed to the function even if a matching parameter isn’t explicitly defined.
+
+
+```js
+function nameOfFunction(parameter) {
+  console.log(parameter); // Output = foo
+}
+
+const argument = 'foo';
+
+nameOfFunction(argument);
+```
 
 By default Function's variables are NOT accessible outside of the body of that function.
 To have access to the function results you have to:
