@@ -219,11 +219,11 @@ To access an object method : `objectName.methodName()`
 
 ## #2. Functions
 
-> « _What hapens in a function stays in a function_ »
-
-A particularity of JavaScript language is the ability to pass functions within functions. That is not a common feature in programming laguages.
+A particularity of JavaScript is the ability to pass functions within functions which is not a common feature in programming languages.
 
 ## #2.1 Parameters and Arguments
+
+> « _What hapens in a function stays in a function_ »
 
 By default Function's variables are NOT accessible outside of the body of that function.
 To have access to the function results you have to:
