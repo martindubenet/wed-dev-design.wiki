@@ -259,18 +259,25 @@ function nameOfFunction(functionParameter) {
 > [_Functions are first class citizen_](https://en.wikipedia.org/wiki/First-class_citizen)
 
 
-Anonymous function is **NOT valid** in JavaScript
+Anonymous function is **NOT valid** in JavaScript …
 ```js
 function(anonymousFunction) {
     return `This ${anonymousFunction} is NOT valid!`;
 }
 ```
-… But an anonymous function contained within a variable OR a (named) parent function IS VALID.
+… But an anonymous function contained within a variable _IS VALID_ even if it gives you errors …
 ```js
 const containedFunctionVariable = function(anonymousFunction) {
-    return `This contained ${anonymousFunction} is VALID!`;
+    return `This contained ${anonymousFunction} is VALID but gives errors.`;
 }
 ```
+… But if you declare it in a regular de declaration format it turnout **VALID without errors** …
+```js
+function declaringFunction(anonymousFunction) {
+    return `This declared ${anonymousFunction} is VALID without errors!`;
+}
+```
+… This is because **functions are [hoisted](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)** and variables are NOT.
 
 
 
