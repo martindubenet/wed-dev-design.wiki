@@ -44,10 +44,6 @@ Switch to a new local branch
 ```bash
 git switch -c <MY_NEW_BRANCH>
 ```
-Switch to a new local branch
-```bash
-git switch -c <MY_NEW_BRANCH>
-```
 Checkout a new local branch
 ```bash
 git checkout -b <MY_NEW_BRANCH>
