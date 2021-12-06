@@ -234,6 +234,8 @@ To have access to the function results you have to:
 1. **Call** (_or **Run**_) it from outside the function body,
 1. **Capture** the returned function as a new global variable.
 
+> _In a function anything declared AFTER the `return` line will get ignore because the return declares the end of the processing._
+
 ```js
 // Definition of the function
 function nameOfFunction() {
@@ -281,6 +283,34 @@ function declaringFunction(anonymousFunction) {
 
 > _Hoisting is JavaScript’s default behavior of moving declarations to the top._
 
+#### Arrow functions `=>`
+
+> _In programming `=>` is called a **fat arrow** -VS- `->` are skinny arrow_
+
+This method of declaring functions in JavaScript dates from ES6 (2015). Arrow functions introduced a new way of writing concise functions.
+It’s like a _one line_ method of declaring functions contained within variables.
+
+```js
+// 1. Original function
+function inchToCm(inches) {
+    const cm = inches * 2.54;
+    return cm;
+}
+
+// 2. Slightly optimised function
+function inchToCm(inches) {
+    return inches * 2.54;
+}
+
+// 3. Make this a variable contained function (preparing it for arrow method)
+const inchToCm = function(inches) {
+    return inches * 2.54;
+}
+
+const inchToCm = function(inches) {
+    return inches * 2.54;
+}
+```
 
 
 
