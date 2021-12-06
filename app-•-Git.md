@@ -52,7 +52,8 @@ Checkout a new local branch
 ```bash
 git checkout -b <MY_NEW_BRANCH>
 ```
-Pull a remote branch that does NOT exist on local
+
+#### Pull a remote branch that does NOT exist on local
 ```bash
 git fetch
 git checkout -b LOCAL_BRANCH origin/REMOTE_BRANCH
