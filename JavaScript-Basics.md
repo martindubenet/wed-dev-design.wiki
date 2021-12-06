@@ -219,18 +219,23 @@ To access an object method : `objectName.methodName()`
 
 ## #2. Functions
 
+> « _What hapens in a function stays in a function_ »
+
 A particularity of JavaScript is the ability to pass functions within functions which is not a common feature in programming languages.
 
 ## #2.1 Parameters and Arguments
 
-> « _What hapens in a function stays in a function_ »
+1. _Parameters_ are variables listed as a part of the function definition.
+1. _Arguments_ are values passed to the function when it is invoked.
+
+The _arguments_ parameter is implicitly passed just like the `this` parameter. It is a local variable accessible within all functions and contains an entry for each argument passed to that function. The arguments object is an array-like construct which can be used to access arguments passed to the function even if a matching parameter isn’t explicitly defined.
 
 By default Function's variables are NOT accessible outside of the body of that function.
 To have access to the function results you have to:
 
 1. **Define** a `function`,
 1. **Name** the function,
-1. **Return** it from within the function body,
+1. **Return** it from within the function body ([_Impecit return_](https://waylonwalker.com/explicit-vs-implicit-returns-in-javascript/)),
 1. **Call** (_or **Run**_) it from outside the function body,
 1. **Capture** the returned function as a new global variable.
 
@@ -249,10 +254,10 @@ function nameOfFunction() {
 const globalVariable = nameOfFunction();
 ```
 
-Parameters
+Arguments
 ```js
-function nameOfFunction(functionParameter) {
-    return `The parameter is ${functionParameter}`;
+function nameOfFunction(functionArgument) {
+    return `The function argument is ${functionArgument}`;
 }
 ```
 
@@ -285,7 +290,8 @@ function declaringFunction(anonymousFunction) {
 
 #### Arrow functions `=>`
 
-> _In programming `=>` is called a **fat arrow** -VS- `->` are skinny arrow_
+> _In programming `=>` is called a **fat arrow** -VS- `->` are skinny arrow._<br>
+> _Some arrow functions use parentheses `()` while others use braces (_curly brackets_) `{}` . This key difference is that parentheses will **implicitly return** the last statement while **braces require an [explicit return](https://waylonwalker.com/explicit-vs-implicit-returns-in-javascript/)** statement._
 
 This method of declaring functions in JavaScript dates from ES6 (2015). Arrow functions introduced a new way of writing concise functions.
 It’s like a _one line_ method of declaring functions contained within variables.
@@ -302,14 +308,21 @@ function inchToCm(inches) {
     return inches * 2.54;
 }
 
-// 3. Make this a variable contained function (preparing it for arrow method)
+// 3. Make this a variable contained function
 const inchToCm = function(inches) {
     return inches * 2.54;
 }
 
-const inchToCm = function(inches) {
+// 4. A more concise (explicit return) method
+const inchToCm = (inches) => {
     return inches * 2.54;
 }
+
+// 5. Implecit return method (one line without curly brackets)
+const inchToCm = (inches) => inches * 2.54;
+
+// 6. When only one argument it does NOT requires parentheses
+const inchToCm = inches => inches * 2.54;
 ```
 
 
