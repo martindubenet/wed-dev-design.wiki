@@ -15,6 +15,7 @@ Query selector
 </script>
 ```
 
+
 &nbsp;
 
 ## #1.1 Variables and Statements
