@@ -10,24 +10,27 @@
 >
 > Then copy/paste the following command line within the Terminal: `git --version`.<br>**IF**, after installing Xcode, your git version ends with `(Apple Git-128)` then you'll need the following command line to manually set our path to the local git distro instead of the Apple one: `export PATH=/usr/local/bin:$PATH`.
 
-#### SSH key
+### SSH key
+> _Read my document regarding [setting up my SSH key](/martindubenet/wed-dev/wiki/setup-•-SSH-key)._
 
-Read my document regarding [setting up my SSH key](/martindubenet/wed-dev/wiki/setup-•-SSH-key).
+## Git flow
+
+![git flow](https://i.imgur.com/U8UrVIM.png)
 
 ### Initialise Git in my project
-
-```
+```bash
 cd MY_PROJECT
 git init
 ```
 
-### Git flow (_reminder_)
-
-Chronological steps to manage files (_when everything goes OK_)
-
+### Get the sources
+> _Chronological steps to manage files (when everything goes OK)_
+```bash
+git clone …
+git checkout …
 ```
-git clone git@…
-
+Edit and save your modifications.
+```bash
 git stash
 git pull -r origin master
 git stash pop
