@@ -254,7 +254,10 @@ function nameOfFunction(functionParameter) {
 }
 ```
 
-### Function inception
+### Inception Expressions
+
+> [_Functions are first class citizen_](https://en.wikipedia.org/wiki/First-class_citizen)
+
 
 Anonymous function is **NOT valid** in JavaScript
 ```js
