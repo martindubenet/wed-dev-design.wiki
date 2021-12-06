@@ -1,27 +1,19 @@
-### DOM tricks
+&#91;&nbsp; JavaScript Basics  &nbsp;&#93;&#91;&nbsp; [JavaScript Tricks](/martindubenet/wed-dev-design/wiki/code-•-JavaScript-tricks) &nbsp;&#93;
 
-#### Query selector
+# JavaScript Basics
 
-```html
-<script async defer>
-    const p = document.querySelector('p');
-    console.log('p');
-</script>
-```
-
-#### When DOM is ready
-
-Parameters to delay the execution of JavaScript declared within the **head tag** of an HTML document : `sync difer`
-
-```html
-<head>
-    <script src="…" sync defer></script>
-</head>
-```
 
 &nbsp;
 
 # #1. JavaScript nomenclature
+
+Query selector
+```html
+<script>
+    const p = document.querySelector('p');
+    console.log('p');
+</script>
+```
 
 &nbsp;
 
