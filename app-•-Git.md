@@ -21,7 +21,7 @@ Ci-joint* `~/.gitconfig`
 * Windows: `/c/Users/<UserName>/.gitconfig`
 * macOS: `/Volumes/Macintosh HD/Users/<UserName>/.gitconfig`
 
-#### Where is located my Git.exe on my computer?
+#### _Where is located my Git.exe on my computer?_
 To know where your `git.exe` is located on your workstation type this in your Bash terminal:
 * Windows: `explorer .`
 * macOS: `cd / && pwd -W`
