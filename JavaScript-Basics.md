@@ -232,7 +232,7 @@ A [_parameter_](https://developer.mozilla.org/en-US/docs/Glossary/Parameter) is 
 
 **An _argument_ can be a parameter OR an object**
 
-In this case it is implicitly passed just like the `this` **parameter**. It is a local variable accessible within all functions and contains an entry for each argument passed to that function. The **arguments object** is an array-like construct which can be used to access arguments passed to the function even if a matching parameter isn’t explicitly defined.
+> _In this case it is implicitly passed just like the `this` **parameter**. It is a local variable accessible within all functions and contains an entry for each argument passed to that function. The **arguments object** is an array-like construct which can be used to access arguments passed to the function even if a matching parameter isn’t explicitly defined._<br> ([source](https://codeburst.io/parameters-arguments-in-javascript-eb1d8bd0ef04))
 
 
 ```js
