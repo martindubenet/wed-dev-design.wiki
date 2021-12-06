@@ -247,14 +247,27 @@ function nameOfFunction() {
 const globalVariable = nameOfFunction();
 ```
 
-### Parameters
-
+Parameters
 ```js
-function person(colorName) {
-    return `The color is ${colorName}`;
+function nameOfFunction(functionParameter) {
+    return `The parameter is ${functionParameter}`;
 }
 ```
 
+### Function inception
+
+Anonymous function is **NOT valid** in JavaScript
+```js
+function(anonymousFunction) {
+    return `This ${anonymousFunction} is NOT valid!`;
+}
+```
+… But an anonymous function contained within a variable OR a (named) parent function IS VALID.
+```js
+const containedFunctionVariable = function(anonymousFunction) {
+    return `This contained ${anonymousFunction} is VALID!`;
+}
+```
 
 
 
