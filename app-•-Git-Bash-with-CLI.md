@@ -1,11 +1,16 @@
 | _Advance Bash terminal knowledge here:_ [Bash Terminal coding tricks](https://github.com/martindubenet/wed-dev/wiki/code-%E2%80%A2-Bash-Terminal) |
 | :---: |
 
-![Git For Windows logo](https://gitforwindows.org/img/gwindows_logo.png)
+# Git Bash
 
-# Git Bash (MINGW64) : Linux Terminal on Windows PC
+**Git Bash** app is installed by default when you install the [Git app](/martindubenet/wed-dev-design/wiki/app-•-Git) globally on your workstation.
 
-> _**Git Bash** app is installed by default when you install Git globally on your workstation._
+### Git For Windows (MINGW64)
+
+![Git For Windows logo](https://i.imgur.com/uInamlF.png)<br>
+> _MinGW-w64 is an open source Linux Terminal (_Bash_) emulator for Windows PC_
+
+
 
 It is a free BASH emulator that allow you to run Git from command lines just like the "git" command in LINUX and UNIX environments (Mac OS) Terminal. There for I'll use the term "_Bash Terminal_" when refering to Git Bash. 
 
