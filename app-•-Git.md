@@ -38,14 +38,24 @@ git push -u origin master
 git log
 ```
 
+
 ### [Branch](https://www.atlassian.com/git/tutorials/using-branches)
+
+Fetching retrieve logs from all branches and commits without pulling the files. Just the informations.<br>
+**Best practice :** Fetch before manipulating branches. It stops you from creating duplicates.
+```bash
+git fetch
+```
 
 Switch to a new local branch
 ```bash
+git fetch
 git switch -c <MY_NEW_BRANCH>
 ```
+
 Checkout a new local branch
 ```bash
+git fetch
 git checkout -b <MY_NEW_BRANCH>
 ```
 
@@ -55,13 +65,7 @@ git fetch
 git checkout -b LOCAL_BRANCH origin/REMOTE_BRANCH
 ```
 
-You can switch between existing local branch using one of those to command
-```bash
-git checkout <EXISTING_LOCAL_BRANCH>
-git switch <EXISTING_LOCAL_BRANCH>
-```
-
-To delete a local branch
+#### Delete a local branch
 1. Switch to an other branch,
 1. Then delete the branch
 ```bash
