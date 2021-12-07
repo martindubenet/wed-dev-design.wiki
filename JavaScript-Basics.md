@@ -192,9 +192,7 @@ Access nested objects using either _dot_ or brackets:
 
 ## #1.5. Methods
 
-> _JavaScript methods are actions that can be performed on objects._<br>
-> _A JavaScript method is a property containing a function definition._<br>
-> _**Methods are functions stored as object properties.**_
+> _Methods are functions stored as object properties._
 >
 > [w3schools](https://www.w3schools.com/js/js_object_methods.asp)
 
@@ -359,9 +357,13 @@ function() {
 })();
 ```
 
+
+
+
+
 &nbsp;
 
-## #. Ressources
+## More ressources
 
 * [Native properties and methods objects](https://www.w3schools.com/jsref/dom_obj_all.asp) to access the DOM.
 * By the author [Étienne Talbot ](https://medium.com/@etiennetalbot):
