@@ -43,6 +43,8 @@ From top menu bar: File > Preferences > Settings
 * MacOS : `~/Library/Application Support/Code/User/settings.json`
 
 ### User Settings
+
+#### My `settings.json`
 ```
 // USER SETTINGS
 {
@@ -73,12 +75,7 @@ From top menu bar: File > Preferences > Settings
     "git.autofetch": true,
     "git.fetchOnPull": true,
     "html.format.wrapLineLength": 4,
-    "terminal.integrated.profiles.windows": {
-        "Bash": {
-            //"source": "Git Bash",
-            "path": "C:\\Program Files\\Git\\bin\\bash.exe",
-         }
-    },
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
     "window.zoomLevel": 1,
     "workbench.colorTheme": "Visual Studio Dark",
     "workbench.preferredDarkColorTheme": "Default Dark+",
@@ -137,6 +134,20 @@ From top menu bar: File > Preferences > Settings
     ]
 }
 ```
+
+#### Set _Git Bash_ your default Terminal shell profile
+
+> _Only on **Windows the default profile is PowerShell**. On macOS the default is **Bash**  `$SHELL`._
+
+![Set Default Terminal Profile - dropdowm menu](https://i.imgur.com/QgJzNMS.png)
+
+1. Menu ➥ View ➥ **Terminal**,
+1. Click the **`+` dropdown**,
+1. Choose **Select Default Profile**.
+
+
+
+&nbsp;
 
 ## Extensions for front-end development
 
@@ -251,7 +262,7 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 1. [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 1. [IIS Express](https://marketplace.visualstudio.com/items?itemName=warren-buckley.iis-express)
 
-<p>&nbsp;</p>
+&nbsp;
 
 ## Extension Settings
 
