@@ -1,20 +1,70 @@
-![Git logo](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/320px-Git-logo.svg.png)
+&#91;&nbsp; _Git apps_  &nbsp;&#93;&#91;&nbsp; [Git Bash with CLI](/martindubenet/wed-dev-design/wiki/code-•-Git-Bash-with-CLI)  &nbsp;&#93;
 
-## Download and install Git: 
+# Git apps
 
-* https://git-scm.com/downloads (this includes the _Git Bash_ app)
+## [![Git logo](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/320px-Git-logo.svg.png)](https://git-scm.com/downloads) 
 
-#### 🍎 macOS users
+### Download and install Git globally
+
+* **https://git-scm.com/downloads**
+
+> _This official app installer includes the **Git Bash** app._
+
+### 🍎 macOS users
 > _First you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some kind of obscure modification that will allow Git to work properly:_ <https://developer.apple.com/xcode/>
 >
 > _Then copy/paste the following command line within the Terminal:_ `git --version`.<br>_**IF**, after installing Xcode, your git version ends with `(Apple Git-128)` then you'll need the following command line to manually set our path to the local git distro instead of the Apple one:_ `export PATH=/usr/local/bin:$PATH`.
 
-#### SSH key
+## [![Git For Windows logo](https://i.imgur.com/uInamlF.png)<br>Git For Windows (MinGW-w64)](https://gitforwindows.org/)
+
+[**MinGW64** app](https://mingw-w64.org/) is an open source Linux Terminal emulator for Windows PC. It allows you to run Git with Bash command lines (CLI) just like the Terminal from macOS.
+
+### Rename the app window
+1. `C:\Program Files\Git\etc\profile.d\`
+2. Launch your code editor **_run as administrator_**.
+3. Open **git-prompt.sh** with your code editor.
+4. Follow this tutorial « [_How To Customize The Git For Windows Bash Shell Prompt_ by Alan Barber](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) »
+
+
+&nbsp;
+
+## [![ConEmu](https://conemu.github.io/img/logo.png)<br>ConEmu](https://conemu.github.io/)
+
+Group multiple Bash terminal windows as TABs within a single app
+
+### To view multiple GitBash Terminals [within one split-screen](https://conemu.github.io/en/SplitScreen.html):
+
+1. Do the shortcut [WIndows] + [Shift] + [W]
+1. Select from the « _New console split_ » dialog options.
+
+![View multiple GitBash Terminals within one split screens view](https://i.imgur.com/z2hVvM6.png)
+
+
+
+&nbsp;
+
+# SSH key
 > _Read my document regarding [setting up my SSH key](/martindubenet/wed-dev/wiki/setup-•-SSH-key)._
 
-## Git flow
 
-![git flow](https://i.imgur.com/U8UrVIM.png)
+
+&nbsp;
+
+## Git server providers
+
+| provider | pros/cons
+| --- | ---
+| [**BitBucket.org**](https://bitbucket.org/) | Part of the Atlassian ecosy$tem.
+| [**GitLab.com**](https://gitlab.com/) | the only one listed here with a **_FREE_ PRIVATE** git repository.
+| [**GitHub.com**](https://github.com/) | Now own by Microsoft. **_Free_ only public git repositories**. ~You have to pay 7$/month for~ (_now free_) access to private repositories.
+| [**Azure DevOps**](https://azure.microsoft.com/en-us/services/devops/) | Microsoft cloud
+
+> _Need to set-up an **SSH key**!? [Follow my tutorial](https://github.com/martindubenet/wed-dev/wiki/setup-%E2%80%A2-SSH-key)_
+
+
+&nbsp;
+
+## Configurations
 
 ### Git configurations
 Ci-joint* `~/.gitconfig`
@@ -26,110 +76,23 @@ To know where your `git.exe` is located on your workstation type this in your **
 * Windows: `explorer .`
 * macOS: `cd / && pwd -W`
 
-### Initialise Git in my project
-```bash
-cd MY_PROJECT
-git init
-```
+### Configure Git user name and email
 
-### Get the sources
-> _Chronological steps to manage files (when everything goes OK)_
-```bash
-git clone …
-git checkout …
-```
-Edit and save your modifications.
-```bash
-git stash
-git pull -r origin master
-git stash pop
-git status
-git add -f .
-git commit -m 'my comment here'
-git push -u origin master
-git log
-```
+1. Look for the « **.gitconfig** » file at the root of your Windows Username.
+   * `~/.gitconfig`
+   * Windows: `/c/Users/<UserName>/.gitconfig`
+1. If you have any, create the file
+   * `touch .gitconfig`
+1. Entrer your new user name and email:
+   * `git config --global user.name ` MyName
+   * `git config --global user.email ` MyName@exemple.com
+1. Enter your **GitHub** profil:
+   * `git config --global github.user ` MyUserName
+   * `git config --global github.token ` MyUserToken
 
+### Git ignore (`.gitignore`)
 
-### [Branch](https://www.atlassian.com/git/tutorials/using-branches)
-
-Fetching retrieve logs from all branches and commits without pulling the files. Just the informations.<br>
-**Best practice :** Fetch before manipulating branches. It stops you from creating duplicates.
-```bash
-git fetch
-```
-
-Switch to a new local branch
-```bash
-git fetch
-git switch -c <MY_NEW_BRANCH>
-```
-
-Checkout a new local branch
-```bash
-git fetch
-git checkout -b <MY_NEW_BRANCH>
-```
-
-#### Pull a remote branch that does NOT exist on local
-```bash
-git fetch
-git checkout -b LOCAL_BRANCH origin/REMOTE_BRANCH
-```
-
-#### Delete a local branch
-1. Switch to an other branch,
-1. Then delete the branch
-```bash
-// soft delete (for merged branch)
-git branch --delete <EXISTING_LOCAL_BRANCH>
-// hard delete
-git branch -D <EXISTING_LOCAL_BRANCH>
-```
-
-### Git merge
-
-The following scenario is merging `otherBranch` **within** my local `checkedOutBranch`:
-```bash
-git merge checkedOutBranch otherBranch
-```
-
-### Conflicts
-Search for those chains of characters to find conflicts within files.
-```html
-<<<<<<< HEAD
-…
->>>>>>>
-```
-
-
-&nbsp;
-
-## Git server providers
-
-provider | pros/cons
---- | ---
-[**BitBucket.org**](https://bitbucket.org/) | Part of the Atlassian ecosy$tem.
-[**GitLab.com**](https://gitlab.com/) | the only one listed here with a **_FREE_ PRIVATE** git repository.
-[**GitHub.com**](https://github.com/) | Now own by Microsoft. **_Free_ only public git repositories**. ~You have to pay 7$/month for~ (_now free_) access to private repositories.
-[**Azure DevOps**](https://azure.microsoft.com/en-us/services/devops/) | Microsoft cloud
-
-> _Need to set-up an **SSH key**!? [Follow my tutorial](https://github.com/martindubenet/wed-dev/wiki/setup-%E2%80%A2-SSH-key)_
-
-
-&nbsp;
-
-## Tips & Ticks
-
-* [How To Write Proper Git Commit Messages](https://medium.com/@steveamaza/how-to-write-a-proper-git-commit-message-e028865e5791)
-
-
-
-&nbsp;
-
-## Git ignore
-
-### [.gitignore for macOS](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)
+#### [For macOS](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)
 
 ```bash
 # Folder view configuration files
