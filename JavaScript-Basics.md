@@ -336,7 +336,28 @@ const inchToCm = (inches) => inches * 2.54;
 const inchToCm = inches => inches * 2.54;
 ```
 
+### Immediately Invoked Function Expression (_IIFE_)
 
+> _In JavaScript parenthesis `()` are prioritised for the rendering order._
+
+The following function is NOT valid because it is NOT run first…
+```js
+function() {
+   return 'NOT Valid function generates an ERROR';
+}
+```
+… Wrap the same undefined function within parenthesis `()` will make it run first…
+```js
+(function() {
+   return 'OK function';
+});
+```
+… Add an other set of parenthesis `()` at the end and _VOILÀ!_
+```js
+(function() {
+   return 'VALID function!';
+})();
+```
 
 &nbsp;
 
