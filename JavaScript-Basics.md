@@ -75,6 +75,7 @@ const person = {
   lastName: 'Tremblay';
   age: 50
 };
+
 // In console
 person.firstName
 //> John
@@ -204,6 +205,15 @@ To access an object method : `objectName.methodName()`
 
 * `name = person.fullName();` : Accesse the method,
 * `name = person.fullName;` : Returns the function definition.
+
+```js
+const objectAsVariable = {
+    staticStringObject: 'This is a string as an object',
+    dynamicFunctionObject: {
+        console.log('This is a function stored as an object');
+    }
+}
+```
 
 
 &nbsp;
