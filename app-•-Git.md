@@ -66,21 +66,21 @@ Group multiple Bash terminal windows as TABs within a single app
 
 ## Configurations
 
-### Git configurations
-Ci-joint* `~/.gitconfig`
+### Git configurations (`~/.gitconfig`)
+
 * Windows: `/c/Users/<UserName>/.gitconfig`
 * macOS: `/Volumes/Macintosh HD/Users/<UserName>/.gitconfig`
 
 #### _Where is located my Git.exe on my computer?_
+
 To know where your `git.exe` is located on your workstation type this in your **Bash terminal**:
 * Windows: `explorer .`
 * macOS: `cd / && pwd -W`
 
-### Configure Git user name and email
+#### User name and email
 
-1. Look for the « **.gitconfig** » file at the root of your Windows Username.
+1. Look for the « **.gitconfig** » file at the root of your OS <UserName>
    * `~/.gitconfig`
-   * Windows: `/c/Users/<UserName>/.gitconfig`
 1. If you have any, create the file
    * `touch .gitconfig`
 1. Entrer your new user name and email:
