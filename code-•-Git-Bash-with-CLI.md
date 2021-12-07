@@ -1,4 +1,4 @@
-&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp; _Git Bash with CLI_  &nbsp;&#93;
+&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp;  _Git Bash with CLI_ &nbsp;&#93;&#91;&nbsp; [Terminal command lines (CLI)](/martindubenet/wed-dev-design/wiki/code-•-Terminal-command-lines)  &nbsp;&#93;
 
 # Git Bash with CLI
 
@@ -8,20 +8,7 @@
 
 &nbsp;
 
-## Common command lines
-
-| Bash | Description | CLI example
-| :--- | :--- | :---
-| `pwd` | The full path to your home directory
-| `~/` | Root of the active user | `cd ~/Sites/`
-| `&&` | « AND » : _Combine two command on one line._ | `cd c: && cd /c/`
-| `cd` | « Change Directory&#160;»&#160;: _Moving to a different driver or folder._ | Win: `cd /c/`<br>Mac: `cd /Volumes/Macintosh HD/`
-| `echo "String" >> file.txt` | Adds the « _String_ » as content within the file | `echo "# Hello World` >> example.md
-| `mkdir`| « Make Directory&#160;»&#160;: _Creating a new folder_. | `mkdir NewFolder`
-| `mv` | « [Move](https://www.macworld.com/article/2080814/master-the-command-line-copying-and-moving-files.html)&#160;» one or multiple files or folders. Allowing to rename at the same time. | `mv ~/Desktop/NewFile.txt /Volumes/USB Drive/AnyFolder`
-| `touch` | Creating a new file | `touch NewFile.txt`
-| `[Ctrl]+[Z]` | Stop the running command. |
-| `[Ctrl]+[L]` | Clear the terminal viewport. |
+## Git command lines
 
 | Git | Description
 | :--- | :---
