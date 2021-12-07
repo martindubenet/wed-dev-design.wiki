@@ -271,7 +271,7 @@ function nameOfFunction(functionArgument) {
 
 ## #2.2 Expressions
 
-> [_Functions are first class citizen_](https://en.wikipedia.org/wiki/First-class_citizen)
+> «_Functions are [first class citizen](https://en.wikipedia.org/wiki/First-class_citizen)_»
 
 
 Anonymous function is **NOT valid** in JavaScript …
