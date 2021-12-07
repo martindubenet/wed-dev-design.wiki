@@ -8,17 +8,29 @@
 
 &nbsp;
 
-## Useful command lines
+## Common command lines
 
-| command line | description |
-| --- | --- |
-| `git clone --filter=blob:none`&nbsp;_url..._ | [...](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/)_the initial git clone will download all reachable commits and trees, and only download the blobs for commits when you do a git checkout. This includes the first checkout inside the git clone operation._ [...](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/) |
-| `git stash` | Discard all local changes, but save them for possible re-use later by running `git stash pop` command line. |
-| `git checkout -- <file>` | Discarding local changes (permanently) to a specific file. |
-| `git reset --hard` | Discard ALL local changes to ALL files permanently. |
+| Bash | Description | CLI example
+| :--- | :--- | :---
+| `pwd` | The full path to your home directory
+| `~/` | Root of the active user | `cd ~/Sites/`
+| `&&` | « AND » : _Combine two command on one line._ | `cd c: && cd /c/`
+| `cd` | « Change Directory&#160;»&#160;: _Moving to a different driver or folder._ | Win: `cd /c/`<br>Mac: `cd /Volumes/Macintosh HD/`
+| `echo "String" >> file.txt` | Adds the « _String_ » as content within the file | `echo "# Hello World` >> example.md
+| `mkdir`| « Make Directory&#160;»&#160;: _Creating a new folder_. | `mkdir NewFolder`
+| `mv` | « [Move](https://www.macworld.com/article/2080814/master-the-command-line-copying-and-moving-files.html)&#160;» one or multiple files or folders. Allowing to rename at the same time. | `mv ~/Desktop/NewFile.txt /Volumes/USB Drive/AnyFolder`
+| `touch` | Creating a new file | `touch NewFile.txt`
+| `[Ctrl]+[Z]` | Stop the running command. |
+| `[Ctrl]+[L]` | Clear the terminal viewport. |
+
+| Git | Description
+| :--- | :---
+| `git clone --filter=blob:none`&nbsp;_url..._ | [...](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/)_the initial git clone will download all reachable commits and trees, and only download the blobs for commits when you do a git checkout. This includes the first checkout inside the git clone operation._ [...](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/)
+| `git stash` | Discard all local changes, but save them for possible re-use later by running `git stash pop` command line.
+| `git checkout -- <file>` | Discarding local changes (permanently) to a specific file.
+| `git reset --hard` | Discard ALL local changes to ALL files permanently.
 
 > _Many **UNDO** possibilities are available for local changes. [_Read this doc from GitLab to learn them_](https://docs.gitlab.com/ee/topics/git/numerous_undo_possibilities_in_git/#undo-local-changes) in Git._
-
 
 
 
