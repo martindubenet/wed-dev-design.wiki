@@ -286,7 +286,7 @@ const containedFunctionVariable = function(anonymousFunction) {
     return `This contained ${anonymousFunction} is VALID but gives errors.`;
 }
 ```
-… But if you declare it in a regular de declaration format it turnout **VALID without errors** …
+… But if you declare it in a regular declaration format it turns out **VALID without errors** …
 ```js
 function declaringFunction(anonymousFunction) {
     return `This declared ${anonymousFunction} is VALID without errors!`;
