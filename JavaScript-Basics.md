@@ -201,18 +201,20 @@ In a function `this` is a reserve keyword that refer to the _owner_ of that func
 
 ### Object Methods
 
-To access an object method : `objectName.methodName()`
-
-* `name = person.fullName();` : Accesse the method,
-* `name = person.fullName;` : Returns the function definition.
-
 ```js
-const objectAsVariable = {
-    staticStringObject: 'This is a string as an object',
-    dynamicFunctionObject: {
+const objectName = {
+    methodName: 'This is a string as an object',
+    methodFunction: {
         console.log('This is a function stored as an object');
     }
 }
+
+To access an object method : `objectName.methodName()`
+
+* `name = person.fullName();` : **Access** the method,
+* `name = person.fullName;` : **Returns** the function definition.
+
+
 ```
 
 
