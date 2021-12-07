@@ -2,7 +2,8 @@
 
 # Git Bash with CLI
 
-**Git Bash** app is installed by default when you install the [Git app](/martindubenet/wed-dev-design/wiki/app-•-Git) globally on your workstation.
+* «**CLI**» : _Command Line Interface_
+* **Git Bash** app is installed by default when you install the [Git app](/martindubenet/wed-dev-design/wiki/app-•-Git) globally on your workstation.
 
 
 &nbsp;
