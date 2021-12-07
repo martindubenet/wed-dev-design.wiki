@@ -205,17 +205,16 @@ In a function `this` is a reserve keyword that refer to the _owner_ of that func
 const objectName = {
     methodName: 'This is a string as an object',
     methodFunction: {
-        console.log('This is a function stored as an object');
+        return 'This is a function stored as an object';
     }
 }
+```
 
 To access an object method : `objectName.methodName()`
 
-* `name = person.fullName();` : **Access** the method,
-* `name = person.fullName;` : **Returns** the function definition.
+* `name = objectName.methodFunction();` : **Access** the method (_to execute the function_),
+* `name = objectName.methodFunction;` : **Returns** the function definition.
 
-
-```
 
 
 &nbsp;
