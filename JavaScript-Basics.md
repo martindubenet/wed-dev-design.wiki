@@ -203,17 +203,17 @@ In a function `this` is a reserve keyword that refer to the _owner_ of that func
 
 ```js
 const objectName = {
-    methodProperty: 'This is a (static) string stored as an object property',
-    methodFunction: {
-        return 'This is a (dynamic) function stored as an object property';
+    staticProperty: 'This is a string stored as an object property',
+    dynamicProperty: {
+        return 'This is a function stored as an object property';
     }
 }
 ```
 
-To access an object method : `objectName.methodName()`
+To access an object method : `objectName.dynamicProperty()`
 
-* `name = objectName.methodFunction();` : **Access** the method (_to execute the function_),
-* `name = objectName.methodFunction;` : **Returns** the function definition.
+* `name = objectName.dynamicProperty();` : **Access** the method (_to execute the function_),
+* `name = objectName.dynamicProperty;` : **Returns** the function definition.
 
 
 
