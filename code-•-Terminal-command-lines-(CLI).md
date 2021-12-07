@@ -1,6 +1,6 @@
-> **CLI** : _Command Line Interface_
+&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp;  [Git Bash with CLI](/martindubenet/wed-dev-design/wiki/code-•-Git-Bash-with-CLI) &nbsp;&#93;&#91;&nbsp; _Terminal command lines_  &nbsp;&#93;
 
-## Reminder
+# Terminal command lines
 
 | Command | Description | CLI example
 | :---: | --- | ---
