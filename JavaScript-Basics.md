@@ -252,7 +252,7 @@ To have access to the function results you have to:
 
 1. **Define** a `function`,
 1. **Name** the function,
-1. **Return** it from within the function body ([_Impecit return_](https://waylonwalker.com/explicit-vs-implicit-returns-in-javascript/)),
+1. **Return** it from within the function body ([_Implecit return_](https://waylonwalker.com/explicit-vs-implicit-returns-in-javascript/)),
 1. **Call** (_or **Run**_) it from outside the function body,
 1. **Capture** the returned function as a new global variable.
 
