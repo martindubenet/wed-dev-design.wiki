@@ -79,9 +79,11 @@
 
 * ✅ &nbsp; Enable Developer Mode
 
+### Actions (`.atn`)
+* Windows: `C:\Users\`UserName`\AppData\Roaming\Adobe\Adobe Photoshop 2022\Presets\Actions`
 
 
-<p>&nbsp;</p>
+&nbsp;
 
 ## Step-by-Step guide to solve irritants from predefined Preferences
 
