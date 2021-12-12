@@ -79,8 +79,32 @@ export default {
 v-model
 
 
+
 &nbsp;
 
 # Vuetify
 
+* [vuetifyjs.com}(https://vuetifyjs.com/)
 * [Features guide](https://vuetifyjs.com/en/introduction/why-vuetify/#feature-guides)
+   * [Sass.scss variables](https://vuetifyjs.com/en/features/sass-variables/)
+   * [Programmatic scrolling](https://vuetifyjs.com/en/features/scrolling/) via `goTo()`.
+
+## Utility classes
+
+* [Border radius](https://vuetifyjs.com/en/styles/border-radius/)
+* [Flex](https://vuetifyjs.com/en/styles/flex/)
+
+## [Vuetify Grid](https://vuetifyjs.com/en/components/grids/)
+
+Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/layout/grid/) where you have a `<v-container>` within a `<v-row>` where the set of `<v-columns>` exists.
+
+* Live examples:
+   * Align: https://codepen.io/pen/?&editors=101
+
+
+
+
+
+&nbsp;
+
+&nbsp;
