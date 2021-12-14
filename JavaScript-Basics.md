@@ -199,6 +199,22 @@ let nullVar = null;
 1. `==` : Checks ONLY the value.
 
 
+### _Falsy_ and _Truthy_ boolean values
+
+> _All (defined) values are **truthy** unless they are defined as **falsy**._
+
+A _falsy_ (sometimes written “falsey”) value is a value that is considered false when encountered in a Boolean context.
+
+A _truthy_ value is a value that is considered true when encountered also in a Boolean context.
+
+
+### Conditional (ternary) operator
+This operator is frequently used as a shortcut for the `if` statement.
+```js
+myVar ? positiveState : negativeSate;
+myString ? '👍' : '👎';
+```
+
 
 &nbsp;
 
