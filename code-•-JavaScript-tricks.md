@@ -49,3 +49,9 @@ Create the DIV element dynamically to work around GTM
 </script>
 ```
 
+
+&nbsp;
+
+## Trustworthy JS Libraries
+
+* https://github.com/alpinejs/alpine
