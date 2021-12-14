@@ -2,6 +2,12 @@
 
 # JavaScript Tricks
 
+* [Native properties and methods objects](https://www.w3schools.com/jsref/dom_obj_all.asp) to access HTML elements from the DOM.
+* Methods for digging within an Array by [Étienne Talbot ](https://medium.com/@etiennetalbot):
+   * [Using .filter() .map() and .reduce()](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
+   * [Using .find() and .some()](https://medium.com/poka-techblog/simplify-your-javascript-use-some-and-find-f9fb9826ddfd)
+
+
 &nbsp;
 
 ## Performance
