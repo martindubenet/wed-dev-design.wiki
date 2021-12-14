@@ -133,6 +133,29 @@ document.body.innerHTML = backtickedHtmlBlock;
 
 We can do maths right from within the web inspector console using `Math.…`. (ex: `Math.PI * myVarTypeNumber`)
 
+#### Mathematical terms translation
+
+||type| [english](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Math) | [français](https://developer.mozilla.org/fr/docs/Learn/JavaScript/First_steps/Math)
+| :---: | :---: | :--- | :--- |
+|`+`| Operator | Addition | _Addition_
+|`-`| Operator | Subtraction | _Soustraction_ | 
+|`*`| Operator | Multiplication | _Multiplication_
+|`/`| Operator | Division| _Division_
+|`%`| Operator | Modulo | _Reste_
+|`**`| Operator | Exponent | _Exposant_
+|`++`|| Increment | _Incrémentation_
+|`--`|| Decrement | _Décrémentation_
+|`+=`| Assignmentation | Addition | _Addition_
+|`-=`| Assignmentation | Subtraction | _Soustraction_ | 
+|`*=`| Assignmentation | Multiplication | _Multiplication_
+|`/=`| Assignmentation | Division| _Division_
+|`===`| Comparaison | Strict equality | _Égalité stricte_
+|`!==`| Comparaison | Strict-non-equality | _Non-égalité stricte_
+|`<`| Comparaison | Less than | _Inférieur à_
+|`>`| Comparaison | Greater then | _Supérieur à_
+|`<=`| Comparaison | Less than **or** equal to | _Inférieur **ou** égal à_
+|`>=`| Comparaison | Greater than **or** equal to | _Supérieur **ou** égal à_
+
 #### Round
 Rounds decimals to a specific number of digits. See [Stackoverflow about this](https://stackoverflow.com/questions/11832914/how-to-round-to-at-most-2-decimal-places-if-necessary)
 ```js
@@ -278,10 +301,18 @@ function nameOfFunction(functionArgument) {
 }
 ```
 
-## #2.2 Expressions
+## #2.2 Expressions and Operators
 
-> «_Functions are [first class citizen](https://en.wikipedia.org/wiki/First-class_citizen)_»
+### Expressions VS Statements
 
+> _Any unit of code that can be evaluated to a value is an **expression**. Since expressions produce values, they can appear anywhere in a program where JavaScript expects a value such as the arguments of a function invocation._
+>
+> _A **statement** is an instruction to perform a specific action. Such actions include creating a variable or a function, looping through an array of elements, evaluating code based on a specific condition etc. JavaScript programs are actually a sequence of statements._
+
+
+### Hoisting
+
+> «_Functions are [first class citizen](https://en.wikipedia.org/wiki/First-class_citizen), they are happy when privileged!_»
 
 Anonymous function is **NOT valid** in JavaScript …
 ```js
