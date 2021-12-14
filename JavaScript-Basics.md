@@ -135,26 +135,33 @@ We can do maths right from within the web inspector console using `Math.…`. (e
 
 #### Mathematical terms translation
 
-||type| [english](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Math) | [français](https://developer.mozilla.org/fr/docs/Learn/JavaScript/First_steps/Math)
+||type| [english](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Math) | [french](https://developer.mozilla.org/fr/docs/Learn/JavaScript/First_steps/Math)
 | :---: | :---: | :--- | :--- |
 |`+`| Operator | Addition | _Addition_
-|`-`| Operator | Subtraction | _Soustraction_ | 
+|`++`|| Increment | _Incrémentation_
+|`-`| Operator | Subtraction | _Soustraction_
+|`--`|| Decrement | _Décrémentation_
 |`*`| Operator | Multiplication | _Multiplication_
 |`/`| Operator | Division| _Division_
 |`%`| Operator | Modulo | _Reste_
 |`**`| Operator | Exponent | _Exposant_
-|`++`|| Increment | _Incrémentation_
-|`--`|| Decrement | _Décrémentation_
 |`+=`| Assignmentation | Addition | _Addition_
 |`-=`| Assignmentation | Subtraction | _Soustraction_ | 
 |`*=`| Assignmentation | Multiplication | _Multiplication_
 |`/=`| Assignmentation | Division| _Division_
+|`**=`| Assignmentation | Exponent | _Exposant_
 |`===`| Comparaison | Strict equality | _Égalité stricte_
 |`!==`| Comparaison | Strict-non-equality | _Non-égalité stricte_
 |`<`| Comparaison | Less than | _Inférieur à_
 |`>`| Comparaison | Greater then | _Supérieur à_
 |`<=`| Comparaison | Less than **or** equal to | _Inférieur **ou** égal à_
 |`>=`| Comparaison | Greater than **or** equal to | _Supérieur **ou** égal à_
+|`!`| Logical | NOT | _ET_
+| <code>&#124;&#124;</code> | Logical | OR | _OU_
+|`&&`| Logical | AND | _ET_
+| <code>&#124;&#124;=</code> | Logical assignment | OR | _Affectation après le_ OU _logique_
+|`&&=`| Logical assignment | AND | _Affectation après le_ ET _logique_
+|`??=`| Logical assignment | Nullish | _Affectation après la coalescence des nuls_
 
 #### Round
 Rounds decimals to a specific number of digits. See [Stackoverflow about this](https://stackoverflow.com/questions/11832914/how-to-round-to-at-most-2-decimal-places-if-necessary)
@@ -190,7 +197,6 @@ let nullVar = null;
 ### Equals in Boolean type
 1. `===` : Checks that both **value** AND **type** are the sames.
 1. `==` : Checks ONLY the value.
-
 
 
 
