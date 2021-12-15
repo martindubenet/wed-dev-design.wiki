@@ -7,6 +7,14 @@
 * https://www.atlassian.com/software/confluence/templates
 
 
+## Available colors
+
+### Text colors
+
+### Table cells background-colors
+
+
+
 &nbsp;
 
 ## Macros 
