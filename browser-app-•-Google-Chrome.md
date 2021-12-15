@@ -16,13 +16,13 @@
 
 > https://chrome.google.com/webstore/category/extensions
 
+1. [_aXe_ DevTools](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) web accessibility testing
 1. [All in one web searcher](https://chrome.google.com/webstore/detail/all-in-one-web-searcher/enofjgiadilpmldfknojklfjbeaooiap)
 1. [Alt CSS](https://chrome.google.com/webstore/detail/alt-css/deaodobjfcolfhkecnnghdclnlmfjdje?hl=en)
 1. [Bit.ly](https://chrome.google.com/webstore/detail/bitly-powerful-short-link/iabeihobmhlgpkcgjiloemdbofjbdcic) : URL shortener
 1. [Bitbucket Server Extension](https://chrome.google.com/webstore/detail/bitbucket-server-extensio/hlagecmhpppmpfdifmigdglnhcpnohib)
 1. [Clear Cache](https://chrome.google.com/webstore/detail/clear-cache/cppjkneekbjaeellbfkmgnhonkkjfpdn?hl=en)
 1. [Color Zilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp?hl=fr) color picker
-1. [Google Accessibility Developer Tools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb)
 1. [Google Maps API Checker](https://chrome.google.com/webstore/detail/google-maps-api-checker/mlikepnkghhlnkgeejmlkfeheihlehne?hl=en)
 1. [Google Translate](https://chrome.google.com/webstore/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb?hl=en)
 1. [IE Tab](https://chrome.google.com/webstore/detail/ie-tab/hehijbfgiekmjfkfjpbkbammjbdenadd?hl=fr)
@@ -47,6 +47,7 @@
 
 ## Chrome Web Inspector tips
 
+* Use the built-in Accessibility audits in the **_Lighthouse Audits_ panel** in Chrome DevTools, the new accessibility debugging tools in the _Elements_ panel, and/or the the [_aXe_ extension](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) by Deque Systems.
 * [Run commands with Chrome DevTools Command Menu](https://developers.google.com/web/tools/chrome-devtools/command-menu/) : [Ctrl]+[Shift]+[p]
 
 ## Chrome Canary
