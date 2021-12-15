@@ -47,7 +47,7 @@
 
 ## Chrome Web Inspector tips
 
-* Use the built-in Accessibility audits in the **_Lighthouse Audits_ panel** in Chrome DevTools, the new accessibility debugging tools in the _Elements_ panel, and/or the the [_aXe_ extension](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) by Deque Systems.
+* Use the built-in Accessibility audits in the **"_Lighthouse_" audits panel** in Chrome DevTools, the new accessibility debugging tools in the "_Elements_" panel, and/or the the ["_aXe_" extension](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) by Deque Systems.
 * [Run commands with Chrome DevTools Command Menu](https://developers.google.com/web/tools/chrome-devtools/command-menu/) : [Ctrl]+[Shift]+[p]
 
 ## Chrome Canary
