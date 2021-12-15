@@ -28,7 +28,7 @@ If you really need it here is a Google Dev tutorial about [_controlling focus wi
 ### Interactive animations
 
 1. This [custom **radio button** style (_CSS only_)](https://codepen.io/manabox/pen/raQmpL) generates a smooth animation over valid accessibility controls by [Mana](https://codepen.io/manabox).
-1. The new (~focus-ring~) [**focus visible** (`:focus-visible`)](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible) CSS pseudo-class selector, part of the level 4 specifications ([can i use it](https://caniuse.com/?search=focus%20visible)), that you can implement using either this [polifill of the same name](https://github.com/WICG/focus-visible) or [_What Input_](https://github.com/ten1seven/what-input) on Github.
+1. The new (_~focus-ring~_) [**focus visible** (`:focus-visible`)](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible) CSS pseudo-class selector, part of the level 4 specifications, that you can implement using either this [polifill of the same name](https://github.com/WICG/focus-visible) or [_What Input_](https://github.com/ten1seven/what-input) from Github until browsers [supports it](https://caniuse.com/?search=focus%20visible).
 1. [Ripple effect](https://material.io/develop/web/supporting/ripple) used on **buttons** from Material Design.
 
 ### Roving focus
