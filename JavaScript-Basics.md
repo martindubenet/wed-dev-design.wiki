@@ -201,7 +201,7 @@ In mathematics _modulo_ is the **left over of a division**
 | **Truthy** (`1`) |✅|✅|⬜|⬜|⬜
 | **Falsy** (`0`) |⬜|⬜|❎|❎|❎
 
-### _Falsy_ VS _Truthy_ boolean statements
+### _Falsy_ -VS- _Truthy_ boolean statements
 
 > _All (declared) values are **truthy** unless they are defined as **falsy**._
 
