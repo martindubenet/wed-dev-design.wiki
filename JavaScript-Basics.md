@@ -187,25 +187,39 @@ In mathematics _modulo_ is the **left over of a division**
 #### Not a number
 `NaN` : «_Not a Number_» is a (type) number!
 
-
-### Null -VS- Undefined types
-```js
-let undefinedVar;
-let nullVar = null;
-```
-
-### Equals in Boolean type
+#### Equals in Boolean type
 1. `===` : Checks that both **value** AND **type** are the sames.
 1. `==` : Checks ONLY the value.
 
 
-### _Falsy_ and _Truthy_ boolean values
+&nbsp;
+
+## #1.4 States
+
+| _boolean state_ | True | Empty | Defined | Undefined | False | Null
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `1` (_true_) |✅|✅|✅|⬜|⬜|⬜
+| `0` (_false_) |⬜|⬜|⬜|❎|❎|❎
+
+### Null -VS- Undefined -VS- Empty statements
+
+* An _undefined_ statement is declared, it exist in the code, but no value as been assigned to it.
+* A _null_ statement is both declared and defined but the assigned value is `null`.
+* An empty statement is used to provide no statement, although the JavaScript syntax would expect one.
+
+```js
+let undefinedVar;
+let nullVar = null;
+let emptyVar = '';
+```
+In JavaScript `null` is a primitive value that represents the intentional absence of any object value.
+
+### False, _Falsy_ VS True and _Truthy_ boolean statements
 
 > _All (defined) values are **truthy** unless they are defined as **falsy**._
 
-A _falsy_ (sometimes written “falsey”) value is a value that is considered false when encountered in a Boolean context.
-
-A _truthy_ value is a value that is considered true when encountered also in a Boolean context.
+* A _falsy_ (sometimes written “falsey”) value is a value that is considered false when encountered in a Boolean context.
+* A _truthy_ value is a value that is considered true when encountered also in a Boolean context.
 
 
 ### Conditional (ternary) operator
@@ -218,7 +232,7 @@ myString ? '👍' : '👎';
 
 &nbsp;
 
-## #1.4. Properties
+## #1.5. Properties
 
 > _Properties are the values associated with a JavaScript object._<br>
 > _A JavaScript object is a collection of unordered properties._<br>
@@ -236,7 +250,7 @@ Access nested objects using either _dot_ or brackets:
 
 &nbsp;
 
-## #1.5. Methods
+## #1.6. Methods
 
 > _Methods are functions stored as object properties._
 >
@@ -422,6 +436,24 @@ function() {
 ```
 
 
+
+&nbsp;
+
+# #3. Debugging tools
+
+## Console log options
+```js
+console.log('Any string of text');
+
+console.log();
+```
+
+
+&nbsp;
+
+# #4. Object Oriented Programming (_OOP_)
+
+[Object oriented method](https://www.freecodecamp.org/news/state-in-javascript-explained-by-cooking-a-simple-meal-2baf10a787ee/#object-oriented-method-using-state-)
 
 
 &nbsp;
