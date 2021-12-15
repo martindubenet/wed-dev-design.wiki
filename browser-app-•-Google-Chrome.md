@@ -16,7 +16,7 @@
 
 > https://chrome.google.com/webstore/category/extensions
 
-1. [_aXe_ DevTools](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) web accessibility testing
+1. [_aXe_ DevTools](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) web accessibility testing. Follow this [tutorial on how to use it](https://youtu.be/jC_7NnRdYb0)
 1. [All in one web searcher](https://chrome.google.com/webstore/detail/all-in-one-web-searcher/enofjgiadilpmldfknojklfjbeaooiap)
 1. [Alt CSS](https://chrome.google.com/webstore/detail/alt-css/deaodobjfcolfhkecnnghdclnlmfjdje?hl=en)
 1. [Bit.ly](https://chrome.google.com/webstore/detail/bitly-powerful-short-link/iabeihobmhlgpkcgjiloemdbofjbdcic) : URL shortener
