@@ -196,10 +196,17 @@ In mathematics _modulo_ is the **left over of a division**
 
 ## #1.4 States
 
-| _boolean state_ | `true` | `empty` | `defined` | `null` | `undefined` | `false`
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `1` (_true_) |✅|✅|✅|⬜|⬜|⬜
-| `0` (_false_) |⬜|⬜|⬜|❎|❎|❎
+| _boolean state_ | `true` | `empty` | `null` | `undefined` | `false`
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Truthy** (`1`) |✅|✅|⬜|⬜|⬜
+| **Falsy** (`0`) |⬜|⬜|❎|❎|❎
+
+### _Falsy_ VS _Truthy_ boolean statements
+
+> _All (defined) values are **truthy** unless they are defined as **falsy**._
+
+* A _falsy_ (sometimes written “falsey”) value is a value that is considered false when encountered in a Boolean context.
+* A _truthy_ value is a value that is considered true when encountered also in a Boolean context.
 
 ### Null -VS- Undefined -VS- Empty statements
 
@@ -213,14 +220,6 @@ let nullVar = null;
 let emptyVar = '';
 ```
 In JavaScript `null` is a primitive value that represents the intentional absence of any object value.
-
-### False, _Falsy_ VS True and _Truthy_ boolean statements
-
-> _All (defined) values are **truthy** unless they are defined as **falsy**._
-
-* A _falsy_ (sometimes written “falsey”) value is a value that is considered false when encountered in a Boolean context.
-* A _truthy_ value is a value that is considered true when encountered also in a Boolean context.
-
 
 ### Conditional (ternary) operator
 This operator is frequently used as a shortcut for the `if` statement.
