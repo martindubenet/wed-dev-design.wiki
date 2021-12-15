@@ -25,7 +25,7 @@ If you really need it here is a Google Dev tutorial about [_controlling focus wi
 
 ## Radio buttons UX
 
-### Smooth CSS animation on selected option
+### Smooth CSS animation for selecting an option
 
 * [_Custom radio button style (CSS only)_](https://codepen.io/manabox/pen/raQmpL) on accessibility valid controls by [Mana](https://codepen.io/manabox).
 
