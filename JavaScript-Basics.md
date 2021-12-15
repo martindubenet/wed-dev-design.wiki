@@ -203,7 +203,7 @@ In mathematics _modulo_ is the **left over of a division**
 
 ### _Falsy_ VS _Truthy_ boolean statements
 
-> _All (defined) values are **truthy** unless they are defined as **falsy**._
+> _All (declared) values are **truthy** unless they are defined as **falsy**._
 
 * A _falsy_ (sometimes written “falsey”) value is a value that is considered false when encountered in a Boolean context.
 * A _truthy_ value is a value that is considered true when encountered also in a Boolean context.
