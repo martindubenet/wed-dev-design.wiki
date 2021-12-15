@@ -14,4 +14,8 @@ When using accesskeys it would be wise to add a footnote or a dedicated help pag
 
 ## Tabindex 👎
 
-Do **NOT use** tabindex. This is confusing with the natural DOM reading order of a document and results in more bad then good.
+Do **NOT use tabindex** (_in regular websites_). This is confusing with the natural DOM reading order of a document and results in more bad then good. But, maybe in specific contexts **like a webapp**, this feature can be useful.
+
+If you really need it here is a Google Dev tutorial about [_controlling focus with `tabindex` attribute_<br>![teaser](https://i.ytimg.com/vi/Pe0Ce1WtnUM/hqdefault.jpg)](https://youtu.be/Pe0Ce1WtnUM)
+
+
