@@ -23,7 +23,7 @@ If you really need it here is a Google Dev tutorial about [_controlling focus wi
 
 &nbsp;
 
-## Radio buttons UX
+## Field navigation UX
 
 ### Smooth animations for selecting an option
 
