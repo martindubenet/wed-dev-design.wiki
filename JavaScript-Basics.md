@@ -448,6 +448,10 @@ console.log('Any string of text');
 console.log();
 ```
 
+## Browser web inspectors
+
+* **Chrome**
+   * [_Debugging JavaScript using DevTools 101_](https://www.youtube.com/watch?v=H0XScE08hy8) tutorial
 
 &nbsp;
 
