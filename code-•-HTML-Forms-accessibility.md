@@ -25,9 +25,10 @@ If you really need it here is a Google Dev tutorial about [_controlling focus wi
 
 ## Field navigation UX
 
-### Smooth animations for selecting an option
+### Smooth interactive animations
 
 * [_Custom radio button style (CSS only)_](https://codepen.io/manabox/pen/raQmpL) on accessibility valid controls by [Mana](https://codepen.io/manabox).
+* [Ripple effect](https://material.io/develop/web/supporting/ripple) used on buttons from Material Design.
 
 ### Roving focus
 
