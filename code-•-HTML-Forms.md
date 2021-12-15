@@ -31,5 +31,5 @@ If you really need it here is a Google Dev tutorial about [_controlling focus wi
 
 ### Roving focus
 
-The purpose is to restore the focus os selected radio buttons (boolean fields) to give an efficient UX for tab navigation users. This [proposed “_roving tabindex_” custom technic from this Google Dev tutorial](https://www.youtube.com/watch?v=uCIC2LNt0bk) listen to **click event** to toggle the `tabindex` attribute values from `"-1"` to `"0"` on his custom defined HTML `<radio-group>` (_list_) and `<radio-button>` (_items_) elements.
+The purpose is to restore the focus on selected radio buttons (boolean fields) to give an efficient UX for tab navigation users. This [proposed “_roving tabindex_” custom technic from this Google Dev tutorial](https://www.youtube.com/watch?v=uCIC2LNt0bk) listen to **click event** to toggle the `tabindex` attribute values from `"-1"` to `"0"` on his custom defined HTML `<radio-group>` (_list_) and `<radio-button>` (_items_) elements.
 
