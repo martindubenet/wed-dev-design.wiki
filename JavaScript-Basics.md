@@ -196,7 +196,7 @@ In mathematics _modulo_ is the **left over of a division**
 
 ## #1.4 States
 
-| _boolean state_ | True | Empty | Defined | Undefined | False | Null
+| _boolean state_ | True | Empty | Defined | Null | Undefined | False
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | `1` (_true_) |✅|✅|✅|⬜|⬜|⬜
 | `0` (_false_) |⬜|⬜|⬜|❎|❎|❎
