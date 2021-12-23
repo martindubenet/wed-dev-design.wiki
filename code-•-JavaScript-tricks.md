@@ -13,12 +13,21 @@
 ## Performance
 
 ### When DOM is ready
-Parameters to delay the execution of JavaScript declared within the **head tag** of an HTML document : `sync difer`
 
+Parameters to delay the execution of JavaScript declared within the **head tag** of an HTML document : `sync difer`
 ```html
 <head>
     <script src="…" sync defer></script>
 </head>
+```
+
+Or encapsulate the code within a function that gets loaded _after_, ounce the DOM is loaded.
+```js
+function init() {
+    const p = document.querySelector('p');
+    console.log(p);
+}
+document.addEventListener('DOMContentLoaded', init);
 ```
 
 
