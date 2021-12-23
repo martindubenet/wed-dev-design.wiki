@@ -449,6 +449,7 @@ JavaScript is able to create functions within a function and can still reach out
 console.log('Any string of text');
 console.error('This displayes a RED flag');
 console.warning('This displays a YELLOW flag');
+console.table([{th1:'td1', th2:'td2', th3:3}]);
 console.dir(document);
 ```
 
