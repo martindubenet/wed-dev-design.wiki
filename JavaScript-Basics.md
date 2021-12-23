@@ -447,8 +447,9 @@ JavaScript is able to create functions within a function and can still reach out
 ## Console log options
 ```js
 console.log('Any string of text');
-
-console.log();
+console.error('This displayes a RED flag');
+console.warning('This displays a YELLOW flag');
+console.dir(document);
 ```
 
 ## Browser web inspectors
