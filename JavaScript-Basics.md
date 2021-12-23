@@ -191,6 +191,15 @@ In mathematics _modulo_ is the **left over of a division**
 1. `===` : Checks that both **value** AND **type** are the sames.
 1. `==` : Checks ONLY the value.
 
+### Integer VS strings
+
+#### Toggle it [`toString`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toString) or [`parseInt`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseInt)
+```js
+let $string = '99';
+let $digit  = parseInt($string);
+let $string = $digit.toString();
+```
+
 
 &nbsp;
 
