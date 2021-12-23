@@ -451,7 +451,19 @@ console.error('This displayes a RED flag');
 console.warning('This displays a YELLOW flag');
 console.table([{th1:'td1', th2:'td2', th3:3}]);
 console.dir(document);
+
 console.clear();
+
+console.group('Any group identifier');
+console.log('First item');
+console.log('Second item');
+console.groupEnd('Any group identifier');
+
+console.time('Counter');
+for(var i = 0; i < 2000; i++){
+  console.log(i);
+}
+console.timeEnd('Counter');
 ```
 
 ## Browser web inspectors
