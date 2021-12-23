@@ -434,6 +434,10 @@ function() {
 })();
 ```
 
+### Closures
+
+JavaScript is able to create functions within a function and can still reach outside to the parent function scope even when this parent is done running. It's values are still in memory, so accessible at a later time. Useful for **complex context** where a same function deserve a larger needs.
+
 
 
 &nbsp;
