@@ -49,9 +49,11 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 > See [_renaming options and examples_](https://tidbits.com/2018/06/28/macos-hidden-treasures-batch-rename-items-in-the-finder/).
 
 
-### Check your internet speed from the Terminal
+### Internet speed test from Terminal
+
+This Terminal command will run the download speed test first and then check your upload speeds.
 ```bash
-networkQuality
+networkQuality -s
 ```
 
 
