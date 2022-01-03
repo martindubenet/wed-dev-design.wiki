@@ -9,27 +9,36 @@
 
 ## Available colors
 
-### Text colors
+### UI colors
 
+| Color | hex| Context
+| :--- | :---: | :---
+| Gray | `#ecedf0` | Toolbar button:Hover background-color
+| Darker blue | `#32435f` | Toolbar button.Active and tooltips background-color
+| Dark blue | `#42526e` | Toolbar icon color
+
+
+### Text colors
 
 | Tone | Secondary | Primary | Info | Success | Warning | Error | Note
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---:
-| Saturated   | #172b4d | #0747a6 | #008da6 | #006644 | #ff991f | #bf2600 | #403294
-| Base        | #97a0af | #4c9aff | #00b8d9 | #36b37e | #ffc400 | #ff5630 | #6554c0
-| Desaturated | #fff | #b3d4ff | #b3f5ff | #abf5d1 | #fff0b3 | #ffbdad | #eae6ff
+| Saturated   | `#172b4d` | `#0747a6` | `#008da6` | `#006644` | `#ff991f` | `#bf2600` | `#403294`
+| Base        | `#97a0af` | `#4c9aff` | `#00b8d9` | `#36b37e` | `#ffc400` | `#ff5630` | `#6554c0`
+| Desaturated | `#fff` | `#b3d4ff` | `#b3f5ff` | `#abf5d1` | `#fff0b3` | `#ffbdad` | `#eae6ff`
 
 ![Confluence text colors](https://i.imgur.com/GX2JUEl.png)
 
-### Table cells background-colors
 
+### Table cells background-colors
 
 | Tone | Secondary | Primary | Info | Success | Warning | Error | Note
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---:
-| Saturated   | #b3bac5 | #4c9aff | #79e2f2 | #57d9a3 | #ffc400 | #ff8f73 | #998dd9
-| Base        | #f4f5f7 | #b3d4ff | #b3f5ff | #abf5d1 | #fff0b3 | #ffbdad | #c0b6f2
-| Desaturated | #fff | #deebff | #e6fcff | #e3fcef | #fffae6 | #ffebe6 | #eae6ff
+| Saturated   | `#b3bac5` | `#4c9aff` | `#79e2f2` | `#57d9a3` | `#ffc400` | `#ff8f73` | `#998dd9`
+| Base        | `#f4f5f7` | `#b3d4ff` | `#b3f5ff` | `#abf5d1` | `#fff0b3` | `#ffbdad` | `#c0b6f2`
+| Desaturated | `#fff` | `#deebff` | `#e6fcff` | `#e3fcef` | `#fffae6` | `#ffebe6` | `#eae6ff`
 
 ![Confluence cell background colors](https://i.imgur.com/mwle3gK.png)
+
 
 
 &nbsp;
