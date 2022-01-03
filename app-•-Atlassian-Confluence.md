@@ -13,10 +13,12 @@
 
 | Color | hex| Context
 | :--- | :---: | :---
-| Light gray | `#f6f8fa` | Tables even row background-color
-| Gray | `#ecedf0` | Toolbar button:Hover background-color
+| Lighter gray | `#fafbfc` | Sidebar background-color
+| Light gray | `#ebecf0` | Sidebar’s button.Active background-color
+| Gray | `#ecedf0` | Toolbar’s button:Hover background-color
+| Blue | `#0052cc` | Primary buttons
 | Dark blue | `#42526e` | Toolbar icon color
-| Darker blue | `#32435f` | Toolbar button.Active and tooltips background-color
+| Darker blue | `#32435f` | Toolbar’s button.Active and tooltips background-color
 
 
 ### Text colors
