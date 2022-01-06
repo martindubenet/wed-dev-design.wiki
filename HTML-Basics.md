@@ -70,6 +70,12 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 
 ![How Bootstrap layed out `accesskey` instructions for their users](https://i.imgur.com/ysKvUeF.png)
 
+## `<title>` tag VS `title` attribute
+
+* The [`<title>…</title>` tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title) is for naming the HTML document. The only valid location is within the HTML `<head>` tag and only one.
+* The [`title="…"` global attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/title) contains text representing advisory information related to the element it is declared on. It can be used as needed within a same HTML `<body>` tag, but only one attribute per tag is valid.
+
+
 
 &nbsp;
 
