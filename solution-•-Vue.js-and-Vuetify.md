@@ -98,6 +98,8 @@ v-model
 
 Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/layout/grid/) where you have a `<v-container>` within a `<v-row>` where the set of `<v-columns>` exists.
 
+![Vuetify Breakpoints](https://i.imgur.com/mypeTSX.png)
+
 * Live examples:
    * Align: https://codepen.io/pen/?&editors=101
 
