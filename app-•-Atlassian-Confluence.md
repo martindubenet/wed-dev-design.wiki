@@ -14,11 +14,11 @@
 | Color | hex| Context
 | :--- | :---: | :---
 | Lighter gray | `#fafbfc` | Sidebar background-color
-| Light gray | `#ebecf0` | Sidebar’s button.Active background-color
-| Gray | `#ecedf0` | Toolbar’s button:Hover background-color
-| Blue | `#0052cc` | Primary buttons
+| Light gray | `#ebecf0` | Sidebar’s buttons background on _Active_ state
+| Gray | `#ecedf0` | Toolbar’s buttons background on _Hover_ state
+| Blue | `#0052cc` | Primary buttons background
 | Dark blue | `#42526e` | Toolbar icon color
-| Darker blue | `#32435f` | Toolbar’s button.Active and tooltips background-color
+| Darker blue | `#32435f` | Toolbar’s buttons background on _Active_ state + Tooltips background-color
 
 
 ### Text colors
