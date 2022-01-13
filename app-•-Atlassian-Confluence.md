@@ -77,10 +77,9 @@ Useful for template layouts
 
 | Macro name | Description (En) | French name | French description |
 | :---: | --- | :---: | --- |
-| **Code Snippet** | Macro to format blocks of source-code or XML. | **Bloc de code** | Macro pour formater les blocs de code source ou XML. |
-| **HTML Comments** | Wraps content in an HTML comment. | **HTML** | Permet l’utilisation du code HTML dans une page Confluence. |
-| **Iframe** | Add a URL source to be contained within an iframe to your page. | **Inclusion d’HTML** | Permet l’inclusion d’un fichier HTML externe dans une page Confluence. |
-| **Snippet** | The _Snippet_ macro allows you to easily embed code snippets from Bitbucket Server, Bitbucket Cloud and Github Gist into Confluence pages and blogposts. | **Snippet** | - |
+| **Code Snippet** | _Macro to format blocks of source-code or XML._ | **Bloc de code** | _Macro pour formater les blocs de code source ou XML._
+| **Iframe** | _Add a URL source to be contained within an iframe to your page._ | **Inclusion d’HTML** | _Permet l’inclusion d’un fichier HTML externe dans une page Confluence._
+| **Widget Connector** | Embed YouTube videos, Flickr slideshows, Twitter streams, Google Docs etc… |||
 
 ### Inserting widgets
 
