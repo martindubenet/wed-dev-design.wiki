@@ -43,6 +43,16 @@
 ![Confluence cell background colors](https://i.imgur.com/mwle3gK.png)
 
 
+### Alert containers
+
+| Macro name | French macro name | Color | Background | Icon color 
+| :--- | :--- | :--- | :---: | :---: 
+| **Info panel**<br>_A detail of no consequence._ | **Volet d’informations**<br> _Un détails sans conséquence._ | Blue | `#deebff` | `#0052cc` 
+| **Note panel**<br>_An important observation._ | **Panneau de notes**<br>_Une observation importante._ | Indigo | `#eae6ff` | `#5243aa` 
+| **Success panel** | **Panneau de réussite** | Green | `#e3fcef` | `#00875a` 
+| **Warning panel** | **Panneau d’avertissement** | Yellow | `#fffae6` | `#ff991f` 
+| **Error panel** | **Panneau d’erreur** | Red | `#ffebe6` | `#de350b` 
+
 
 &nbsp;
 
@@ -62,15 +72,6 @@ Useful for template layouts
 | **Expand** | This macro displays a toggle an accordeon controller that expandable/collapsible his content within your page. By default it is collapsed. | **Développer** | Ce marco affiche un contrôleur (de style accordéon) qui permet de basculer la visibilité de son contenu à même la page. |
 | **Panel** | This macro displays a set `panel-header` (_optional_) and `panel-body` blocks of text within a customizable panel. | **Volet**  | Ce marco affiche une section titre (_optionnelle_) et une section de contenu dans une boîte pour mettre en évidence son contenu. |
 
-### Alert containers
-
-| Color | Background | Icon color | Macro name &amp; description | French macro name &amp; description
-| :--- | :---: | :---: | :--- | :---
-| Blue | `#deebff` | `#0052cc` | **Info panel** : _A detail of no consequence._ | **Volet d’informations** : _Un détails sans conséquence._
-| Indigo | `#eae6ff` | `#5243aa` | **Note panel** : _An important observation._ | **Panneau de notes** : _Une observation importante._
-| Green | `#e3fcef` | `#00875a` | **Success panel** | **Panneau de réussite**
-| Yellow | `#fffae6` | `#ff991f` | **Warning panel** | **Panneau d’avertissement**
-| Red | `#ffebe6` | `#de350b` | **Error panel** | **Panneau d’erreur**
 
 ### Inserting code
 
