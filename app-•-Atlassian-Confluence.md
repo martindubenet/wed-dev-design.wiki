@@ -64,18 +64,19 @@ Useful for template layouts
 
 ### Alert containers
 
-| Macro name | Description (En) | French name | French description |
-| :---: | --- | :---: | --- |
-| **Info** | Blue alert | **Info** | Met en surbrillance le contenu en tant que note d'information avec un fond bleu. |
-| **Note** | Yellow alert | **Remarque** | Met en surbrillance le contenu en tant que note d'information avec un fond jaune. |
-| **Tip** | Green alert | **Astuce** | Met en exergue le contenu sous forme d'astuce sur fond vert. |
-| **Warning** | Red alert | **Avertissement** | Met en exergue le contenu sous forme d'avertissement sur fond rouge. |
+| Color | Background | Icon color | Macro name &amp; description | French macro name &amp; description
+| :--- | :---: | :---: | :--- | :---
+| Blue | `#deebff` | `#0052cc` | **Info panel** : _A detail of no consequence._ | **Volet d’informations** : _Un détails sans conséquence._
+| Indigo | `#eae6ff` | `#5243aa` | **Note panel** : _An important observation._ | **Panneau de notes** : _Une observation importante._
+| Green | `#e3fcef` | `#00875a` | **Success panel** | **Panneau de réussite**
+| Yellow | `#fffae6` | `#ff991f` | **Warning panel** | **Panneau d’avertissement**
+| Red | `#ffebe6` | `#de350b` | **Error panel** | **Panneau d’erreur**
 
 ### Inserting code
 
 | Macro name | Description (En) | French name | French description |
 | :---: | --- | :---: | --- |
-| **Code Block** | Macro to format blocks of source-code or XML. | **Bloc de code** | Macro pour formater les blocs de code source ou XML. |
+| **Code Snippet** | Macro to format blocks of source-code or XML. | **Bloc de code** | Macro pour formater les blocs de code source ou XML. |
 | **HTML Comments** | Wraps content in an HTML comment. | **HTML** | Permet l’utilisation du code HTML dans une page Confluence. |
 | **Iframe** | Add a URL source to be contained within an iframe to your page. | **Inclusion d’HTML** | Permet l’inclusion d’un fichier HTML externe dans une page Confluence. |
 | **Snippet** | The _Snippet_ macro allows you to easily embed code snippets from Bitbucket Server, Bitbucket Cloud and Github Gist into Confluence pages and blogposts. | **Snippet** | - |
