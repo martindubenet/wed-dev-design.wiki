@@ -1,9 +1,28 @@
-# Menu
+## Menu
 
 1. **View > Snap to Pixel** ❌ : Turn off this feature.
 1. **Window > Control** ✅ : Toggle this to show/hide the top control bar.
 
-# Preferences
+## Tricks
+
+### Replicate a shape multiple times accross a circle path
+
+1. _Your shape is already drwaen in Illustrator_,
+1. Calculate **your degree value** by deviding **360** (degree) by the quantity of shapes you want at the end,
+1. Go back to Illustrator,
+1. Switch to _outline view_ `[Ctrl]+[Y] keys`,
+1. Draw a circle that will be your path,
+1. Position the circle relative to your shape (since this affect the angle of the end shapes),
+1. Select just the original shape,
+1. Switch to _rotate tool_ `[R] key`,
+1. Click `[Alt] key` then select the _rotating center indicator_ from your original shape and move it to the center of your circular path,
+1. In the Rotate window enter **your degree value** in the angle field then click the **"_Copy_" button**,
+1. Click on `[Ctrl]+[D] keys` to individually create each shape, one at a time,
+1. Delete the circular path.
+
+
+
+## Preferences
 
 ### (1) General
 
@@ -92,34 +111,3 @@
 #### Files
 
 - Number of Recent Files to display (0-30): `20`
-
-## SVGs
-
-Here's how I generate cleaned SVG icons
-
-1. Design it within Adobe Illustrator.
-1. Save it as « `….ai.svg` » on your station.
-1. Go online to the **_SVGOMG_ webapp** : https://jakearchibald.github.io/svgomg/
-1. Upload my « `….ai.svg` ».
-1. Download the optimised SVG file and rename it from « `….ai.svg` » to « `….svg` ».
-1. Open the file with my HTML text editor.
-1. Replace `id`s attributes by `class` wherever it is possible.
-
-### SVGO Plugin
-
-About « **SVG O**ptimisation » : https://www.sarasoueidan.com/blog/svgo-tools/
-
-* _SVG NOW for Adobe Illustrator_ : https://github.com/davidderaedt/SVG-NOW
-
-## Patterns
-
-> Tiled background textures are define as **_Patterns_** in Illustrator.
-
-### Create a new _pattern_
-
-   1. Available from the menu : `Object > Pattern > Make`.
-   1. Once done the new pattern is available from with the **Swatchs** window.
-
-### Apply a _pattern_ to fill a shape :
-
-   * To resize both the container AND it's pattern applied as a Swtach : `[Select the object] > [Right click] > Transform > Scale`.
