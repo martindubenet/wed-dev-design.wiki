@@ -3,6 +3,7 @@
 ![CSS lexicon](https://i.imgur.com/34J0msJ.png)
 
 ## CSS variables `var()`
+
 > _Since [**Dart Sass** compiler is the standard](https://sass-lang.com/documentation/breaking-changes/css-vars), interpolation is required for parsing Sass variables as CSS `var()`_
 
 
@@ -19,6 +20,19 @@
 .selector {
   color: var(--value);
   background: var(--value) url(image.png) center center;
+}
+```
+
+### New HSL relative color : [_Comming but not yet_](https://www.w3.org/standards/history/css-color-5)
+
+> _A recent W3C introduced in **CSS COLOR 5** the [_relative color syntax_](https://www.w3.org/TR/css-color-5/#relative-colors) where you can convert a declared var color to [**HSL** format](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl()) then use `calc()` to adjust the lightness. All this within a basic CSS file (no Sass `lighten()` required)._ [Source](https://stackoverflow.com/questions/55329996/how-to-create-color-shades-using-css-variables-similar-to-darken-of-sass#answer-55330103)
+>
+> **[NO SUPPORT YET!!!](https://www.w3.org/standards/history/css-color-5)**
+```css
+:root {
+    --color-primary: #f00; /* any format you want here */
+    --color-primary-darker: hsl(from var(--color-primary) h s calc(l - 5%)); 
+    --color-primary-darkest: hsl(from var(--color-primary) h s calc(l - 10%)); 
 }
 ```
 
