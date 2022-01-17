@@ -1,11 +1,12 @@
 # Typography lexicon
 
-![Typography lexicon](https://i.imgur.com/fKtQerF.png)
+![Typography vertical spacing](https://i.imgur.com/fKtQerF.png)
 
-| Reference | English terms | French terms
-| :---: | :--- | :---
-|**A**| line-height
+| Reference | CSS | English terms | French terms
+| :---: | :--- | :--- | :---
+|**A**| `line-height`
 |**B**|
 |**C**|
 
+## What is **em** !?
 ![1em](https://i.imgur.com/lpbXe8h.png)
