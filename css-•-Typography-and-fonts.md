@@ -8,5 +8,6 @@
 |**B**| `font-size`
 |**C**| `vertical-align` | Baseline shift
 
-## What is **em** !?
+### What is **em** !?
+The value of `em` is relative to the width of the uppercase **M** character.
 ![1em](https://i.imgur.com/lpbXe8h.png)
