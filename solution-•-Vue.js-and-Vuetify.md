@@ -5,6 +5,8 @@
 * [Features guide](https://vuetifyjs.com/en/introduction/why-vuetify/#feature-guides)
    * [Sass.scss variables](https://vuetifyjs.com/en/features/sass-variables/)
    * [Programmatic scrolling](https://vuetifyjs.com/en/features/scrolling/) via `goTo()`.
+* Components
+   * [Application](https://vuetifyjs.com/en/components/application/) to help create the main `app.vue` file.
 
 ## Utility classes
 
@@ -22,6 +24,38 @@ Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/lay
    * Align: https://codepen.io/pen/?&editors=101
 
 
+
+
+## Example `FileName.vue`
+```js
+<!-- eslint-disable @intlify/vue-i18n/no-raw-text -->
+<template>
+  <div class="container">
+    <h3>{{ stringExample }}</h3>
+  </div>
+</template>
+
+<script>
+export default {
+  name: "exampleFinedd",
+  
+  props: {
+    stringExample: {
+      type: String,
+      default: "This is a string example",
+    },
+  },
+};
+</script>
+
+<style lang="scss" scoped>
+.container {
+  h3 {
+    color: red;
+  }
+}
+</style>
+```
 
 
 
@@ -73,36 +107,6 @@ Props are custom HTML attributes that we can register on our components, which a
 1. **_String_**
 1. _Symbol_.
 
-## Example `FileName.vue`
-```js
-<!-- eslint-disable @intlify/vue-i18n/no-raw-text -->
-<template>
-  <div class="container">
-    <h3>{{ stringExample }}</h3>
-  </div>
-</template>
-
-<script>
-export default {
-  name: "exampleFinedd",
-  
-  props: {
-    stringExample: {
-      type: String,
-      default: "This is a string example",
-    },
-  },
-};
-</script>
-
-<style lang="scss" scoped>
-.container {
-  h3 {
-    color: red;
-  }
-}
-</style>
-```
 
 ## Form
 
