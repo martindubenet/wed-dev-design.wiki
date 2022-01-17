@@ -6,7 +6,7 @@
 | :---: | :--- | :--- | :---
 |**A**|| `line-height`
 |**B**|| `font-size`
-|**C**| Baseline shift `vertical-align` |
+|**C**| Baseline shift | `vertical-align` |
 
 ### What is **em** !?
 The value of `em` is relative to the width of the uppercase **M** character.
