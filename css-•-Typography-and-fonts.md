@@ -2,11 +2,11 @@
 
 ![Typography vertical spacing](https://i.imgur.com/fKtQerF.png)
 
-| Reference | English terms | CSS | French terms
+| Reference | CSS| English terms
 | :---: | :--- | :--- | :---
-|**A**|| `line-height`
-|**B**|| `font-size`
-|**C**| Baseline shift | `vertical-align` |
+|**A**| `line-height`
+|**B**| `font-size`
+|**C**| `vertical-align` | Baseline shift 
 
 ### What is **em** !?
 The value of `em` is relative to the width of the uppercase **M** character.
