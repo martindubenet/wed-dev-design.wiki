@@ -5,8 +5,8 @@
 | Reference | CSS | English terms | French terms
 | :---: | :--- | :--- | :---
 |**A**| `line-height`
-|**B**|
-|**C**|
+|**B**| `font-size`
+|**C**| `vertical-align` | Baseline shift
 
 ## What is **em** !?
 ![1em](https://i.imgur.com/lpbXe8h.png)
