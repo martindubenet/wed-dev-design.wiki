@@ -2,6 +2,7 @@
 
 1. **View > Snap to Pixel** ❌ : Turn off this feature.
 1. **Window > Control** ✅ : Toggle this to show/hide the top control bar.
+1. **Window > Type** : _Character_ and _Paragraph_ tabs for [typography](/martindubenet/wed-dev-design/wiki/css-%E2%80%A2-Typography-and-fonts).
 
 ## Tricks
 
