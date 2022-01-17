@@ -1,4 +1,10 @@
+Trim to concatenate multiple mustache strings
+* Original problem gets a trailing coma : `Item 1, Item 2, Item 3, Item 4,`
+
 ```js
+/**
+ * Mustache function file
+ */
 {
   "items": [
     {"display": "Item 1"},
@@ -12,4 +18,17 @@
     }
   }
 }
+```
+```js
+/**
+ * Mustache template file
+ */
+{{#items}}{{display}}, {{/items}}
+
+```
+```html
+<!--
+ * DOM rendered (without coma after the last value of the array)
+ -->
+Item 1, Item 2, Item 3, Item 4
 ```
