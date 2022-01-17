@@ -3,7 +3,7 @@
 ![Typography vertical spacing](https://i.imgur.com/fKtQerF.png)
 
 | Reference | CSS| English terms
-| :---: | :--- | :--- | :---
+| :---: | :--- | :---
 |**A**| `line-height`
 |**B**| `font-size`
 |**C**| `vertical-align` | Baseline shift 
