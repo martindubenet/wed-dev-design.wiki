@@ -6,7 +6,7 @@
    * [Sass.scss variables](https://vuetifyjs.com/en/features/sass-variables/)
    * [Programmatic scrolling](https://vuetifyjs.com/en/features/scrolling/) via `goTo()`.
 * Components
-   * [Application](https://vuetifyjs.com/en/components/application/) to help create the main `app.vue` file that will contain the `<v-main>`.
+   * [Application](https://vuetifyjs.com/en/components/application/) to help create the main [`<v-app.vue`](https://vuetifyjs.com/en/api/v-app/) file that will contain the [`<v-main>`](https://vuetifyjs.com/en/api/v-main/) and probably the [`<navigation-drawer>`](https://vuetifyjs.com/en/components/navigation-drawers/).
 
 ## Utility classes
 
