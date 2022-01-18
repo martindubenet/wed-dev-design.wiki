@@ -57,6 +57,14 @@ export default {
 </style>
 ```
 
+## Dealing with `{{ mustache.key }}`
+
+### [a11y strings within ternary operators](https://vuetifyjs.com/en/features/accessibility/#activator-slots)
+
+Passing down the necessary a11y options [through the **slots scope**](https://vuetifyjs.com/en/features/accessibility/#activator-slots) allow us to print mustache key within ternary operator.
+
+
+
 
 
 
