@@ -96,7 +96,12 @@ Passing down the necessary a11y options [through the **slots scope**](https://vu
 
 ## Conditional rendering props
 
+### If, else and show
 [`v-if`](https://vuejs.org/v2/guide/conditional.html#v-if), [`v-else`](https://vuejs.org/v2/guide/conditional.html#v-else) and [`v-else-if`](https://vuejs.org/v2/guide/conditional.html#v-else-if) are available on elements as we could expect it. But we also have the simpler [**`v-show`**](https://vuejs.org/v2/guide/conditional.html#v-show) that always renders the content in the DOM then manage toggle its visibility with CSS `display` property.
+
+### For loop
+
+[`v-for`](https://vuejs.org/v2/api/#v-for) renders the element or template block multiple times based on the source data.
 
 
 ## Native Vue Components
