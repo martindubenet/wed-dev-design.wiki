@@ -40,7 +40,17 @@ This scrools to a particular set of coordinates within the document. ([_referenc
 ```js
 window.scrollTo({ top: 500, behavior: 'smooth' });
 ```
-This [YouTuber tutorial](https://youtu.be/9nh0snfJ7Ao?t=234) is more detailed on how to acheive a _global_ smooth srolling experience with page anchors.
+This [YouTuber tutorial](https://youtu.be/9nh0snfJ7Ao?t=234) is more detailed on how to acheive a _global_ smooth srolling experience with page anchors. He also shared his [tutorial code in **CodePen**](https://codepen.io/codefoxx/pen/eYWbBWw).
+```js
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+```
 
 
 &nbsp;
