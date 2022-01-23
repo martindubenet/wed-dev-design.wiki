@@ -144,7 +144,7 @@ cd /Volumes/usbT7r/Projects/www/
 ### Terminal preferences
 
 1. General ➥ New window profile : `Homebrew`
-1. General ➥ Shells open with : Command (complete path) : `/bin/bash`
+1. General ➥ Shells open with : Command (complete path) : `/bin/bash` (default was `/bin/zsh`)
 1. General ➥ `✅  Use ⌘-1 through ⌘-9 to switch tabs`
 
 #### Terminal shell : Zsh VS Bash
