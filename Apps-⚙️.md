@@ -10,7 +10,7 @@
 
 1. [NodeJS](/martindubenet/wed-dev/wiki/app-•-NodeJS---npm)
 1. [Cygwin](https://cygwin.com/install.html)
-1. [Git](https://git-scm.com/) and follow [Git set-up](/smartdub/wed-dev/wiki/app-•-Git-set-up) instructions.
+1. [Git](https://git-scm.com/) and follow [Git set-up](/martindubenet/wed-dev-design/wiki/app-•-Git) instructions.
 1. [Webpack](https://www.npmjs.com/package/webpack) or the older [GulpJS](https://www.npmjs.com/package/gulp)
 1. Depending on the project:
     1. [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/en/) for PHP & MySQL on localhost.
