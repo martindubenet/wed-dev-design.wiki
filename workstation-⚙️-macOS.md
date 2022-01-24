@@ -1,16 +1,24 @@
 ## Required for development on Apple’s 2020 Silicon M1 ARM processor
 
-#1 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
+### #1 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
 
 > To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal :<br>`xcode-select --install`
 
-#2 **Rosetta 2**
+### #2 **Rosetta 2**
 
 > To install Rosetta 2 copy/paste the following command within the **Terminal** :<br>`softwareupdate --install-rosetta`
 
-#3 [**Homebrew**](https://brew.sh)
+### #3 [**Homebrew**](https://brew.sh)
 
-Step by step tutorial on « [_How to install Homebrew (and Python) on M1 Macs_](https://dev.to/kodebae/how-to-install-homebrew-and-other-packages-on-m1-macbook-4585) ». Once Brew is installed, use it to install the following ones:
+> _If you don't know this app, the step by step tutorial « [_**Install Homebrew**_](https://mac.install.guide/homebrew/index.html) » by [Daniel Kehoe](https://twitter.com/yaxdotcom) will help better understand what this is all about._
+
+If you don't already have the `~/.zprofile` file at the root of your `{{USERNAME}}`, the Homebrew installation script will propose to run these two lines. Running these is mandatory to conclude the installation process.:
+```bash
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/{{USERNAME}}/.zprofile
+eval "$(/opt/homebrew/bin/brew shellenv)"
+```
+
+### #4 Use _Homebrew_ to install these
 
 * [Dart Sass](https://sass-lang.com/dart-sass) : `brew install sass/sass/sass`
 * [Git](https://git-scm.com/downloads) : `brew install git`
