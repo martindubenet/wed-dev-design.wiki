@@ -124,7 +124,7 @@ cd /Volumes/usbT7r/Projects/www/
 
 ### Menu bar languages
 
-* Keyboard ➥ Input Sources ➥ [➕]
+* Keyboard ➥ Input Sources ➥ [➕] Canadian French — PC (_Logitech K800 fr-CA_)
 * Keyboard ➥ Input sources ➥ ✅ Show Input menu in menu bar.
 
 ### Photo library preferences
