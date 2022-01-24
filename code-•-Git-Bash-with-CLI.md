@@ -124,6 +124,14 @@ This is not a Git error message, it's the editor as git uses your default editor
 1. Write « `:wq` »
 1. Press « **Enter** »
 
+#### Got a conflict after `stash pop`
+
+This king of situation ends up with a `both modified: …` message from git.
+If you just want to discard local modifications and replace it with the online origin: 
+```bash
+git checkout HEAD -- {YOUR_FILE}
+```
+
 
 
 &nbsp;
