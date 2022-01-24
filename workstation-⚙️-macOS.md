@@ -124,7 +124,9 @@ cd /Volumes/usbT7r/Projects/www/
 
 ### Menu bar languages
 
-* Keyboard ➥ Input Sources ➥ [➕] Canadian French — PC (_Logitech K800 fr-CA_)
+* Keyboard ➥ Input Sources ➥ [➕] 
+   * Canadian French — CSA = [_Apple Magic Keyboard fr-CA_](https://www.apple.com/ca/shop/product/MQ052C/A/magic-keyboard-with-numeric-keypad-french-canadian)
+   * Canadian French — PC = [_Logitech K800 (French Canadian Layout)_](https://www.google.com/search?q=Logitech+wireless+illuminated+K800+french+canadian+keyboard+layout&newwindow=1&client=safari&rls=en)
 * Keyboard ➥ Input sources ➥ ✅ Show Input menu in menu bar.
 
 ### Photo library preferences
