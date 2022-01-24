@@ -18,10 +18,10 @@ echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/{{USERNAME}}/.zprofil
 eval "$(/opt/homebrew/bin/brew shellenv)"
 ```
 
-### #4 Use _Homebrew_ to install these
+### #4 Use _Homebrew_ to install these globally
 
-* [Dart Sass](https://sass-lang.com/dart-sass) : `brew install sass/sass/sass`
-* [Git](https://git-scm.com/downloads) : `brew install git`
+1. [**Git**](https://git-scm.com/downloads) : `brew install git`
+1. [**Dart Sass**](https://sass-lang.com/dart-sass) : `brew install sass/sass/sass`
 
 
 
