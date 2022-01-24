@@ -122,6 +122,11 @@ Useful tutorial about how to [_open anything in **VS Code** using a MacOS **Quic
 cd /Volumes/usbT7r/Projects/www/
 ````
 
+### Menu bar languages
+
+* Keyboard ➥ Input Sources ➥ [➕]
+* Keyboard ➥ Input sources ➥ ✅ Show Input menu in menu bar.
+
 ### Photo library preferences
 
 1. [Move your Photos library to save space on your Mac](https://support.apple.com/en-ca/HT201517)
