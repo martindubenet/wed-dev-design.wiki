@@ -17,6 +17,10 @@ If you don't already have the `~/.zprofile` file at the root of your `{{USERNAME
 echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/{{USERNAME}}/.zprofile
 eval "$(/opt/homebrew/bin/brew shellenv)"
 ```
+Test if Homebrew is install
+```bash
+brew help
+```
 
 ### #4 Use _Homebrew_ to install these globally
 
