@@ -85,7 +85,7 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
    * `[⌘]+[Tab]` : Navigate through open apps.
    * `[⌘]+[h]` : Hide the active window.
-1. **Toggle keyboard’s** [input sources languages](#menu-bar-languages)
+1. **Toggle keyboard’s** [input sources languages](#keyboard-languages-in-menu-bar)
    * `[Ctrl]+[⌥ Option]+[Space bar]`.
 1. **Finder**
    * `[⌘]+[Shift]+[.]` : Toggle system’s _HIDDEN FILES_ visibility.
