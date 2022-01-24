@@ -57,7 +57,14 @@ networkQuality -s
 ```
 
 
-### Keyboard
+### Keyboard languages in _Menu bar_
+
+* Keyboard ➥ Input Sources ➥ [➕] 
+   * Canadian French — CSA = [_Apple Magic Keyboard fr-CA_](https://www.apple.com/ca/shop/product/MQ052C/A/magic-keyboard-with-numeric-keypad-french-canadian)
+   * Canadian French — PC = [_Logitech K800 (French Canadian Layout)_](https://www.google.com/search?q=Logitech+wireless+illuminated+K800+french+canadian+keyboard+layout&newwindow=1&client=safari&rls=en)
+* Keyboard ➥ Input sources ➥ ✅ Show Input menu in menu bar.
+
+### [Mac Shortcuts](https://support.apple.com/en-us/HT201236)
 
 Alternative key combinations on « _**Canadian French - CSA**_ » language keyboard.
 
@@ -74,13 +81,11 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
-### [Mac Shortcuts](https://support.apple.com/en-us/HT201236)
-
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
    * `[⌘]+[Tab]` : Navigate through open apps.
    * `[⌘]+[h]` : Hide the active window.
-1. **Toggle keyboard’s [input sources languages](#menu-bar-languages)
+1. **Toggle keyboard’s** [input sources languages](#menu-bar-languages)
    * `[Ctrl]+[⌥ Option]+[Space bar]`.
 1. **Finder**
    * `[⌘]+[Shift]+[.]` : Toggle system’s _HIDDEN FILES_ visibility.
@@ -122,13 +127,6 @@ Useful tutorial about how to [_open anything in **VS Code** using a MacOS **Quic
 ````
 cd /Volumes/usbT7r/Projects/www/
 ````
-
-### Menu bar languages
-
-* Keyboard ➥ Input Sources ➥ [➕] 
-   * Canadian French — CSA = [_Apple Magic Keyboard fr-CA_](https://www.apple.com/ca/shop/product/MQ052C/A/magic-keyboard-with-numeric-keypad-french-canadian)
-   * Canadian French — PC = [_Logitech K800 (French Canadian Layout)_](https://www.google.com/search?q=Logitech+wireless+illuminated+K800+french+canadian+keyboard+layout&newwindow=1&client=safari&rls=en)
-* Keyboard ➥ Input sources ➥ ✅ Show Input menu in menu bar.
 
 ### Photo library preferences
 
