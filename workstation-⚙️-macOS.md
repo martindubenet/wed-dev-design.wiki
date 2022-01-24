@@ -20,8 +20,8 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 ### #4 Use _Homebrew_ to install these globally
 
-1. [**Git**](https://git-scm.com/downloads) : `brew install git`
-1. [**Dart Sass**](https://sass-lang.com/dart-sass) : `brew install sass/sass/sass`
+1. [**Git**](/martindubenet/wed-dev-design/wiki/app-•-Git) : `brew install git`
+1. [**Dart Sass**](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor) : `brew install sass/sass/sass`
 
 
 
