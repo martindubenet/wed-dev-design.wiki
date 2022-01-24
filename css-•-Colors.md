@@ -1,4 +1,16 @@
-## New HSL relative lightness color variable : [_Comming but not yet_](https://www.w3.org/standards/history/css-color-5)
+## Text inherit color
+
+This value takes the computed value of the property from its parent element. ([Dev.Moz.](https://developer.mozilla.org/en-US/docs/Web/CSS/inherit))
+
+```css
+* { 
+  color: inherit;
+}
+```
+
+## HSL Colors
+
+### HSL relative lightness color variable : [_Comming but not yet_](https://www.w3.org/standards/history/css-color-5)
 
 ![Color wheel](https://i.imgur.com/Yr6yoXU.png)
 
