@@ -158,6 +158,10 @@ cd /Volumes/usbT7r/Projects/www/
 
 > _Since macOS Catalina, Apple is now using_ **Zsh** _as the default shell. Zsh is only the default shell on newly created user accounts, so any existing accounts you have on an upgraded  Mac will still use_ **Bash** _by default unless you change it. Each user account has its own default shell preference._
 
+Know what shell is active :
+```bash
+echo $SHELL
+```
 Toggle Terminal shell from Terminal :
 * to Bash : `chsh -s /bin/bash`
 * to Zsh : `chsh -s /bin/zsh`
