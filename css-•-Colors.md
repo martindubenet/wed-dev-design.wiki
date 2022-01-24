@@ -10,9 +10,9 @@ This value takes the computed value of the property from its parent element. ([D
 
 ## HSL Colors
 
-### HSL relative lightness color variable : [_Comming but not yet_](https://www.w3.org/standards/history/css-color-5)
-
 ![Color wheel](https://i.imgur.com/Yr6yoXU.png)
+
+### HSL relative lightness color variable : [_Comming but not yet_](https://www.w3.org/standards/history/css-color-5)
 
 > _A recent W3C introduced in **CSS COLOR 5** the [_relative color syntax_](https://www.w3.org/TR/css-color-5/#relative-colors) where you can convert a declared var color to [**HSL** format](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl()) then use `calc()` to adjust the lightness. All this within a basic CSS file (no Sass `lighten()` required)._ [Source](https://stackoverflow.com/questions/55329996/how-to-create-color-shades-using-css-variables-similar-to-darken-of-sass#answer-55330103)
 >
