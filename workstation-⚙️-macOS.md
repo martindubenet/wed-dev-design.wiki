@@ -80,6 +80,8 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
    * `[⌘]+[Tab]` : Navigate through open apps.
    * `[⌘]+[h]` : Hide the active window.
+1. **Toggle keyboard’s [input sources languages](#menu-bar-languages)
+   * `[Ctrl]+[⌥ Option]+[Space bar]`.
 1. **Finder**
    * `[⌘]+[Shift]+[.]` : Toggle system’s _HIDDEN FILES_ visibility.
    * `[⌘]+[Shift]+[g]` : Opens the « _GO TO FOLDER_ » window.
@@ -122,8 +124,6 @@ cd /Volumes/usbT7r/Projects/www/
 ````
 
 ### Menu bar languages
-
-> _Click on_ `[Ctrl]+[⌥ Option]+[Space bar]` _to toggle between keyboard languages._
 
 * Keyboard ➥ Input Sources ➥ [➕] 
    * Canadian French — CSA = [_Apple Magic Keyboard fr-CA_](https://www.apple.com/ca/shop/product/MQ052C/A/magic-keyboard-with-numeric-keypad-french-canadian)
