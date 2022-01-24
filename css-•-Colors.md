@@ -1,14 +1,17 @@
-## Online webapps
+## Online tools
 
 * [Color Converter](https://www.w3schools.com/colors/colors_converter.asp) — w3schools.com
-* [Color Declination Picker](https://codepen.io/martindubenet/full/ZZLMMa) — MDN on CodePen
 * [Color Keywords (_Names VS HEX_)](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#color_keywords) — MDN
-* [Compare HEX Colors](https://www.colortools.net/color_compare_colors.html) — colortools.net
 * [Opposite Complementary Color](https://www.colortools.net/color_complementary.html) — colortools.net
 * **Generators**
    * [Color Shades](https://mdigi.tools/color-shades/) (variations) — mdigi.tools
-   * [Generate a 3-Color-Gradient](https://mycolor.space/gradient3) — mycolor.space
+   * [2 Color CSS Gradient](https://mycolor.space/gradient) — mycolor.space
+   * [3 Color CSS Gradient](https://mycolor.space/gradient3) — mycolor.space
    * [Sass Colors](http://scg.ar-ch.org/) — scg.ar-ch.org
+* **Inspiration**
+   * [Color Declination Picker](https://codepen.io/martindubenet/full/ZZLMMa) — MDN on CodePen
+   * [Compare HEX Colors](https://www.colortools.net/color_compare_colors.html) — colortools.net
+   * [Palettes](https://mycolor.space/) — mycolor.space
 * **Accessibility**
    * [Contrast Checker](https://webaim.org/resources/contrastchecker/) — webaim.org
    * [Link Contrast Checker](https://webaim.org/resources/linkcontrastchecker/) — webaim.org
