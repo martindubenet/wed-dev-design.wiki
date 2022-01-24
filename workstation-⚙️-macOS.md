@@ -59,7 +59,8 @@ networkQuality -s
 
 ### Keyboard languages in _Menu bar_
 
-* Keyboard ➥ Input Sources ➥ [➕] 
+* Keyboard ➥ Input Sources ➥ [➕]
+   * « **Canadian English** » = [_Apple Magic Keyboard en-CA (with touch id)_](https://www.apple.com/ca/shop/product/MK2C3LL/A/magic-keyboard-with-touch-id-and-numeric-keypad-for-mac-models-with-apple-silicon-us-english)
    * « **Canadian French - CSA** » = [_Apple Magic Keyboard fr-CA_](https://www.apple.com/ca/shop/product/MQ052C/A/magic-keyboard-with-numeric-keypad-french-canadian)
    * « **Canadian French — PC** » = [_Logitech K800 (French Canadian Layout)_](https://www.google.com/search?q=Logitech+wireless+illuminated+K800+french+canadian+keyboard+layout&newwindow=1&client=safari&rls=en)
 * Keyboard ➥ Input sources ➥ ✅ **Show Input menu in menu bar**.
