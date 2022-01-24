@@ -1,4 +1,4 @@
-## Required for development on Apple’s 2020 Silicon M1 ARM processor
+## Required for development on Apple’s 2020 Silicon M1 ARM64 processor
 
 ### #1 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
 
@@ -26,6 +26,10 @@ brew help
 
 1. [**Git**](/martindubenet/wed-dev-design/wiki/app-•-Git) : `brew install git`
 1. [**Dart Sass**](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor) : `brew install sass/sass/sass`
+
+### #5 Install others
+
+Here is my [list of « **_Useful workstation tools_** »](/martindubenet/wed-dev-design/wiki/Apps-⚙%EF%B8%8F)
 
 
 
