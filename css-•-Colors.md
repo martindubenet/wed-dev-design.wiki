@@ -1,3 +1,7 @@
+> [**Color Declination Picker**](https://codepen.io/martindubenet/full/ZZLMMa) webapp by MDN
+
+&nbsp;
+
 ## Text inherit color
 
 This value takes the computed value of the property from its parent element. ([Dev.Moz.](https://developer.mozilla.org/en-US/docs/Web/CSS/inherit))
