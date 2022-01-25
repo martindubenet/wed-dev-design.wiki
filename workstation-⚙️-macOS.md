@@ -17,12 +17,12 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
+1. **Toggle keyboard’s** [input sources languages](#keyboard-languages-in-menu-bar)
+   * `[Ctrl]+[⌥ Option]+[Space bar]`.
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
    * `[⌘]+[Tab]` : Navigate through open apps.
    * `[⌘]+[h]` : Hide the active window.
-1. **Toggle keyboard’s** [input sources languages](#keyboard-languages-in-menu-bar)
-   * `[Ctrl]+[⌥ Option]+[Space bar]`.
 1. **Finder**
    * `[⌘]+[Shift]+[.]` : Toggle system’s _HIDDEN FILES_ visibility.
    * `[⌘]+[Shift]+[g]` : Opens the « _GO TO FOLDER_ » window.
