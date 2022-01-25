@@ -1,29 +1,58 @@
 ## Required for development on Apple’s 2020 Silicon M1 ARM64 processor
 
-### #1 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
 
-> To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal :<br>`xcode-select --install`
+### #1 [**Homebrew**](https://brew.sh)
 
-### #2 **Rosetta 2**
+#### Know your brew
 
-> To install Rosetta 2 copy/paste the following command within the **Terminal** :<br>`softwareupdate --install-rosetta`
+If you don't know this app, the step by step tutorial « [_**Install Homebrew**_](https://mac.install.guide/homebrew/index.html) » by [Daniel Kehoe](https://twitter.com/yaxdotcom) will help better understand what this is all about.
 
-### #3 [**Homebrew**](https://brew.sh)
+#### Is Homebrew already installed?
 
-> _If you don't know this app, the step by step tutorial « [_**Install Homebrew**_](https://mac.install.guide/homebrew/index.html) » by [Daniel Kehoe](https://twitter.com/yaxdotcom) will help better understand what this is all about._
+1. `ls /usr/local`
+1. `ls /opt/homebrew`
 
-If you don't already have the `~/.zprofile` file at the root of your `{{USERNAME}}`, the Homebrew installation script will propose to run these two lines. Running these is mandatory to conclude the installation process.:
+If those folders are NOT empty, that means Homebrew is installed.
+
+3. Then, if everything is fine, typing `brew doctor` should print:
+> `Your system is ready to brew`
+
+#### Install Homebrew
+
+Run the command line from the official website: **https://brew.sh**
+
+The installation script should end by proposing to run the following two lines. Do it, it is mandatory.
 ```bash
-echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/{{USERNAME}}/.zprofile
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/{{YOUR_USERNAME}}/.zprofile
 eval "$(/opt/homebrew/bin/brew shellenv)"
 ```
-Test if Homebrew is install
+
+#### Homebrew for M1 ARM64 equipped workstations
+
+Those 3 hidden files located under _/Users/{{username}}/_ containing specific path are required since Homebrew version 3 (December 2021)
+
+|File|Command line to create it  | Should contain this
+|:---|:---|:---
+| **`.bash_profile`** | `echo 'export PATH="/usr/local/bin:$PATH"' >> ~/.bash_profile` | <kbd>export PATH="/usr/local/bin:$PATH"</kbd>
+| **`.zprofile`** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
+| **`.zshrc`** | `echo 'export PATH="/opt/homebrew/bin:$PATH"' >> ~/.zshrc` | <kbd>export PATH="/opt/homebrew/bin:$PATH"</kbd>
+
+At the end this Homebrew line should now print something
 ```bash
 brew help
 ```
 
+### #2 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
+
+> To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal :<br>`xcode-select --install`
+
+### #3 **Rosetta 2**
+
+> To install Rosetta 2 copy/paste the following command within the **Terminal** :<br>`softwareupdate --install-rosetta`
+
 ### #4 Use _Homebrew_ to install these globally
 
+1. [**Java**] : `brew install java` (or for specific version: `brew install brew install java11` = 
 1. [**NodeJS**](/martindubenet/wed-dev-design/wiki/app-•-NodeJS---npm) : `brew install node`
 1. [**Dart Sass**](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor) : `brew install sass/sass/sass`
 1. [**Git**](/martindubenet/wed-dev-design/wiki/app-•-Git) : `brew install git`
@@ -32,9 +61,18 @@ brew help
 
 Here is my [list of « **_Useful workstation tools_** »](/martindubenet/wed-dev-design/wiki/Apps-⚙%EF%B8%8F)
 
+### Check your installed global stack:
+
+|globals|local path|terminal
+|:---|:---|:---
+| Installed via Homebrew | [/usr/local](/usr/local)<br>and if on M1 ARM64 also: [/opt/homebrew](/opt/homebrew) | `brew list`
+| Node modules | [/usr/local/lib/node_modules/npm/node_modules/](/usr/local/lib/node_modules/npm/node_modules/)
 
 
-<p>&nbsp;</p>
+
+
+
+&nbsp;
 
 ## 💡 OS tips & tricks
 
