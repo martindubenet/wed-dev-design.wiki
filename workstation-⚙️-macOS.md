@@ -32,7 +32,11 @@ For M1 ARM64 equipped workstations, those 3 hidden files located under «`/Users
 | **.zprofile** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
 | **.zshrc** | `echo 'export PATH="/opt/homebrew/bin:$PATH"' >> ~/.zshrc` | <kbd>export PATH="/opt/homebrew/bin:$PATH"</kbd>
 
-At the end the command line «`brew help`» should now print something.
+At the end these brew lines should now print something.
+
+1. `brew doctor`
+1. `brew list`
+1. `brew help`
 
 
 
@@ -60,10 +64,11 @@ Here is my [list of « **_Useful workstation tools_** »](/martindubenet/wed-dev
 
 ### Check your installed global stack:
 
-|globals|local path|terminal
+|globals|local path
 |:---|:---|:---
-| Installed via Homebrew | [/usr/local](/usr/local)<br>and if on M1 ARM64 also: [/opt/homebrew](/opt/homebrew) | `brew list`
-| Node modules | [/usr/local/lib/node_modules/npm/node_modules/](/usr/local/lib/node_modules/npm/node_modules/)
+| Homebrew | `/opt/homebrew/`
+| _Installed via brew_ | `/usr/local/`
+| npm | `/usr/local/lib/node_modules/npm/node_modules/`
 
 
 
