@@ -19,7 +19,10 @@ If those folders are NOT empty, that means Homebrew is installed.
 
 #### Install Homebrew
 
-Run the command line from the official website: **https://brew.sh**
+Run the following command line (_as proposed on the official website:_ https://brew.sh)
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
 
 For M1 ARM64 equipped workstations, those 3 hidden files located under «`/Users/{{username}}/`» containing specific path are required since Homebrew version 3 (December 2021).
 
@@ -29,10 +32,10 @@ For M1 ARM64 equipped workstations, those 3 hidden files located under «`/Users
 | **.zprofile** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
 | **.zshrc** | `echo 'export PATH="/opt/homebrew/bin:$PATH"' >> ~/.zshrc` | <kbd>export PATH="/opt/homebrew/bin:$PATH"</kbd>
 
-At the end this Homebrew line should now print something
-```bash
-brew help
-```
+At the end the command line `brew help` should now print something.
+
+&nbsp;
+
 
 ### #2 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
 
