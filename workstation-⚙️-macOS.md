@@ -17,7 +17,7 @@ If those folders are NOT empty, that means Homebrew is installed.
 3. Then, if everything is fine, typing `brew doctor` should print:
 > `Your system is ready to brew`
 
-#### Install Homebrew
+#### [Install Homebrew](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-1-install-homebrew-and-the-command-line-tools)
 
 Run the following command line (_as proposed on the official website:_ https://brew.sh)
 ```bash
