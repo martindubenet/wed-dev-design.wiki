@@ -19,13 +19,13 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
 
 1. **Text inputs**
    * `[Ctrl]+[⌥Option]+[Spacebar]` : Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar).
-   * `[Ctrl]+[⌘Cmd]+[Spacebar]` : 
+   * `[Ctrl]+[⌘Cmd]+[Spacebar]` : Emoticons. 
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
    * `[⌘Cmd]+[Tab]` : Navigate through open apps.
    * `[⌘Cmd]+[h]` : Hide the active window.
 1. **Finder**
-   * `[⌘Cmd]+[⌥Option]+[Space bar]` : Opens the Search within Finder window.
+   * `[⌘Cmd]+[⌥Option]+[Spacebar]` : Opens the Search within Finder window.
    * `[⌘Cmd]+[Shift]+[.]` : Toggle system’s _HIDDEN FILES_ visibility.
    * `[⌘Cmd]+[Shift]+[g]` : Opens the « _GO TO FOLDER_ » window.
 1. **Notifications**
