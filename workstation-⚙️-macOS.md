@@ -12,9 +12,9 @@ If you don't know this app, the step by step tutorial « [_**Install Homebrew**_
 1. `ls /usr/local`
 1. `ls /opt/homebrew`
 
-If those folders are NOT empty, that means Homebrew is installed.
+If those folders are NOT empty, that means Homebrew is installed. If this is your case run «`brew update`» to get the latest version.
 
-3. Then, if everything is fine, typing `brew doctor` should print:
+3. Then, if everything is fine, typing «`brew doctor`» should print:
 > `Your system is ready to brew`
 
 #### [Install Homebrew](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-1-install-homebrew-and-the-command-line-tools)
@@ -32,7 +32,9 @@ For M1 ARM64 equipped workstations, those 3 hidden files located under «`/Users
 | **.zprofile** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
 | **.zshrc** | `echo 'export PATH="/opt/homebrew/bin:$PATH"' >> ~/.zshrc` | <kbd>export PATH="/opt/homebrew/bin:$PATH"</kbd>
 
-At the end the command line `brew help` should now print something.
+At the end the command line «`brew help`» should now print something.
+
+
 
 &nbsp;
 
