@@ -21,7 +21,7 @@ If those folders are NOT empty, that means Homebrew is installed.
 
 Run the command line from the official website: **https://brew.sh**
 
-For M1 ARM64 equipped workstations, those 3 hidden files located under «[/Users/{{username}}/](file:///Users/)» containing specific path are required since Homebrew version 3 (December 2021).
+For M1 ARM64 equipped workstations, those 3 hidden files located under «`/Users/{{username}}/`» containing specific path are required since Homebrew version 3 (December 2021).
 
 |Hidden file|Command line to create it  | Should contain this
 |:---|:---|:---
