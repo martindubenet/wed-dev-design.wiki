@@ -24,8 +24,9 @@ brew help
 
 ### #4 Use _Homebrew_ to install these globally
 
-1. [**Git**](/martindubenet/wed-dev-design/wiki/app-•-Git) : `brew install git`
+1. [**NodeJS**](/martindubenet/wed-dev-design/wiki/app-•-NodeJS---npm) : `brew install node`
 1. [**Dart Sass**](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor) : `brew install sass/sass/sass`
+1. [**Git**](/martindubenet/wed-dev-design/wiki/app-•-Git) : `brew install git`
 
 ### #5 Install others
 
