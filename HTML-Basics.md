@@ -45,8 +45,9 @@ Basic style
 details { boder-left: 2px solid blue; }
 details[open] { border-left-color: green; }
 ```
-
 > _See an [interactive example in this CodePen](https://codepen.io/Gintoki006/pen/gQpjmy)_
+
+&nbsp;
 
 ## `mailto`
 
