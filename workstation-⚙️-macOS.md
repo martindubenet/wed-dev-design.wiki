@@ -65,7 +65,7 @@ Here is my [list of « **_Useful workstation tools_** »](/martindubenet/wed-dev
 ### Check your installed global stack:
 
 |globals|local path
-|:---|:---|:---
+|:---|:---
 | Homebrew | `/opt/homebrew/`
 | _Installed via brew_ | `/usr/local/`
 | npm | `/usr/local/lib/node_modules/npm/node_modules/`
