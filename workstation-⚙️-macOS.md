@@ -6,37 +6,39 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
 
 | Opening bracket | Characters | Closing bracket |
 | ---: | :---: | :--- |
-| `[⌥ Alt]+[7]` | `{` `}` | `[⌥ Alt]+[8]` |
-| `[⌥ Alt]+[9]` | `[` `]` | `[⌥ Alt]+[0]` |
-| `[⌥ Alt]+[,]` | `<` `>` | `[⌥ Alt]+[.]` |
-| `[⌥ Alt]+[z]` | `«` `»` | `[⌥ Alt]+[x]` |
-| `[⌥ Alt]+[p]` | `“` | _english quotes_|
-| `[⌥ Alt]+[ç]` | `~` | _tilde_|
-| `[⌥ Alt]+[;]` | `°` | _degree_|
-| `[⌥ Alt]+[^]` | ` | _code symbol_|
+| `[⌥Option]+[7]` | `{` `}` | `[⌥Option]+[8]` |
+| `[⌥Option]+[9]` | `[` `]` | `[⌥Option]+[0]` |
+| `[⌥Option]+[,]` | `<` `>` | `[⌥Option]+[.]` |
+| `[⌥Option]+[z]` | `«` `»` | `[⌥Option]+[x]` |
+| `[⌥Option]+[p]` | `“` | _english quotes_|
+| `[⌥Option]+[ç]` | `~` | _tilde_|
+| `[⌥Option]+[;]` | `°` | _degree_|
+| `[⌥Option]+[^]` | ` | _code symbol_|
 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
-1. **Toggle keyboard’s** [input sources languages](#keyboard-languages-in-menu-bar)
-   * `[Ctrl]+[⌥ Option]+[Space bar]`.
+1. **Text inputs**
+   * `[Ctrl]+[⌥Option]+[Spacebar]` : Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar).
+   * `[Ctrl]+[⌘Cmd]+[Spacebar]` : 
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
-   * `[⌘]+[Tab]` : Navigate through open apps.
-   * `[⌘]+[h]` : Hide the active window.
+   * `[⌘Cmd]+[Tab]` : Navigate through open apps.
+   * `[⌘Cmd]+[h]` : Hide the active window.
 1. **Finder**
-   * `[⌘]+[Shift]+[.]` : Toggle system’s _HIDDEN FILES_ visibility.
-   * `[⌘]+[Shift]+[g]` : Opens the « _GO TO FOLDER_ » window.
+   * `[⌘Cmd]+[⌥Option]+[Space bar]` : Opens the Search within Finder window.
+   * `[⌘Cmd]+[Shift]+[.]` : Toggle system’s _HIDDEN FILES_ visibility.
+   * `[⌘Cmd]+[Shift]+[g]` : Opens the « _GO TO FOLDER_ » window.
 1. **Notifications**
    * Click on the date and time to toggle the _Notifications_ window.
    * Scroll down the _Notifications_ window and click on `Edit Widgets` to customize the view to your needs.
 1. **Mail**
    * [Annotate email attachments](https://support.apple.com/en-ca/guide/mail/mlhl98889a61/mac).
 1. **Screenshot on Mac**
-   1. `[Shift]+[⌘]+[3]` : Captures the entire screen.
-   1. `[Shift]+[⌘]+[4]` : Captures a portion of the screen.
-   1. `[Shift]+[⌘]+[4]+[Space bar]` : Captures the active window (or menu).
-   1. `[Shift]+[⌘]+[5]` : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
-   1. `[Shift]+[⌘]+[6]` : Captures the MacBook Pro _Touch Bar_.
+   1. `[Shift]+[⌘Cmd]+[3]` : Captures the entire screen.
+   1. `[Shift]+[⌘Cmd]+[4]` : Captures a portion of the screen.
+   1. `[Shift]+[⌘Cmd]+[4]+[Space bar]` : Captures the active window (or menu).
+   1. `[Shift]+[⌘Cmd]+[5]` : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
+   1. `[Shift]+[⌘Cmd]+[6]` : Captures the MacBook Pro _Touch Bar_.
 
 > _By default the screenshuts are saved within_ `~/Documents/Screenshots/` _as_ `Screen Shot YYYY-MM-DD at HH.MM.SEC.png`. _[How to change where screenshots are saved on macOS](https://www.macrumors.com/how-to/change-screenshots-folder/)_
 
