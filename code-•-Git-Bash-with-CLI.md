@@ -84,7 +84,7 @@ git checkout -b LOCAL_BRANCH origin/REMOTE_BRANCH
 #### Merging two branches
 The following scenario is merging `otherBranch` **within** my local `checkedOutBranch`:
 ```bash
-git merge checkedOutBranch otherBranch
+git merge CheckedOutBranch origin/OtherBranch
 ```
 
 #### Delete a local branch
