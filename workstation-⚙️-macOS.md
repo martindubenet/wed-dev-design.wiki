@@ -21,21 +21,13 @@ If those folders are NOT empty, that means Homebrew is installed.
 
 Run the command line from the official website: **https://brew.sh**
 
-The installation script should end by proposing to run the following two lines. Do it, it is mandatory.
-```bash
-echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/{{YOUR_USERNAME}}/.zprofile
-eval "$(/opt/homebrew/bin/brew shellenv)"
-```
+For M1 ARM64 equipped workstations, those 3 hidden files located under «[/Users/{{username}}/](file:///Users/)» containing specific path are required since Homebrew version 3 (December 2021).
 
-#### Homebrew for M1 ARM64 equipped workstations
-
-Those 3 hidden files located under _/Users/{{username}}/_ containing specific path are required since Homebrew version 3 (December 2021)
-
-|File|Command line to create it  | Should contain this
+|Hidden file|Command line to create it  | Should contain this
 |:---|:---|:---
-| **`.bash_profile`** | `echo 'export PATH="/usr/local/bin:$PATH"' >> ~/.bash_profile` | <kbd>export PATH="/usr/local/bin:$PATH"</kbd>
-| **`.zprofile`** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
-| **`.zshrc`** | `echo 'export PATH="/opt/homebrew/bin:$PATH"' >> ~/.zshrc` | <kbd>export PATH="/opt/homebrew/bin:$PATH"</kbd>
+| **.bash_profile** | `echo 'export PATH="/usr/local/bin:$PATH"' >> ~/.bash_profile` | <kbd>export PATH="/usr/local/bin:$PATH"</kbd>
+| **.zprofile** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
+| **.zshrc** | `echo 'export PATH="/opt/homebrew/bin:$PATH"' >> ~/.zshrc` | <kbd>export PATH="/opt/homebrew/bin:$PATH"</kbd>
 
 At the end this Homebrew line should now print something
 ```bash
