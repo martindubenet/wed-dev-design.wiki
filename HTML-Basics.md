@@ -30,6 +30,24 @@ a[role="button"][tabindex="0"][aria-pressed="false"]:not(.btn) {
 
 &nbsp;
 
+## HTML5 native accordion : `<details>`+`<summary>`
+The `<details>` HTML element creates a disclosure widget in which information is visible only when the widget is toggled into an "_open_" state. An string or inline HTML tags must be provided wrapped in `<summary>` element located within the `<details>` container. - ([MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details))
+
+Basic HTML
+```html
+<details>
+  <summary>Controller</summary>
+  Lorem ipsum
+</details>
+```
+Basic style
+```css
+details { boder-left: 2px solid blue; }
+details[open] { border-left-color: green; }
+```
+
+> _See an [interactive example in this CodePen](https://codepen.io/Gintoki006/pen/gQpjmy)_
+
 ## `mailto`
 
 Clicking on a `href="mailto:someone@example.com"` launch the user's default email application as set on his device and starts un new E-mail addressed to «_someone@example.com_».
