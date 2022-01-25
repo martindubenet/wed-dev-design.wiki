@@ -24,10 +24,10 @@
 ## Design tools
 
 1. Options for a **live interactive mockup** system:
-   1. [Axure](https://www.axure.com/) $$$$$
-   1. [Adobe Experience Design (_XD_)](/martindubenet/wed-dev/wiki/app-%E2%80%A2-Adobe-XD) $$$
-   1. [Figma app](https://www.figma.com/downloads/) : Figma is a webapp for fast design interactive UI mockups. But it is also available as standalone app on your station allowing better notifications throughout the OS. $
-   1. [Affinity Dersigner](https://affinity.serif.com/en-us/designer/desktop/) standalone application (multi OS app) for designing UI mockups. $$ 
+   1. $ [Figma app](https://www.figma.com/downloads/) : Figma is a webapp for fast design interactive UI mockups. But it is also available as standalone app on your station allowing better notifications throughout the OS.
+   1. $$ [Affinity Designer](https://affinity.serif.com/en-us/designer/desktop/) standalone application (multi OS app) for designing UI mockups.
+   1. $$$ [Adobe Experience Design (_XD_)](/martindubenet/wed-dev/wiki/app-%E2%80%A2-Adobe-XD) included in Adobe CC.
+   1. $$$$ [Axure](https://www.axure.com/) for a wopping 5000 $/year licence.
 1. [FontBase](https://fontba.se/) : Multi OS free font manager app.
 1. [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
 1. [Pencil](http://pencil.evolus.vn/) : Multi OS open-source GUI prototyping tool for ALL platforms.
