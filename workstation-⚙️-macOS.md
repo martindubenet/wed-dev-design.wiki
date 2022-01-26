@@ -10,25 +10,29 @@ Alternative key combinations
 
 | Opening bracket | Characters | Closing bracket
 | ---: | :---: | :---
-| <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` | _commercial AT sign (fr: arobase)_
 | <kbd>⌥ Option</kbd>+<kbd>7</kbd> | `{` `}` | <kbd>⌥ Option</kbd>+<kbd>8</kbd>
 | <kbd>⌥ Option</kbd>+<kbd>9</kbd> | `[` `]` | <kbd>⌥ Option</kbd>+<kbd>0</kbd>
 | <kbd>⌥ Option</kbd>+<kbd>,</kbd> | `<` `>` | <kbd>⌥ Option</kbd>+<kbd>.</kbd>
 | <kbd>⌥ Option</kbd>+<kbd>Z</kbd> | `«` `»` | <kbd>⌥ Option</kbd>+<kbd>X</kbd>
-| <kbd>⌥ Option</kbd>+<kbd>P</kbd> | `“` | _english quotes_
-| <kbd>⌥ Option</kbd>+<kbd>ç</kbd> | `~` | _tilde_
-| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `°` | _degree_
-| <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` | _escaping code, back tilde_
+
+| Combination | Character
+| :--- | :---
+| <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` _commercial AT sign (fr: arobase)_
+| <kbd>⌥ Option</kbd>+<kbd>P</kbd> | `“` _opening double quotes_
+| <kbd>⌥ Option</kbd>+<kbd>ç</kbd> | `~` _tilde_
+| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `°` _degree_
+| <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` &nbsp;_escaping code, back tilde_
 
 #### « _**Canadian English**_ » input keyboard layout
 
-| Opening bracket | Characters | Closing bracket
-| ---: | :---: | :---
-| <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` | _escaping code, back tilde (fr: accent grave)_
-| <kbd>⌥ Option</kbd>+<kbd>`</kbd> | `à` | _hellips_
-| <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` `‘` | <kbd>⌥ Option</kbd>+<kbd>]</kbd>
-| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `…` | _hellips_
-| <kbd>⌥ Option</kbd>+<kbd>/</kbd> | `÷` | _division_
+| Combination | Character
+| :--- | :---
+| <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` _opening double quotes_
+| <kbd>⌥ Option</kbd>+<kbd>]</kbd> | `‘` _opening single quote_
+| <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` _escaping code, back tilde (fr: accent grave)_
+| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `à` _hellips_
+| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `…` _hellips_
+| <kbd>⌥ Option</kbd>+<kbd>&#47;</kbd> | `÷` _division_
 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
