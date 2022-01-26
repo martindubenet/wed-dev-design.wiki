@@ -69,6 +69,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ⌧ | `&#8999;` | 2327 | Erase action, Delete rectangular button | Action de supprimer, Bouton supprimer de forme rectangulaire, Effacer ||
 | ⌘ | `&#8984;` | 2318 | « _Command_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboards | Touche « Commande » sur un clavier informatique de Apple ||
 | ⌥ | `&#8997;` | 2325 | Official « _Option_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboard | Touche « _Option_ » sur un clavier informatique de Apple ||
+| ⌃ | `&#8963;` | 2303 | Official « _Control_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboard
 
 
 ## UI
