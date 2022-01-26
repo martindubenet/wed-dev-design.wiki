@@ -118,9 +118,16 @@ The [`title="…"` global attribute](https://developer.mozilla.org/en-US/docs/We
 	<meta name="description" content="Page_Descrition">
 </head>
 <body>
-	<h1>Page Title</h1>
-	<img src="https://via.placeholder.com/150" alt="Placeholder">
-	<p>Paragraph text</p>
+	<header>
+		<nav aria-label="primary navigation">
+			<a href="/home">Home</a>
+		</nav>
+	</header>
+	<main>
+		<h1>Page Title</h1>
+		<img src="https://via.placeholder.com/150" alt="Placeholder">
+		<p>Paragraph text</p>
+	</main>
 </body>
 </html>
 ```
