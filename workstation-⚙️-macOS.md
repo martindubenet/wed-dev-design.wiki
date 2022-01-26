@@ -1,5 +1,7 @@
 ## 💡 Mac tips & tricks
 
+> _Read & Write issue : Run the «chmod 777» command line to allow access to the file._ `chmod 777 example.txt`
+
 ### [Mac Shortcuts](https://support.apple.com/en-us/HT201236)
 
 Alternative key combinations on « _**Canadian French - CSA**_ » language keyboard.
