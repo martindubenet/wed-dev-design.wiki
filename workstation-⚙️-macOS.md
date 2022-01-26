@@ -87,7 +87,7 @@ networkQuality -s
    * « **Canadian English** » = [_Apple Magic Keyboard en-US (with touch id)_](https://www.apple.com/ca/shop/product/MK2C3LL/A/magic-keyboard-with-touch-id-and-numeric-keypad-for-mac-models-with-apple-silicon-us-english)
    * « **Canadian French - CSA** » = [_Apple Magic Keyboard fr-CA_](https://www.apple.com/ca/shop/product/MQ052C/A/magic-keyboard-with-numeric-keypad-french-canadian)
    * « **Canadian French — PC** » = [_Logitech K800 (French Canadian Layout)_](https://www.google.com/search?q=Logitech+wireless+illuminated+K800+french+canadian+keyboard+layout&newwindow=1&client=safari&rls=en)
-* Keyboard ➥ Input sources ➥ ✅ **Show Input menu in menu bar**.
+* Keyboard ➥ Input sources ➥ <kbd>Check</kbd>`✅ Show Input menu in menu bar`.
 
 
 &nbsp;
@@ -96,29 +96,39 @@ networkQuality -s
 
 # ⚙️ Setup your Mac
 
-## Peripherals
-
-### Keyboard
-
-> _In Mac wording, keyboard key's language layout refers to keyboard **input source**.
-
-* System Preferences ➥ Keyboard ➥ 
-
 &nbsp;
 
-## ⚙️ Apps preferences
+## ⚙️ Preferences
 
-### Finder
+### Peripherals
+
+> _In Mac wording, keyboard key's language layout refers to keyboard [**input sources**](#keyboard-languages-in-menu-bar)._
+
+* System Preferences ➥ **Keyboard** ➥ Shortcuts ➥ Input Sources  : 
+   * <kbd>Check</kbd>`✅ Select the previous input source`,
+   * <kbd>Check</kbd>`✅ Select next source in Input menu`,
+* System Preferences ➥ **Mouse** : <kbd>Uncheck</kbd>`⬜ Scroll direction: Natural`.
+* System Preferences ➥ **Trackpad** ➥ Scroll & Zoom : <kbd>Uncheck</kbd>`⬜ Scroll direction: Natural`.
+
+### System preferences
+
+* System Preferences ➥ **Sharing** : **Computer name**.
+* System Preferences ➥ **Users & Groups** ➥ <kbd>Unlock</kbd>👆🔓 ➥ Guest User : <kbd>Check</kbd>`✅ Allow guests to log in to this computer`.
+* System Preferences ➥ **Language & Region** ➥ Preferred languages : (1st) **English (Canada) _Primary_** then (2nd) **French (Canada) CSA**.
+* <kbd>System Preferences ➥ **Internet Accounts** ➥ **iCloud and Gmail accounts**</kbd>.
+
+
+### Finder preferences
 
 1. To display the path of the _CURRENT FOLDER LOCATION_ within the Finder’s header, copy/paste the following command line in **Terminal**:<br>`defaults write com.apple.finder _FXShowPosixPathInTitle -bool YES && killall Finder`
 1. Finder Preferences ➥ Sidebar ➥ Show these in sidebar:
-   * `Favorites ➥ ✅ Applications`
-   * `Favorites ➥ ✅ Downloads`
-   * `Favorites ➥ ✅ _Username_`
-   * `Locations ➥ ✅ Hard disks`
-   * `Locations ➥ ✅ External disks`
+   * Favorites ➥ <kbd>Check</kbd>`✅ Applications`
+   * Favorites ➥ <kbd>Check</kbd>`✅ Downloads`
+   * Favorites ➥ <kbd>Check</kbd>`✅ _Username_`
+   * Locations ➥ <kbd>Check</kbd>`✅ Hard disks`
+   * Locations ➥ <kbd>Check</kbd>`✅ External disks`
 1. Finder Preferences ➥ Advanced:
-   * `✅ Show all filename extensions`
+   * <kbd>Check</kbd>`✅ Show all filename extensions`
 
 ### My git repositories
 
@@ -126,30 +136,23 @@ networkQuality -s
 cd /Volumes/usbT7r/Projects/www/
 ````
 
-### Photo library preferences
+### Photo library ➥ Preferences
 
 1. [Move your Photos library to save space on your Mac](https://support.apple.com/en-ca/HT201517)
 1. [Designate a System Photo Library in Photos](https://support.apple.com/en-ca/HT204414)
 
-### System preferences
+### Safari ➥ Preferences
 
-* System Preferences ➥ Sharing ➥ **Computer name**.
-* System Preferences ➥ Users & Groups ➥ _Click the lock (at the bottom) to make changes_ ➥ Enable **Guest User**.
-* System Preferences ➥ Language & Region ➥ Preferred languages ➥ (1st) **English (Canada) _Primary_** then (2nd) **French (Canada)**.
-* System Preferences ➥ Keyboard ➥ Input Sources ➥ _Browse using language and set the appropriate keyboard layout_.
-* System Preferences ➥ Mouse ➥ **_Uncheck_** `⬜ Scroll direction: Natural`.
-* System Preferences ➥ Internet Accounts ➥ _iCloud and Gmail accounts_.
+> _Toggle the « (hover) Status Bar » :_ <kbd>Safari App ➥ View ➥ **Show/Hide Status Bar**</kbd> `[⌘Cmd]+[/]`
 
-### Safari preferences
+1. Make the entire URL visible within the _Address Bar_ :<br>&nbsp;&nbsp;Safari  Preferences ➥ Advanced ➥ **Smart Search Field :** <kbd>Check</kbd>`✅ Show full website address`.
+1. Show access tools for developing websites :<br>&nbsp;&nbsp;<kbd>Safari  Preferences ➥ **Advanced :** <kbd>Check</kbd>`✅ Show Develop menu in menu bar`.</kbd>
 
-1. Make the entire URL visible within the _Address Bar_ :<br>&nbsp;&nbsp;**Safari  Preferences ➥ Advanced ➥ _Smart Search Field :_** `✅ Show full website address`.
-1. Show access tools for developing websites :<br>&nbsp;&nbsp;**Safari  Preferences ➥ Advanced ➥** `✅ Show Develop menu in menu bar`.
-
-### Terminal preferences
+### Terminal ➥ Preferences
 
 1. General ➥ New window profile : `Homebrew`
 1. General ➥ Shells open with : Command (complete path) : `/bin/bash` (default was `/bin/zsh`)
-1. General ➥ `✅  Use ⌘-1 through ⌘-9 to switch tabs`
+1. General ➥ <kbd>Check</kbd>`✅  Use ⌘-1 through ⌘-9 to switch tabs`
 
 #### Terminal shell : Zsh VS Bash
 
@@ -165,6 +168,7 @@ Toggle Terminal shell from Terminal :
 
  [Code Zsh Terminal](https://github.com/martindubenet/wed-dev/wiki/code-%E2%80%A2-Zsh-Terminal) | [Upgrading Bash on macOS](https://itnext.io/upgrading-bash-on-macos-7138bd1066ba)
 
+&nbsp;
 
 ## ⚙️ Setup for development on Apple Silicon M1 ARM64 processor
 
