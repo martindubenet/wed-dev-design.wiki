@@ -4,18 +4,31 @@
 
 ### [Mac Shortcuts](https://support.apple.com/en-us/HT201236)
 
-Alternative key combinations on « _**Canadian French - CSA**_ » language keyboard.
+Alternative key combinations 
 
-| Opening bracket | Characters | Closing bracket |
-| ---: | :---: | :--- |
-| `[⌥Option]+[7]` | `{` `}` | `[⌥Option]+[8]` |
-| `[⌥Option]+[9]` | `[` `]` | `[⌥Option]+[0]` |
-| `[⌥Option]+[,]` | `<` `>` | `[⌥Option]+[.]` |
-| `[⌥Option]+[z]` | `«` `»` | `[⌥Option]+[x]` |
-| `[⌥Option]+[p]` | `“` | _english quotes_|
-| `[⌥Option]+[ç]` | `~` | _tilde_|
-| `[⌥Option]+[;]` | `°` | _degree_|
-| `[⌥Option]+[^]` | ` | _code symbol_|
+#### « _**Canadian French - CSA**_ » input keyboard layout
+
+| Opening bracket | Characters | Closing bracket
+| ---: | :---: | :---
+| <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` | _commercial AT sign (fr: arobase)_
+| <kbd>⌥ Option</kbd>+<kbd>7</kbd> | `{` `}` | <kbd>⌥ Option</kbd>+<kbd>8</kbd>
+| <kbd>⌥ Option</kbd>+<kbd>9</kbd> | `[` `]` | <kbd>⌥ Option</kbd>+<kbd>0</kbd>
+| <kbd>⌥ Option</kbd>+<kbd>,</kbd> | `<` `>` | <kbd>⌥ Option</kbd>+<kbd>.</kbd>
+| <kbd>⌥ Option</kbd>+<kbd>Z</kbd> | `«` `»` | <kbd>⌥ Option</kbd>+<kbd>X</kbd>
+| <kbd>⌥ Option</kbd>+<kbd>P</kbd> | `“` | _english quotes_
+| <kbd>⌥ Option</kbd>+<kbd>ç</kbd> | `~` | _tilde_
+| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `°` | _degree_
+| <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` | _escaping code, back tilde_
+
+#### « _**Canadian English**_ » input keyboard layout
+
+| Opening bracket | Characters | Closing bracket
+| ---: | :---: | :---
+| <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` | _escaping code, back tilde (fr: accent grave)_
+| <kbd>⌥ Option</kbd>+<kbd>`</kbd> | `à` | _hellips_
+| <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` `‘` | <kbd>⌥ Option</kbd>+<kbd>]</kbd>
+| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `…` | _hellips_
+| <kbd>⌥ Option</kbd>+<kbd>/</kbd> | `÷` | _division_
 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
