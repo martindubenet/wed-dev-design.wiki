@@ -113,7 +113,7 @@ networkQuality -s
 ### System preferences
 
 * System Preferences ➥ **Sharing** : **Computer name**.
-* System Preferences ➥ **Users & Groups** ➥ <kbd>Unlock</kbd>👆🔓 ➥ Guest User : <kbd>Check</kbd>`✅ Allow guests to log in to this computer`.
+* System Preferences ➥ **Users & Groups** ➥ <kbd>Unlock</kbd>`👆🔓` ➥ Guest User : <kbd>Check</kbd>`✅ Allow guests to log in to this computer`.
 * System Preferences ➥ **Language & Region** ➥ Preferred languages : (1st) **English (Canada) _Primary_** then (2nd) **French (Canada) CSA**.
 * <kbd>System Preferences ➥ **Internet Accounts** ➥ **iCloud and Gmail accounts**</kbd>.
 
