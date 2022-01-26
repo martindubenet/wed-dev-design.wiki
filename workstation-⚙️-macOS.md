@@ -19,7 +19,7 @@ Alternative key combinations
 | :--- | :---
 | <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` _commercial AT sign (fr: arobase)_
 | <kbd>⌥ Option</kbd>+<kbd>P</kbd> | `“` _opening double quotes_
-| <kbd>⌥ Option</kbd>+<kbd>ç</kbd> | `~` _tilde_
+| <kbd>⌥ Option</kbd>+<kbd>Ç</kbd> | `~` _tilde_
 | <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `°` _degree_
 | <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` &nbsp;_escaping code, back tilde_
 
@@ -27,12 +27,17 @@ Alternative key combinations
 
 | Combination | Character
 | :--- | :---
+| <kbd>⌥ Option</kbd>+<kbd>7</kbd> | `¶` _paragraph character_
+| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | ´ _french acute accent (fr: accent circonflexe)_
+| <kbd>⌥ Option</kbd>+<kbd>I</kbd> | ˆ _french circumflex accent_
 | <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` _opening double quotes_
 | <kbd>⌥ Option</kbd>+<kbd>]</kbd> | `‘` _opening single quote_
-| <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` _escaping code, back tilde (fr: accent grave)_
-| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `à` _hellips_
+| <kbd>⌥ Option</kbd>+<kbd>K</kbd> | `˚` _degree character_
+| <kbd>⌥ Option</kbd>+<kbd>G</kbd> | `©` _compyrights character_
 | <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `…` _hellips_
 | <kbd>⌥ Option</kbd>+<kbd>&#47;</kbd> | `÷` _division_
+| <kbd>⌥ Option</kbd>+<kbd>C</kbd> | `ç` _french character_
+| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `à` _french character_
 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
