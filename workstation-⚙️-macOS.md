@@ -18,8 +18,8 @@ Alternative key combinations on « _**Canadian French - CSA**_ » language keybo
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
 1. **Text inputs**
-   * `[Ctrl]+[⌥Option]+[Spacebar]` : Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar).
-   * `[Ctrl]+[⌘Cmd]+[Spacebar]` : Emoticons. 
+   * `[⌃Ctrl]+[⌥Option]+[Spacebar]` : Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar) (request to enable shortcut in Keyboard settings).
+   * `[⌃Ctrl]+[⌘Cmd]+[Spacebar]` : Emoticons. 
 1. **Toggle view**
    * `[F11]` : Toggle from the actual view to **Desktop** and back.
    * `[⌘Cmd]+[Tab]` : Navigate through open apps.
@@ -67,7 +67,7 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 ### Batch renaming files or folders from _Finder_
 
 1. Select one or multiple files or folders,
-1. `[Ctrl]+[Click]`,
+1. `[⌃Ctrl]+[🖱Click]`,
 1. Select « _**Rename**_ » from the contextual menu.
 
 > See [_renaming options and examples_](https://tidbits.com/2018/06/28/macos-hidden-treasures-batch-rename-items-in-the-finder/).
@@ -95,6 +95,14 @@ networkQuality -s
 &nbsp;
 
 # ⚙️ Setup your Mac
+
+## Peripherals
+
+### Keyboard
+
+> _In Mac wording, keyboard key's language layout refers to keyboard **input source**.
+
+* System Preferences ➥ Keyboard ➥ 
 
 &nbsp;
 
