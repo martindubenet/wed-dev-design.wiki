@@ -322,12 +322,14 @@ Lettres accentuées couramment utilisées en français
 
 | Lettre | Circonflexe | Grâve | Aigu | Tréma |
 | :---: | :---: | :---: | :---: | :---: |
-| A | `&Acirc;` = Â,<br>`&acirc;` = â | `&Agrave;` = À,<br> `&agrave;` = à |||
-| E | `&Ecirc;` = Ê,<br>`&ecirc;` = ê | `&Egrave;` = È,<br>`&egrave;` = è | `&Eacute;` = É,<br>`&eacute;` = é ||
-| I | `&Icirc;` = Î,<br>`&icirc;` = î ||| `&Iuml;` = Ï,<br>`&iuml;` = ï |
-| O | `&Ocirc;` = Ô,<br> `&ocirc;` = ô ||| `&ouml;` = Ö,<br>`&ouml;` = ö |
-| U | `&Ucirc;` = Û,<br> `&ucirc;` = û | `&Ugrave;` = Ù,<br>`&ugrave;` = ù |||
-| other | `&œ;` = œ |||
+| ^ | `&#94;`
+| A | `&Acirc;` = Â,<br>`&acirc;` = â | `&Agrave;` = À,<br> `&agrave;` = à
+| E | `&Ecirc;` = Ê,<br>`&ecirc;` = ê | `&Egrave;` = È,<br>`&egrave;` = è | `&Eacute;` = É,<br>`&eacute;` = é
+| I | `&Icirc;` = Î,<br>`&icirc;` = î ||| `&Iuml;` = Ï,<br>`&iuml;` = ï
+| O | `&Ocirc;` = Ô,<br> `&ocirc;` = ô ||| `&ouml;` = Ö,<br>`&ouml;` = ö
+| U | `&Ucirc;` = Û,<br> `&ucirc;` = û | `&Ugrave;` = Ù,<br>`&ugrave;` = ù
+| C |||| `&#199;` = Ç<br>`&#231;` = ç
+| other | `&œ;` = œ
 
 ## Find more unicode characters
 
