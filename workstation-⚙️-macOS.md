@@ -92,7 +92,7 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 ### Batch renaming files or folders from _Finder_
 
 1. Select one or multiple files or folders,
-1. `[⌃Ctrl]+[🖱Click]`,
+1. <kbd>⌃Ctrl</kbd>+<kbd>🖱Click</kbd>,
 1. Select « _**Rename**_ » from the contextual menu.
 
 > See [_renaming options and examples_](https://tidbits.com/2018/06/28/macos-hidden-treasures-batch-rename-items-in-the-finder/).
