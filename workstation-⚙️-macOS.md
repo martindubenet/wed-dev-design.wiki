@@ -1,6 +1,6 @@
 ## 💡 Mac tips & tricks
 
-### Mac keyboard keys
+### Key boards
 
 > _These hidden characters are SO useful to get when you’re stuck with a keyboard layout that those not match the active language you are typing in._
 
@@ -51,7 +51,7 @@
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
 
-### [Mac Fast Shortcuts](https://support.apple.com/en-us/HT201236)
+### [Fast shortcuts](https://support.apple.com/en-us/HT201236)
 
 1. **Text inputs**
    * <kbd>⌃Ctrl</kbd>+<kbd>⌥ Option</kbd>+<kbd>Spacebar</kbd> : Toggle keyboard’s <kbd>input sources languages</kbd>(#keyboard-languages-in-menu-bar) (request to enable shortcut in Keyboard settings).
