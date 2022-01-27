@@ -97,11 +97,10 @@ git config --global user.email {{MyName@exemple.com}}
 ```
 
 Set your **GitHub** user and token:
-```
+```bash
 git config --global github.user {{MyUserName}}
 ```
 ```bash
-```
 git config --global github.token {{MyUserToken}}
 ```
 
