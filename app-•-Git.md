@@ -71,6 +71,11 @@ Group multiple Bash terminal windows as TABs within a single app
 * Windows: `/c/Users/<UserName>/.gitconfig`
 * macOS: `/Volumes/Macintosh HD/Users/<UserName>/.gitconfig`
 
+1. Look for the « **.gitconfig** » file at the root of your OS <UserName>
+   * `cd ~/ && find .gitconfig`
+1. If you have any, create the file
+   * `touch .gitconfig`
+
 #### _Where is located my Git.exe on my computer?_
 
 To know where your `git.exe` is located on your workstation type this in your **Bash terminal**:
@@ -79,18 +84,24 @@ To know where your `git.exe` is located on your workstation type this in your **
 
 #### User name and email
 
-1. Look for the « **.gitconfig** » file at the root of your OS <UserName>
-   * `~/.gitconfig`
-1. If you have any, create the file
-   * `touch .gitconfig`
-1. Entrer your new user name and email:
-   * `git config --global user.name ` MyName
-   * `git config --global user.email ` MyName@exemple.com
-1. Enter your **GitHub** profil:
-   * `git config --global github.user ` MyUserName
-   * `git config --global github.token ` MyUserToken
+Entrer your new user name and email:
+1. `git config --global user.name ` MyName
+1. `git config --global user.email ` MyName@exemple.com
+
+Enter your **GitHub** profil:
+1. `git config --global github.user ` MyUserName
+1. `git config --global github.token ` MyUserToken
 
 ### Git ignore (`.gitignore`)
+
+#### Prevent conflicts in CSS files
+
+> _Projects that rely on Sass (`.scss`) stylesheets should NOT track the compiled CSS files in the projects sources on DEV servers. A script should be execute on the server to compile the `.scss` files to `.css` when running the «Build»._
+
+```bash
+# Sass will get compiled to CSS on the server
+*.css
+```
 
 #### [For macOS](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)
 
