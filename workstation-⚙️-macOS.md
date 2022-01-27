@@ -256,20 +256,41 @@ At the end these brew lines should now print something.
 
 ### #2 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
 
-> To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal :<br>`xcode-select --install`
+To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal:
+
+```bash
+xcode-select --install
+```
 
 ### #3 **Rosetta 2**
 
-> To install Rosetta 2 copy/paste the following command within the **Terminal** :<br>`softwareupdate --install-rosetta`
+To install Rosetta 2 copy/paste the following command within the **Terminal**:
+
+```bash
+softwareupdate --install-rosetta
+```
 
 ### #4 Use _Homebrew_ to install these globally
 
-1. **Java** : `brew install java` for the latest version.
-   * For specific version the command «`brew install java11`» will install `openjdk@11`.
-   * If you want you can [manage multiple versions by switching Java JDK via alias](https://notiz.dev/blog/how-to-manage-multiple-java-versions-on-mac#switch-java-jdk-via-alias) from your `.zshrc` file.
-1. [**NodeJS**](/martindubenet/wed-dev-design/wiki/app-•-NodeJS---npm) : `brew install node`
-1. [**Dart Sass**](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor) : `brew install sass/sass/sass`
-1. [**Git**](/martindubenet/wed-dev-design/wiki/app-•-Git) : `brew install git`
+1. **Java** : 
+   * _For the latest version:_
+      ```
+      brew install java
+      ```
+   * _For specific version the command «`brew install java11`» will install `openjdk@11`._
+   * _If you want you can [manage multiple versions by switching Java JDK via alias](https://notiz.dev/blog/how-to-manage-multiple-java-versions-on-mac#switch-java-jdk-via-alias) from your `.zshrc` file._
+1. [**NodeJS**](/martindubenet/wed-dev-design/wiki/app-•-NodeJS---npm) :
+   ```bash
+   brew install node
+   ```
+1. [**Dart Sass**](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor) :
+   ```bash
+   brew install sass/sass/sass
+   ```
+1. [**Git**](/martindubenet/wed-dev-design/wiki/app-•-Git) :
+   ```bash
+   brew install git
+   ```
 
 ### #5 Install others
 
