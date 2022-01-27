@@ -6,7 +6,7 @@
 
 Alternative key combinations 
 
-#### « _**Canadian French - CSA**_ » input keyboard layout
+#### Mac « _**Canadian French - CSA**_ » input keyboard layout
 
 | Opening bracket | Characters | Closing bracket
 |:---|:---:|:---
@@ -17,13 +17,13 @@ Alternative key combinations
 
 | Combination | Character | Description
 |:---|:---:|:---
-| <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` | Commercial AT sign (fr: Arobase)
+| <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` | Commercial AT sign (fr: _Arobase_)
 | <kbd>⌥ Option</kbd>+<kbd>P</kbd> | `“` | Left curly opening double quotes
 | <kbd>⌥ Option</kbd>+<kbd>Ç</kbd> | `~` | Tilde
 | <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `°` | Degree
 | <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` | Escaping code, back tilde
 
-#### « _**Canadian English**_ » input keyboard layout
+#### Mac « _**Canadian English**_ » input keyboard layout
 
 | Combination | Character | Description
 |:---|:---:|:---
@@ -33,12 +33,12 @@ Alternative key combinations
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>=</kbd> | `≠` | NOT equal
 | <kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `œ` | French character
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `Œ` | Uppercase french character
-| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | `´` | French acute accent symbol (fr: Symbole d’accent aigu)
+| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | `´` | French acute accent symbol. Do not confuse with “right single quotation mark” (`’`) (fr: _Symbole d’accent aigu_)
 | <kbd>⌥ Option</kbd>+<kbd>I</kbd> | `ˆ` | French circumflex accent
 | <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` | Left curly opening double quotes
 | <kbd>⌥ Option</kbd>+<kbd>]</kbd> | `‘` | Left curly opening single quote
-| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `«` | Opening french citation quotation mark (fr: Guillemet d’ouverture de citation)
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `»` | Closing french citation quotation mark (fr: Guillemet de fermeture de citation)
+| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `«` | Opening french citation quotation mark (fr: _Guillemet d’ouverture de citation_)
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `»` | Closing french citation quotation mark (fr: _Guillemet de fermeture de citation_)
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>K</kbd> | `` | Mac OS icon
 | <kbd>⌥ Option</kbd>+<kbd>G</kbd> | `©` | Compyrights character
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>G</kbd> | `˝` | Right double quotes
