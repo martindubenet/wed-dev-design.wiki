@@ -17,7 +17,7 @@ Alternative key combinations
 
 | Combination | Character | Description
 |:---|:---:|:---
-| <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` | Commercial AT sign (fr: arobase)
+| <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` | Commercial AT sign (fr: Arobase)
 | <kbd>⌥ Option</kbd>+<kbd>P</kbd> | `“` | Left curly opening double quotes
 | <kbd>⌥ Option</kbd>+<kbd>Ç</kbd> | `~` | Tilde
 | <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `°` | Degree
@@ -28,20 +28,24 @@ Alternative key combinations
 | Combination | Character | Description
 |:---|:---:|:---
 | <kbd>⌥ Option</kbd>+<kbd>7</kbd> | `¶` | Paragraph character
+| <kbd>⌥ Option</kbd>+<kbd>8</kbd> | `•` | Bullet character (unordered list icon)
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>8</kbd> | `˚` | Degree character
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>=</kbd> | `≠` | NOT equal
-| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | `´` | French acute accent (fr: accent circonflexe)
+| <kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `œ` | French character
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `Œ` | Uppercase french character
+| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | `´` | French acute accent (fr: Accent circonflexe)
 | <kbd>⌥ Option</kbd>+<kbd>I</kbd> | `ˆ` | French circumflex accent
 | <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` | Left curly opening double quotes
 | <kbd>⌥ Option</kbd>+<kbd>]</kbd> | `‘` | Left curly opening single quote
-| <kbd>⌥ Option</kbd>+<kbd>K</kbd> | `˚` | Degree character
-| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `«` | Degree character
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `»` | Degree character
+| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `«` | Left pointing double quotation mark (fr: Double guillemet gauche)
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `»` | Right pointing double quotation mark (fr: Double guillemet droit)
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>K</kbd> | `` | Mac OS icon
 | <kbd>⌥ Option</kbd>+<kbd>G</kbd> | `©` | Compyrights character
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>G</kbd> | `˝` | Right double quotes
 | <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `…` | Hellips
 | <kbd>⌥ Option</kbd>+<kbd>&#47;</kbd> | `÷` | Division
 | <kbd>⌥ Option</kbd>+<kbd>C</kbd> | `ç` | French character
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>C</kbd> | `Ç` | Uppercase french character
 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
