@@ -154,10 +154,11 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 
 ### System preferences
 
-* System Preferences ➥ **Sharing** : **Computer name**.
+* System Preferences ➥ **Sharing** ➥ **Computer name** : _The name used in Finder_.
+* System Preferences ➥ **Sharing** ➥ Computer name ➥ Click `[Edit]` : Choose a database safe (_PascalCase_ or _chamelCase_ nomenclature) name for **local network**, Terminal and Git logs.
 * System Preferences ➥ **Users & Groups** ➥ <kbd>Unlock</kbd>`👆🔓` ➥ Guest User : <kbd>Check</kbd>`✅ Allow guests to log in to this computer`.
 * System Preferences ➥ **Language & Region** ➥ Preferred languages : (1st) **English (Canada) _Primary_** then (2nd) **French (Canada) CSA**.
-* <kbd>System Preferences ➥ **Internet Accounts** ➥ **iCloud and Gmail accounts**</kbd>.
+* System Preferences ➥ **Internet Accounts** ➥ **iCloud and Gmail accounts**.
 
 
 ### Finder preferences
