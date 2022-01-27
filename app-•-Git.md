@@ -96,7 +96,7 @@ Enter your **GitHub** profil:
 
 #### Prevent conflicts in CSS files
 
-> _Projects that rely on Sass (`.scss`) stylesheets should NOT track the compiled CSS files in the projects sources on DEV servers. A script should be execute on the server to compile the `.scss` files to `.css` when running the «Build»._
+> _Projects that rely on Sass (`.scss`) stylesheets should NOT track the compiled CSS files in the projects sources on DEV servers. Otherwise you get conflicts overtime a developer edit a stylesheet. Instead a script should be execute on the server when running the «Build» to compile the latest `.scss` files to `.css`._
 
 ```bash
 # Sass will get compiled to CSS on the server
