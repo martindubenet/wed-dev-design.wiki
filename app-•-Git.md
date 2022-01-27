@@ -89,12 +89,21 @@ Get the git config info:
 1. `git config user.email`
 
 Set your new user name and email:
-1. `git config --global user.name {{MyName}}`
-1. `git config --global user.email {{MyName@exemple.com}}`
+```bash
+git config --global user.name {{MyName}}
+```
+```bash
+git config --global user.email {{MyName@exemple.com}}
+```
 
 Set your **GitHub** user and token:
-1. `git config --global github.user {{MyUserName}}`
-1. `git config --global github.token {{MyUserToken}}`
+```
+git config --global github.user {{MyUserName}}
+```
+```bash
+```
+git config --global github.token {{MyUserToken}}
+```
 
 
 ### Git ignore (`.gitignore`)
