@@ -158,7 +158,7 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 * System Preferences ➥ **Sharing** ➥ Computer name ➥ Click `[Edit]` : Choose a database safe (_PascalCase_ or _chamelCase_ nomenclature) name for **local network**, Terminal and Git logs.
 * System Preferences ➥ **Users & Groups** ➥ <kbd>Unlock</kbd>`👆🔓` ➥ Guest User : <kbd>Check</kbd>`✅ Allow guests to log in to this computer`.
 * System Preferences ➥ **Language & Region** ➥ Preferred languages : (1st) **English (Canada) _Primary_** then (2nd) **French (Canada) CSA**.
-* System Preferences ➥ **Internet Accounts** ➥ **iCloud and Gmail accounts**.
+* System Preferences ➥ **Internet Accounts** ➥ _Set your iCloud, Apple Game Center, Microsoft Exchange and/or Gmail accounts_.
 
 
 ### Finder preferences
@@ -186,10 +186,10 @@ cd /Volumes/usbT7r/Projects/www/
 
 ### Safari ➥ Preferences
 
-> _Toggle the « (hover) Status Bar » :_ <kbd>Safari App ➥ View ➥ **Show/Hide Status Bar**</kbd> `[⌘Cmd]+[/]`
+> _Toggle the « (hover) Status Bar » : Safari App ➥ View ➥ Show/Hide **Status Bar**_ <kbd>⌘ Cmd</kbd>+<kbd>/</kbd>
 
 1. Make the entire URL visible within the _Address Bar_ :<br>&nbsp;&nbsp;Safari  Preferences ➥ Advanced ➥ **Smart Search Field :** <kbd>Check</kbd>`✅ Show full website address`.
-1. Show access tools for developing websites :<br>&nbsp;&nbsp;<kbd>Safari  Preferences ➥ **Advanced :** <kbd>Check</kbd>`✅ Show Develop menu in menu bar`.</kbd>
+1. Show access tools for developing websites :<br>&nbsp;&nbsp;Safari  Preferences ➥ **Advanced :** <kbd>Check</kbd>`✅ Show Develop menu in menu bar`.
 
 ### Terminal ➥ Preferences
 
@@ -264,7 +264,7 @@ At the end these brew lines should now print something.
 
 ### #4 Use _Homebrew_ to install these globally
 
-1. **Java** : `brew install java` (or for specific version: `brew install brew install java11` = 
+1. **Java** : `brew install java` for the latest version. For specific version the command `brew install java11` will install **openjdk@11**. If you want you can [manage multiple by switching Java JDK via alias](https://notiz.dev/blog/how-to-manage-multiple-java-versions-on-mac#switch-java-jdk-via-alias) from your `.zshrc` file.
 1. [**NodeJS**](/martindubenet/wed-dev-design/wiki/app-•-NodeJS---npm) : `brew install node`
 1. [**Dart Sass**](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor) : `brew install sass/sass/sass`
 1. [**Git**](/martindubenet/wed-dev-design/wiki/app-•-Git) : `brew install git`
