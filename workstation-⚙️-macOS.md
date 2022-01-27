@@ -9,36 +9,39 @@ Alternative key combinations
 #### « _**Canadian French - CSA**_ » input keyboard layout
 
 | Opening bracket | Characters | Closing bracket
-| ---: | :---: | :---
+|:---|:---:|:---
 | <kbd>⌥ Option</kbd>+<kbd>7</kbd> | `{` `}` | <kbd>⌥ Option</kbd>+<kbd>8</kbd>
 | <kbd>⌥ Option</kbd>+<kbd>9</kbd> | `[` `]` | <kbd>⌥ Option</kbd>+<kbd>0</kbd>
 | <kbd>⌥ Option</kbd>+<kbd>,</kbd> | `<` `>` | <kbd>⌥ Option</kbd>+<kbd>.</kbd>
 | <kbd>⌥ Option</kbd>+<kbd>Z</kbd> | `«` `»` | <kbd>⌥ Option</kbd>+<kbd>X</kbd>
 
-| Combination | Character
-| :--- | :---
-| <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` _commercial AT sign (fr: arobase)_
-| <kbd>⌥ Option</kbd>+<kbd>P</kbd> | `“` _opening double quotes_
-| <kbd>⌥ Option</kbd>+<kbd>Ç</kbd> | `~` _tilde_
-| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `°` _degree_
-| <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` &nbsp;_escaping code, back tilde_
+| Combination | Character | Description
+|:---|:---:|:---
+| <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` | Commercial AT sign (fr: arobase)
+| <kbd>⌥ Option</kbd>+<kbd>P</kbd> | `“` | Left curly opening double quotes
+| <kbd>⌥ Option</kbd>+<kbd>Ç</kbd> | `~` | Tilde
+| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `°` | Degree
+| <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` | Escaping code, back tilde
 
 #### « _**Canadian English**_ » input keyboard layout
 
-| Combination | Character
-| :--- | :---
-| <kbd>⌥ Option</kbd>+<kbd>7</kbd> | `¶` _paragraph character_
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>=</kbd> | `≠` _NOT equal_
-| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | ´ _french acute accent (fr: accent circonflexe)_
-| <kbd>⌥ Option</kbd>+<kbd>I</kbd> | ˆ _french circumflex accent_
-| <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` _opening double quotes_
-| <kbd>⌥ Option</kbd>+<kbd>]</kbd> | `‘` _opening single quote_
-| <kbd>⌥ Option</kbd>+<kbd>K</kbd> | `˚` _degree character_
-| <kbd>⌥ Option</kbd>+<kbd>G</kbd> | `©` _compyrights character_
-| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `…` _hellips_
-| <kbd>⌥ Option</kbd>+<kbd>&#47;</kbd> | `÷` _division_
-| <kbd>⌥ Option</kbd>+<kbd>C</kbd> | `ç` _french character_
-| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `à` _french character_
+| Combination | Character | Description
+|:---|:---:|:---
+| <kbd>⌥ Option</kbd>+<kbd>7</kbd> | `¶` | Paragraph character
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>=</kbd> | `≠` | NOT equal
+| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | `´` | French acute accent (fr: accent circonflexe)
+| <kbd>⌥ Option</kbd>+<kbd>I</kbd> | `ˆ` | French circumflex accent
+| <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` | Left curly opening double quotes
+| <kbd>⌥ Option</kbd>+<kbd>]</kbd> | `‘` | Left curly opening single quote
+| <kbd>⌥ Option</kbd>+<kbd>K</kbd> | `˚` | Degree character
+| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `«` | Degree character
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `»` | Degree character
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>K</kbd> | `` | Mac OS icon
+| <kbd>⌥ Option</kbd>+<kbd>G</kbd> | `©` | Compyrights character
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>G</kbd> | `˝` | Right double quotes
+| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `…` | Hellips
+| <kbd>⌥ Option</kbd>+<kbd>&#47;</kbd> | `÷` | Division
+| <kbd>⌥ Option</kbd>+<kbd>C</kbd> | `ç` | French character
 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
@@ -50,7 +53,7 @@ Alternative key combinations
    * <kbd>⌘ Cmd</kbd>+<kbd>Tab</kbd> : Navigate through open apps.
    * <kbd>⌘ Cmd</kbd>+<kbd>h</kbd> : Hide the active window.
 1. **Finder**
-   * <kbd>⌘ Cmd</kbd>+<kbd>⌥ Option</kbd>+<kbd>Spacebar</kbd> : Opens the Search within Finder window.
+   * <kbd>⌥ Option</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd> : Opens the Search within Finder window.
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
 1. **Notifications**
