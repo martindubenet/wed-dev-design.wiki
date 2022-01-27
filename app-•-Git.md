@@ -84,13 +84,18 @@ To know where your `git.exe` is located on your workstation type this in your **
 
 #### User name and email
 
-Entrer your new user name and email:
+Get the git config info:
+1. `git config user.name`
+1. `git config user.email`
+
+Set your new user name and email:
 1. `git config --global user.name ` MyName
 1. `git config --global user.email ` MyName@exemple.com
 
-Enter your **GitHub** profil:
+Set your **GitHub** name and id:
 1. `git config --global github.user ` MyUserName
 1. `git config --global github.token ` MyUserToken
+
 
 ### Git ignore (`.gitignore`)
 
