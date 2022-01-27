@@ -14,7 +14,7 @@
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>=</kbd> | `≠` | NOT equal
 | <kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `œ` | French character
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `Œ` | Uppercase french character
-| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | `´` | French acute accent symbol. Do not confuse with “right single quotation mark” (`’`)<br>(fr: _Symbole d’accent aigu_)
+| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | `´` | French acute accent symbol.<br>Do not confuse with “right single quotation mark” (`’`)<br>(fr: _Symbole d’accent aigu_)
 | <kbd>⌥ Option</kbd>+<kbd>I</kbd> | `ˆ` | French circumflex accent
 | <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` | Left curly opening double quotes
 | <kbd>⌥ Option</kbd>+<kbd>]</kbd> | `‘` | Left curly opening single quote
