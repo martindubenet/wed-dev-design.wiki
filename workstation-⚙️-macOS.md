@@ -33,12 +33,12 @@ Alternative key combinations
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>=</kbd> | `≠` | NOT equal
 | <kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `œ` | French character
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `Œ` | Uppercase french character
-| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | `´` | French acute accent (fr: Accent circonflexe)
+| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | `´` | French acute accent symbol (fr: Symbole d’accent aigu)
 | <kbd>⌥ Option</kbd>+<kbd>I</kbd> | `ˆ` | French circumflex accent
 | <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` | Left curly opening double quotes
 | <kbd>⌥ Option</kbd>+<kbd>]</kbd> | `‘` | Left curly opening single quote
-| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `«` | Left pointing double quotation mark (fr: Double guillemet gauche)
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `»` | Right pointing double quotation mark (fr: Double guillemet droit)
+| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `«` | Opening french citation quotation mark (fr: Guillemet d’ouverture de citation)
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `»` | Closing french citation quotation mark (fr: Guillemet de fermeture de citation)
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>K</kbd> | `` | Mac OS icon
 | <kbd>⌥ Option</kbd>+<kbd>G</kbd> | `©` | Compyrights character
 | <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>G</kbd> | `˝` | Right double quotes
