@@ -4,7 +4,33 @@
 
 ### [Mac Shortcuts](https://support.apple.com/en-us/HT201236)
 
-Alternative key combinations 
+These alternative key combinations are SO useful when you’re stuck with a keyboard layout that those not match the language you are typing in.
+
+#### Mac « _**Canadian English**_ » input keyboard layout
+
+| Combination | Character | Description
+|:---|:---:|:---
+| <kbd>⌥ Option</kbd>+<kbd>7</kbd> | `¶` | Paragraph character
+| <kbd>⌥ Option</kbd>+<kbd>8</kbd> | `•` | Bullet character (unordered list icon)
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>8</kbd> | `˚` | Degree character
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>=</kbd> | `≠` | NOT equal
+| <kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `œ` | French character
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `Œ` | Uppercase french character
+| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | `´` | French acute accent symbol. Do not confuse with “right single quotation mark” (`’`)<br>(fr: _Symbole d’accent aigu_)
+| <kbd>⌥ Option</kbd>+<kbd>I</kbd> | `ˆ` | French circumflex accent
+| <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` | Left curly opening double quotes
+| <kbd>⌥ Option</kbd>+<kbd>]</kbd> | `‘` | Left curly opening single quote
+| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `«` | Opening french citation quotation mark<br>(fr: _Guillemet d’ouverture de citation_)
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `»` | Closing french citation quotation mark<br>(fr: _Guillemet de fermeture de citation_)
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>K</kbd> | `` | Mac OS icon
+| <kbd>⌥ Option</kbd>+<kbd>G</kbd> | `©` | Compyrights character
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>G</kbd> | `˝` | Right double quotes
+| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `…` | Hellips
+| <kbd>⌥ Option</kbd>+<kbd>&#47;</kbd> | `÷` | Division
+| <kbd>⌥ Option</kbd>+<kbd>C</kbd> | `ç` | French character
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>C</kbd> | `Ç` | Uppercase french character
+
+&nbsp;
 
 #### Mac « _**Canadian French - CSA**_ » input keyboard layout
 
@@ -17,35 +43,12 @@ Alternative key combinations
 
 | Combination | Character | Description
 |:---|:---:|:---
-| <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` | Commercial AT sign (fr: _Arobase_)
+| <kbd>⌥ Option</kbd>+<kbd>2</kbd> | `@` | Commercial AT sign<br>(fr: _Arobase_)
 | <kbd>⌥ Option</kbd>+<kbd>P</kbd> | `“` | Left curly opening double quotes
 | <kbd>⌥ Option</kbd>+<kbd>Ç</kbd> | `~` | Tilde
 | <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `°` | Degree
 | <kbd>⌥ Option</kbd>+<kbd>^</kbd> | ` | Escaping code, back tilde
 
-#### Mac « _**Canadian English**_ » input keyboard layout
-
-| Combination | Character | Description
-|:---|:---:|:---
-| <kbd>⌥ Option</kbd>+<kbd>7</kbd> | `¶` | Paragraph character
-| <kbd>⌥ Option</kbd>+<kbd>8</kbd> | `•` | Bullet character (unordered list icon)
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>8</kbd> | `˚` | Degree character
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>=</kbd> | `≠` | NOT equal
-| <kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `œ` | French character
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>Q</kbd> | `Œ` | Uppercase french character
-| <kbd>⌥ Option</kbd>+<kbd>E</kbd> | `´` | French acute accent symbol. Do not confuse with “right single quotation mark” (`’`) (fr: _Symbole d’accent aigu_)
-| <kbd>⌥ Option</kbd>+<kbd>I</kbd> | `ˆ` | French circumflex accent
-| <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` | Left curly opening double quotes
-| <kbd>⌥ Option</kbd>+<kbd>]</kbd> | `‘` | Left curly opening single quote
-| <kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `«` | Opening french citation quotation mark (fr: _Guillemet d’ouverture de citation_)
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>&#92;</kbd> | `»` | Closing french citation quotation mark (fr: _Guillemet de fermeture de citation_)
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>K</kbd> | `` | Mac OS icon
-| <kbd>⌥ Option</kbd>+<kbd>G</kbd> | `©` | Compyrights character
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>G</kbd> | `˝` | Right double quotes
-| <kbd>⌥ Option</kbd>+<kbd>;</kbd> | `…` | Hellips
-| <kbd>⌥ Option</kbd>+<kbd>&#47;</kbd> | `÷` | Division
-| <kbd>⌥ Option</kbd>+<kbd>C</kbd> | `ç` | French character
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>C</kbd> | `Ç` | Uppercase french character
 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
