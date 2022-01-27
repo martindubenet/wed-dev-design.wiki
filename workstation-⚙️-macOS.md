@@ -28,6 +28,7 @@ Alternative key combinations
 | Combination | Character
 | :--- | :---
 | <kbd>⌥ Option</kbd>+<kbd>7</kbd> | `¶` _paragraph character_
+| <kbd>ꜛSHIFT</kbd>+<kbd>⌥ Option</kbd>+<kbd>=</kbd> | `≠` _NOT equal_
 | <kbd>⌥ Option</kbd>+<kbd>E</kbd> | ´ _french acute accent (fr: accent circonflexe)_
 | <kbd>⌥ Option</kbd>+<kbd>I</kbd> | ˆ _french circumflex accent_
 | <kbd>⌥ Option</kbd>+<kbd>[</kbd> | `“` _opening double quotes_
@@ -42,27 +43,27 @@ Alternative key combinations
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
 1. **Text inputs**
-   * `[⌃Ctrl]+[⌥Option]+[Spacebar]` : Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar) (request to enable shortcut in Keyboard settings).
-   * `[⌃Ctrl]+[⌘Cmd]+[Spacebar]` : Emoticons. 
+   * <kbd>⌃Ctrl</kbd>+<kbd>⌥ Option</kbd>+<kbd>Spacebar</kbd> : Toggle keyboard’s <kbd>input sources languages</kbd>(#keyboard-languages-in-menu-bar) (request to enable shortcut in Keyboard settings).
+   * <kbd>⌃Ctrl</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd> : Emoticons. 
 1. **Toggle view**
-   * `[F11]` : Toggle from the actual view to **Desktop** and back.
-   * `[⌘Cmd]+[Tab]` : Navigate through open apps.
-   * `[⌘Cmd]+[h]` : Hide the active window.
+   * <kbd>F11</kbd> : Toggle from the actual view to **Desktop** and back.
+   * <kbd>⌘ Cmd</kbd>+<kbd>Tab</kbd> : Navigate through open apps.
+   * <kbd>⌘ Cmd</kbd>+<kbd>h</kbd> : Hide the active window.
 1. **Finder**
-   * `[⌘Cmd]+[⌥Option]+[Spacebar]` : Opens the Search within Finder window.
-   * `[⌘Cmd]+[Shift]+[.]` : Toggle system’s _HIDDEN FILES_ visibility.
-   * `[⌘Cmd]+[Shift]+[g]` : Opens the « _GO TO FOLDER_ » window.
+   * <kbd>⌘ Cmd</kbd>+<kbd>⌥ Option</kbd>+<kbd>Spacebar</kbd> : Opens the Search within Finder window.
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
 1. **Notifications**
    * Click on the date and time to toggle the _Notifications_ window.
-   * Scroll down the _Notifications_ window and click on `Edit Widgets` to customize the view to your needs.
+   * Scroll down the _Notifications_ window and click on Edit Widgets to customize the view to your needs.
 1. **Mail**
    * [Annotate email attachments](https://support.apple.com/en-ca/guide/mail/mlhl98889a61/mac).
 1. **Screenshot on Mac**
-   1. `[Shift]+[⌘Cmd]+[3]` : Captures the entire screen.
-   1. `[Shift]+[⌘Cmd]+[4]` : Captures a portion of the screen.
-   1. `[Shift]+[⌘Cmd]+[4]+[Space bar]` : Captures the active window (or menu).
-   1. `[Shift]+[⌘Cmd]+[5]` : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
-   1. `[Shift]+[⌘Cmd]+[6]` : Captures the MacBook Pro _Touch Bar_.
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>3</kbd> : Captures the entire screen.
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>4</kbd> : Captures a portion of the screen.
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>4</kbd>+<kbd>Spacebar</kbd> : Captures the active window (or menu).
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>5</kbd> : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>6</kbd> : Captures the MacBook Pro _Touch Bar_.
 
 > _By default the screenshuts are saved within_ `~/Documents/Screenshots/` _as_ `Screen Shot YYYY-MM-DD at HH.MM.SEC.png`. _[How to change where screenshots are saved on macOS](https://www.macrumors.com/how-to/change-screenshots-folder/)_
 
