@@ -4,7 +4,7 @@
 
 ### [Mac Shortcuts](https://support.apple.com/en-us/HT201236)
 
-These alternative key combinations are SO useful when you’re stuck with a keyboard layout that those not match the language you are typing in.
+These alternative key combinations are SO useful when you’re stuck with a keyboard layout that those not match the active language you are typing in.
 
 #### Mac « _**Canadian English**_ » input keyboard layout
 
