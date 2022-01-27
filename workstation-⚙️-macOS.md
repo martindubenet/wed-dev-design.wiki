@@ -264,7 +264,9 @@ At the end these brew lines should now print something.
 
 ### #4 Use _Homebrew_ to install these globally
 
-1. **Java** : `brew install java` for the latest version. For specific version the command `brew install java11` will install **openjdk@11**. If you want you can [manage multiple versions by switching Java JDK via alias](https://notiz.dev/blog/how-to-manage-multiple-java-versions-on-mac#switch-java-jdk-via-alias) from your `.zshrc` file.
+1. **Java** : `brew install java` for the latest version.
+   * For specific version the command «`brew install java11`» will install `openjdk@11`.
+   * If you want you can [manage multiple versions by switching Java JDK via alias](https://notiz.dev/blog/how-to-manage-multiple-java-versions-on-mac#switch-java-jdk-via-alias) from your `.zshrc` file.
 1. [**NodeJS**](/martindubenet/wed-dev-design/wiki/app-•-NodeJS---npm) : `brew install node`
 1. [**Dart Sass**](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor) : `brew install sass/sass/sass`
 1. [**Git**](/martindubenet/wed-dev-design/wiki/app-•-Git) : `brew install git`
