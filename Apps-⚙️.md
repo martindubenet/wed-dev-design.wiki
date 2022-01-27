@@ -16,7 +16,7 @@
     1. [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/en/) for PHP & MySQL on localhost.
     1. [Python](https://www.python.org/download)
     1. [Ruby](https://www.ruby-lang.org/en/downloads/)
-    1. [Java](https://www.java.com/en/download/manual.jsp)
+    1. [Java](https://www.java.com/en/download/manual.jsp)<br>(_On **macOS** you should [install Java via Homebrew](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS#4-use-homebrew-to-install-these-globally)_)
 1. [BrowserSync](https://www.browsersync.io/)
     1. Use a plugin for Microsoft [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code).
 
