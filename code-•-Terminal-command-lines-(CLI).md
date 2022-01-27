@@ -13,8 +13,9 @@
 | `mkdir`| « Make Directory&#160;»&#160;: _Creating a new folder_. | `mkdir NewFolder`
 | `mv` | « [Move](https://www.macworld.com/article/2080814/master-the-command-line-copying-and-moving-files.html)&#160;» one or multiple files or folders. Allowing to rename at the same time. | `mv ~/Desktop/NewFile.txt /Volumes/USB Drive/AnyFolder`
 | `touch` | Creating a new file | `touch NewFile.txt`
-| `[Ctrl]+[Z]` | Stop the running command. |
-| `[Ctrl]+[L]` | Clear the terminal viewport. |
+| <kbd>⌃Ctrl</kbd>+<kbd>L</kbd> | Clear the terminal viewport.
+| <kbd>⌃Ctrl</kbd>+<kbd>Z</kbd> | Stop the running command.
+| <kbd>⌃Ctrl</kbd>+<kbd>X</kbd> | Stop the running command.
 
 ### Change directory to another disk
 
