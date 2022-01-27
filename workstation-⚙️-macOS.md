@@ -88,7 +88,7 @@
 
 ### Access write issue in Terminal
 
-When you don't have _Read &amp; Write_ privileges on a file you may get `Permission Denied` message in the Terminal. Then simply run the “_chmod 777_” command line to allow access to the file.
+When you don't have _Read &amp; Write_ privileges on a file you may get `Permission Denied` message in the Terminal. Then simply run the “[chmod 777](https://electrictoolbox.com/chmod-777-tutorial/)” command line to allow access to the file.
 ```bash
 chmod 777 example.txt
 ```
