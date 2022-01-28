@@ -222,15 +222,21 @@ Toggle Terminal shell from Terminal :
 
  [Code Zsh Terminal](https://github.com/martindubenet/wed-dev/wiki/code-%E2%80%A2-Zsh-Terminal) | [Upgrading Bash on macOS](https://itnext.io/upgrading-bash-on-macos-7138bd1066ba)
 
+
+
 &nbsp;
 
-## ⚙️ Setup for development on Apple Silicon M1 ARM64 processor
+## ⚙️ Development setup on Apple Silicon M1 ARM64 processor
+
 
 ### #1 [**Homebrew**](https://brew.sh)
 
-#### Know your brew
+> _**About brew**_
+>
+> _Homebrew is a package manager for macOS. It is one of the first tools you'll need to set up a local development environment for programming on a Mac. Use it to install (and remove) software programs for the terminal, or command line. It is like an app store for programming tools (but everything is free)._ Learn more : « [_**Install Homebrew**_](https://mac.install.guide/homebrew/index.html) » by [Daniel Kehoe](https://twitter.com/yaxdotcom).
+>
+> _For macOS on Apple Silicon M1/ARM64 [the `$PATH` has been changed to /opt/homebrew/](https://docs.brew.sh/FAQ#why-should-i-install-homebrew-in-the-default-location) and since December 1st 2021 the [~~`brew cask`~~ now: `brew`](https://github.com/ansible-collections/community.general/issues/1524#:~:text=brew%20cask%20commands%20were%20deprecated,also%20provides%20the%20appropriate%20replacement.)._
 
-If you don't know this app, the step by step tutorial « [_**Install Homebrew**_](https://mac.install.guide/homebrew/index.html) » by [Daniel Kehoe](https://twitter.com/yaxdotcom) will help better understand what this is all about.
 
 #### Is Homebrew already installed?
 
@@ -244,8 +250,6 @@ If those folders are NOT empty, that means Homebrew is installed. If this is you
 
 #### [Install Homebrew](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-1-install-homebrew-and-the-command-line-tools)
 
-> _Homebrew is a package manager for macOS. It is one of the first tools you'll need to set up a local development environment for programming on a Mac. Use it to install (and remove) software programs for the terminal, or command line. It is like an app store for programming tools (but everything is free)._
-
 Run the following command line (_as proposed on the official website:_ https://brew.sh)
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -258,8 +262,6 @@ For M1 ARM64 equipped workstations, those 3 hidden files located under «`/Users
 | **.bash_profile** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.bash_profile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
 | **.zprofile** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
 | **.zshrc** | `echo 'export PATH="/opt/homebrew/bin:$PATH"' >> ~/.zshrc` | <kbd>export PATH="/opt/homebrew/bin:$PATH"</kbd>
-
-If problems, refer to [this installation tutorail](https://mac.install.guide/homebrew/index.html).
 
 At the end these brew lines should now print something.
 
