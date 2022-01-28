@@ -257,6 +257,8 @@ For M1 ARM64 equipped workstations, those 3 hidden files located under «`/Users
 | **.zprofile** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
 | **.zshrc** | `echo 'export PATH="/opt/homebrew/bin:$PATH"' >> ~/.zshrc` | <kbd>export PATH="/opt/homebrew/bin:$PATH"</kbd>
 
+If problems, refer to [this installation tutorail](https://mac.install.guide/homebrew/index.html).
+
 At the end these brew lines should now print something.
 
 1. `brew doctor`
