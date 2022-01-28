@@ -157,8 +157,12 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 
 ### System preferences
 
-* System Preferences ➥ **Sharing** ➥ **Computer name** : _The name used in Finder_.
-* System Preferences ➥ **Sharing** ➥ Computer name ➥ Click `[Edit]` : Choose a database safe (_PascalCase_ or _chamelCase_ nomenclature) name for **local network**, Terminal and Git logs.
+> _In macOS the naming convention cascade:_<br>
+> _Finder :_ « `{{Computer name}} / Macintosh HD / Users / {{Username}}` ».<br>
+> _Terminal :_ « `{{Local network name}} … {{Username}}$ ` » _as prefix to every new line_.
+
+* System Preferences ➥ **Sharing** ➥ **Computer name** : _The_ `{{Computer name}}` _used in Finder’s sidebar. Not to be confuse with your_ ~~`{{Username}}`~~ _which should already be set at this stage_.
+* System Preferences ➥ **Sharing** ➥ Computer name ➥ Click **<kbd>[Edit]</kbd>** : Choose a database safe (_PascalCase_ or _chamelCase_ nomenclature) name for `{{Local network name}}` for Terminal lines prefix.
 * System Preferences ➥ **Users & Groups** ➥ <kbd>Unlock</kbd>`👆🔓` ➥ Guest User : <kbd>Check</kbd>`✅ Allow guests to log in to this computer`.
 * System Preferences ➥ **Language & Region** ➥ Preferred languages : (1st) **English (Canada) _Primary_** then (2nd) **French (Canada) CSA**.
 * System Preferences ➥ **Internet Accounts** ➥ _Set your iCloud, Apple Game Center, Microsoft Exchange and/or Gmail accounts_.
@@ -170,7 +174,7 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 1. Finder Preferences ➥ Sidebar ➥ Show these in sidebar:
    * Favorites ➥ <kbd>Check</kbd>`✅ Applications`
    * Favorites ➥ <kbd>Check</kbd>`✅ Downloads`
-   * Favorites ➥ <kbd>Check</kbd>`✅ _Username_`
+   * Favorites ➥ <kbd>Check</kbd>`✅ {{YOUR_Username}}`
    * Locations ➥ <kbd>Check</kbd>`✅ Hard disks`
    * Locations ➥ <kbd>Check</kbd>`✅ External disks`
 1. Finder Preferences ➥ Advanced:
