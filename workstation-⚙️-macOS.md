@@ -146,7 +146,7 @@ In macOS the naming convention cascade:
 * Finder : « `{{💻Computer name}} / Macintosh HD / Users / {{🏠Username}}` »,
 * Terminal : « `{{⎆Local network name}} … {{🏠Username}}$` » _as prefix to every new line_.
 
-Choose a short [_PascalCase_ or _chamelCase_](https://www.youtube.com/watch?v=MtQoWQForqE&t=38s)) database safe name for your `{{⎆Local network name}}` since it will be used for Terminal lines prefix and probably some log reports.
+> _Better choose a short database safe name ([PascalCase or chamelCase](https://www.youtube.com/watch?v=MtQoWQForqE&t=38s)) for your `{{⎆Local network name}}` since it will be used for Terminal lines prefix and probably some log reports._
 
 &nbsp;
 
