@@ -177,8 +177,8 @@ In macOS the naming convention cascade:
 1. Finder Preferences ➥ Sidebar ➥ Show these in sidebar:
    * Favorites ➥ <kbd>Check</kbd>`✅ Applications`
    * Favorites ➥ <kbd>Check</kbd>`✅ Downloads`
-   * Favorites ➥ <kbd>Check</kbd>`✅ {{💻Computer name}}`
-   * Locations ➥ <kbd>Check</kbd>`✅ {{🏠Username}}`
+   * Favorites ➥ <kbd>Check</kbd>`✅ {{🏠Username}}`
+   * Locations ➥ <kbd>Check</kbd>`✅ {{💻Computer name}}`
    * Locations ➥ <kbd>Check</kbd>`✅ Hard disks`
    * Locations ➥ <kbd>Check</kbd>`✅ External disks`
 1. Finder Preferences ➥ Advanced:
