@@ -55,8 +55,8 @@
 
 1. **Text inputs**
    * _Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar) using one of those two options:<br>(request to [enable shortcut](#peripherals) in Keyboard settings)._
-      * <kbd>fn</kbd>
-      * <kbd>⌃Ctrl</kbd>+<kbd>⌥ Option</kbd>+<kbd>Spacebar</kbd> :
+      * ⮕ <kbd>fn</kbd> ⬅,
+      * <kbd>⌃Ctrl</kbd>+<kbd>⌥ Option</kbd>+<kbd>Spacebar</kbd>.
    * <kbd>⌃Ctrl</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd> : Emoticons. 
 1. **Toggle view**
    * <kbd>F11</kbd> : Toggle from the actual view to **Desktop** and back.
