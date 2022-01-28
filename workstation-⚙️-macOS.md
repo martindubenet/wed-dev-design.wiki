@@ -308,6 +308,11 @@ softwareupdate --install-rosetta
    ```bash
    brew install git
    ```
+1. [**ESLint**](https://formulae.brew.sh/formula/eslint)
+   ```bash
+   brew install eslint
+   ```
+
 
 ### #5 Install others
 
