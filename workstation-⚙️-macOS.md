@@ -253,7 +253,7 @@ For M1 ARM64 equipped workstations, those 3 hidden files located under «`/Users
 
 |Hidden file|Command line to create it  | Should contain this
 |:---|:---|:---
-| **.bash_profile** | `echo 'export PATH="/usr/local/bin:$PATH"' >> ~/.bash_profile` | <kbd>export PATH="/usr/local/bin:$PATH"</kbd>
+| **.bash_profile** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.bash_profile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
 | **.zprofile** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
 | **.zshrc** | `echo 'export PATH="/opt/homebrew/bin:$PATH"' >> ~/.zshrc` | <kbd>export PATH="/opt/homebrew/bin:$PATH"</kbd>
 
