@@ -53,7 +53,8 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid) |
 | 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular) |
 | 🖊 | `&#128394;` | 1f58a | Ink pencil, Handwriting, Signature input | Crayon stylo, Écriture à main levée, Signature personnelle | [fa](https://fontawesome.com/icons/signature?style=solid) |
-| 🏠 | `&#127968;` | 1f3e0 | Home, Homepage | Accueil | [fa](https://fontawesome.com/v5.15/icons/home?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-alt?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-lg-alt?style=solid)
+| 🏠 | `&#127968;` | 1f3e0 | House building, Home, Homepage | Maison, Accueil | [fa](https://fontawesome.com/v5.15/icons/home?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-alt?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-lg-alt?style=solid)
+| 𝍍 | `` | 1d34d | Tetragram for hardness, Coding terminal, CLI | Suite de quatre caractères pour illustrer la dureté (!?) | [fa](https://fontawesome.com/v5.15/icons/terminal?style=solid)
 
 ## Computer keyboard keys
 
@@ -97,8 +98,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ☺ | `&#9786;` | 263a | Smiling face, Positive expression | Visage sourrire, Expression positive | [fa](https://fontawesome.com/icons/smile?style=solid) |
 | 🌐 | `&#127760;` | 1f310 | Globe with meridians, Language sign | Globe terrestre avec les méridiens, Symbole des langues | [fa](https://fontawesome.com/icons/globe?style=solid) |
 | 🎨 | `&#127912;` | 1f3a8 | Artist palette, Color option | Palette d'artiste, Choix de couleurs | [fa](https://fontawesome.com/icons/palette?style=solid) |
-| 🏠 | `&#127968;` | 1f3e0 | House building, Homepage | Maison, Page d'accueil | [fa](https://fontawesome.com/icons/home-alt?style=solid) |
-| 🏢 | `&#127970;` | 1f3e2 | Office building | Tour à bureaux, Bureau, Entreprise | [fa](https://fontawesome.com/icons/building?style=solid) |
+| 🏢 | `&#127970;` | 1f3e2 | Office building, Working | Tour à bureaux, Bureau, Entreprise, Lieux de travail | [fa](https://fontawesome.com/icons/building?style=solid) |
 | 🏴 | `&#127988;` | 1f3f4 | Waving flag | Drapeau au vent | [fa](https://fontawesome.com/icons/flag?style=solid) |
 | 🚩 | `&#x1f6a9;` | 1f6a9 | Pennant, Red flag, Problem to track, Need your attention | Fanion, Drapeau rouge, Problèmes à surveiller, Votre attention | [fa](https://fontawesome.com/icons/pennant?style=solid) |
 | 💳 | `&#128179;` | 1f4b3 | Credit card | Carte de crédit | [fa](https://fontawesome.com/icons/credit-card?style=solid) |
