@@ -141,6 +141,11 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 
 # ⚙️ Setup your Mac
 
+In macOS the naming convention cascade:
+
+* Finder : « `{{💻Computer name}} / Macintosh HD / Users / {{🏠Username}}` »,
+* Terminal : « `{{⎆Local network name}} … {{🏠Username}}$` » _as prefix to every new line_.
+
 &nbsp;
 
 ## ⚙️ Preferences
@@ -157,12 +162,8 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 
 ### System preferences
 
-> _In macOS the naming convention cascade:_<br>
-> _Finder :_ « `{{Computer name}} / Macintosh HD / Users / {{Username}}` ».<br>
-> _Terminal :_ « `{{Local network name}} … {{Username}}$ ` » _as prefix to every new line_.
-
-* System Preferences ➥ **Sharing** ➥ **Computer name** : _The_ `{{Computer name}}` _used in Finder’s sidebar. Not to be confuse with your_ ~~`{{Username}}`~~ _which should already be set at this stage_.
-* System Preferences ➥ **Sharing** ➥ Computer name ➥ Click **<kbd>[Edit]</kbd>** : Choose a database safe (_PascalCase_ or _chamelCase_ nomenclature) name for `{{Local network name}}` for Terminal lines prefix.
+* System Preferences ➥ **Sharing** ➥ **Computer name** : _The_ `{{💻Computer name}}` _used in Finder’s sidebar. Not to be confuse with your_ ~~`{{Username}}`~~ _which should already be set at this stage_.
+* System Preferences ➥ **Sharing** ➥ Computer name ➥ Click **<kbd>[Edit]</kbd>** : Choose a database safe ([_PascalCase_ or _chamelCase_ nomenclature](https://www.youtube.com/watch?v=MtQoWQForqE&t=38s)) name for `{{⎆Local network name}}` for Terminal lines prefix.
 * System Preferences ➥ **Users & Groups** ➥ <kbd>Unlock</kbd>`👆🔓` ➥ Guest User : <kbd>Check</kbd>`✅ Allow guests to log in to this computer`.
 * System Preferences ➥ **Language & Region** ➥ Preferred languages : (1st) **English (Canada) _Primary_** then (2nd) **French (Canada) CSA**.
 * System Preferences ➥ **Internet Accounts** ➥ _Set your iCloud, Apple Game Center, Microsoft Exchange and/or Gmail accounts_.
