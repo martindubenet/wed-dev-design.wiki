@@ -53,6 +53,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid) |
 | 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular) |
 | 🖊 | `&#128394;` | 1f58a | Ink pencil, Handwriting, Signature input | Crayon stylo, Écriture à main levée, Signature personnelle | [fa](https://fontawesome.com/icons/signature?style=solid) |
+| 🏠 | `&#127968;` | 1f3e0 | Home, Homepage | Accueil |
 
 ## Computer keyboard keys
 
