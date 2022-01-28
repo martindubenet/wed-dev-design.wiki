@@ -5,9 +5,9 @@
 
 1. **Text inputs**
    * _Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar) using one of those two options:<br>(request to [enable shortcut](#peripherals) in Keyboard settings)_
-      * ⮕ <kbd>fn</kbd> ⬅
-      * <kbd>⌃Ctrl</kbd>+<kbd>⌥ Option</kbd>+<kbd>Spacebar</kbd>
-   * <kbd>⌃Ctrl</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd> : Emoticons. 
+      * ⮕ <kbd>fn</kbd> ⬅ when NOT within a text editor,
+      * If within a text editor ⮕ <kbd>⌃Ctrl</kbd>+<kbd>⌥ Option</kbd>+<kbd>Spacebar</kbd>
+   * Emoticons 🎭👉 <kbd>⌃Ctrl</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd>
 1. **Toggle view**
    * ⮕ <kbd>F11</kbd> ⬅ : Toggle from the actual view to **Desktop** and back.
    * <kbd>⌘ Cmd</kbd>+<kbd>Tab</kbd> : Navigate through open apps.
