@@ -54,7 +54,7 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular) |
 | 🖊 | `&#128394;` | 1f58a | Ink pencil, Handwriting, Signature input | Crayon stylo, Écriture à main levée, Signature personnelle | [fa](https://fontawesome.com/icons/signature?style=solid) |
 | 🏠 | `&#127968;` | 1f3e0 | House building, Home, Homepage | Maison, Accueil | [fa](https://fontawesome.com/v5.15/icons/home?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-alt?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-lg-alt?style=solid)
-| 𝍍 | `` | 1d34d | Tetragram for hardness, Coding terminal, CLI | Suite de quatre caractères pour illustrer la dureté (!?) | [fa](https://fontawesome.com/v5.15/icons/terminal?style=solid)
+| 𝍍 | `&#119629;` | 1d34d | Tetragram for hardness, Coding terminal, CLI | Suite de quatre caractères pour illustrer la dureté (!?) | [fa](https://fontawesome.com/v5.15/icons/terminal?style=solid)
 
 ## Computer keyboard keys
 
