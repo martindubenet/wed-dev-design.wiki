@@ -159,7 +159,7 @@ In macOS the naming convention cascade:
 * System Preferences ➥ **Keyboard** ➥ Shortcuts ➥ Input Sources  : 
    * <kbd>Check</kbd>`✅ Select the previous input source`,
    * <kbd>Check</kbd>`✅ Select next source in Input menu`,
-* System Preferences ➥ **Mouse** : <kbd>Uncheck</kbd>`⬜ Scroll direction: Natural`.
+* System Preferences ➥ **Mouse** : <kbd>Check</kbd>`✅ Scroll direction: Natural`.
 * System Preferences ➥ **Trackpad** ➥ Scroll & Zoom : <kbd>Uncheck</kbd>`⬜ Scroll direction: Natural`.
 
 ### System preferences
