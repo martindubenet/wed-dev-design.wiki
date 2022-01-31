@@ -109,8 +109,8 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 
 ![Auto-select](https://i.stack.imgur.com/3Ms4U.png)
 
-1. Select a layer and press the _(shortcut)_ `[V]` on your keyboard to get the « **_Move_** » tool.
-1. From the « _Move_ » tool's Options Bar, above the artboard, <kbd>Uncheck</kbd>`⬜ Auto-select` option](https://graphicdesign.stackexchange.com/questions/60570/how-to-select-a-layer-in-photoshop-by-clicking-on-layer-content).
+1. Select a layer and press the « **_Move_** » (<kbd>V</kbd>) tool.
+1. From the « _Move_ » tool's Options Bar, above the artboard, <kbd>Uncheck</kbd>`⬜ Auto-select` option.
 
 ### Stop « _Save For Web_ » tool to rename the files by adding hyphen
 
