@@ -365,15 +365,11 @@ These are the more stable options available sorted by popularity:
 1. [Google Material Icons](https://material.io/icons/)
 1. [Glyphicons](http://glyphicons.com/)
 
-# Useful combinations
 
-| 1 | 2 | 3 | 4 |
-| :---: | :---: | :---: | :---: |
-| … | ‥➥ | « » | “” |
+&nbsp;
 
-# brand
-| Sign | HTML | HEX | Brand name |
-| ⏣ | 
+&nbsp;
 
-**Notes**
+# Markdown editing
+
 * _How to render [HTML table in Markdown](https://help.github.com/articles/organizing-information-with-tables/)_
