@@ -26,13 +26,16 @@ Read more regarding [styling `<q>` quotation marks for multi-languages websites]
 
 ### How to use HEX characters within CSS
 
-Simple use the CSS `content` property and precede the HEX character string by a backslash. The following example will add the ellipse (_3 dots_) character at the end of a paragraph.
+Simple use the CSS `content` property and precede the HEX character string by a backslash.
 
-1. HTML: `<p class="example">`_Lorem ipsum_`</p>`
+The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at the end of a paragraph:
+
+1. DOM: `<p class="example">`_Lorem ipsum_`</p>`
 2. CSS: `.example:after { content: "\2026"; }`
-3. Result: _Lorem ipsum…_
+3. « _Lorem ipsum…_ »
 
-<p>&nbsp;</p>
+
+&nbsp;
 
 # LEXICON
 
@@ -317,7 +320,9 @@ Simple use the CSS `content` property and precede the HEX character string by a 
 | :---: | :---: | :---: | --- | --- | :---: |
 | ℄ | `&#8452;` | 2104 | Center line, the central axis of a shape in technical drawings. | Le centre médiant d'une forme dessinées dans les plans techniques. | |
 
-<p>&nbsp;</p>
+
+
+&nbsp;
 
 # Latin characters with accent
 
