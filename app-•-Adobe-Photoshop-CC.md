@@ -5,7 +5,7 @@
 1. `[Ctrl]+[Shift]+[F]` = Fade Smart Sharpen.
 
 
-<p>&nbsp;</p>
+&nbsp;
 
 ## Plugins
 
@@ -27,6 +27,7 @@
 1. Launch Photoshop.
 
 > _Also available for front-end development on projects via [npm webp-converter](https://www.npmjs.com/package/webp-converter)._
+
 
 &nbsp;
 
@@ -95,7 +96,7 @@
 
 ### Stay with legacy settings
 
-Go to menu Window > Shapes then click at the top right of the panel that opens and in the drop down menu choose ["Legacy Shapes and More"](https://community.adobe.com/t5/photoshop/where-s-the-old-shapes-gone-from-photoshop-arrows-icons-etc-now-we-have-boats-really/td-p/10717677?page=2)
+Go to menu Window ➥ Shapes then click at the top right of the panel that opens and in the drop down menu choose ["Legacy Shapes and More"](https://community.adobe.com/t5/photoshop/where-s-the-old-shapes-gone-from-photoshop-arrows-icons-etc-now-we-have-boats-really/td-p/10717677?page=2)
 
 #### Bring back `Arrows` within my list of **Shapes**.
 
@@ -124,7 +125,8 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 1. Load the « _No_Swatches.aco_ » file that you downloaded at step 1 (above).
 1. This should clear all thw swatches and leave you with only the black color.
 
-<p>&nbsp;</p>
+
+&nbsp;
 
 ## Tips and Tricks
 
@@ -136,7 +138,7 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
 
 1. Copy/paste the sticker on a new seperated layer,
 1. Right click on the sticker layer an choose `Convert to Smart Object` from the contextual menu,
-1. Select the _Smart Object_ > menu `Edit` > `Free Transform (⌘T)`,
+1. Select the _Smart Object_ ➥ menu `Edit` ➥ `Free Transform (⌘T)`,
 1. Press `[⌘ Command]+Click` on the handle points to align the corner of the sticker so it match the perspective of the cylinder,
 1. From the top **Warp** menu bar, click on the «_Switch between Free Transform and Warp modes_» icon<br>![Imgur](https://i.imgur.com/rryFOGR.png)
 1. Select the `Warp: Arch` mode from the list,
@@ -164,17 +166,17 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
 1. **If** you have multiple layers, merge them as one layer.
 1. Duplicate the layer,
 1. New layer mode : **Hard light**,
-1. Apply the **High Pass** filter on it : `Filter > Other > High Pass`,
+1. Apply the **High Pass** filter on it : `Filter ➥ Other ➥ High Pass`,
 1. Select both layers and merge them as one new layer : `[Ctrl]+[Alt]+[Shift]+[e]`,
-1. Apply the **Diffuse** filter on this new (3rd) layer : `Filter > Stylize > Diffuse`&nbsp;;
+1. Apply the **Diffuse** filter on this new (3rd) layer : `Filter ➥ Stylize ➥ Diffuse`&nbsp;;
    * Select the mode **Anisotropic** — Then click _OK_.
 1. Make sure you're view your image at a **100% zoom** level — Then open the **Smart Sharpen** filter window : 
-   * `Filter > Sharpen > Smart Sharpen`&nbsp;;
+   * `Filter ➥ Sharpen ➥ Smart Sharpen`&nbsp;;
    * Adjust the **amount** to eliminate the blurring on the image — Then click _OK_.
-1. Now we remove some of that sharpening by going to : `Edit > Fade Smart Sharpen` `[Ctrl]+[Shift]+[F]`&nbsp;;
+1. Now we remove some of that sharpening by going to : `Edit ➥ Fade Smart Sharpen` `[Ctrl]+[Shift]+[F]`&nbsp;;
    * Change the **mode** from Normal to **Overlay**,
    * Change the **Opacity** value from 100% down to **_about_ 50%** — Then click _OK_.
-1. Apply a **Surface Blur** to it : `Filter > Blur > Surface Blur`&nbsp;;<br>
+1. Apply a **Surface Blur** to it : `Filter ➥ Blur ➥ Surface Blur`&nbsp;;<br>
 (_whatever value you chose try keeping a ratio of radius been 1/3 of the threshold_)
    * Radius **_about_ 5** pixels,
    * Threshold **_about_ 15** levels — Then click _OK_.
@@ -186,16 +188,16 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
 
 1. Duplicate the original layer,
 1. **Select and Mask** `[L]` on this layer to isolate your subject,
-1. `Filter > Filter Gallery > Artistic > Poster Edge`,
+1. `Filter ➥ Filter Gallery ➥ Artistic ➥ Poster Edge`,
 1. Adjust **Poster Edge** values to;
    * Tickness: **0**,
    * Intensity: **0**,
    * Posterization: _Adjust for your needs_.
-1. Add some sharpening to _un-blur_ your image: `Filter > Sharpen > Unsharp Mask`;
+1. Add some sharpening to _un-blur_ your image: `Filter ➥ Sharpen ➥ Unsharp Mask`;
    * Amount: **_about_ 90** %,
    * Radius: **_about_ 5** pixels,
    * Threshold: **_about_ 10** levels.
-1. `Filter > Stylize > Oil Paint`,
+1. `Filter ➥ Stylize ➥ Oil Paint`,
 1. Adjust **Oil Paint** values;
    * Stylization: **_about_ 4**,
    * Cleanliness: **_about_ 3**,
@@ -203,24 +205,24 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
    * Bristle Detail: **0**,
    * Angular Direction: **0**,
    * Shine: **0**.
-1. Again, add sharpening to your image for a 2nd time: `Filter > Sharpen > Unsharp Mask`;
+1. Again, add sharpening to your image for a 2nd time: `Filter ➥ Sharpen ➥ Unsharp Mask`;
    * Amount: Decrease to **_about_ 60** %,
    * Radius: Keep the same 5 pixels,
    * Threshold: Decrease to **_about_ 5** levels.
 1. Select the above (duplicated) layer,
-1. Again, `Filter > Filter Gallery > Artistic > Poster Edge`,
+1. Again, `Filter ➥ Filter Gallery ➥ Artistic > Poster Edge`,
 1. Adjust **Poster Edge** values to;
    * Tickness: **0**,
    * Intensity: **3**,
    * Posterization: **_about_ 6**.
-1. Again, `Filter > Stylize > Oil Paint`, keep the previous values and click OK,
+1. Again, `Filter ➥ Stylize ➥ Oil Paint`, keep the previous values and click OK,
 1. Reduce opacity to this (above) layer to **_about_ 25%**,
 1. Rename this layer to « _Outlines_ »,
 1. Go to the 3rd duplicated layer above all — Rename it to « _High pass_ » — Then make it visible,
-1. Apply the **High Pass** filter on it : `Filter > Other > High Pass`,
+1. Apply the **High Pass** filter on it : `Filter ➥ Other ➥ High Pass`,
 1. Change **High Pass Radius** value to **_about_ 2.0** pixels,
 1. Change the layer's **Mode** to **_Overlay_**,
-1. Add some color adjustment : `Window > Adjustment > Color Lookup`,
+1. Add some color adjustment : `Window ➥ Adjustment ➥ Color Lookup`,
 1. Adjust the **Color Lookup** values;
    * From the dropdown menu choose « **3Strip.Look** » — Then click _OK_.
 1. Apply an **opacity** of **_about_ 50%** on the Color Lookup layer.
