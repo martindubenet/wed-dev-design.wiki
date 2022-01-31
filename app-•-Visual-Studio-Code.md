@@ -184,7 +184,8 @@ From top menu bar: File > Preferences > Settings
 1. [Remote - WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl) by Microsoft (_Windows Subsystem for Linux_)
 1. [SVG Preview](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.svg-preview)
 1. [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
-1. [Vue.js devtools](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
+1. [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur) Vue tooling for VS Code.
+1. [Vue VSCode Snippets](https://marketplace.visualstudio.com/items?itemName=sdras.vue-vscode-snippets#snippets) ads common Vue tags as shortcuts.
 1. [Wordpress Snippets](https://marketplace.visualstudio.com/items?itemName=wordpresstoolbox.wordpress-toolbox)
 1. [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
 
