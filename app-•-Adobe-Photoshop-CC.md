@@ -1,8 +1,10 @@
 ## Hidden shortcuts
 
-1. `[Ctrl]+[J]` = Duplicate selected layer.
-1. `[Ctrl]+[Alt]+[Shift]+[e]` = Merge all selected layers into one new layer.
-1. `[Ctrl]+[Shift]+[F]` = Fade Smart Sharpen.
+| Windows | macOS | Action
+|:---|:---|:---
+|<kbd>Ctrl</kbd>+<kbd>[J]</kbd> || Duplicate selected layer.
+|<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>[E]</kbd> || Merge all selected layers into one new layer.
+|<kbd>Ctrl</kbd>+<kbd>Shift]</kbd>+<kbd>[F]</kbd> || Fade Smart Sharpen.
 
 
 &nbsp;
@@ -35,34 +37,34 @@
 
 ### General Options
 
-* ✅ &nbsp; Auto-Update Open File-based Documents
-* ⬜ &nbsp; Auto show the Home Screen
-* ✅ &nbsp; Use Legacy « New Document » Interface
-* ⬜ &nbsp; Skip Transform when Placing
-* ✅ &nbsp; Use Legacy Free Transform
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Auto-Update Open File-based Documents`
+* <kbd>Uncheck</kbd>`⬜ Auto show the Home Screen`
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Use Legacy « New Document » Interface`
+* <kbd>Uncheck</kbd>`⬜ Skip Transform when Placing`
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Use Legacy Free Transform`
 
-* ⬜ &nbsp; Beep When Done
-* ✅ &nbsp; Export Clipboard
-* ✅ &nbsp; Resize Image During Place
-* ✅ &nbsp; Always Create Smart Objects when Placing
+* <kbd>Uncheck</kbd>`⬜ Beep When Done`
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Export Clipboard`
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Resize Image During Place`
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Always Create Smart Objects when Placing`
 
 
-* ✅ &nbsp; Preset Syncing
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Preset Syncing`
 
 ### Interface ➥ Options
 
-* ✅ &nbsp; Show Channels in Color
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Show Channels in Color`
 
 ### Workplace ➥ Options
 
-* ✅ &nbsp; Open Documents as Tabs
-* ✅ &nbsp; Enable Floating Document Windows Docking
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Open Documents as Tabs`
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Floating Document Windows Docking`
 
 ### Tools
 
-* ✅ &nbsp; Show Tooltips
-* ⬜ &nbsp; Show Rich Tooltips
-* ⬜ &nbsp; Zoom with Scroll Wheel
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Show Tooltips`
+* <kbd>Uncheck</kbd>`⬜ Show Rich Tooltips`
+* <kbd>Uncheck</kbd>`⬜ Zoom with Scroll Wheel`
 
 ### File Handling ➥ Cloud Documents Local Working Directory
 
@@ -74,14 +76,15 @@
 
 ### Units & Rulers
 
-* Rulers + Types : Select **Pixels**
+* Rulers + Types : Select <kbd>Pixels</kbd>
 
 ### Plugins
 
-* ✅ &nbsp; Enable Developer Mode
+* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Developer Mode`
 
 ### Actions (`.atn`)
-* Windows: `C:\Users\`UserName`\AppData\Roaming\Adobe\Adobe Photoshop 2022\Presets\Actions`
+* MacOS : `~/Library/Application Support/Adobe/Adobe Photoshop 2022/Presets/Actions`
+* Windows : `C:\Users\`<kbd>{{UserName}}</kbd>`\AppData\Roaming\Adobe\Adobe Photoshop 2022\Presets\Actions`
 
 
 &nbsp;
@@ -107,44 +110,44 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 ![Auto-select](https://i.stack.imgur.com/3Ms4U.png)
 
 1. Select a layer and press the _(shortcut)_ `[V]` on your keyboard to get the « **_Move_** » tool.
-1. From the « _Move_ » tool's Options Bar, above the artboard, [uncheck the "**_Auto-select_**" option](https://graphicdesign.stackexchange.com/questions/60570/how-to-select-a-layer-in-photoshop-by-clicking-on-layer-content).
+1. From the « _Move_ » tool's Options Bar, above the artboard, <kbd>Uncheck</kbd>`⬜ Auto-select` option](https://graphicdesign.stackexchange.com/questions/60570/how-to-select-a-layer-in-photoshop-by-clicking-on-layer-content).
 
 ### Stop « _Save For Web_ » tool to rename the files by adding hyphen
 
 1. Open any file in Photoshop then do a « **_Save For Web_** » action.
-1. From the « _Save For Web_ » window click on the **micro menu button** next to « _Preset_ ».
-1. From this dropdown menu, choose the **« _Edit Output Settings_ » option** (last).
-1. From the « _Output Settings_ » window, from the second (2nd) dropdown menu, select the **« _Saving Files_ » option**.
-1. From the « _Filename Compatibility_ » options **UNcheck the « _Unix_ » option** (last checkbox on the right).
+1. From the « **_Save For Web_** » window <kbd>🖱Click</kbd> on the micro <kbd>☰ Menu</kbd> button next to « _Preset_ ».
+1. From this **dropdown**, choose the «<kbd>Edit Output Settings</kbd>» option (last).
+1. From the « **_Output Settings_** » window, from the second (2nd) dropdown menu, select the «<kbd>Saving Files</kbd>» option.
+1. From the « **_Filename Compatibility_** » options <kbd>Uncheck</kbd>`⬜ Unix` option (_last checkbox on the right_).
 
 ### Clear all « _Unsued Swatches_ »
 
 1. Download an empty set of Swatches : Available from [Dodona's blog post here](https://dodona.wordpress.com/2008/11/17/how-do-i-clear-my-color-swatches-in-photoshop-cs3/)
-1. Go to Photoshop, click the contextual (burger) menu from the right corner of the Swatches window.
-1. From the contextual menu options, choose « **Replace Swatches...** ».
-1. Load the « _No_Swatches.aco_ » file that you downloaded at step 1 (above).
-1. This should clear all thw swatches and leave you with only the black color.
+1. Go to Photoshop, <kbd>🖱Click</kbd> the contextual <kbd>☰ Menu</kbd> from the right corner of the « _Swatches_ » window.
+1. From the contextual menu options, choose «<kbd>Replace Swatches…</kbd>».
+1. Load the « `No_Swatches.aco` » file that you downloaded at step 1 (above).
+1. This should clear all the swatches and leave you with only the _Black_ color.
 
 
 &nbsp;
 
 ## Tips and Tricks
 
-For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you to use it immediately after applying a brush or filter. If you do anything else this option is disabled and appears as grayed out.
+For the **_Fade Smart Sharpen_** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>[F]</kbd>) option to be available you to use it immediately after applying a brush or filter. If you do anything else this option is disabled and appears as grayed out.
 
 ### Warp a sticker on a cylinder shaped bottle [youtube](https://www.youtube.com/watch?v=UOe4WWmujRw)
 
 ![Imgur](https://i.imgur.com/fwBOCfI.png)
 
 1. Copy/paste the sticker on a new seperated layer,
-1. Right click on the sticker layer an choose `Convert to Smart Object` from the contextual menu,
-1. Select the _Smart Object_ ➥ menu `Edit` ➥ `Free Transform (⌘T)`,
-1. Press `[⌘ Command]+Click` on the handle points to align the corner of the sticker so it match the perspective of the cylinder,
-1. From the top **Warp** menu bar, click on the «_Switch between Free Transform and Warp modes_» icon<br>![Imgur](https://i.imgur.com/rryFOGR.png)
-1. Select the `Warp: Arch` mode from the list,
-1. Again adjust by clicking on the appropriate handle point,
-1. Then from the **Warp** menu bar, choose `Custom` so all the handles are available for you to add a bit more curving effect for a more realistic morphin of the sticker on a round surface.
-1. Now explore the effect of the different layer types. The «_Hard light_» should be a good choice to allow some light from the bottle to shine trough the sticker thin paper.
+1. <kbd>🖱Right click</kbd> on the sticker layer an choose <kbd>Convert to Smart Object</kbd> from the contextual menu,
+1. Select the _Smart Object_ ➥ menu <kbd>Edit</kbd> ➥ <kbd>Free Transform (⌘T)</kbd>,
+1. Press «<kbd>⌘ Command</kbd>+<kbd>🖱Click</kbd>» on the handle points to align the corner of the sticker so it match the perspective of the cylinder,
+1. From the top **Warp** menu bar, <kbd>🖱Click</kbd> on the «<kbd>Switch between Free Transform and Warp modes</kbd>» icon<br>![Imgur](https://i.imgur.com/rryFOGR.png)
+1. Select the <kbd>Warp: Arch</kbd> mode from the list,
+1. Again <kbd>🖱Click</kbd> on the appropriate handle point to adjust,
+1. Then from the **Warp** menu bar, choose <kbd>Custom</kbd> so all the handles are available for you to add a bit more curving effect for a more realistic morphin of the sticker on a round surface.
+1. Now explore the effect of the different layer types. The «<kbd>Hard light</kbd>» should be a good choice to allow some light from the bottle to shine trough the sticker thin paper.
 
 ### Select and mask hair
 
@@ -152,10 +155,10 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
 
 ![4 steps to REFINE SELECT hair](https://i.imgur.com/mlC7kVO.gif)
 
-1. From main nemu click « **SELECT** », then « **Select and Mask** » option `[Ctrl]+[Alt]+[R]`,
-1. From the top toolbar, click on the « **Select and Mask** » button,
-1. From the left toolbar, click on the « **Refine Edge Brush Tool** » button `[R]`,
-1. From the top toolbar again, click on the « **Refine Hair** » button.
+1. From Photoshop menu <kbd>🖱Click</kbd> `Select ➥ Select and Mask…` (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>[R]</kbd>),
+1. From the top toolbar, <kbd>🖱Click</kbd> on the « **Select and Mask** » button,
+1. From the left toolbar, <kbd>🖱Click</kbd> on the « **Refine Edge Brush Tool** » button `[R]`,
+1. From the top toolbar again, <kbd>🖱Click</kbd> on the « **Refine Hair** » button.
 
 ### Transform a picture in an illustration
 
@@ -169,17 +172,17 @@ For the **Fade Smart Sharpen** (`[Ctrl]+[Shift]+[F]`) option to be available you
 1. Apply the **High Pass** filter on it : `Filter ➥ Other ➥ High Pass`,
 1. Select both layers and merge them as one new layer : `[Ctrl]+[Alt]+[Shift]+[e]`,
 1. Apply the **Diffuse** filter on this new (3rd) layer : `Filter ➥ Stylize ➥ Diffuse`&nbsp;;
-   * Select the mode **Anisotropic** — Then click _OK_.
-1. Make sure you're view your image at a **100% zoom** level — Then open the **Smart Sharpen** filter window : 
+   * Select the mode **Anisotropic** — Then <kbd>🖱Click</kbd> **_Ok_**.
+1. Make sure you're view your image at a **100% zoom** level — Then open the «<kbd>Smart Sharpen</kbd>» filter window&nbsp;: 
    * `Filter ➥ Sharpen ➥ Smart Sharpen`&nbsp;;
-   * Adjust the **amount** to eliminate the blurring on the image — Then click _OK_.
-1. Now we remove some of that sharpening by going to : `Edit ➥ Fade Smart Sharpen` `[Ctrl]+[Shift]+[F]`&nbsp;;
+   * Adjust the **amount** to eliminate the blurring on the image — Then <kbd>🖱Click</kbd> **_Ok_**.
+1. Now we remove some of that sharpening by going to : `Edit ➥ Fade Smart Sharpen` (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>[F]</kbd>)&nbsp;;
    * Change the **mode** from Normal to **Overlay**,
-   * Change the **Opacity** value from 100% down to **_about_ 50%** — Then click _OK_.
-1. Apply a **Surface Blur** to it : `Filter ➥ Blur ➥ Surface Blur`&nbsp;;<br>
+   * Change the **Opacity** value from 100% down to **_about_ 50%** — Then <kbd>🖱Click</kbd> **_Ok_**.
+1. Apply a **Surface Blur** to it : `Filter ➥ Blur ➥ Surface Blur`&nbsp;:<br>
 (_whatever value you chose try keeping a ratio of radius been 1/3 of the threshold_)
    * Radius **_about_ 5** pixels,
-   * Threshold **_about_ 15** levels — Then click _OK_.
+   * Threshold **_about_ 15** levels — Then <kbd>🖱Click</kbd> **_Ok_**.
 1. _Done!_
 
 #### Cartooning method 2
