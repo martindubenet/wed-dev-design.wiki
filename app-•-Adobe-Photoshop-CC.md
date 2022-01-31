@@ -115,7 +115,7 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 ### Stop « _Save For Web_ » tool to rename the files by adding hyphen
 
 1. Open any file in Photoshop then do a « **_Save For Web_** » action.
-1. From the « **_Save For Web_** » window <kbd>🖱Click</kbd> on the micro <kbd>☰ Menu</kbd> button next to « _Preset_ ».
+1. From the « **_Save For Web_** » window <kbd>🖱Click</kbd> on the mini <kbd>▾☰</kbd> menu button next to « _Preset_ ».
 1. From this **dropdown**, choose the «<kbd>Edit Output Settings</kbd>» option (last).
 1. From the « **_Output Settings_** » window, from the second (2nd) dropdown menu, select the «<kbd>Saving Files</kbd>» option.
 1. From the « **_Filename Compatibility_** » options <kbd>Uncheck</kbd>`⬜ Unix` option (_last checkbox on the right_).
