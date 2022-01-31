@@ -83,7 +83,7 @@
 * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Developer Mode`
 
 ### Actions (`.atn`)
-* MacOS : `~/Library/Application Support/Adobe/Adobe Photoshop 2022/Presets/Actions`
+* MacOS Terminal : `~/Library/Application Support/Adobe/Adobe Photoshop 2022/Presets/Actions`
 * Windows : `C:\Users\`<kbd>{{UserName}}</kbd>`\AppData\Roaming\Adobe\Adobe Photoshop 2022\Presets\Actions`
 
 
