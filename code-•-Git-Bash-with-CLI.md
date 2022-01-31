@@ -63,22 +63,43 @@ Fetching retrieve logs from all branches and commits without pulling the files. 
 git fetch
 ```
 
+New local branch
+```bash
+git fetch
+
+# Create a new branch
+git branch {{MY_NEW_BRANCH}}
+
+# Change environment to the new branch
+git checkout {{MY_NEW_BRANCH}}
+```
+
+Look for remote branches
+```bash
+git fetch origin
+
+# List remote branches available for checkout
+git branch -a
+```
+
+
+
 Switch to a new local branch
 ```bash
 git fetch
-git switch -c <MY_NEW_BRANCH>
+git switch -c {{MY_NEW_BRANCH}}
 ```
 
 Checkout a new local branch
 ```bash
 git fetch
-git checkout -b <MY_NEW_BRANCH>
+git checkout -b {{MY_NEW_BRANCH}}
 ```
 
 #### Pull a remote branch that does NOT exist on local
 ```bash
 git fetch
-git checkout -b LOCAL_BRANCH origin/REMOTE_BRANCH
+git checkout -b {{LOCAL_BRANCH}} origin/{{REMOTE_BRANCH}}
 ```
 
 #### Merging two branches
