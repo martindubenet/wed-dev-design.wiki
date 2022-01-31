@@ -1,5 +1,5 @@
 ###### My wikis
-  [ [Content edittion](/smartdub/contents/wiki)
+  [ [Content edition](/smartdub/contents/wiki)
  ][ **Web dev & design**
  ][ [PHP](/smartdub/PHP/wiki)
  ][ [Wordpress](/smartdub/Wordpress/wiki)
