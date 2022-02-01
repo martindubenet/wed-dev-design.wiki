@@ -35,52 +35,34 @@
 
 ## My Preferences
 
-### General Options
-
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Auto-Update Open File-based Documents`
-* <kbd>Uncheck</kbd>`⬜ Auto show the Home Screen`
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Use Legacy « New Document » Interface`
-* <kbd>Uncheck</kbd>`⬜ Skip Transform when Placing`
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Use Legacy Free Transform`
-
-* <kbd>Uncheck</kbd>`⬜ Beep When Done`
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Export Clipboard`
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Resize Image During Place`
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Always Create Smart Objects when Placing`
-
-
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Preset Syncing`
-
-### Interface ➥ Options
-
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Show Channels in Color`
-
-### Workplace ➥ Options
-
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Open Documents as Tabs`
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Floating Document Windows Docking`
-
-### Tools
-
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Show Tooltips`
-* <kbd>Uncheck</kbd>`⬜ Show Rich Tooltips`
-* <kbd>Uncheck</kbd>`⬜ Zoom with Scroll Wheel`
-
-### File Handling ➥ Cloud Documents Local Working Directory
-
-* Choose Directory : Select your **SSD external drive volume**
-
-### Transparency & Gamut
-
-* Choose a lighter grid color
-
-### Units & Rulers
-
-* Rulers + Types : Select <kbd>Pixels</kbd>
-
-### Plugins
-
-* &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Developer Mode`
+* **General Options**
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Auto-Update Open File-based Documents`
+   * <kbd>Uncheck</kbd>`⬜ Auto show the Home Screen`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Use Legacy « New Document » Interface`
+   * <kbd>Uncheck</kbd>`⬜ Skip Transform when Placing`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Use Legacy Free Transform`
+   * <kbd>Uncheck</kbd>`⬜ Beep When Done`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Export Clipboard`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Resize Image During Place`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Always Create Smart Objects when Placing`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Preset Syncing`
+* **Interface ➥ Options**
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Show Channels in Color`
+* **Workplace ➥ Options**
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Open Documents as Tabs`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Floating Document Windows Docking`
+* **Tools**
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Show Tooltips`
+   * <kbd>Uncheck</kbd>`⬜ Show Rich Tooltips`
+   * <kbd>Uncheck</kbd>`⬜ Zoom with Scroll Wheel`
+* **File Handling ➥ Cloud Documents Local Working Directory**
+   * Choose Directory : Select your **SSD external drive volume**
+* **Transparency & Gamut**
+   * Choose a lighter grid color
+* **Units & Rulers**
+   * Rulers + Types : Select <kbd>Pixels</kbd>
+* **Plugins**
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Developer Mode`
 
 ### Actions (`.atn`)
 * MacOS Terminal : `~/Library/Application Support/Adobe/Adobe Photoshop 2022/Presets/Actions`
