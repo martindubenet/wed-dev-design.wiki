@@ -240,22 +240,26 @@ Toggle Terminal shell from Terminal :
 
 #### Is Homebrew already installed?
 
-1. `ls /usr/local`
-1. `ls /opt/homebrew`
-
-If those folders are NOT empty, that means Homebrew is installed. If this is your case run «`brew update`» to get the latest version.
-
-3. Then, if everything is fine, typing «`brew doctor`» should print:
-> `Your system is ready to brew`
+1. Check the following folders
+   1. `ls /usr/local`
+   1. `ls /opt/homebrew`
+1. If the following folders exists and contains stuff,
+   1. If this is your case that means Homebrew is installed. Just run «`brew update`» to get the latest version.
+1. If the folders do NOT exists,
+   1. Check your Xcode app local : `xcode-select -p`. IF the path contains «_white spaces_» **update to the latest version** or simply [delete it](https://macpaw.com/how-to/uninstall-xcode-on-macos). Because _white spaces_ will make the Homebrew installation problematic.
+   1. Go to next step « _Install Homebrew_ ».
 
 #### [Install Homebrew](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-1-install-homebrew-and-the-command-line-tools)
+
+> _If your own an **M1 ARM64 equipped workstations** you should consider [uninstallling Xcode from your computer](https://macpaw.com/how-to/uninstall-xcode-on-macos) BEFORE installing Homebrew. It seems to be the source of installation problems EVEN if the path of it’s location does not contains «white spaces»_.
 
 Run the following command line (_as proposed on the official website:_ https://brew.sh)
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-For M1 ARM64 equipped workstations, those 3 hidden files located under «`/Users/{{username}}/`» containing specific path are required since Homebrew version 3 (December 2021).
+##### For M1 ARM64 equipped workstations :
+Those 3 hidden files located under «`/Users/{{username}}/`» containing specific path are required since Homebrew version 3 (December 2021).
 
 |Hidden file|Command line to create it  | Should contain this
 |:---|:---|:---
@@ -263,11 +267,14 @@ For M1 ARM64 equipped workstations, those 3 hidden files located under «`/Users
 | **.zprofile** | `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile` | <kbd>eval "$(/opt/homebrew/bin/brew shellenv)"</kbd>
 | **.zshrc** | `echo 'export PATH="/opt/homebrew/bin:$PATH"' >> ~/.zshrc` | <kbd>export PATH="/opt/homebrew/bin:$PATH"</kbd>
 
+
 At the end these brew lines should now print something.
 
-1. `brew doctor`
-1. `brew list`
-1. `brew help`
+1. `brew doctor`should print:
+    > `Your system is ready to brew`
+1. `brew list` should print the apps you installed via Homebrew,
+1. `brew help` should print many paragraphs of info.
+
 
 
 
