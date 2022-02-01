@@ -123,8 +123,8 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 ### Clear all « _Unsued Swatches_ »
 
 1. Download an empty set of Swatches : Available from [Dodona's blog post here](https://dodona.wordpress.com/2008/11/17/how-do-i-clear-my-color-swatches-in-photoshop-cs3/)
-1. Go to Photoshop, <kbd>🖱Click</kbd> the contextual <kbd>☰ Menu</kbd> from the right corner of the « _Swatches_ » window.
-1. From the contextual menu options, choose «<kbd>Replace Swatches…</kbd>».
+1. Go to Photoshop, <kbd>🖱Click</kbd> the « **_Swatches_** » <kbd>☰</kbd> window menu in the right corner.
+1. From the contextual window menu, choose «<kbd>Replace Swatches…</kbd>».
 1. Load the « `No_Swatches.aco` » file that you downloaded at step 1 (above).
 1. This should clear all the swatches and leave you with only the _Black_ color.
 
@@ -141,7 +141,7 @@ For the **_Fade Smart Sharpen_** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>[F]</kbd
 
 1. Copy/paste the sticker on a new seperated layer,
 1. <kbd>🖱Right click</kbd> on the sticker layer an choose <kbd>Convert to Smart Object</kbd> from the contextual menu,
-1. Select the _Smart Object_ ➥ menu <kbd>Edit</kbd> ➥ <kbd>Free Transform (⌘T)</kbd>,
+1. Select the new _Smart Object_ layer ➥ Photoshop menu <kbd>Edit</kbd> ➥ <kbd>Free Transform (⌘T)</kbd>,
 1. Press «<kbd>⌘ Command</kbd>+<kbd>🖱Click</kbd>» on the handle points to align the corner of the sticker so it match the perspective of the cylinder,
 1. From the top **Warp** menu bar, <kbd>🖱Click</kbd> on the «<kbd>Switch between Free Transform and Warp modes</kbd>» icon<br>![Imgur](https://i.imgur.com/rryFOGR.png)
 1. Select the <kbd>Warp: Arch</kbd> mode from the list,
@@ -170,7 +170,7 @@ For the **_Fade Smart Sharpen_** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>[F]</kbd
 1. Duplicate the layer,
 1. New layer mode : **Hard light**,
 1. Apply the **High Pass** filter on it : `Filter ➥ Other ➥ High Pass`,
-1. Select both layers and merge them as one new layer : `[Ctrl]+[Alt]+[Shift]+[e]`,
+1. Select both layers and merge them as one new layer : <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>[E]</kbd>,
 1. Apply the **Diffuse** filter on this new (3rd) layer : `Filter ➥ Stylize ➥ Diffuse`&nbsp;;
    * Select the mode **Anisotropic** — Then <kbd>🖱Click</kbd> **_Ok_**.
 1. Make sure you're view your image at a **100% zoom** level — Then open the «<kbd>Smart Sharpen</kbd>» filter window&nbsp;: 
