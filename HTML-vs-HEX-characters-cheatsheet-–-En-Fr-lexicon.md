@@ -43,21 +43,18 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| ⌨ | `&#9000;` | 2328 | Computer Keyboard device | Symbol du périphérique clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid) |
+| ⌨ | `&#9000;` | 2328 | Computer Keyboard device | Symbol du périphérique clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid)
 | 🖱 | `&#128433;` | 1f5b1 | Computer mouse device | Symbol du périphérique de souris informatique | [fa](https://fontawesome.com/v5.15/icons/mouse?style=solid)
-| 👆 | `&#128070;` | 1f446 | Up pointing index finger, Touch screen device | Index de la main pointant vers le haut, Appareil tactile | [fa](https://fontawesome.com/icons/hand-pointer?style=solid) |
-| 📱 | `&#128241;` | 1f4f1 | Phone device, Screen size `@media XS` | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid) |
-| 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad, Screen size `@media MD` | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid) |
-| 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device, Screen size `@media XL` | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
-| ⌚ | `&#8986;` | 231a | Wristwatch | Montre bracelet | [fa](https://fontawesome.com/icons/watch?style=solid) |
-| 🗔 | `&#128468;` | 1f5d4 | Desktop browser window, ~_macOS_~ | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid) |
-| [◳](https://www.fileformat.info/info/unicode/char/25f3/index.htm) | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, `target="_blank"` | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons?d=gallery&q=external&s=solid) |
-| ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid) |
-| 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular) |
-| 🖊 | `&#128394;` | 1f58a | Ink pencil, Handwriting, Signature input, Edit | Crayon stylo, Écriture à main levée, Signature personnelle, Éditer | [fa](https://fontawesome.com/icons/signature?style=solid) |
-| 🏠 | `&#127968;` | 1f3e0 | House building, Home, Homepage | Maison, Accueil | [fa](https://fontawesome.com/v5.15/icons/home?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-alt?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-lg-alt?style=solid)
-| ☰ | `&#9776;` | 2630 | Three lines menu, Hamburger, Burger menu, Navigation bars, Navicon | Icon de navigation principale | [fa](https://fontawesome.com/v5.15/icons/bars?style=solid)
-| 𝍍 | `&#119629;` | 1d34d | Tetragram for hardness, Coding terminal, CLI | Suite de quatre caractères pour illustrer la dureté (!?) | [fa](https://fontawesome.com/v5.15/icons/terminal?style=solid)
+| 👆 | `&#128070;` | 1f446 | Up pointing index finger, Touch screen device | Index de la main pointant vers le haut, Appareil tactile | [fa](https://fontawesome.com/icons/hand-pointer?style=solid)
+| 📱 | `&#128241;` | 1f4f1 | Phone device, Screen size `@media XS` | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid)
+| 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad, Screen size `@media MD` | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid)
+| 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device, Screen size `@media XL` | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid)
+| ⌚ | `&#8986;` | 231a | Wristwatch | Montre bracelet | [fa](https://fontawesome.com/icons/watch?style=solid)
+| 🗔 | `&#128468;` | 1f5d4 | Desktop browser window, ~_macOS_~ | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid)
+| [◳](https://www.fileformat.info/info/unicode/char/25f3/index.htm) | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, `target="_blank"` | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons?d=gallery&q=external&s=solid)
+| ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid)
+| 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular)
+| 🎧 | `&#127911;` | 1f3a7 | Headphone | Écouteurs, Casque d'écoute | [fa](https://fontawesome.com/icons/headphones?style=solid)
 
 ## Computer keyboard keys
 
@@ -82,7 +79,10 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
+| 🏠 | `&#127968;` | 1f3e0 | House building, Home, Homepage | Maison, Accueil | [fa](https://fontawesome.com/v5.15/icons/home?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-alt?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-lg-alt?style=solid)
+| ☰ | `&#9776;` | 2630 | Three lines menu, Hamburger, Burger menu, Navigation bars, Navicon | Icon de navigation principale | [fa](https://fontawesome.com/v5.15/icons/bars?style=solid)
 | ⚙ | `&#9881;` | 2699 | Geared wheel, Cog, Settings | Roue dentelée, Engrenage, Réglages | [fa](https://fontawesome.com/icons/cog?style=light) |
+| 🖊 | `&#128394;` | 1f58a | Ink pencil, Handwriting, Signature input, Edit | Crayon stylo, Écriture à main levée, Signature personnelle, Éditer | [fa](https://fontawesome.com/icons/signature?style=solid) |
 | 📁 | `&#128193;` | 1f4c1 | File folder, Repository | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
 | 📂 | `&#128194;` | 1f4c2 | Opened file folder, Opened repository | Dossier ouvert, Répertoire ouvert | [fa](https://fontawesome.com/icons/folder-open?style=solid) |
 | 📄 | `&#128196;` | 1f4c4 | A unique file document | Un fichier unique | [fa](https://fontawesome.com/v5.15/icons/file?style=solid) |
@@ -114,7 +114,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | ⌁ | `&#8961;` | 2301 | Official Electricity symbol on architectural plans | Symbole officiel d'électricité sur les plans architecturaux ||
 | 🌈 | `&#127752;` | 1f308 | Rainbow | Arc-en-ciel, Ça và bien aller | [fa](https://fontawesome.com/icons/rainbow?style=solid) |
 | 🎓 | `&#127891;` | 1f393 | Graduation cap, Diploma | Chapeau de graduation, Diplôme | [fa](https://fontawesome.com/icons/graduation-cap?style=solid) |
-| 🎧 | `&#127911;` | 1f3a7 | Headphone | Écouteurs, Casque d'écoute | [fa](https://fontawesome.com/icons/headphones?style=solid) |
+| 𝍍 | `&#119629;` | 1d34d | Tetragram for hardness, Coding terminal, CLI | Suite de quatre caractères pour illustrer la dureté (!?) | [fa](https://fontawesome.com/v5.15/icons/terminal?style=solid)
 
 ## UI Rating
 
