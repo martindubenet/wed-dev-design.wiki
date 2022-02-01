@@ -2,9 +2,19 @@ Starting from macOS Catalina, **Zsh** (_Z shell_) is the default shell of the Te
 
 > _Read about [Bash VS Zsh shell](https://sunlightmedia.org/bash-vs-zsh/)_
 
+Know what shell is active :
+```bash
+echo $SHELL
+```
+
 Toggle Terminal shell from Terminal :
-* to Bash : `chsh -s /bin/bash`
-* to Zsh : `chsh -s /bin/zsh`
+```bash
+# Switch to Bash
+chsh -s /bin/bash
+
+# Switch to Zsh
+chsh -s /bin/zsh
+```
 
 ----
 
