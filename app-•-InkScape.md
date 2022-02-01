@@ -10,7 +10,7 @@ http://www.inkscape.org/
 
 ### InkScape does NOT export as EPS
 
-Contrary to what the app's menu (_Save As EPS_) let you believe **InkScape does not export as real PostScript**. Instead it generates a compressed bitmap as a flatten layer that is saved with the extension ".eps" which is kinda dum if you ask me.
+Contrary to what the app’s menu (_Save As EPS_) let you believe **InkScape does not export as real PostScript**. Instead it generates a compressed bitmap as a flatten layer that is saved with the extension ".eps" which is kinda dum if you ask me.
 
 > [If you want to EXPORT AS EPS follow this tutorial](https://blog.linuxgrrl.com/2013/08/12/how-to-produce-vector-eps-with-cmyk-color-using-free-software/).
 > _This will require you to install the [Scribus app](https://www.scribus.net/downloads/)._
