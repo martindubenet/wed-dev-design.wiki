@@ -8,6 +8,65 @@
 * Components
    * [Application](https://vuetifyjs.com/en/components/application/) to help create the main [`<v-app.vue`](https://vuetifyjs.com/en/api/v-app/) file that will contain the [`<v-main>`](https://vuetifyjs.com/en/api/v-main/) and probably the [`<navigation-drawer>`](https://vuetifyjs.com/en/components/navigation-drawers/).
 
+## vue.config.js
+
+This file is located at the root of the project.
+
+Basic config
+```js
+module.exports = {
+  …
+  chainWebpack: (config) => {
+    config.plugin("html").tap((args) => {
+      args[0].title = "HTML_HEAD_TITLE";
+      return args;
+    });
+  },
+
+  runtimeCompiler: true,
+};
+```
+
+### Configure Vuetify to import your custom Sass files globally
+
+The `prependData` will load `_app.variables.scss` and `_app.mixins.scss` first in the stylesheets cascade to make them [globally available](https://vueschool.io/articles/vuejs-tutorials/globally-load-sass-into-your-vue-js-applications/) with component's `<style lang="scss" scoped>`.
+
+```js
+module.exports = {
+  …
+  css: {
+    sourceMap: true,
+    loaderOptions: {
+      scss: {
+        prependData: `@import "@/styles/_app.variables.scss";`,
+        prependData: `@import "@/styles/_app.mixins.scss";`,
+      },
+    },
+  },
+  …
+  runtimeCompiler: true,
+};
+```
+
+### Configure Vuetify for multilingual
+
+```js
+module.exports = {
+  …
+  pluginOptions: {
+    i18n: {
+      locale: "en",
+      fallbackLocale: "en",
+      localeDir: "locales",
+      enableInSFC: false,
+    },
+  },
+  …
+  runtimeCompiler: true,
+};
+```
+
+
 ## Utility classes
 
 * [Border radius](https://vuetifyjs.com/en/styles/border-radius/)
