@@ -56,6 +56,8 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid)
 | 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular)
 | 🎧 | `&#127911;` | 1f3a7 | Headphone | Écouteurs, Casque d'écoute | [fa](https://fontawesome.com/icons/headphones?style=solid)
+|  | `&#63743;` | f8ff | Apple or macOS logo || [fa](https://fontawesome.com/v5.15/icons/apple?style=brands)
+| 🪟 | `&#63743;` | 1fa9f | Windows OS || [fa](https://fontawesome.com/v5.15/icons/windows?style=brands)
 
 ## Computer keyboard keys
 
