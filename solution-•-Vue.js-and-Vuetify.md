@@ -26,24 +26,33 @@ Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/lay
 
 
 
-## Example `FileName.vue`
+## Example `DemoFile.vue`
 ```js
 <!-- eslint-disable @intlify/vue-i18n/no-raw-text -->
 <template>
-  <div class="container">
-    <h3>{{ stringExample }}</h3>
+  <div class="container" :class="">
+    <h3>{{ propStringExample }}</h3>
+    <p>{{ dataStringExample }}</p>
   </div>
 </template>
 
 <script>
+import RequiredComponent from "@/components/RequiredComponent";
+
 export default {
-  name: "exampleFinedd",
+  name: "DemoFile",
+  components: { RequiredComponent },
   
   props: {
-    stringExample: {
+    propStringExample: {
       type: String,
       default: "This is a string example",
     },
+  },
+  data() {
+    return {
+      dataStringExample: "Static Data String",
+    };
   },
 };
 </script>
