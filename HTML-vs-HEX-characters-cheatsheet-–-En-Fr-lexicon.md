@@ -43,7 +43,6 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| ⎆ | `&#9094;` | 2386 | Enter symbol, Sign in, Log in | Connexion | [fa](https://fontawesome.com/icons/sign-in?style=solid)
 | ⌨ | `&#9000;` | 2328 | Computer Keyboard device | Symbol du périphérique clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid) |
 | 🖱 | `&#128433;` | 1f5b1 | Computer mouse device | Symbol du périphérique de souris informatique | [fa](https://fontawesome.com/v5.15/icons/mouse?style=solid)
 | 👆 | `&#128070;` | 1f446 | Up pointing index finger, Touch screen device | Index de la main pointant vers le haut, Appareil tactile | [fa](https://fontawesome.com/icons/hand-pointer?style=solid) |
@@ -69,8 +68,8 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation | [fa](https://fontawesome.com/icons?d=gallery&q=Exclamation) |
 | ? | `&quest;` | 003f | Question mark | Point d’interrogation | [fa](https://fontawesome.com/icons?d=gallery&q=Question) |
 | ¶ | `&para;` | 00b6 | `</p>`, Reversed pilcrow sign, Hard paragraph _Return_ symbol | Symbole de « _Retour de ligne dûre_ » sur les claviers | [fa](https://fontawesome.com/icons?d=gallery&q=Paragraph&c=writing) |
-| ⏎ | `&#9166;` | 23CE | `<br>`, Soft paragraph _Return_ symbol | Symbole de « _Retour de ligne mou_ » sur les claviers ||
-| ⎆ | `&#9094;` | 2386 | Official « _Enter_ key » / « _Computer Return_ » key symbol on keyboard | Touche « _Retour_ » sur un clavier informatique ||
+| ⏎ | `&#9166;` | 23CE | <kbd>Return</kbd> key, `<br>`, Soft paragraph _Return_ symbol | Touche <kbd>Entrée</kbd>, Symbole de « _Retour de ligne mou_ » sur les claviers ||
+| ⎆ | `&#9094;` | 2386 | Enter symbol, Sign in, Log in, Official « _Enter_ key » / « _Computer Return_ » key symbol on keyboard | Connexion, Touche « _Retour_ » sur un clavier informatique  | [fa](https://fontawesome.com/icons/sign-in?style=solid)
 | ⌦ | `&#8998;` | 2326 | « _Delete_ key » Erase to the Right | Touche « _Supprimer_ » vers la droite ||
 | ⌫ | `&#9003;` | 232b | « _Backspace_ key », Erase to the Left | Touche « _Supprimer_ vers la gauche » ou « _Retour arrière_ » sur un clavier informatique, Effacer vers la gauche ||
 | ⌧ | `&#8999;` | 2327 | Erase action, Delete rectangular button | Action de supprimer, Bouton supprimer de forme rectangulaire, Effacer ||
