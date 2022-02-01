@@ -45,7 +45,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | :---: | :---: | :---: | --- | --- | :---: |
 | ⌨ | `&#9000;` | 2328 | Computer Keyboard device | Symbol du périphérique clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid)
 | 🖱 | `&#128433;` | 1f5b1 | Computer mouse device | Symbol du périphérique de souris informatique | [fa](https://fontawesome.com/v5.15/icons/mouse?style=solid)
-| 👆 | `&#128070;` | 1f446 | Up pointing index finger, Touch screen device | Index de la main pointant vers le haut, Appareil tactile | [fa](https://fontawesome.com/icons/hand-pointer?style=solid)
+| 👆 | `&#128070;` | 1f446 | Up pointing index finger, Touch screen device, `{cursor : pointer}` | Index de la main pointant vers le haut, Appareil tactile | [fa](https://fontawesome.com/icons/hand-pointer?style=solid)
 | 📱 | `&#128241;` | 1f4f1 | Phone device, Screen size `@media XS` | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid)
 | 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad, Screen size `@media MD` | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid)
 | 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device, Screen size `@media XL` | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid)
