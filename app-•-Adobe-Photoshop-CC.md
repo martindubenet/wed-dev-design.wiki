@@ -139,7 +139,7 @@ For the **_Fade Smart Sharpen_** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>[F]</kbd
 
 1. From Photoshop menu <kbd>🖱Click</kbd> `Select ➥ Select and Mask…` (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>[R]</kbd>),
 1. From the top toolbar, <kbd>🖱Click</kbd> on the « **Select and Mask** » button,
-1. From the left toolbar, <kbd>🖱Click</kbd> on the « **Refine Edge Brush Tool** » button `[R]`,
+1. From the left toolbar, <kbd>🖱Click</kbd> on the « **Refine Edge Brush Tool** » button <kbd>[R]</kbd>,
 1. From the top toolbar again, <kbd>🖱Click</kbd> on the « **Refine Hair** » button.
 
 ### Transform a picture in an illustration
@@ -172,7 +172,7 @@ For the **_Fade Smart Sharpen_** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>[F]</kbd
 > _Youtube tutorial_ [here](https://youtu.be/e_654r3-RDw)
 
 1. Duplicate the original layer,
-1. **Select and Mask** `[L]` on this layer to isolate your subject,
+1. **Select and Mask** <kbd>[L]</kbd> on this layer to isolate your subject,
 1. `Filter ➥ Filter Gallery ➥ Artistic ➥ Poster Edge`,
 1. Adjust **Poster Edge** values to;
    * Tickness: **0**,
