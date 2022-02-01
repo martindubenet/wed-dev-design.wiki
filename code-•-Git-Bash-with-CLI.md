@@ -39,7 +39,9 @@ git init
 
 ```bash
 git clone …
-git checkout …
+git fetch
+git branch
+git checkout {{BRANCH}}
 ```
 
 Edit and save your modifications.
@@ -107,6 +109,13 @@ The following scenario is merging `otherBranch` **within** my local `checkedOutB
 ```bash
 git merge CheckedOutBranch origin/OtherBranch
 ```
+1. You get this message
+   > `Please enter a commit message to explain why this merge is necessary,`
+1. Press <kbd>I</kbd> («_i_» for insert)
+1. Write your merge message
+1. Press <kbd>esc</kbd> («_Escape_» key)
+1. Write `:wq` (for «_Write &amp; Quit_»)
+1. Then press <kbd>⏎ Return</kbd> («_Enter_» key)
 
 #### Delete a local branch
 1. Switch to an other branch,
