@@ -48,7 +48,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | 👆 | `&#128070;` | 1f446 | Up pointing index finger, Touch screen device, `{cursor : pointer}` | Index de la main pointant vers le haut, Appareil tactile | [fa](https://fontawesome.com/icons/hand-pointer?style=solid)
 | 📱 | `&#128241;` | 1f4f1 | Phone device, Screen size `@media XS` | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid)
 | 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad, Screen size `@media MD` | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid)
-| 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device, Monitor, Screen size `@media XL` | Écran d'ordinateur personnel, Moniteur | [fa](https://fontawesome.com/v5.15/icons/tv?style=solid)
+| 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device, Monitor, Screen size `@media XL` | Écran d'ordinateur personnel, Moniteur | [fa](https://fontawesome.com/v5.15/icons/desktop?style=solid), [fa](https://fontawesome.com/v5.15/icons/desktop-alt?style=solid)
 | 📺 | `&#128250;` | 1f4fa | TV, television | Télévision | [fa](https://fontawesome.com/v5.15/icons/tv-retro?style=solid), [fa](https://fontawesome.com/v5.15/icons/tv-alt?style=solid)
 | ⌚ | `&#8986;` | 231a | Wristwatch | Montre bracelet | [fa](https://fontawesome.com/icons/watch?style=solid)
 | 🗔 | `&#128468;` | 1f5d4 | Desktop browser window, ~_macOS_~ | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid)
