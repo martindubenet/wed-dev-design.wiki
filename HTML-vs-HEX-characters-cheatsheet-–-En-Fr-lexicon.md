@@ -365,6 +365,7 @@ Characters used as icons. There are a lot of icon libraries out there that allow
 
 These are the more stable options available sorted by popularity:
 
+1. [Bootstrap icons](https://icons.getbootstrap.com/#icons)
 1. [Font Awesome](http://fontawesome.io/icons/)
 1. [Google Material Icons](https://material.io/icons/)
 1. [Glyphicons](http://glyphicons.com/)
