@@ -85,6 +85,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | 🏠 | `&#127968;` | 1f3e0 | House building, Home, Homepage | Maison, Accueil | [fa](https://fontawesome.com/v5.15/icons/home?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-alt?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-lg-alt?style=solid)
 | ☰ | `&#9776;` | 2630 | Three lines menu, Hamburger, Burger menu, Navigation bars, Navicon | Icon de navigation principale | [fa](https://fontawesome.com/v5.15/icons/bars?style=solid)
 | ⚙ | `&#9881;` | 2699 | Geared wheel, Cog, Settings | Roue dentelée, Engrenage, Réglages | [fa](https://fontawesome.com/icons/cog?style=light) |
+| ℹ | `&#8505;` | 2139 | Information source, Info CTA usually designed as a `i` within a small circle | Source d’information, Insigne habituellement circulaire affichant la lettre «i» en son centre | [fa](https://fontawesome.com/v5.15/icons/info-circle?style=solid)
 | 🖊 | `&#128394;` | 1f58a | Ink pencil, Handwriting, Signature input, Edit | Crayon stylo, Écriture à main levée, Signature personnelle, Éditer | [fa](https://fontawesome.com/icons/signature?style=solid) |
 | 📁 | `&#128193;` | 1f4c1 | File folder, Repository | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
 | 📂 | `&#128194;` | 1f4c2 | Opened file folder, Opened repository | Dossier ouvert, Répertoire ouvert | [fa](https://fontawesome.com/icons/folder-open?style=solid) |
