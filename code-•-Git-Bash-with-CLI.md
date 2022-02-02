@@ -57,7 +57,7 @@ git log
 ```
 
 
-### [Branch](https://www.atlassian.com/git/tutorials/using-branches)
+## [Branch](https://www.atlassian.com/git/tutorials/using-branches)
 
 Fetching retrieve logs from all branches and commits without pulling the files. Just the informations.<br>
 **Best practice :** Fetch before manipulating branches. It stops you from creating duplicates.
@@ -98,19 +98,19 @@ git fetch
 git checkout -b {{MY_NEW_BRANCH}}
 ```
 
-#### Pull a remote branch that does NOT exist on local
+### Pull a remote branch that does NOT exist on local
 ```bash
 git fetch
 git checkout -b {{LOCAL_BRANCH}} origin/{{REMOTE_BRANCH}}
 ```
 
-#### Merging two branches
+### Merging branches
 The following scenario is merging `otherBranch` **within** my local `checkedOutBranch`:
 ```bash
 git merge CheckedOutBranch origin/OtherBranch
 ```
 
-##### _Merge branch_ commit message!?
+#### _Merge branch_ commit message!?
 
 > ```
 > Please enter a commit message to explain why this merge is necessary,
@@ -125,11 +125,13 @@ The above message is **NOT a Git error** message, it’s the editor as git uses 
 1. Type «`:wq`» (for _Write &amp; Quit_)
 1. Then press <kbd>⏎ Return</kbd> key (_Enter_)
 
-#### Delete a local branch
+### Delete a local branch
+
 1. Switch to an other branch,
 1. Then delete the branch
    * `--delete`: Soft delete a merged branch
    * `-D`: Hard delete
+
 ```bash
 git branch --delete <EXISTING_LOCAL_BRANCH>
 ```
@@ -137,11 +139,11 @@ git branch --delete <EXISTING_LOCAL_BRANCH>
 git branch -D <EXISTING_LOCAL_BRANCH>
 ```
 
+&nbsp;
 
+## Conflicts
 
-### Conflicts
-
-#### Conflict within files
+### Conflict within files
 Search for those chains of _angle brackets_ characters to find conflict comments:
 ```html
 <<<<<<< HEAD
@@ -149,7 +151,7 @@ Search for those chains of _angle brackets_ characters to find conflict comments
 >>>>>>>
 ```
 
-#### Got a conflict after `stash pop`
+### Got a conflict after `stash pop`
 
 This king of situation ends up with a « `both modified: …` » message from git.
 If you just want to discard local modifications and replace it with the online origin: 
