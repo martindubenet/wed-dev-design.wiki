@@ -109,13 +109,19 @@ The following scenario is merging `otherBranch` **within** my local `checkedOutB
 ```bash
 git merge CheckedOutBranch origin/OtherBranch
 ```
-1. You get this message
-   > `Please enter a commit message to explain why this merge is necessary,`
-1. Press <kbd>I</kbd> («_i_» for insert)
+
+##### _Merge branch_ commit message!?
+
+The follwoing message is not a Git error message, it’s the editor as git uses your default editor.
+
+1. You get this message in Terminal:
+   > `Please enter a commit message to explain why this merge is necessary,`<br>
+   > `especially if it merges an updated upstream into a topic branch.`
+1. Press <kbd>I</kbd> key (for _Insert_)
 1. Write your merge message
-1. Press <kbd>esc</kbd> («_Escape_» key)
-1. Write `:wq` (for «_Write &amp; Quit_»)
-1. Then press <kbd>⏎ Return</kbd> («_Enter_» key)
+1. Press <kbd>esc</kbd> key (_Escape_)
+1. Type «`:wq`» (for _Write &amp; Quit_)
+1. Then press <kbd>⏎ Return</kbd> key (_Enter_)
 
 #### Delete a local branch
 1. Switch to an other branch,
@@ -140,19 +146,6 @@ Search for those chains of _angle brackets_ characters to find conflict comments
 …
 >>>>>>>
 ```
-
-#### Got a conflict «_Merge branch_» message!?
-> _Message_<br>
-> `Please enter a commit message to explain why this merge is necessary`<br>
-> `especially if it merges an updated upstream into a topic branch.`
-
-This is not a Git error message, it's the editor as git uses your default editor. To solve this:
-
-1. Press « **i** »
-1. Write your merge message
-1. Press « **Esc** »
-1. Write « `:wq` »
-1. Press « **Enter** »
 
 #### Got a conflict after `stash pop`
 
