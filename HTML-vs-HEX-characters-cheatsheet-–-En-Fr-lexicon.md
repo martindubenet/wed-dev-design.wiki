@@ -118,6 +118,8 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | 🌈 | `&#127752;` | 1f308 | Rainbow | Arc-en-ciel, Ça và bien aller | [fa](https://fontawesome.com/icons/rainbow?style=solid) |
 | 🎓 | `&#127891;` | 1f393 | Graduation cap, Diploma | Chapeau de graduation, Diplôme | [fa](https://fontawesome.com/icons/graduation-cap?style=solid) |
 | 𝍍 | `&#119629;` | 1d34d | Tetragram for hardness, Coding terminal, CLI | Suite de quatre caractères pour illustrer la dureté (!?) | [fa](https://fontawesome.com/v5.15/icons/terminal?style=solid)
+| 📋 | `&#128203;` | 1f4cb | Clipboard, List, ToDo | Liste, Tâche | [fa](https://fontawesome.com/v5.15/icons/clipboard?style=solid), [fa](https://fontawesome.com/v5.15/icons/clipboard-list-check?style=solid), [fa](https://fontawesome.com/v5.15/icons/ballot-check?style=solid)
+| 🗑 | `&#128465;` | 1f5d1 | Wastebasket, Trash can, Garbage | Poubelle, Corbeille, Ordure | [fa](https://fontawesome.com/v5.15/icons/trash-alt?style=solid)
 
 ## UI Rating
 
