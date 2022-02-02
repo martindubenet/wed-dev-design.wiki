@@ -256,7 +256,7 @@ chsh -s /bin/zsh
 
 #### [Install Homebrew](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-1-install-homebrew-and-the-command-line-tools)
 
-> _If your own an **M1 ARM64 equipped workstations** you should consider [uninstallling Xcode from your computer](https://macpaw.com/how-to/uninstall-xcode-on-macos) BEFORE installing Homebrew. It seems to be the source of installation problems EVEN if the path of it’s location does not contains «white spaces»_.
+> _If your own an **M1 ARM64 equipped workstations** you should consider [properly **uninstallling Xcode** from your computer](https://macpaw.com/how-to/uninstall-xcode-on-macos) BEFORE installing Homebrew. It seems to be the source of installation problems EVEN if the path of it’s location does not contains «white spaces». Anyway the Homebrew installer includes the installation of missing «`Command Line Tools for Xcode`» in it’s script._
 
 Run the following command line (_as proposed on the official website:_ https://brew.sh)
 ```bash
