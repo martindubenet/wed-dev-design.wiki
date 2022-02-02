@@ -112,11 +112,13 @@ git merge CheckedOutBranch origin/OtherBranch
 
 ##### _Merge branch_ commit message!?
 
-The follwoing message is not a Git error message, it’s the editor as git uses your default editor.
+> ```
+> Please enter a commit message to explain why this merge is necessary,
+> especially if it merges an updated upstream into a topic branch.
+> ```
 
-1. You get this message in Terminal:
-   > `Please enter a commit message to explain why this merge is necessary,`<br>
-   > `especially if it merges an updated upstream into a topic branch.`
+The above message is **NOT a Git error** message, it’s the editor as git uses your default editor within the Terminal. To proceed simply follow these steps:
+
 1. Press <kbd>I</kbd> key (for _Insert_)
 1. Write your merge message
 1. Press <kbd>esc</kbd> key (_Escape_)
