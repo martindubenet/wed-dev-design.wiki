@@ -181,9 +181,9 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 
 ```css
 // Breakpoint values based on Bootstrap Grid
-@media screen (min-width: 320px) { … } // mobile phone first but including ALL other screen devices
-@media only screen and (max-width: 575px) { … } // mobile phone only (excluding giant phones in landscape orientation)
-@media screen (min-width: 576px) { … } // mobile tablets and others
+@media screen and (min-width: 320px) { … } // mobile phone first but including ALL other screen devices
+@media screen and (max-width: 575px) { … } // mobile phone only (excluding giant phones in landscape orientation)
+@media screen and (min-width: 576px) { … } // mobile tablets and others
 // 
 @media speech { … }
 @media screen { 
@@ -195,8 +195,13 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
     .media-print { display: block; }
 }
 ```
+
+The [optional keywords](https://www.w3schools.com/cssref/css3_pr_mediaquery.asp#midcontentadcontainer) used in media queries have an important meaning:
+* `@media … and …` : The and keyword combines a media feature with a media type or other media features.
+* `@media not …` : The not keyword inverts the meaning of an entire media query.
+* ~~`@media only …`~~ : It has no effect on modern browsers.
+
 * https://developer.mozilla.org/fr/docs/Web/CSS/@media
-* https://www.w3schools.com/cssref/css3_pr_mediaquery.asp
 * https://css-tricks.com/snippets/css/media-queries-for-standard-devices/
 * https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width/
 
