@@ -1,10 +1,16 @@
-## Dart (~libSass~)
-> _[LibSASS](https://sass-lang.com/blog/libsass-is-deprecated) is now depricated in favor of [Dart Sass](https://sass-lang.com/dart-sass).<br>Run [`npm i dart-sass --save-dev`](https://www.npmjs.com/package/dart-sass)_
+### Dart is the new ~~libSass~~
+> _[LibSASS](https://sass-lang.com/blog/libsass-is-deprecated) is now depricated in favor of [Dart Sass](https://sass-lang.com/sass).<br>Run [`npm i sass --save-dev`](https://www.npmjs.com/package/sass)_
 ```json
   "devDependencies": {
     "sass": "^1.42.1"
   },
 ```
+
+
+&nbsp;
+
+## Interpolation #{$}
+
 > _Since _Dart_ compiler is the standard [interpolation is required](https://sass-lang.com/documentation/breaking-changes/css-vars) for parsing Sass variables as CSS `var()`_
 ```sass
 :root {
@@ -12,7 +18,6 @@
   --value: #{$sass_var}; /* example.scss */
 }
 ```
-
 
 &nbsp;
 
