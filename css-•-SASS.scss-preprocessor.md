@@ -27,11 +27,11 @@ A common practice is to compile SASS and Javascript sources files « **`./src`**
 
 | Originals | Compiled |
 | :--- | :--- |
-| `/src/sass/`<br>`/src/javascript/` | `/dist/css/`<br>`/dist/js/` |
+| `/src/sass/`<br>`/src/javascript/main.js` | `/dist/css/`<br>`/dist/js/main.js` |
 
 ### Compile Sass via npm CLI
 
-Set npm «<kbd>./package.json</kbd>» to compile from/in the two common repositories.
+Set npm «<kbd>./package.json</kbd>» to compile from/to the two common repositories.
 ```js
 {
   "name": "theme",
