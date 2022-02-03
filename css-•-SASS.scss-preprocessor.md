@@ -21,7 +21,7 @@
 
 &nbsp;
 
-## Compiling Sass.scss
+## Compiling via Dart Sass
 
 A common practice is to compile SASS and Javascript sources files « **`./src`** » to a « **`./dist`** » repository.
 
@@ -29,7 +29,7 @@ A common practice is to compile SASS and Javascript sources files « **`./src`**
 | :--- | :--- |
 | `/src/sass/`<br>`/src/javascript/main.js` | `/dist/css/`<br>`/dist/js/main.js` |
 
-### Compile Sass via npm CLI
+### Setup Sass for npm CLI
 
 Set npm «<kbd>./package.json</kbd>» to compile from/to the two common repositories.
 ```js
