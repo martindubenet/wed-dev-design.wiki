@@ -161,7 +161,7 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 
 ### At root rule ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
-> _This rule causes everything within it to be interpolated at the root of the document instead of using the normal nesting. We can NOT nest multiple an `@at-rule [Reference](https://sass-lang.com/documentation/at-rules/at-root)_
+> _This rule causes everything within it to be interpolated at the root of the document instead of using the normal nesting. We can NOT nest multiple level of `@at-rule`. [Reference](https://sass-lang.com/documentation/at-rules/at-root)_
 
 ```scss
 /* scss */
