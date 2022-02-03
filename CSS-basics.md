@@ -212,6 +212,31 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 * https://cloud.google.com/speech-to-text/docs/best-practices
 * http://www.moreawesomeweb.com/demos/speech_translate.html
 
+### Background gradient _barberpole_ style
+
+> _[CSS-tricks.com](https://css-tricks.com/books/fundamental-css-tactics/striped-barberpole-animation/)_
+
+```sass
+.rectangle {
+  background-image: repeating-linear-gradient(
+    45deg,
+    Blue 0,
+    Blue 10px,
+    rgba(Gray, 15%) 10px,
+    rgba(Gray, 15%) 20px,
+    Red 20px,
+    Red 30px,
+  );
+  background-size: 200% 200%;
+  animation: rotatingBarberPole 10s linear infinite;
+}
+@keyframes rotatingBarberPole {
+  100% {
+    background-position: 100% 100%;
+  }
+}
+```
+
 ### Line breaks
 
 In HTML we rely on either the _white space character_ (`&nbsp;`) or `<br>` and/or `<pre>…</pre>` tags to control rendering of text requiring controled line breaks. But since _responsive design_ is a thing it is safer to rely on CSS to manage those special rendering requests within `@media{}` queries.
