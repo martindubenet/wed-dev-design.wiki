@@ -20,6 +20,18 @@
 
 &nbsp;
 
+## Color models editable via CSS
+
+1. [HWB](https://en.wikipedia.org/wiki/HWB_color_model) stands for « _Hue, Whiteness &amp; Blackness_ »,
+1. [HSL](https://en.wikipedia.org/wiki/HSL_and_HSV) stands for « _Hue, Saturation &amp; Lightness_ » also refered to as **HSV** (_Hue, Saturation &amp; Value_) or **HSB** (_Hue, Saturation &amp; Brightness_),
+1. [RGB](https://en.wikipedia.org/wiki/RGB_color_model) stands for « _Red, Green &amp; Blue_ ».
+
+> _The know **CMYK** (Cyan, Majenta, Yellow &amp; Black) model refers to ink colors required in [(four) color (printing) process](https://en.wikipedia.org/wiki/CMYK_color_model). This model is NOT compatible to screen devices there for irrelevant for CSS purposes._
+>
+> _Visit my «[Sass Colors](/martindubenet/wed-dev-design/wiki/css-%E2%80%A2-SASS.scss-preprocessor/_edit#colors)» documentation to know how to use **Sass native functions** to edit your color `$variables` via Sass `color.$parameters()`._
+
+
+
 ## Text inherit color
 
 This value takes the computed value of the property from its parent element. ([Dev.Moz.](https://developer.mozilla.org/en-US/docs/Web/CSS/inherit))
