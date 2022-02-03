@@ -51,21 +51,41 @@ Adding `!default` at the end of a Sass variable means that this variable is like
 Using this declaration is highly recommended as it is a counter part of using the `!important` declaration which generates many nightmares at maintenance and is bad for CSS reading performance.
 
 
+&nbsp;
+
+
+## [Colors](https://sass-lang.com/documentation/modules/color)
+
+* _Online sass color generator :_ http://scg.ar-ch.org/
+* _New since Dart Sass : https://sass-lang.com/documentation/modules/color_
+* « [_Using a Sass map for my colors_](https://www.kevinpowell.co/article/using-my-colors/) » by Kevin Powell [youtuber](https://www.youtube.com/kevinpowell)
+
+### Sass `color` parameters
+
+1. [`color.red()`](https://sass-lang.com/documentation/modules/color#red) : RGB,
+1. [`color.green()`](https://sass-lang.com/documentation/modules/color#green) : RGB,
+1. [`color.blue()`](https://sass-lang.com/documentation/modules/color#blue) : RGB,
+1. [`color.alpha()`](https://sass-lang.com/documentation/modules/color#alpha) : HSL,
+1. [`color.hue()`](https://sass-lang.com/documentation/modules/color#hue) : HWB,
+1. [`color.lightness()`](https://sass-lang.com/documentation/modules/color#lightness) : HSL,
+1. [`color.opacity()`](https://sass-lang.com/documentation/modules/color#alpha) : _transparency_,
+1. [`color.saturation()`](https://sass-lang.com/documentation/modules/color#saturation) : HSL,
+1. [`color.whiteness()`](https://sass-lang.com/documentation/modules/color#whiteness) : HWB,
+1. [`color.blackness()`](https://sass-lang.com/documentation/modules/color#blackness) : HWB,
+
+### Parameter usage
+
+* [`color.adjust($parameter: $amount)`](https://sass-lang.com/documentation/modules/color) allows us to increases or decreases one or more properties of `$color` by fixed amounts,
+* [`color.adjust($color, $hue: $degrees)`](https://sass-lang.com/documentation/modules/color#adjust-hue) now replace the previous ~~`adjust-hue($color, $degrees)`~~,
+* [`color.alpha($color, $opacity)` or `color.opacity($color, $alpha)`](https://sass-lang.com/documentation/modules/color#alpha),
+* [`color.blackness($color)`](https://sass-lang.com/documentation/modules/color#blackness),
+* [`color.$parameter($color)`](https://sass-lang.com/documentation/modules/color#blue) gives us the value of the **parameter** used in that `($color)`,
+
+
 
 &nbsp;
 
 ## Useful functions reminder
-
-### [Color functions](https://sass-lang.com/documentation/modules/color)
-
-| function | min | max | new color scale module |
-| --- | :---: | :---: | --- |
-| [Lighten](https://sass-lang.com/documentation/modules/color#lighten) | `lighten($pigment, 0%)` = same | `lighten($pigment, 100%)` = white | `color.scale($pigment, $lightness: 50%);` |
-| [Darken](https://sass-lang.com/documentation/modules/color#darken) | `darken($pigment, 0%)` = same | `darken($pigment, 100%)` = black | `color.scale($pigment, $lightness: -50%);` |
-| [Saturate](https://sass-lang.com/documentation/modules/color#saturate) | `saturate($pigment, 0%)` = same | `saturate($pigment, 100%)` = vivid | `color.scale($pigment, $saturation: 50%);` |
-| [Desaturate](https://sass-lang.com/documentation/modules/color#desaturate) | `desaturate($pigment, 0%)` = same | `desaturate($pigment, 100%)` = gray | `color.scale($pigment, $saturation: -50%);` |
-
-> _Online sass color generator :_ http://scg.ar-ch.org/
 
 ### [Math functions](https://sass-lang.com/documentation/modules/math)
 
