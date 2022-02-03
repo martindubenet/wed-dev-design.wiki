@@ -12,12 +12,11 @@
   --value: #{$sass_var}; /* example.scss */
 }
 ```
-----
 
-| preprocessor | prefix | mixin declaration | mixin usage |
-| :---: | :---: | :---: | :---: |
-| **sass** | `$` | `@mixin my-mixin(){…}` | `@includ my-mixin();` |
-| [less](/martindubenet/wed-dev/wiki/css-•-LESS-preprocessor) | `@` | `.my-mixin(){…}` | `@my-mixin();` |
+
+&nbsp;
+
+## Compiling Sass.scss
 
 A common practice is to compile SASS and Javascript sources files within a « **/dist** » repository.
 
@@ -25,7 +24,7 @@ A common practice is to compile SASS and Javascript sources files within a « **
 | :--- | :--- |
 | `/src/sass/`<br>`/src/javascript/` | `/dist/css/`<br>`/dist/js/` |
 
-## Migration tool
+### Migration tool
 
 https://sass-lang.com/documentation/cli/migrator
 
@@ -489,3 +488,12 @@ My stylesheet repositories :
   }
 }
 ```
+
+----
+
+## Scss VS Less
+
+| preprocessor | prefix | mixin declaration | mixin usage |
+| :---: | :---: | :---: | :---: |
+| **sass** | `$` | `@mixin my-mixin(){…}` | `@includ my-mixin();` |
+| [less](/martindubenet/wed-dev/wiki/css-•-LESS-preprocessor) | `@` | `.my-mixin(){…}` | `@my-mixin();` |
