@@ -216,14 +216,14 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 
 > _[CSS-tricks.com](https://css-tricks.com/books/fundamental-css-tactics/striped-barberpole-animation/)_
 
-```sass
+```css
 .rectangle {
   background-image: repeating-linear-gradient(
     45deg,
     Blue 0,
     Blue 10px,
-    rgba(Gray, 15%) 10px,
-    rgba(Gray, 15%) 20px,
+    rgba(30,30,30, 0.5) 10px,
+    rgba(30,30,30, 0.5) 20px,
     Red 20px,
     Red 30px,
   );
