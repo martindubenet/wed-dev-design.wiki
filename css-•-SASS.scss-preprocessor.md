@@ -23,11 +23,35 @@
 
 ## Compiling Sass.scss
 
-A common practice is to compile SASS and Javascript sources files within a « **/dist** » repository.
+A common practice is to compile SASS and Javascript sources files « **`./src`** » to a « **`./dist`** » repository.
 
 | Originals | Compiled |
 | :--- | :--- |
 | `/src/sass/`<br>`/src/javascript/` | `/dist/css/`<br>`/dist/js/` |
+
+### Compile Sass via npm CLI
+
+Set npm «<kbd>./package.json</kbd>» to compile from/in the two common repositories.
+```js
+{
+  "name": "theme",
+  "version": "1.0.1",
+  "description": "PROJECT_DESCRIPTION",
+  "author": "PROJECT_AUTHOR",
+  "license": "ISC",
+  "main": "assets/js/main.js",
+  "devDependencies": {
+    "sass": "^1.42.1"
+  },
+  "scripts": {
+    "watch": "sass src/sass:assets/css --embed-sources --style=compressed --quiet --watch",
+    "compile": "sass src/sass:assets/css --embed-sources --style=compressed"
+  },
+  "dependencies": {
+    "webp-converter": "^2.3.3"
+  }
+}
+```
 
 ### Migration tool
 
