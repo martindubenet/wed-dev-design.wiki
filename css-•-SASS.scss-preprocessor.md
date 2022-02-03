@@ -9,9 +9,11 @@
 
 &nbsp;
 
-## Interpolation #{$}
+## Sass to CSS variables
 
-> _Since _Dart_ compiler is the standard [interpolation is required](https://sass-lang.com/documentation/breaking-changes/css-vars) for parsing Sass variables as CSS `var()`_
+#### Interpolation #{$}
+
+Since _Dart_ compiler is the standard `#{$}` [interpolation is required](https://sass-lang.com/documentation/breaking-changes/css-vars) for parsing Sass variables as CSS `var()`.
 
 ```scss
 # variable
