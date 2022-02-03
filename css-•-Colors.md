@@ -20,17 +20,6 @@
 
 &nbsp;
 
-## Color models editable via CSS
-
-1. [HWB](https://en.wikipedia.org/wiki/HWB_color_model) stands for « _Hue, Whiteness &amp; Blackness_ »,
-1. [HSL](https://en.wikipedia.org/wiki/HSL_and_HSV) stands for « _Hue, Saturation &amp; Lightness_ » also refered to as **HSV** (_Hue, Saturation &amp; Value_) or **HSB** (_Hue, Saturation &amp; Brightness_),
-1. [RGB](https://en.wikipedia.org/wiki/RGB_color_model) stands for « _Red, Green &amp; Blue_ ».
-
-> _The know **CMYK** (Cyan, Majenta, Yellow &amp; Black) model refers to ink colors required in [(four) color (printing) process](https://en.wikipedia.org/wiki/CMYK_color_model). This model is NOT compatible to screen devices there for irrelevant for CSS purposes._
->
-> _Visit my «[Sass Colors](/martindubenet/wed-dev-design/wiki/css-%E2%80%A2-SASS.scss-preprocessor/_edit#colors)» documentation to know how to use **Sass native functions** to edit your color `$variables` via Sass `color.$parameters()`._
-
-
 
 ## Text inherit color
 
@@ -42,11 +31,24 @@ This value takes the computed value of the property from its parent element. ([D
 }
 ```
 
-## HSL Colors
+&nbsp;
+
+## Color models editable via CSS
+
+1. [HWB](https://en.wikipedia.org/wiki/HWB_color_model) stands for « _Hue, Whiteness &amp; Blackness_ »,
+1. [HSL](https://en.wikipedia.org/wiki/HSL_and_HSV) stands for « _Hue, Saturation &amp; Lightness_ » also refered to as **HSV** (_Hue, Saturation &amp; Value_) or **HSB** (_Hue, Saturation &amp; Brightness_),
+1. [RGB](https://en.wikipedia.org/wiki/RGB_color_model) stands for « _Red, Green &amp; Blue_ ».
+
+> _The know **CMYK** (Cyan, Majenta, Yellow &amp; Black) model refers to ink colors required in [(four) color (printing) process](https://en.wikipedia.org/wiki/CMYK_color_model). This model is NOT compatible to screen devices there for irrelevant for CSS purposes._
+>
+> _Visit my «[Sass Colors](/martindubenet/wed-dev-design/wiki/css-%E2%80%A2-SASS.scss-preprocessor/_edit#colors)» documentation to know how to use **Sass native functions** to edit your color `$variables` via Sass `color.$parameters()`._
+
+
+### HSL model
 
 ![Color wheel](https://i.imgur.com/Yr6yoXU.png)
 
-### HSL relative lightness color variable : [_Comming but not yet_](https://www.w3.org/standards/history/css-color-5)
+#### HSL relative lightness color variable : [_Comming but not yet_](https://www.w3.org/standards/history/css-color-5)
 
 > _A recent W3C introduced in **CSS COLOR 5** the [_relative color syntax_](https://www.w3.org/TR/css-color-5/#relative-colors) where you can convert a declared var color to [**HSL** format](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl()) then use `calc()` to adjust the lightness. All this within a basic CSS file (no Sass `lighten()` required)._ [Source](https://stackoverflow.com/questions/55329996/how-to-create-color-shades-using-css-variables-similar-to-darken-of-sass#answer-55330103)
 >
