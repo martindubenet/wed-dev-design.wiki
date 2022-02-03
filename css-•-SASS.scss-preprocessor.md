@@ -12,11 +12,22 @@
 ## Interpolation #{$}
 
 > _Since _Dart_ compiler is the standard [interpolation is required](https://sass-lang.com/documentation/breaking-changes/css-vars) for parsing Sass variables as CSS `var()`_
-```sass
+
+```scss
+# variable
+$sass_var: #FEFEFE;
+
+# map
+$array-name: (
+  "array-value0": #FEFEFE,
+  "array-value1": #EEE,
+  "array-value2": #FFF,
+);
+
 :root {
   --value: #FEFEFE;      /* example.css */
   --value: #{$sass_var}; /* example.scss */
-  --value: map-get($array-name, $array-value)
+  --value: map-get($array-name, $array-value0);
 }
 ```
 
@@ -63,7 +74,7 @@ https://sass-lang.com/documentation/cli/migrator
 
 ### Importing via new module
 
-```sass
+```scss
 @use '_variables.scss';
 @use 'buttons' as *; // the star removes any namespace
 @use 'forms' as f;
@@ -153,7 +164,7 @@ How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SAS
 
 ### How does it translate in SASS.scss
 
-```sass
+```scss
 .main-style {
     color: gray;
     //
@@ -175,7 +186,7 @@ How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SAS
 
 ## To parse a [quoted string](https://sass-lang.com/documentation/interpolation#quoted-strings)
 
-```sass
+```scss
 $img-path-to-assets: '../img';
 background-image: url(#{$img-path-to-assets}/logo.png)
 ```
@@ -208,7 +219,7 @@ background-image: url(#{$img-path-to-assets}/logo.png)
 
 This loop is to assign any color from Bootstrap Theme to a custom call
 
-```sass
+```scss
 @each $themeColor, $value in $theme-colors {
     .link-hover--#{$themeColor} {
         @include hover-focus(){
@@ -226,7 +237,7 @@ This is useful to replicate a common macro style accros many contexts without du
 
 > _Useful for extending Bootstrap class (ex.: `.sr-only`) within your own projet stylesheets._
 
-```sass
+```scss
 .common-style {
     font-weight: bold;
     color: white;
@@ -242,7 +253,7 @@ This is useful to replicate a common macro style accros many contexts without du
 
 ### Animated transition
 
-```sass
+```scss
 @mixin anim($speed:0.3, $toWhat:all, $animStyle:ease) {
     $speed_s: $speed + s; //string interpolation as seconds
     //
@@ -252,7 +263,7 @@ This is useful to replicate a common macro style accros many contexts without du
 
 ### Animations
 
-```sass
+```scss
 @mixin anim_opacity( $speed:1, $keyFrameName:blink, $animStyle:infinite ) {
     $speed_s: $speed + s;
     //
@@ -263,7 +274,7 @@ This is useful to replicate a common macro style accros many contexts without du
     animation: $keyFrameName $speed_s $animStyle;
 }
 ```
-```sass
+```scss
 @mixin anim_rotate90($speed:1, $keyFrameName:spin, $animStyle:infinite) {
     $speed_s: $speed + s;
     //
@@ -277,7 +288,7 @@ This is useful to replicate a common macro style accros many contexts without du
 
 ### Background size with vendor prefix
 
-```sass
+```scss
 @mixin bg-size ($value: 100%) {
     -webkit-background-size: $value;
     -moz-background-size: $value;
@@ -288,7 +299,7 @@ This is useful to replicate a common macro style accros many contexts without du
 
 ### CSS arrows
 
-```sass
+```scss
 @mixin arrow-setup ($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
     display: inline-block;
     width: $size;
@@ -317,7 +328,7 @@ This is useful to replicate a common macro style accros many contexts without du
 
 ### Background « Barber style » stripped gradient
 
-```sass
+```scss
 @mixin backgroundStriped ($color1: transparent, $color2: rgba(255, 255, 255, 0.25)) {
     background-image: repeating-linear-gradient(-45deg, $color1 0rem, $color1 1.5rem, $color2 1.5rem, $color2 3rem);
 }
@@ -325,7 +336,7 @@ This is useful to replicate a common macro style accros many contexts without du
 
 ### Dimensions shorthand
 
-```sass
+```scss
 @mixin dimensions ($width: 1px, $height: 1px ) {
     width: $width;
     height: $height;
@@ -336,7 +347,7 @@ This is useful to replicate a common macro style accros many contexts without du
 
 Original post : [« _SASS function loop for headings h1, h2, h3, h4, h5, h6_ » by Alex](https://guwii.com/bytes/sass-function-loop-headings-h1h2h3h4h5h6/)
 
-```sass
+```scss
 @function headingTags ($from: 1, $to: 6) {
     @if $from == $to {
         @return 'h#{$from}';
@@ -348,7 +359,7 @@ Original post : [« _SASS function loop for headings h1, h2, h3, h4, h5, h6_ » 
 ```
 
 Usage
-```sass
+```scss
 #{headings(1,6)} {
     color: white;
 }
@@ -360,7 +371,7 @@ Clean fallback (not a hack) for IE (previous to Edge) browsers
 
 Kendo script adds a class to identify the browsers on the html tag : `<html class="k-ie k-ie11">`. This mixins rely on that browser detection script.
 
-```sass
+```scss
 @mixin cssVar_ie_fallback($css_property, $default_value, $ie_value: $default_value) {
     #{$css_property}: $default_value;
     html.k-ie & {
@@ -371,7 +382,7 @@ Kendo script adds a class to identify the browsers on the html tag : `<html clas
 
 ### Responsive media queries
 
-```sass
+```scss
 /**
  * Responsive media queries
  * `@include responsive_media(min-width, 1200px, false)`
@@ -395,7 +406,7 @@ Style input's placeholders to make it look different when not filled. Expending 
 
 > Author: www.stackoverflow.com/questions/20773665/fail-to-change-placeholder-color-with-bootstrap-3
 
-```sass
+```scss
 @mixin placeholder_fontStyleColor ($style: normal, $color: #ccc) {
     // Old Safari and Chrome
     &::-webkit-input-placeholder {
@@ -432,7 +443,7 @@ Style input's placeholders to make it look different when not filled. Expending 
 * Default ratio is 16:9 but can be set to whatever required.
 * Requirement: Can only contain ONE of either <img>, <iframe>, <object> or <video> tags and nothing else.
 
-```sass
+```scss
 @mixin fixedRatio_toChild ( $ratioX: 16, $ratioY: 9, $framePadding: 0 ) {
     position: relative;
     display: flex;
@@ -478,7 +489,7 @@ Style input's placeholders to make it look different when not filled. Expending 
 
 Use Text Shadow as wrapping border around text
 
-```sass
+```scss
 @mixin textShadow_asBorder ($borderCorlor: black ) {
     text-shadow: -1px -1px 0 $borderCorlor, 1px -1px 0 $borderCorlor, -1px 1px 0 $borderCorlor, 1px 1px 0 $borderCorlor;
 }
