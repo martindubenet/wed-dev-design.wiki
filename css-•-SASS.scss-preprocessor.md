@@ -491,7 +491,9 @@ My stylesheet repositories :
 
 ----
 
-## Scss VS Less
+### Scss VS Less
+
+> _**LessCss** is kind of depricated since CSS variables are supported by major browsers._
 
 | preprocessor | prefix | mixin declaration | mixin usage |
 | :---: | :---: | :---: | :---: |
