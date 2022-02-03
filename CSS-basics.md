@@ -201,9 +201,11 @@ The [optional keywords](https://www.w3schools.com/cssref/css3_pr_mediaquery.asp#
 * `@media not …` : The not keyword inverts the meaning of an entire media query.
 * ~~`@media only …`~~ : It has no effect on modern browsers.
 
-* https://developer.mozilla.org/fr/docs/Web/CSS/@media
-* https://css-tricks.com/snippets/css/media-queries-for-standard-devices/
-* https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width/
+References:
+1. « [_Media queries for standard devices_](https://css-tricks.com/snippets/css/media-queries-for-standard-devices/) » on CSS-tricks,
+1. More from [MDN about @media](https://developer.mozilla.org/fr/docs/Web/CSS/@media),
+1. « [_Media Queries Demystified: CSS Min-Width and Max-Width_](https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width/) » on EmailOnAcid.com.
+
 
 #### Media Speech
 
