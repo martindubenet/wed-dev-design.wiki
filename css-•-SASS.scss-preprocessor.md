@@ -321,12 +321,11 @@ This is useful to replicate a common macro style accros many contexts without du
     border-width: 0 $borderWidth $borderWidth 0;
     transform: rotate($rotation);
 }
-//
-.icon {
 // <i.icon-arrow-to-right>,
 // <i.icon-arrow-to-left>
-&-arrow-to {
-    &-right {
+.icon {
+    &-arrow-to {
+        &-right {
             @include arrow-setup(5px, 2px);
             margin-left: 0.75rem;
         }
