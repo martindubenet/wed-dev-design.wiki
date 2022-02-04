@@ -31,7 +31,7 @@ $array-name: (
 :root {
   --value: #FEFEFE;      /* example.css */
   --value: #{$sass_var}; /* example.scss */
-  --value: map-get($array-name, $array-value0);
+  --value: map-get($array-name, array-value0);
 }
 ```
 
