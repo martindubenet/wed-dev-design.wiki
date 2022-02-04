@@ -33,6 +33,7 @@ $array-name: (
   @each $arrayKey, $arrayValue in $array-name {
     --cssVar-#{$arrayKey}: #{$arrayValue};
   }
+  --cssVar: map-get($array-name, "array-key0");
   --cssVar: #{$sass_var};
   --cssVar: #FEFEFE;
 }
