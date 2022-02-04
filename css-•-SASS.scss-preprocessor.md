@@ -15,6 +15,8 @@
 
 Since _Dart_ compiler is the standard `#{$}` [interpolation is required](https://sass-lang.com/documentation/breaking-changes/css-vars) for parsing Sass variables as CSS `var()`.
 
+Read this post about «[_CSS4 Variables with Fallbacks Using Sass_](https://codepen.io/jakealbaugh/post/css4-variables-with-fallbacks-using-sass)» from [Jake Albaugh](https://twitter.com/jake_albaugh) to understand how to interpolate Sass variables within `:@root{}` CSS variables.
+
 ```scss
 # variable
 $sass_var: #FEFEFE;
