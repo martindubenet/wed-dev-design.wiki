@@ -18,20 +18,27 @@ Since _Dart_ compiler is the standard `#{$}` [interpolation is required](https:/
 Read this post about «[_CSS4 Variables with Fallbacks Using Sass_](https://codepen.io/jakealbaugh/post/css4-variables-with-fallbacks-using-sass)» from [Jake Albaugh](https://twitter.com/jake_albaugh) to understand how to interpolate Sass variables within `:@root{}` CSS variables.
 
 ```scss
-# variable
+# Sass variable
 $sass_var: #FEFEFE;
 
-# map
+# Sass map
 $array-name: (
-  "array-value0": #FEFEFE,
-  "array-value1": #EEE,
-  "array-value2": #FFF,
+  "array-key0": #FEFEFE,
+  "array-key1": #EEE,
+  "array-key2": #FFF,
 );
 
 :root {
-  --value: #FEFEFE;      /* example.css */
-  --value: #{$sass_var}; /* example.scss */
-  --value: map-get($array-name, array-value0);
+  --cssVar: #FEFEFE;      /* CSS: var(--cssVar) */
+  --cssVar: #{$sass_var}; /* Sass var */
+  @each $arrayKey, $arrayValue in $array-name {
+    --cssVar-#{$arrayKey}: #{$arrayValue};
+  }
+}
+
+# CSS Style
+.selector{
+  .color: var(--varCss);
 }
 ```
 
