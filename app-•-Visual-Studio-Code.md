@@ -135,9 +135,7 @@ From top menu bar: File > Preferences > Settings
 }
 ```
 
-#### Set _Git Bash_ your default Terminal shell profile
-
-> _Only on **Windows the default profile is PowerShell**. On macOS the default is **Bash**  `$SHELL`._
+#### Set your Terminal shell profile
 
 ![Set Default Terminal Profile - dropdowm menu](https://i.imgur.com/QgJzNMS.png)
 
@@ -145,6 +143,20 @@ From top menu bar: File > Preferences > Settings
 1. Click the **`+` dropdown**,
 1. Choose **Select Default Profile**.
 
+> _Only on Windows the default profile is **PowerShell**. On macOS the default used to be **Bash** now is **Zsh**._
+
+1. Know what shell is active in your Terminal
+   ```
+   echo $SHELL
+   ```
+1. Toggle your shell
+   ```
+   # Switch to Bash
+   chsh -s /bin/bash
+
+   # Switch to Zsh
+   chsh -s /bin/zsh
+   ```
 
 
 &nbsp;
