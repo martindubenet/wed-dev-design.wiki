@@ -121,11 +121,12 @@ References:
 
 ### Backgrounds
 
-#### Background for parallax
+#### Full page background
+This is a pure CSS recepy to get a parallax effect, where you scroll content over a fixed image.
 ```scss
-{
-  background-attachment: fixed;
-  // or
+* {
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
   background-attachment: scroll;
 }
 ```
