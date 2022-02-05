@@ -40,99 +40,12 @@ Utility classes (sometimes referred to as «_helper classes_») help you work wi
 
 
 
-<p>&nbsp;</p>
 
-## Useful links
-
-### Colors
-
-1. HTML colors by name : https://www.w3schools.com/colors/colors_names.asp
-1. Webapp to **compare** HEX colors : https://www.colortools.net/color_compare_colors.html
-1. Webapp to **convert** RGB -vs- HEX color values : https://rgbcolorcode.com/color/converter/
-1. Webapp to **generate variations** using SASS color function : http://scg.ar-ch.org/
-
-### Posts that address interesting CSS issues
-
-| css properties | url |
-| --- | --- |
-| @media | https://css-tricks.com/snippets/css/media-queries-for-standard-devices/ |
-| accesskey | https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements |
-| flexbox | https://css-tricks.com/snippets/css/a-guide-to-flexbox/ |
-| overflow-x, overflow-y | https://css-tricks.com/popping-hidden-overflow/ |
-
-
-
-<p>&nbsp;</p>
+&nbsp;
 
 ## Stuff I keep forgetting
 
-### Font shorthand
 
-`font-size` and `font-family` are the minimum requirement for the shorthand to work, otherwise it'll just be a syntax error and do nothing.
-
-```css
-* {
-    font:  font-style  font-variant  font-weight  font-size/line-height  font-family;
-}
-```
-
-#### Upper case
-
-```css
-text-transform: uppercase;
-text-transform: lowercase;
-text-transform: capitalize;
-text-transform: none;
-```
-
-### Flex display
-
-> CSS-Tricks [_Complete Guide to Flexbox_](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) is a must read.
-
-* [_Flex cheatsheet_](https://yoksel.github.io/flex-cheatsheet/) from yoksel.github.
-
-| Term | Description |
-| :--- | :---
-| The flow of items VS containers | **_Main_ = Horizontal** (X) axis, left (`main-start`) to right (`main-end`),<br>**_Cross_ = Vertical** (Y) axis, top (`cross-start`) to bottom (`cross-end`).<br>[Via as diagram](https://css-tricks.com/wp-content/uploads/2018/11/00-basic-terminology.svg).
-| `display: flex;` | Required on parent container
-| `justify-content: center;` | Aligns on the **main (X)** axis, just like `text-align:center`.
-| `align-items: stretch;` | Force to fill the available height on the **cross (Y)** axis.
-| `align-self: flex-end;` | Sets a specific item to an distinct position at the bottom where the others are somewhere else.
-
-Small utility class
-```css
-.d-flex-center-center {
-    display: flex;
-    align-items: center;
-    text-align: center;
-}
-```
-
-### Grids
-
-> CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/complete-guide-grid/) is an other must read for this subject. Also they have an [introduction to `fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) that is pretty useful for creating grids via _grid_ property.
-
-```css
-.display-grid {
-    display: grid;
-    grid-row-gap: 1rem;
-    grid-column-gap: 1rem;
-    grid-template-columns: [title] 50% [definition] 50%;
-    /* Responsive for above phone size (optional) */
-    @media (min-width: 480px) {
-        grid-template-columns: [title] 30rem [definition] auto;
-    }
-}
-/* reset margins of dt and dd */
-dl.display-grig dt+dd, dl.display-grig dd+dt { margin-top:0; }
-dl.display-grig dd { margin-bottom:0; margin-left:0; }
-```
-```html
-<dl class="display-grid">
-    <dt>Label</dt>
-    <dd>Value</dd>
-</dl>
-```
 
 ### Accesskey attribute layout
 
@@ -206,22 +119,21 @@ References:
 1. More from [MDN about @media](https://developer.mozilla.org/fr/docs/Web/CSS/@media),
 1. « [_Media Queries Demystified: CSS Min-Width and Max-Width_](https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width/) » on EmailOnAcid.com.
 
+### Backgrounds
 
-#### Media Speech
+#### Background for parallax
+```scss
+{
+  background-attachment: fixed;
+  // or
+  background-attachment: scroll;
+}
+```
 
-1. [Web Speech API Specification](https://w3c.github.io/speech-api/speechapi.html)
-2. [The SpeechRecognition Interface](https://w3c.github.io/speech-api/speechapi.html#speechreco-section)
-3. [The SpeechSynthesis Interface](https://w3c.github.io/speech-api/speechapi.html#tts-section)
-4. [Voice Driven Web Apps: Introduction to the Web Speech API](https://developers.google.com/web/updates/2013/01/Voice-Driven-Web-Apps-Introduction-to-the-Web-Speech-API)
 
-* https://css-tricks.com/lets-talk-speech-css/
-* https://developers.google.com/web/updates/2014/01/Web-apps-that-talk-Introduction-to-the-Speech-Synthesis-API
-* https://cloud.google.com/speech-to-text/docs/best-practices
-* http://www.moreawesomeweb.com/demos/speech_translate.html
+#### Background gradient _barberpole_ style
 
-### Background gradient _barberpole_ style
-
-> _[CSS-tricks.com](https://css-tricks.com/books/fundamental-css-tactics/striped-barberpole-animation/)_
+> _[CSS-tricks.com](https://css-tricks.com/books/fundamental-css-tactics/striped-barberpole-animation/)
 
 ```css
 .rectangle {
@@ -243,6 +155,88 @@ References:
   }
 }
 ```
+
+
+### Font shorthand
+
+`font-size` and `font-family` are the minimum requirement for the shorthand to work, otherwise it'll just be a syntax error and do nothing.
+
+```css
+* {
+    font:  font-style  font-variant  font-weight  font-size/line-height  font-family;
+}
+```
+
+#### Upper case
+
+```css
+text-transform: uppercase;
+text-transform: lowercase;
+text-transform: capitalize;
+text-transform: none;
+```
+
+### Flex display
+
+> CSS-Tricks [_Complete Guide to Flexbox_](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) is a must read.
+
+* [_Flex cheatsheet_](https://yoksel.github.io/flex-cheatsheet/) from yoksel.github.
+
+| Term | Description |
+| :--- | :---
+| The flow of items VS containers | **_Main_ = Horizontal** (X) axis, left (`main-start`) to right (`main-end`),<br>**_Cross_ = Vertical** (Y) axis, top (`cross-start`) to bottom (`cross-end`).<br>[Via as diagram](https://css-tricks.com/wp-content/uploads/2018/11/00-basic-terminology.svg).
+| `display: flex;` | Required on parent container
+| `justify-content: center;` | Aligns on the **main (X)** axis, just like `text-align:center`.
+| `align-items: stretch;` | Force to fill the available height on the **cross (Y)** axis.
+| `align-self: flex-end;` | Sets a specific item to an distinct position at the bottom where the others are somewhere else.
+
+Small utility class
+```css
+.d-flex-center-center {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+```
+
+### Grids
+
+> CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/complete-guide-grid/) is an other must read for this subject. Also they have an [introduction to `fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) that is pretty useful for creating grids via _grid_ property.
+
+```css
+.display-grid {
+    display: grid;
+    grid-row-gap: 1rem;
+    grid-column-gap: 1rem;
+    grid-template-columns: [title] 50% [definition] 50%;
+    /* Responsive for above phone size (optional) */
+    @media (min-width: 480px) {
+        grid-template-columns: [title] 30rem [definition] auto;
+    }
+}
+/* reset margins of dt and dd */
+dl.display-grig dt+dd, dl.display-grig dd+dt { margin-top:0; }
+dl.display-grig dd { margin-bottom:0; margin-left:0; }
+```
+```html
+<dl class="display-grid">
+    <dt>Label</dt>
+    <dd>Value</dd>
+</dl>
+```
+
+#### Media Speech
+
+1. [Web Speech API Specification](https://w3c.github.io/speech-api/speechapi.html)
+2. [The SpeechRecognition Interface](https://w3c.github.io/speech-api/speechapi.html#speechreco-section)
+3. [The SpeechSynthesis Interface](https://w3c.github.io/speech-api/speechapi.html#tts-section)
+4. [Voice Driven Web Apps: Introduction to the Web Speech API](https://developers.google.com/web/updates/2013/01/Voice-Driven-Web-Apps-Introduction-to-the-Web-Speech-API)
+
+* https://css-tricks.com/lets-talk-speech-css/
+* https://developers.google.com/web/updates/2014/01/Web-apps-that-talk-Introduction-to-the-Speech-Synthesis-API
+* https://cloud.google.com/speech-to-text/docs/best-practices
+* http://www.moreawesomeweb.com/demos/speech_translate.html
+
 
 ### Line breaks
 
@@ -292,7 +286,7 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 
 French and Spanish commonly use a different set opening/closing character for quotation marks: ` «&nbsp; `…` &nbsp;» ` instead of ` “ `…` ” `.
 
-```sass
+```scss
 q {
 	&:before {
 		content: '\201c';
@@ -340,7 +334,7 @@ writing-mode: initial;
 
 * https://css-tricks.com/the-shapes-of-css/
 
-```sass
+```scss
 // var
 $cssTriangleDimension: 100px;
 
@@ -388,7 +382,7 @@ $cssTriangleDimension: 100px;
 
 ### Remove glowing on clicked controls in Chrome and Webkit ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
-```sass
+```scss
 a,
 button {
     &:focus {
@@ -415,3 +409,24 @@ svg.icon { background-color: transparent; }
 svg.icon path { fill: Red; }
 svg.icon .any { fill: transparent; }
 ```
+
+&nbsp;
+
+## Useful links
+
+### Colors
+
+1. HTML colors by name : https://www.w3schools.com/colors/colors_names.asp
+1. Webapp to **compare** HEX colors : https://www.colortools.net/color_compare_colors.html
+1. Webapp to **convert** RGB -vs- HEX color values : https://rgbcolorcode.com/color/converter/
+1. Webapp to **generate variations** using SASS color function : http://scg.ar-ch.org/
+
+### Posts that address interesting CSS issues
+
+| css properties | url |
+| --- | --- |
+| @media | https://css-tricks.com/snippets/css/media-queries-for-standard-devices/ |
+| accesskey | https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements |
+| flexbox | https://css-tricks.com/snippets/css/a-guide-to-flexbox/ |
+| overflow-x, overflow-y | https://css-tricks.com/popping-hidden-overflow/ |
+
