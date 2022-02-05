@@ -43,7 +43,7 @@ Utility classes (sometimes referred to as «_helper classes_») help you work wi
 
 &nbsp;
 
-## Stuff I keep forgetting
+## _Aide mémoire_
 
 
 
