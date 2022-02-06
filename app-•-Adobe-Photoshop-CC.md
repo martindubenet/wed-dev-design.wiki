@@ -1,3 +1,5 @@
+Looking for menu top tools? [Watch this tutorial}(https://www.youtube.com/watch?v=JOJe5bCmGGQ)
+----
 ## Hidden shortcuts
 
 | Windows | macOS | Action
