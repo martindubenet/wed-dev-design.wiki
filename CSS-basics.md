@@ -158,6 +158,17 @@ This is a pure CSS recepy to get a parallax effect, where you scroll content ove
 }
 ```
 
+### Disable a Click Event
+
+The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to pointer events
+
+```css
+.disabled,
+*[disabled] {
+    pointer-events: none;
+    cursor: auto;
+}
+```
 
 ### Font shorthand
 
@@ -227,26 +238,6 @@ dl.display-grig dd { margin-bottom:0; margin-left:0; }
 </dl>
 ```
 
-
-### Responsive aspect ratio
-
-Bootstrap with their [_Ratio_ helper](https://getbootstrap.com/docs/5.0/helpers/ratio/) propose the best solution to apply an image-ratio (without JavaScript) on a container that change height according to viewport width (responsive)
-
-```html
-<div class="ratio ratio-16x9"><img /></div>
-```
-```css
-:root {
-  .ratio-16x9: --bs-aspect-ratio: calc(9 / 16 * 100%);
-}
-.ratio::before {
-    display: block;
-    padding-top: var(--bs-aspect-ratio);
-    content: "";
-}
-```
-
-
 #### Media Speech
 
 1. [Web Speech API Specification](https://w3c.github.io/speech-api/speechapi.html)
@@ -288,16 +279,21 @@ To generate a `<br>` effect within a `content` string you need :
 ```
 
 
+### Responsive aspect ratio
 
-### Disable a Click Event
+Bootstrap with their [_Ratio_ helper](https://getbootstrap.com/docs/5.0/helpers/ratio/) propose the best solution to apply an image-ratio (without JavaScript) on a container that change height according to viewport width (responsive)
 
-The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to pointer events
-
+```html
+<div class="ratio ratio-16x9"><img /></div>
+```
 ```css
-.disabled,
-*[disabled] {
-    pointer-events: none;
-    cursor: auto;
+:root {
+  .ratio-16x9: --bs-aspect-ratio: calc(9 / 16 * 100%);
+}
+.ratio::before {
+    display: block;
+    padding-top: var(--bs-aspect-ratio);
+    content: "";
 }
 ```
 
