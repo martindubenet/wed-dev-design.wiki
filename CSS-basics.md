@@ -158,9 +158,9 @@ This is a pure CSS recepy to get a parallax effect, where you scroll content ove
 }
 ```
 
-### Disable a Click Event
+### Click event disabled
 
-The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to pointer events
+The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to a clicking events. It is a pure CSS solution to disables links on CTA and more without requiring JavaScript.
 
 ```css
 .disabled,
