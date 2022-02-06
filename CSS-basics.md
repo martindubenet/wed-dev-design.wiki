@@ -227,6 +227,26 @@ dl.display-grig dd { margin-bottom:0; margin-left:0; }
 </dl>
 ```
 
+
+### Responsive aspect ratio
+
+Bootstrap with their [_Ratio_ helper](https://getbootstrap.com/docs/5.0/helpers/ratio/) propose the best solution to apply an image-ratio (without JavaScript) on a container that change height according to viewport width (responsive)
+
+```html
+<div class="ratio ratio-16x9"><img /></div>
+```
+```css
+:root {
+  .ratio-16x9: --bs-aspect-ratio: calc(9 / 16 * 100%);
+}
+.ratio::before {
+    display: block;
+    padding-top: var(--bs-aspect-ratio);
+    content: "";
+}
+```
+
+
 #### Media Speech
 
 1. [Web Speech API Specification](https://w3c.github.io/speech-api/speechapi.html)
