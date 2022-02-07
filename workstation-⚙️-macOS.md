@@ -4,33 +4,33 @@
 ### [Fast shortcuts](https://support.apple.com/en-us/HT201236)
 
 1. **Spot light**
-   * <kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd> : Search on macOS.
+   * <kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Search on macOS.
 1. **Color picker**
-   1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>C</kbd> : Copy color values as text. _More about **Digital Color Meter** native app is available on [support.apple.com](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
+   1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>C</kbd> : Copy color values as text. _More about **Digital Color Meter** native app is available on [support.apple.com](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
 1. **Text inputs**
    * _Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar) using one of those two options:<br>(request to [enable shortcut](#peripherals) in Keyboard settings)_
       * ⮕ <kbd>fn</kbd> when NOT within a text editor,
       * If within a text editor ⮕ <kbd>⌃Ctrl</kbd>+<kbd>⌥ Option</kbd>+<kbd>Spacebar</kbd>
-   * Emoticons 🎭👉 <kbd>⌃Ctrl</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd>
+   * Emoticons 🎭👉 <kbd>⌃Ctrl</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd>
 1. **Toggle view**
    * ⮕ <kbd>F11</kbd> : Toggle from the actual view to **Desktop** and back.
-   * <kbd>⌘ Cmd</kbd>+<kbd>Tab</kbd> : Navigate through open apps.
-   * <kbd>⌘ Cmd</kbd>+<kbd>h</kbd> : Hide the active window.
+   * <kbd>⌘Command</kbd>+<kbd>↦Tab</kbd> : Navigate through open apps.
+   * <kbd>⌘Command</kbd>+<kbd>h</kbd> : Hide the active window.
 1. **Finder**
-   * <kbd>⌥ Option</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd> : Opens the Search within Finder window.
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
+   * <kbd>⌥ Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens the Search within Finder window.
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
 1. **Notifications**
    * Click on the date and time to toggle the _Notifications_ window.
    * Scroll down the _Notifications_ window and click on Edit Widgets to customize the view to your needs.
 1. **Mail**
    * [Annotate email attachments](https://support.apple.com/en-ca/guide/mail/mlhl98889a61/mac).
 1. **Screenshot on Mac**
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>3</kbd> : Captures the entire screen.
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>4</kbd> : Captures a portion of the screen.
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>4</kbd>+<kbd>Spacebar</kbd> : Captures the active window (or menu).
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>5</kbd> : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>6</kbd> : Captures the MacBook Pro _Touch Bar_.
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>3</kbd> : Captures the entire screen.
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd> : Captures a portion of the screen.
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd>+<kbd>Spacebar</kbd> : Captures the active window (or menu).
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>5</kbd> : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>6</kbd> : Captures the MacBook Pro _Touch Bar_.
 
 > _By default the screenshuts are saved within_ `~/Documents/Screenshots/` _as_ `Screen Shot YYYY-MM-DD at HH.MM.SEC.png`. _[How to change where screenshots are saved on macOS](https://www.macrumors.com/how-to/change-screenshots-folder/)_
 
@@ -201,7 +201,7 @@ cd /Volumes/usbT7r/Projects/www/
 
 ### Safari ➥ Preferences
 
-> _Toggle the « (hover) Status Bar » : Safari App ➥ View ➥ Show/Hide **Status Bar**_ <kbd>⌘ Cmd</kbd>+<kbd>/</kbd>
+> _Toggle the « (hover) Status Bar » : Safari App ➥ View ➥ Show/Hide **Status Bar**_ <kbd>⌘Command</kbd>+<kbd>/</kbd>
 
 1. Make the entire URL visible within the _Address Bar_ :<br>&nbsp;&nbsp;Safari  Preferences ➥ Advanced ➥ **Smart Search Field :** <kbd>Check</kbd>`✅ Show full website address`.
 1. Show access tools for developing websites :<br>&nbsp;&nbsp;Safari  Preferences ➥ **Advanced :** <kbd>Check</kbd>`✅ Show Develop menu in menu bar`.
