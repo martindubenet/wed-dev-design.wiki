@@ -10,11 +10,11 @@
    1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>C</kbd> : Copy color values as text. _More about **Digital Color Meter** native app is available on [support.apple.com](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
 1. **Text inputs**
    * _Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar) using one of those two options:<br>(request to [enable shortcut](#peripherals) in Keyboard settings)_
-      * ⮕ <kbd>fn</kbd> when NOT within a text editor,
+      * <kbd>fn⬆</kbd> (_when NOT within a text editor_),
       * If within a text editor ⮕ <kbd>⌃Ctrl</kbd>+<kbd>⌥Option</kbd>+<kbd>Spacebar</kbd>
    * Emoticons 🎭👉 <kbd>⌃Ctrl</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd>
 1. **Toggle view**
-   * ⮕ <kbd>F11</kbd> : Toggle from the actual view to **Desktop** and back.
+   * <kbd>fn⬆</kbd>+<kbd>F11</kbd> : Toggle from the actual view to **Desktop** and back.
    * <kbd>⌘Command</kbd>+<kbd>↦Tab</kbd> : Navigate through open apps.
    * <kbd>⌘Command</kbd>+<kbd>h</kbd> : Hide the active window.
 1. **Finder**
