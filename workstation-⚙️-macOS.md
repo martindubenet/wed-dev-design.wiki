@@ -7,7 +7,7 @@
    * <kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd> : Search on macOS.
 1. **Color picker**
    1. <kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd> ➥ `color` ➥ <kbd>🖱Click</kbd> _to choose the color_,
-   1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>C</kbd> : Copy color values as text. _More [help available](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
+   1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>C</kbd> : Copy color values as text. _More about **Digital Color Meter** native app is available on [support.apple.com](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
 1. **Text inputs**
    * _Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar) using one of those two options:<br>(request to [enable shortcut](#peripherals) in Keyboard settings)_
       * ⮕ <kbd>fn</kbd> when NOT within a text editor,
