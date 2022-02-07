@@ -4,7 +4,8 @@
 ### [Fast shortcuts](https://support.apple.com/en-us/HT201236)
 
 1. **Spot light**
-   * <kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Search on macOS.
+   * <kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Search on macOS (_floating window_).
+   * <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens the Search field within **Finder** window.
 1. **Color picker**
    1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>C</kbd> : Copy color values as text. _More about **Digital Color Meter** native app is available on [support.apple.com](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
 1. **Text inputs**
@@ -17,7 +18,7 @@
    * <kbd>⌘Command</kbd>+<kbd>↦Tab</kbd> : Navigate through open apps.
    * <kbd>⌘Command</kbd>+<kbd>h</kbd> : Hide the active window.
 1. **Finder**
-   * <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens the Search within Finder window.
+   * <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Focus on the Search field within **Finder** window.
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
 1. **Notifications**
