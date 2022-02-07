@@ -3,13 +3,17 @@
 
 ### [Fast shortcuts](https://support.apple.com/en-us/HT201236)
 
+1. **Spot light**
+   * <kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd> : Search on macOS.
+1. **Color picker**
+   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>C</kbd> : Copy color values as text. _More [help available](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
 1. **Text inputs**
    * _Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar) using one of those two options:<br>(request to [enable shortcut](#peripherals) in Keyboard settings)_
-      * ⮕ <kbd>fn</kbd> ⬅ when NOT within a text editor,
+      * ⮕ <kbd>fn</kbd> when NOT within a text editor,
       * If within a text editor ⮕ <kbd>⌃Ctrl</kbd>+<kbd>⌥ Option</kbd>+<kbd>Spacebar</kbd>
    * Emoticons 🎭👉 <kbd>⌃Ctrl</kbd>+<kbd>⌘ Cmd</kbd>+<kbd>Spacebar</kbd>
 1. **Toggle view**
-   * ⮕ <kbd>F11</kbd> ⬅ : Toggle from the actual view to **Desktop** and back.
+   * ⮕ <kbd>F11</kbd> : Toggle from the actual view to **Desktop** and back.
    * <kbd>⌘ Cmd</kbd>+<kbd>Tab</kbd> : Navigate through open apps.
    * <kbd>⌘ Cmd</kbd>+<kbd>h</kbd> : Hide the active window.
 1. **Finder**
@@ -346,7 +350,7 @@ Here is my [list of « **_Useful workstation tools_** »](/martindubenet/wed-dev
 
 ### Required apps for web developers
 
-
+1. [Microsoft Visual Studio Code](/martindubenet/wed-dev-design/wiki/app-•-Visual-Studio-Code)
 
 ### Recommended apps
 
