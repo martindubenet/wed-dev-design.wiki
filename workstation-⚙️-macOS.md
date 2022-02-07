@@ -3,8 +3,8 @@
 
 ### [Fast shortcuts](https://support.apple.com/en-us/HT201236)
 
-1. **Spot light**
-   * <kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Search on macOS (_floating window_).
+1. **Search**
+   * <kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens **Spot light** (_floating window_) to search on macOS.
    * <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens the Search field within **Finder** window.
 1. **Color picker**
    1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>C</kbd> : Copy color values as text. _More about **Digital Color Meter** native app is available on [support.apple.com](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
