@@ -9,11 +9,12 @@
 
 &nbsp;
 
-```css
-/* First declaring the var */
+```scss
+/* First declaring the vars */
+$scssVar: #fefefe;       /* if sass var declared it previous to the `:root` */
 :root {
-  --value: #FEFEFE;      /* example.css */
-  --value: #{$sass_var}; /* example.scss */
+  --value: #FEFEFE;      /* css var */
+  --value: #{$sassVar};  /* sass to css var */
 }
 
 /* Then applying it */
@@ -169,6 +170,11 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
     cursor: auto;
 }
 ```
+
+### Clip-path
+
+* [**Clippy** webapp](https://bennettfeely.com/clippy/)
+
 
 ### Font shorthand
 
@@ -336,18 +342,6 @@ q {
 }
 ```
 
-### Text orientation : Writing modes
-
-This is very useful on tight `<thead>` layout where you can't trunkate titles. Simply aligning them vertically saves you so much space on a row!
-
-```css
-writing-mode: vertical-lr;
-
-// default is
-writing-mode: initial;
-```
-
-
 ### Triangle shapes ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
 * https://css-tricks.com/the-shapes-of-css/
@@ -412,8 +406,32 @@ button {
 a:focus, button:focus { outline: none; }
 ```
 
+### Writing modes for text orientation
 
-<p>&nbsp;</p>
+The [`writing-mode`](https://developer.mozilla.org/fr/docs/Web/CSS/writing-mode) CSS property is useful for vertically displaying text within tight data tables headings (`<thead>` or `<th>`). Simply aligning them vertically saves you so much space on a row!
+
+> _`horizontal-tb` value translates to « **HORIZONTAL**ly displayed, justified from **T**op to **B**ottom »_.<br>
+> `<html dir="rtl">` : For arabic, persian and other **«_Right To Left_» languages** WC3 requires to set the `dir` attribute on the HTML tag.
+
+```css
+writing-mode: horizontal-tb; /* sam as `initial` */
+writing-mode: vertical-rl;
+writing-mode: vertical-lr;
+writing-mode: initial;       /* default */
+```
+
+
+This is very useful on tight `<thead>` layout where you can't trunkate titles. Simply aligning them vertically saves you so much space on a row!
+
+```css
+writing-mode: vertical-lr;
+
+// default is
+writing-mode: initial;
+```
+
+
+&nbsp;
 
 ## SVG fill vs Background-color
 
