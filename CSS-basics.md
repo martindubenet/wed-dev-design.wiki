@@ -447,9 +447,7 @@ svg.icon .any { fill: transparent; }
 
 &nbsp;
 
-## Common custom CSS
-
-### Reset
+## CSS resets
 
 * «[_CSS Remedy - rethinking the approach to CSS resets_](https://www.kevinpowell.co/article/css-remedy/)» by Kevin Powell about the [_CSS Remedy_](https://github.com/jensimmons/cssremedy) project on Github,
 * «[_A Modern CSS Reset_](https://piccalil.li/blog/a-modern-css-reset/)» by Andy Bell.
@@ -520,17 +518,19 @@ a:not([class]) {
 }
 ```
 
-### Utility classes
+&nbsp;
+
+## Utility classes
 
 Utility classes (sometimes referred to as «_helper classes_») help you work within the constraints of a system instead of littering your stylesheets with arbitrary values. They make it easy to be consistent with color choices, spacing, typography, shadows, and everything else that makes up a well-engineered design system. […Read more](https://tailwindcss.com/docs/utility-first)
 
-#### Tail Wind library
+### Tail Wind library
 
 > _A utility-first CSS framework packed with classes like `flex`, `pt-4`, `text-center` and `rotate-90` that can be composed to build any design, directly in your markup._
 
 * [tailwindcss.com](https://tailwindcss.com/)
 
-#### Custom utility classes
+### Custom utility classes
 ```css
 /**
  * Utility classes
