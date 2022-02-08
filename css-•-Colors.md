@@ -1,3 +1,5 @@
+> _RGB values `,` **no more** requires to be seperated by comas :_ ~~`rgb(*,*,*)`~~ = `rgb(* * *)`
+
 ## Online tools
 
 * [Color Converter](https://www.w3schools.com/colors/colors_converter.asp) — w3schools.com
