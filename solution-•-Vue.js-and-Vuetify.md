@@ -8,6 +8,14 @@
 * Components
    * [Application](https://vuetifyjs.com/en/components/application/) to help create the main [`<v-app.vue`](https://vuetifyjs.com/en/api/v-app/) file that will contain the [`<v-main>`](https://vuetifyjs.com/en/api/v-main/) and probably the [`<navigation-drawer>`](https://vuetifyjs.com/en/components/navigation-drawers/).
 
+## `$emit`, Emitted event
+
+Unlike components and props, event names don’t provide any automatic case transformation. Instead, the name of an **emitted event** must exactly match the name used to listen to that event. For example, if emitting a camelCased event name:
+
+The logic of using `$emit` is when you want to pass data from the child to its parent against a normal «_prop flow_», where info usually pass from parent to child.
+
+* [Custom Events](https://v2.vuejs.org/v2/guide/components-custom-events.html)
+
 ## vue.config.js
 
 This file is located at the root of the project.
