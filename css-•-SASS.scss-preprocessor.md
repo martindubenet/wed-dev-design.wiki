@@ -107,7 +107,7 @@ Using this declaration is highly recommended as it is a counter part of using th
 &nbsp;
 
 
-## [Colors](https://sass-lang.com/documentation/modules/color)
+## [Colors](/martindubenet/wed-dev-design/wiki/css-•-Colors)
 
 * _Online sass color generator :_ http://scg.ar-ch.org/
 * _New since Dart Sass : https://sass-lang.com/documentation/modules/color_
