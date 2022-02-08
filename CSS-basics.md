@@ -209,14 +209,8 @@ text-transform: none;
 | `align-items: stretch;` | Force to fill the available height on the **cross (Y)** axis.
 | `align-self: flex-end;` | Sets a specific item to an distinct position at the bottom where the others are somewhere else.
 
-Small utility class
-```css
-.d-flex-center-center {
-    display: flex;
-    align-items: center;
-    text-align: center;
-}
-```
+See flex [utility classes](#utility-classes-1) at the end
+
 
 ### Grids
 
@@ -556,6 +550,12 @@ a:not([class]) {
 }
 .d-grid {
   display: grid;
+}
+
+.d-flex-centers {
+    display: flex;
+    align-items: center;
+    text-align: center;
 }
 
 .container {
