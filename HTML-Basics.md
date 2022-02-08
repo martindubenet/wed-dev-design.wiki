@@ -129,7 +129,7 @@ The [`title="…"` global attribute](https://developer.mozilla.org/en-US/docs/We
 	</header>
 	<main>
 		<h1>Page Title</h1>
-		<img src="https://via.placeholder.com/150" alt="Placeholder">
+		<img srcset="image-highrez-1400w.jpg 1400w, image-midrez-900w.jpg 900w" src="https://via.placeholder.com/150" alt="Placeholder">
 		<p>Paragraph text</p>
 	</main>
 </body>
