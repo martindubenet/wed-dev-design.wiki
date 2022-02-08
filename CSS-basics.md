@@ -29,21 +29,6 @@ $scssVar: #fefefe;       /* if sass var declared it previous to the `:root` */
 
 &nbsp;
 
-## Utility classes
-
-Utility classes (sometimes referred to as «_helper classes_») help you work within the constraints of a system instead of littering your stylesheets with arbitrary values. They make it easy to be consistent with color choices, spacing, typography, shadows, and everything else that makes up a well-engineered design system. […Read more](https://tailwindcss.com/docs/utility-first)
-
-### Tail Wind library
-
-> _A utility-first CSS framework packed with classes like `flex`, `pt-4`, `text-center` and `rotate-90` that can be composed to build any design, directly in your markup._
-
-* [tailwindcss.com](https://tailwindcss.com/)
-
-
-
-
-&nbsp;
-
 ## _Aide mémoire_
 
 
@@ -537,6 +522,16 @@ a:not([class]) {
 ```
 
 ### Utility classes
+
+Utility classes (sometimes referred to as «_helper classes_») help you work within the constraints of a system instead of littering your stylesheets with arbitrary values. They make it easy to be consistent with color choices, spacing, typography, shadows, and everything else that makes up a well-engineered design system. […Read more](https://tailwindcss.com/docs/utility-first)
+
+#### Tail Wind library
+
+> _A utility-first CSS framework packed with classes like `flex`, `pt-4`, `text-center` and `rotate-90` that can be composed to build any design, directly in your markup._
+
+* [tailwindcss.com](https://tailwindcss.com/)
+
+#### Custom utility classes
 ```css
 /**
  * Utility classes
