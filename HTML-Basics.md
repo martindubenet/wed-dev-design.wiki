@@ -107,9 +107,9 @@ The [`title="…"` global attribute](https://developer.mozilla.org/en-US/docs/We
 
 ## Vanilla markup ready for copy/pasting
 
-> `<html dir="rtl" lang="ar">` : _For persian (arabic) and other **«Right To Left» languages** WC3 requires to set the dir attribute on the HTML tag_.
+### HTML document
 
-### HTML5 document
+> `<html dir="rtl" lang="ar">` : _For persian (arabic) and other **«Right To Left» languages** WC3 requires to set the dir attribute on the HTML tag_.
 
 ```html
 <!DOCTYPE html>
