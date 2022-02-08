@@ -2,6 +2,7 @@
 
 ## Online tools
 
+* [Sass color parameter](https://sass-lang.com/documentation/modules/color)
 * [Color Converter](https://www.w3schools.com/colors/colors_converter.asp) — w3schools.com
 * [Color Keywords (_Names VS HEX_)](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#color_keywords) — MDN
 * [Opposite Complementary Color](https://www.colortools.net/color_complementary.html) — colortools.net
