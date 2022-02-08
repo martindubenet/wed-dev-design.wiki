@@ -115,10 +115,11 @@ Using this declaration is highly recommended as it is a counter part of using th
 
 ### Color functions
 
-Converts hex color value to RGB
+Converts hex color value to RGB.
+> _RGB values ~~`*,*,*`~~ **no more** requires to be seperated by comas_
 ```scss
 @function toRgb($hexColor) {
-    @return "rgb("+ red($hexColor) +", "+ green($hexColor) +", "+ blue($hexColor) +")";
+    @return "rgb("+ red($hexColor) +" "+ green($hexColor) +" "+ blue($hexColor) +")";
 }
 // Applyed
 $rgbColor: hexToRgb(#2d3c54);
