@@ -2,12 +2,11 @@
 
 ![CSS lexicon](https://i.imgur.com/34J0msJ.png)
 
-## CSS variables `var()`
+## CSS custom properties : `var()`
 
-> _Since [**Dart Sass** compiler is the standard](https://sass-lang.com/documentation/breaking-changes/css-vars), interpolation is required for parsing Sass variables as CSS `var()`_
+Custom properties (sometimes referred to as «_CSS variables_» or «_cascading variables_») are entities defined by CSS authors that contain specific values to be reused throughout a document.
 
-
-&nbsp;
+> _Since [**Dart Sass** compiler is the standard](https://sass-lang.com/documentation/breaking-changes/css-vars), interpolation is required for parsing Sass variables as CSS custom properties._
 
 ```scss
 /* First declaring the vars */
