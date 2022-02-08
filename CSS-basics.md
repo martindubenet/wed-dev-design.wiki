@@ -559,9 +559,9 @@ a:not([class]) {
 }
 
 .container {
+  max-width: 1400px; /* arbitrary value, adjust to your need */
   margin-inline: auto;
   padding-inline: 2em;
-  max-width: 1400px; /* arbitrary value, adjust to your need */
 }
 
 /* Screen Readers Only : contents is hidden but accessible (WCAG complient) */
