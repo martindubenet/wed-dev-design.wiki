@@ -125,9 +125,9 @@ $rgbColor: hexToRgb(#2d3c54);
 @debug "rgbColor": #{$rgbColor};
 ```
 
-### Sass parameters
+### Color parameters
 
-#### `color` parameters
+Listing `color` parameters:
 
 1. [`color.red()`](https://sass-lang.com/documentation/modules/color#red) : RGB,
 1. [`color.green()`](https://sass-lang.com/documentation/modules/color#green) : RGB,
@@ -140,7 +140,7 @@ $rgbColor: hexToRgb(#2d3c54);
 1. [`color.whiteness()`](https://sass-lang.com/documentation/modules/color#whiteness) : HWB,
 1. [`color.blackness()`](https://sass-lang.com/documentation/modules/color#blackness) : HWB,
 
-#### Parameter usage
+Parameter usage:
 
 * [`color.adjust($parameter: $amount)`](https://sass-lang.com/documentation/modules/color) allows us to increases or decreases one or more properties of `$color` by fixed amounts,
 * [`color.adjust($color, $hue: $degrees)`](https://sass-lang.com/documentation/modules/color#adjust-hue) now replace the previous ~~`adjust-hue($color, $degrees)`~~,
