@@ -47,6 +47,8 @@ details[open] { border-left-color: green; }
 ```
 > _See an [interactive example in this CodePen](https://codepen.io/Gintoki006/pen/gQpjmy)_
 
+
+
 &nbsp;
 
 ## `mailto`
@@ -104,6 +106,8 @@ The [`title="…"` global attribute](https://developer.mozilla.org/en-US/docs/We
 &nbsp;
 
 ## Vanilla markup ready for copy/pasting
+
+> `<html dir="rtl" lang="ar">` : _For persian (arabic) and other **«Right To Left» languages** WC3 requires to set the dir attribute on the HTML tag_.
 
 ### HTML5 document
 
