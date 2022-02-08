@@ -155,7 +155,7 @@ Parameter usage:
 
 &nbsp;
 
-## Useful functions reminder
+## Sass native functions
 
 ### [Math functions](https://sass-lang.com/documentation/modules/math)
 
