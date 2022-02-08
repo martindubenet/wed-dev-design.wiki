@@ -136,7 +136,7 @@ This is a pure CSS recepy to get a parallax effect, where you scroll content ove
 
 #### Background gradient _barberpole_ style
 
-> _[CSS-tricks.com](https://css-tricks.com/books/fundamental-css-tactics/striped-barberpole-animation/)
+> Based on «[_A Striped Barberpole Animation_](https://css-tricks.com/books/fundamental-css-tactics/striped-barberpole-animation/)» post on CSS-tricks.com
 
 ```css
 .rectangle {
