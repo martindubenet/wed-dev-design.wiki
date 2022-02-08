@@ -469,7 +469,9 @@ svg.icon .any { fill: transparent; }
 
 &nbsp;
 
-## Custom CSS resets
+## Common custom CSS
+
+### Reset
 
 * «[_CSS Remedy - rethinking the approach to CSS resets_](https://www.kevinpowell.co/article/css-remedy/)» by Kevin Powell about the [_CSS Remedy_](https://github.com/jensimmons/cssremedy) project on Github,
 * «[_A Modern CSS Reset_](https://piccalil.li/blog/a-modern-css-reset/)» by Andy Bell.
@@ -537,5 +539,42 @@ a:not([class]) {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+```
+
+### Utility classes
+```css
+/**
+ * Utility classes
+ */
+
+.d-flex, d-grid {
+  gap: var(--gap, 1rem);
+}
+.d-flex {
+  display: flex;
+}
+.d-grid {
+  display: grid;
+}
+
+.container {
+  margin-inline: auto;
+  padding-inline: 2em;
+  max-width: 1400px; /* arbitrary value, adjust to your need */
+}
+
+/* Screen Readers Only : contents is hidden but accessible (WCAG complient) */
+.sr-only {
+  position: absolute;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  white-space: nowrap;
+  border-width: 0;
+  border: 0;
 }
 ```
