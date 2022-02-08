@@ -496,9 +496,9 @@ body {
   flex-flow: column nowrap;
   align-items: center;
   justify-content: center;
-  min-height: 100vh;
+  min-height: 100vh; /* prevents a short content page from not filling the page */
   text-rendering: optimizeSpeed;
-  line-height: 1.5;
+  line-height: 1.5; /* latin french caracters requires a minimum of 1.32 to show accents on uppercases */
 }
 body,
 h1, h2, h3, h4, h5, h6, p,
@@ -509,6 +509,11 @@ img, picture, canvas, iframe, embed, object, video, audio  {
   max-width: 100%;
   display: block;
 }
+
+/* forms */
+button {
+  font: inherit; /* same font as body */
+} 
 
 /* apply same cursor on anything that clicks */
 a:not([href], [disabled], .disabled) {
