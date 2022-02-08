@@ -466,3 +466,71 @@ svg.icon .any { fill: transparent; }
 | flexbox | https://css-tricks.com/snippets/css/a-guide-to-flexbox/ |
 | overflow-x, overflow-y | https://css-tricks.com/popping-hidden-overflow/ |
 
+
+&nbsp;
+
+## Custom CSS resets
+
+* «[_CSS Remedy - rethinking the approach to CSS resets_](https://www.kevinpowell.co/article/css-remedy/)» by Kevin Powell about the [_CSS Remedy_](https://github.com/jensimmons/cssremedy) project on Github,
+* «[_A Modern CSS Reset_](https://piccalil.li/blog/a-modern-css-reset/)» by Andy Bell.
+
+```css
+/**
+ * Resets
+ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+html:focus-within {
+  scroll-behavior: smooth; /* prevent jump effect when scrollbar appears */
+}
+body {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-rendering: optimizeSpeed;
+  line-height: 1.5;
+}
+body,
+h1, h2, h3, h4, h5, h6, p,
+blockquote, figure, picture {
+  margin: 0;
+}
+img, picture, canvas, iframe, embed, object, video, audio  {
+  max-width: 100%;
+  display: block;
+}
+
+/* apply same cursor on anything that clicks */
+a:not([href], [disabled], .disabled) {
+  cursor: pointer;
+}
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+}
+
+/* Remove all animations, transitions and smooth scroll for people that prefer not to see them */
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within {
+   scroll-behavior: auto;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+```
