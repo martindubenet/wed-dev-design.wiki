@@ -113,7 +113,21 @@ Using this declaration is highly recommended as it is a counter part of using th
 * _New since Dart Sass : https://sass-lang.com/documentation/modules/color_
 * « [_Using a Sass map for my colors_](https://www.kevinpowell.co/article/using-my-colors/) » by Kevin Powell [youtuber](https://www.youtube.com/kevinpowell)
 
-### Sass `color` parameters
+### Color functions
+
+Converts hex color value to RGB
+```scss
+@function toRgb($hexColor) {
+    @return "rgb("+ red($hexColor) +", "+ green($hexColor) +", "+ blue($hexColor) +")";
+}
+// Applyed
+$rgbColor: hexToRgb(#2d3c54);
+@debug "rgbColor": #{$rgbColor};
+```
+
+### Sass parameters
+
+#### `color` parameters
 
 1. [`color.red()`](https://sass-lang.com/documentation/modules/color#red) : RGB,
 1. [`color.green()`](https://sass-lang.com/documentation/modules/color#green) : RGB,
@@ -126,7 +140,7 @@ Using this declaration is highly recommended as it is a counter part of using th
 1. [`color.whiteness()`](https://sass-lang.com/documentation/modules/color#whiteness) : HWB,
 1. [`color.blackness()`](https://sass-lang.com/documentation/modules/color#blackness) : HWB,
 
-### Parameter usage
+#### Parameter usage
 
 * [`color.adjust($parameter: $amount)`](https://sass-lang.com/documentation/modules/color) allows us to increases or decreases one or more properties of `$color` by fixed amounts,
 * [`color.adjust($color, $hue: $degrees)`](https://sass-lang.com/documentation/modules/color#adjust-hue) now replace the previous ~~`adjust-hue($color, $degrees)`~~,
