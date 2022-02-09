@@ -295,7 +295,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | % | `&#37;` | 0025 | Percent | Pourcent | [fa](https://fontawesome.com/icons?d=gallery&q=Percentage) |
 | ‰ | `&permil;` | | Per thousand, Per mille, Permil | Pour mille | |
 | ∠ | `&ang;` | 2220 | Angle | | |
-| < | `&lt;` | 2264 | Less than, Lower than | Inférieur à | [fa](https://fontawesome.com/icons?d=gallery&q=Greater-than&c=mathematics) |
+| < | `&lt;` | 003c | Less than, Lower than | Inférieur à | [fa](https://fontawesome.com/icons?d=gallery&q=Greater-than&c=mathematics) |
 | > | `&gt;` | 003e | Greater than | Supérieur à | [fa](https://fontawesome.com/icons?d=gallery&q=Less-than&c=mathematics) |
 | ≤ | `&le;` | 2264 | Less than OR equal to | Inférieur OU égale à | [fa](https://fontawesome.com/icons?d=gallery&q=Greater-than-equal&c=mathematics) |
 | ≥ | `&ge;` | 2265 | Greater than OR equal to | Supérieur OU égale à | [fa](https://fontawesome.com/icons?d=gallery&q=Less-than-equal&c=mathematics) |
