@@ -314,7 +314,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | ¼ | `&frac14;` | | Fraction: A quarter | Fraction d’un quart, 1/4 | |
 | ¾ | `&frac34;` | | Fraction: Three quarter | Fraction de trois quarts, 3/4 | |
 | ′ | `&prime;` | | Prime | Prime | |
-| ″ | `&Prime;` | | Double prime | Seconde | |
+| ″ | `&Prime;` | 0022 | Double prime | Seconde | |
 | ∅ | `&empty;` | 2205 | Empty set, Mathematical null value. | Vide, Valeure numérique nulle | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
 | ² | `&sup2;` | 00b2 | | Exposant 2 | |
 | ³ | `&sup3;` | 00b3 | | Exposant 3 | |
