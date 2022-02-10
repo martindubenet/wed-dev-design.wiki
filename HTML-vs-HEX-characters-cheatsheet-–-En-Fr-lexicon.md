@@ -14,7 +14,7 @@
 
 | ( ) | < > | { } | [ ] | `<`div class=""`><`/div`>` |
 | :---: | :---: | :---: | :---: | :---: |
-| `&lpar; &rpar;` | `&lt; &gt;` | `&lbrace; &rbrace;` | `&lbrack; &rbrack;` | `&lt;div class=""&gt;&lt;/div&gt;` |
+| `&lpar; &rpar;` | `&lt; &gt;` | `&lbrace; &rbrace;` | `&lbrack; &rbrack;` | `&lt;div class&equals;""&gt;&lt;/div&gt;` |
 
 ##### Quotation marks (_différents guillemets_)
 
