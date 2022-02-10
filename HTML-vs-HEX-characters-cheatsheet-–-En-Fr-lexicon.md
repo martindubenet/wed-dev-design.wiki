@@ -14,7 +14,7 @@
 
 | ( ) | < > | { } | [ ] | `<`div class=""`><`/div`>` |
 | :---: | :---: | :---: | :---: | :---: |
-| `&#40; &#41;` | `&lt; &gt;` | `&#123; &#125;` | `&#91; &#93;` | `&lt;div class=""&gt;&lt;/div&gt;` |
+| `&#40; &#41;` | `&lt; &gt;` | `&lbrace; &rbrace;` | `&lbrack; &rbrack;` | `&lt;div class=""&gt;&lt;/div&gt;` |
 
 ##### Quotation marks (_différents guillemets_)
 
@@ -76,6 +76,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | ⌘ | `&#8984;` | 2318 | « _Command_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboards | Touche « Commande » sur un clavier informatique de Apple ||
 | ⌥ | `&#8997;` | 2325 | Official « _Option_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboard | Touche « _Option_ » sur un clavier informatique de Apple ||
 | ⌃ | `&#8963;` | 2303 | Official « _Control_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboard
+| ℋ | `&hamilt;` | 210b | Heading, HTML hash tags (h1, h2, h3, h4, h5, h6) | Balises HTML de d’entête
 
 
 ## UI
@@ -220,14 +221,14 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | \ | `&#92;` | 005c | Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée | [fa](https://fontawesome.com/icons?d=gallery&q=Slash) |
 | \|  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube | |
 | ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales | [fa](https://fontawesome.com/icons?d=gallery&q=Grip-lines) |
-| ( | `&#40;` | 0028 | Left opening parenthesis | Parenthése gauche d’ouverture | |
-| ) | `&#41;` | 0029 | Right closing parenthesis | Parenthése droite de fermeture | |
-| [ | `&#91;` | 005b | Left opening square bracket | Crochet gauche d’ouverture | |
-| ] | `&#93;` | 005d | Right closing square bracket | Crochet droit de fermeture | |
+| ( | `&lpar;` | 0028 | Left opening parenthesis | Parenthése gauche d’ouverture | |
+| ) | `&rpar;` | 0029 | Right closing parenthesis | Parenthése droite de fermeture | |
+| [ | `&lbrack;` | 005b | Left opening square bracket | Crochet gauche d’ouverture | |
+| ] | `&rbrack;` | 005d | Right closing square bracket | Crochet droit de fermeture | |
 | { | `&lbrace;`| 007b | Left curly bracket, Opening brace | Accolade gauche d’ouverture | |
 | } | `&rbrace;` | 007d | Right curly bracket, Closing brace | Accolade droite de fermeture | |
-| < | `&#62;` | 003c | Left HTML bracket opening | Chevron gauche d’ouverture du code HTML | |
-| > | `&#60;` | 003e | Right HTML code bracket closing | Chevron droite de fermeture du code HTML | |
+| < | `&lt;` | 003c | Left HTML bracket opening | Chevron gauche d’ouverture du code HTML | |
+| > | `&gt;` | 003e | Right HTML code bracket closing | Chevron droite de fermeture du code HTML | |
 
 ## Validation states & form actions
 
