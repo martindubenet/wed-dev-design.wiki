@@ -224,8 +224,8 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | ) | `&#41;` | 0029 | Right closing parenthesis | Parenthése droite de fermeture | |
 | [ | `&#91;` | 005b | Left opening square bracket | Crochet gauche d’ouverture | |
 | ] | `&#93;` | 005d | Right closing square bracket | Crochet droit de fermeture | |
-| { | `&#123;`| 007b | Left curly bracket, Opening brace | Accolade gauche d’ouverture | |
-| } | `&#125;` | 007d | Right curly bracket, Closing brace | Accolade droite de fermeture | |
+| { | `&lbrace;`| 007b | Left curly bracket, Opening brace | Accolade gauche d’ouverture | |
+| } | `&rbrace;` | 007d | Right curly bracket, Closing brace | Accolade droite de fermeture | |
 | < | `&#62;` | 003c | Left HTML bracket opening | Chevron gauche d’ouverture du code HTML | |
 | > | `&#60;` | 003e | Right HTML code bracket closing | Chevron droite de fermeture du code HTML | |
 
