@@ -1,3 +1,8 @@
+### `::v-deep` CSS selector
+
+This is a [deep selector](https://vue-loader.vuejs.org/guide/scoped-css.html#deep-selectors) that allows to target styles that are located in a child component.
+
+&nbsp;
 
 # Vuetify
 
