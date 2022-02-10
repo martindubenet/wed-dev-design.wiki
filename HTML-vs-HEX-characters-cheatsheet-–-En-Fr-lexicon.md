@@ -293,8 +293,8 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| % | `&#37;` | 0025 | Percent | Pourcent | [fa](https://fontawesome.com/icons?d=gallery&q=Percentage) |
-| ‰ | `&permil;` | | Per thousand, Per mille, Permil | Pour mille | |
+| % | `&percnt;` | 0025 | Percent | Pourcent | [fa](https://fontawesome.com/icons?d=gallery&q=Percentage) |
+| ‰ | `&permil;` | 2030 | Per thousand, Per mille, Permil | Pour mille | |
 | ∠ | `&ang;` | 2220 | Angle | | |
 | < | `&lt;` | 003c | Less than, Lower than | Inférieur à | [fa](https://fontawesome.com/icons?d=gallery&q=Greater-than&c=mathematics) |
 | > | `&gt;` | 003e | Greater than | Supérieur à | [fa](https://fontawesome.com/icons?d=gallery&q=Less-than&c=mathematics) |
@@ -302,14 +302,14 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | ≥ | `&ge;` | 2265 | Greater than OR equal to | Supérieur OU égale à | [fa](https://fontawesome.com/icons?d=gallery&q=Less-than-equal&c=mathematics) |
 | ∞ | `&infin;` | 221e | Infinity | Infini | [fa](https://fontawesome.com/icons?d=gallery&q=Infinity&c=mathematics) |
 | ± | `&plusmn;` | 00b1 | More or less | Plus ou moins | |
-| + | `&#43;` | 002b | Plus | Plus | |
+| + | `&plus;` | 002b | Plus | Plus | |
 | − | `&minus` | 2212 | Minus | Moins | [fa](https://fontawesome.com/icons?d=gallery&q=Minus&c=mathematics) |
 | × | `&times;` | 00d7 | Multiplication | Multiplication | |
 | ÷ | `&divide;` | 00f7 | Obelus, Literal division sign | Obélus, Symbole litéraire de division | [fa](https://fontawesome.com/icons?d=gallery&q=Divide) |
 | √ | `&radic;` | 221A | Square root | Racine carrée | [fa](https://fontawesome.com/icons?d=gallery&q=Square-root) |
-| = | `&#61;` | 003d | Equal | Égal | [fa](https://fontawesome.com/icons?d=gallery&q=Equals) |
+| = | `&equals;` | 003d | Equal | Égal | [fa](https://fontawesome.com/icons?d=gallery&q=Equals) |
 | ≅ | `&cong;` | 2245 | Approximately equal to | Aproximativement égale à | |
-| ~ |  | 007e | Tilde dash | | |
+| ~ | `&tilde;` | 007e | Tilde dash | | |
 | ⁄ | `&frasl;` | 2044 | Fraction slash | Barre oblique | |
 | ½ | `&frac12;` | | Fraction: An half | Fraction d’une demie, 1/2 | |
 | ¼ | `&frac14;` | | Fraction: A quarter | Fraction d’un quart, 1/4 | |
