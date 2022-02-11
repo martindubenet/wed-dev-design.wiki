@@ -193,6 +193,21 @@ Passing down the necessary a11y options [through the **slots scope**](https://vu
 > [Migrating from v2 to v3](https://v3.vuejs.org/guide/migration/introduction.html)
 
 
+## Interpolation
+
+Binding the rendered DOM to the underlying Vue instance’s data using these interpolation options:
+
+1. `{{ rawHtml }}` Double curly brackets, or  as I call them, are the default syntaxe to render as **raw text** within DOM.
+1. `v-html="rawHtml"` on any HTML tags renders the same as double curly brackets (_mustache_) `{{ }}`
+1. [`v-bind`](https://v2.vuejs.org/v2/api/#v-bind) directive as attributes for HTML tags.
+   * In case of boolean condition, use **`disable`** attribute on `<span v-bind:disabled>` to render a negative context (`null`, `undefined`, or `false`)
+1. We can [use JavaScript Expressions within data bindings](https://v2.vuejs.org/v2/guide/syntax?redirect=true#Using-JavaScript-Expressions).
+   ```html
+   {{ key ? true : false }}
+   {{ key ? 'Yes' : 'No' }}
+   <div v-bind:id="'list-' + id"></div>
+   ```
+
 
 ## Conditional rendering props
 
