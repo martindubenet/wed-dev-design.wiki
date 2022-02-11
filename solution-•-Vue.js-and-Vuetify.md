@@ -17,6 +17,20 @@ This is a [deep selector](https://vue-loader.vuejs.org/guide/scoped-css.html#dee
 * Components
    * [Application](https://vuetifyjs.com/en/components/application/) to help create the main [`<v-app.vue`](https://vuetifyjs.com/en/api/v-app/) file that will contain the [`<v-main>`](https://vuetifyjs.com/en/api/v-main/) and probably the [`<navigation-drawer>`](https://vuetifyjs.com/en/components/navigation-drawers/).
 
+## @import Vuetify Sass
+
+This is how Vuetify propose in their doc about [_Sass Material Color Pack_](https://vuetifyjs.com/en/styles/colors/#sass-color-pack) to import their Sass files in order to customise some parameters for our solution **_BEFORE_ compiling** it.
+
+```scss
+// src/sass/yourFile.scss 
+
+// Parameter
+$color-pack: false;
+
+// Load Vuetify within your Sass
+@import '~vuetify/src/styles/main.sass';
+```
+
 ## `$emit`, Emitted event
 
 Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/components-custom-events.html) names don’t provide any automatic case transformation. Instead, the name of an **emitted event** must exactly match the name used to listen to that event. For example, if emitting a camelCased event name:
