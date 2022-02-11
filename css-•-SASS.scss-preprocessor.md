@@ -174,7 +174,9 @@ Parameter usage:
 | [To lower case](https://sass-lang.com/documentation/modules/string#to-lower-case) | `to-lower-case($example)` | `string.to-lower-case($example)` |
 | [Unique ID](https://sass-lang.com/documentation/modules/string#unique-id) | `unique-id()` | `string.unique-id()` |
 
+### `~` as path
 
+Prepending module paths with a **`~`** tells **webpack** and/or **npm** loader to search through node_modules. It's important to prepend it with only `~`, because if you add a slash after the tilde character (`~/`) it indicates your personal to the home directory and we don't want that.
 
 &nbsp;
 
