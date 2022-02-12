@@ -36,6 +36,8 @@
 1. [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS free app.
 1. [Color Declination Picker](https://codepen.io/martindubenet/full/ZZLMMa) : Online open-sourced Webapp from [_Mozilla Developer Network_](https://developer.mozilla.org/fr/docs/Web/CSS/Couleurs_CSS/S%C3%A9lecteur_de_couleurs)
 
+> _If you need to Uninstall Adobe CC app on Windows you will need the official [official Adobe CC Uninstaller](https://helpx.adobe.com/creative-cloud/help/uninstall-creative-cloud-desktop-app.html)_
+
 ### Brainstorming tools
 
 1. [Microsoft Whiteboard](https://www.microsoft.com/en-ca/p/microsoft-whiteboard/)
