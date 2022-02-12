@@ -44,16 +44,20 @@ From top menu bar: File > Preferences > Settings
 
 ### User Settings
 
-#### My `settings.json`
+> _My following personnal `settings.json` includes the [_Prettier_](#Prettier) extension_
+
 ```
 // USER SETTINGS
-{
+    "autoClosingPairs": [
+        { "open": "<!--", "close": "-->", "notIn": ["comment"] }
+    ],
     "css.lint.ieHack": "warning",
     "editor.autoClosingBrackets": "always",
     "editor.codeLens": false,
     "editor.fontSize": 16,
     "editor.formatOnSave": true,
-    "editor.insertSpaces": false, // false = tabs
+    "editor.defaultFormatter": "SimonSiefke.prettier-vscode",
+    "editor.insertSpaces": false, // false =tabs, true =spaces
     "editor.parameterHints.enabled": true,
     "editor.quickSuggestions": true,
     "editor.renderControlCharacters": true,
@@ -75,7 +79,6 @@ From top menu bar: File > Preferences > Settings
     "git.autofetch": true,
     "git.fetchOnPull": true,
     "html.format.wrapLineLength": 4,
-    "terminal.integrated.defaultProfile.windows": "Git Bash",
     "window.zoomLevel": 1,
     "workbench.colorTheme": "Visual Studio Dark",
     "workbench.preferredDarkColorTheme": "Default Dark+",
@@ -84,42 +87,39 @@ From top menu bar: File > Preferences > Settings
     "[css]": {
         "editor.codeLens": false
     },
-    // php in vs code (native)
-    "php.validate.enable": true,
-    "php.suggest.basic": true, //wampserver64 v.3.2.2.2
-    "php.executablePath": "/Applications/MAMP/bin/php/php7.0.12/bin/php",
-    // extension name: `Auto Close Tag`
-    "auto-close-tag.SublimeText3Mode": true,
-    "auto-close-tag.activationOnLanguage": [
-        "xml",
-        "php",
-        "blade",
-        "ejs",
-        "jinja",
-        "javascript",
-        "javascriptreact",
-        "typescript",
-        "typescriptreact",
-        "plaintext",
-        "markdown",
-        "vue",
-        "liquid",
-        "erb",
-        "lang-cfml",
-        "cfml",
-        "HTML (EEx)",
-        "HTML (Eex)",
-        "HTML",
-        "plist"
-    ],
-    // extension name: `Beautify`
+}
+```
+
+
+### Extension Settings
+
+#### [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
+```
+{
+    // If `Auto Close Tag` extension
+    "auto-close-tag.SublimeText3Mode": true
+}
+```
+
+#### [Beautify]((https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify))
+
+If you install _Beautify_ extension (instead of [_Prettier_](#Prettier))
+```bash
+    // If `Beautify` extension
     "beautify.language": {
         "css": [
             "css",
             "scss"
         ]
     },
-    // extension name: `Live Sass Compiler`
+```
+
+#### [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md)
+
+The following setup, recommanded for WORKSPACE SETTINGS of a Wordpress Theme development, expect the SASS files to be within a dedicated folder (ex: `/css-sources`) located at the same level as the `/css` folder.
+```
+{
+    // If `Live Sass Compiler` extension
     "liveSassCompile.settings.formats": [
         {
             "format": "expanded",
@@ -131,11 +131,43 @@ From top menu bar: File > Preferences > Settings
             "extensionName": ".min.css",
             "savePath": "~/../css/"
         }
+    ],
+    "liveSassCompile.settings.includeItems": [
+        "**/wp-content/themes/**"
+    ],
+    "liveSassCompile.settings.excludeList": [ 
+        "**/node_modules/**",
+        "**/wp-admin/**",
+        "**/wp-content/plugins/**",
+        "**/wp-content/themes/twenty**/**",
+        "**/wp-content/themes/**/style.css",
+        "**/wp-includes/**",
+        ".vscode/**",
+        "._**"
     ]
 }
 ```
 
-#### Set your Terminal shell profile
+#### [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+
+If you install _Prettier_ extension (instead of [_Beautify_](#Beautify))
+```bash
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "SimonSiefke.prettier-vscode",
+```
+
+#### PHP project
+If you are in a **PHP project** (this MAMP path is personnal):
+
+```bash
+    // PHP in vs code (native)
+    "php.validate.enable": true,
+    "php.suggest.basic": true, //wampserver64 v.3.2.2.2
+    "php.executablePath": "/Applications/MAMP/bin/php/php7.0.12/bin/php",
+```
+
+
+### Set your Terminal shell profile
 
 ![Set Default Terminal Profile - dropdowm menu](https://i.imgur.com/QgJzNMS.png)
 
@@ -251,7 +283,7 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 #### PHP
 ```
 {
-    // native php in VScode
+    // If native php in VScode
     "php.validate.enable": true,
     "php.suggest.basic": true,
     "php.validate.executablePath": "C:/wamp64/bin/php/php7.4.0/php.exe", //wampserver64 v.3.2.2.2
@@ -263,70 +295,13 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 
 ```
 {
-   // extension `PHP Intellisense`
+   // If `PHP Intellisense` extension
    "php.suggest.basic": false // to prevent conflict with VScode's native php linter
 }
 ```
-
 
 
 #### ASP.NET
 
 1. [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 1. [IIS Express](https://marketplace.visualstudio.com/items?itemName=warren-buckley.iis-express)
-
-&nbsp;
-
-## Extension Settings
-
-### [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
-```
-{
-    // extension name: `Auto Close Tag`
-    "auto-close-tag.SublimeText3Mode": true
-}
-```
-
-### [Beautify]((https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify))
-```
-{
-    // extension name: `Beautify`
-    "beautify.language": {
-        "css": ["css", "scss"]
-    }
-}
-```
-
-### [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md)
-
-The following setup, recommanded for WORKSPACE SETTINGS of a Wordpress Theme development, expect the SASS files to be within a dedicated folder (ex: `/css-sources`) located at the same level as the `/css` folder.
-```
-{
-    // extension name: `Live Sass Compiler`
-    "liveSassCompile.settings.formats": [
-        {
-            "format": "expanded",
-            "extensionName": ".css",
-            "savePath": "~/../css/"
-        },
-        {
-            "format": "compressed",
-            "extensionName": ".min.css",
-            "savePath": "~/../css/"
-        }
-    ],
-    "liveSassCompile.settings.includeItems": [
-        "**/wp-content/themes/**"
-    ],
-    "liveSassCompile.settings.excludeList": [ 
-        "**/node_modules/**",
-        "**/wp-admin/**",
-        "**/wp-content/plugins/**",
-        "**/wp-content/themes/twenty**/**",
-        "**/wp-content/themes/**/style.css",
-        "**/wp-includes/**",
-        ".vscode/**",
-        "._**"
-    ]
-}
-```
