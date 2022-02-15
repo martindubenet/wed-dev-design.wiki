@@ -217,9 +217,9 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | :---: | :---: | :---: | --- | --- | :---: |
 || `&#9;` | 0009 | Tabulation invisible spacing character | Caractère invisible d'espacement par tabulation ||
 | & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) ||
-| / | `&#47;` | 002f | Slash, Forward slash mark, Solidus | Barre oblique ||
-| \ | `&#92;` | 005c | Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée | [fa](https://fontawesome.com/icons?d=gallery&q=Slash) |
-| \|  | `&#124;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube | |
+| / | `&sol;` | 002f | Solidus, Slash, Forward slash mark, Solidus | Barre oblique ||
+| \ | `&bsol;` | 005c | Backward solidus, Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée | [fa](https://fontawesome.com/icons?d=gallery&q=Slash) |
+| &vert;  | `&vert;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube | |
 | ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales | [fa](https://fontawesome.com/icons?d=gallery&q=Grip-lines) |
 | ( | `&lpar;` | 0028 | Left opening parenthesis | Parenthése gauche d’ouverture | |
 | ) | `&rpar;` | 0029 | Right closing parenthesis | Parenthése droite de fermeture | |
