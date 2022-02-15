@@ -248,7 +248,13 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 
 ### Text editing
 
-1. [change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : <kbd>[F1]</kbd> ➥ `Change case` … `Lower` (minuscules) _or_ `Upper` (majuscules).
+1. [change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : <kbd>[F1]</kbd> ➥ `Change case`
+   1. `lower` (minuscules) _or_ `upper` (majuscules).
+   1. `pascal` _or_ `chamel`
+   1. `kebab` _or_ `param` (_Both converts to a lower case, dash separated string_)
+   1. `snake` (_Convert to a lower case, underscore separated string_)
+   1. `sentence` (default : _Only first letter is Upper case, keeps white spaces_)
+   1. `title` (_Convert to a space separated string with the first character of every word upper cased_)
 
 ### Source control
 
