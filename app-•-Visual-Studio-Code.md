@@ -16,18 +16,18 @@
 
 | Windows keys | MacOS keys | Comments | Logitech K800 fr-CA
 | --- | --- | --- | ---
-| [`Ctrl`+`K`] + [`Ctrl`+`C`] | [`⌘Cmd`+`K`] + [`⌘Cmd`+`C`] | Comment line: Add |
-| [`Ctrl`+`K`] + [`Ctrl`+`U`] | [`⌘Cmd`+`K`] + [`⌘Cmd`+`U`] | Comment line: Remove |
-| `Ctrl`+`/` | `⌘Cmd`+`/` | Comment line: Toggle | `Ctrl`+`é`
-| `Shift`+`Alt`+`A` | `Shift`+`⌥Alt`+`A` | Comment block: Toggle | `Ctrl`+`é`
+| [<kbd>Ctrl</kbd>+<kbd>K</kbd>] + [<kbd>Ctrl</kbd>+<kbd>C</kbd>] | [<kbd>⌘Command</kbd>+<kbd>K</kbd>] + [<kbd>⌘Command</kbd>+<kbd>C</kbd>] | Comment line: Add |
+| [<kbd>Ctrl</kbd>+<kbd>K</kbd>] + [<kbd>Ctrl</kbd>+<kbd>U</kbd>] | [<kbd>⌘Command</kbd>+<kbd>K</kbd>] + [<kbd>⌘Command</kbd>+<kbd>U</kbd>] | Comment line: Remove |
+| <kbd>Ctrl</kbd>+<kbd>&sol;</kbd> | <kbd>⌘Command</kbd>+<kbd>&sol;</kbd> | Comment line: Toggle | <kbd>Ctrl</kbd>+<kbd>É</kbd>
+| <kbd>ꜛSHIFT</kbd>+<kbd>Alt</kbd>+<kbd>A</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>A</kbd> | Comment block: Toggle | <kbd>Ctrl</kbd>+<kbd>É</kbd>
 
 | Windows keys | MacOS keys | Jumping/Moving code lines | Logitech K800 fr-CA
 | --- | --- | --- | ---
-| `Ctrl`+`G` | `↑`+`G` | Jump to line number |
-| `Ctrl`+`Shift`+`\` | `⌘Cmd`+`Shift`+`\` | Jump to matching bracket | `Ctrl`+`Shift`+`<`
-| `Ctrl`+`Alt`+[`↓`_-or-_`↑`] | `⌘Cmd`+`⌥Alt`+[`↓`_-or-_`↑`] | Insert cursor Above _-or-_ Below |
-| `Alt`+[`↓`_-or-_`↑`] | `⌥Alt`+[`↓`_-or-_`↑`] | Move line Up _-or-_ Down |
-| `Shift`+`Alt`+[`↓`_-or-_`↑`] | `Shift`+`⌥Alt`+[`↓`_or_`↑`] | Copy line Up _-or-_ Down |
+| <kbd>Ctrl</kbd>+<kbd>G</kbd> | <kbd>↑</kbd>+<kbd>G</kbd> | Jump to line number |
+| <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>&bsol;</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>&bsol;</kbd> | Jump to matching bracket | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>&lt;</kbd>
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>⌘Command</kbd>+<kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | Insert cursor Above _-or-_ Below |
+| <kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | Move line Up _-or-_ Down |
+| <kbd>ꜛSHIFT</kbd>+<kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | Copy line Up _-or-_ Down |
 
 ### Emmet abbreviations
 
@@ -248,7 +248,7 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 
 ### Text editing
 
-1. [change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : `[F1]` > `Change case` ... `Lower` (minuscules) _or_ `Upper` (majuscules).
+1. [change-case](https://marketplace.visualstudio.com/items?itemName=wmaurer.change-case) : <kbd>[F1]</kbd> ➥ `Change case` … `Lower` (minuscules) _or_ `Upper` (majuscules).
 
 ### Source control
 
