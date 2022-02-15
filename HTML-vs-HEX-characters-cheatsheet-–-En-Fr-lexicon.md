@@ -217,10 +217,10 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | :---: | :---: | :---: | --- | --- | :---: |
 || `&#9;` | 0009 | Tabulation invisible spacing character | Caractère invisible d'espacement par tabulation ||
 | & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) ||
-| / | `&sol;` | 002f | Solidus, Slash, Forward slash mark, Solidus | Barre oblique ||
-| \ | `&bsol;` | 005c | Backward solidus, Backslash, Backward slash, Escaping slash, Reversed solidus | Barre oblique inversée | [fa](https://fontawesome.com/icons?d=gallery&q=Slash) |
+| / | `&sol;` | 002f | Solidus, Slash, Forward slash mark | Barre oblique | [fa](https://fontawesome.com/icons/slash-forward?s=solid) |
+| \ | `&bsol;` | 005c | Backward solidus, Backslash, Backward slash, Escaping slash | Barre oblique inversée | [fa](https://fontawesome.com/icons/slash-back?s=solid) |
 | &vert;  | `&vert;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube | |
-| ‖ | `&#8214;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales | [fa](https://fontawesome.com/icons?d=gallery&q=Grip-lines) |
+| ‖ | `&Vert;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales | [fa](https://fontawesome.com/icons?d=gallery&q=Grip-lines) |
 | ( | `&lpar;` | 0028 | Left opening parenthesis | Parenthése gauche d’ouverture | |
 | ) | `&rpar;` | 0029 | Right closing parenthesis | Parenthése droite de fermeture | |
 | [ | `&lbrack;` | 005b | Left opening square bracket | Crochet gauche d’ouverture | |
@@ -252,6 +252,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 |  ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
 | 🚫 | `&#128683;` | 1f6ab | No entry sign | Interdiction d'entrée | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
 | ⛔ | `&#9940;` | 26d4 | No entry, Do not enter, No trespassing | Interdiction d'entrée, Ne pas entrer, Passage interdit ||
+||| Slash sign as a strike | Barre oblique dans le sens de biffé | [fa](https://fontawesome.com/icons/slash?s=solid)
 
 ## Arrows
 
@@ -310,7 +311,8 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | = | `&equals;` | 003d | Equal | Égal | [fa](https://fontawesome.com/icons?d=gallery&q=Equals) |
 | ≅ | `&cong;` | 2245 | Approximately equal to | Aproximativement égale à | |
 | ~ | `&tilde;` | 007e | Tilde dash | | |
-| ⁄ | `&frasl;` | 2044 | Fraction slash | Barre oblique | |
+| ⁄ | `&#8725;` | 2215 | Division slash | Barre oblique de division | |
+| ⁄ | `&frasl;` | 2044 | Fraction slash | Barre oblique de fraction | |
 | ½ | `&frac12;` | | Fraction: An half | Fraction d’une demie, 1/2 | |
 | ¼ | `&frac14;` | | Fraction: A quarter | Fraction d’un quart, 1/4 | |
 | ¾ | `&frac34;` | | Fraction: Three quarter | Fraction de trois quarts, 3/4 | |
