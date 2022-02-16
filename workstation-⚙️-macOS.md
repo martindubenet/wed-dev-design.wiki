@@ -161,6 +161,7 @@ In macOS the naming convention cascade:
 
 > _In Mac wording, keyboard key's language layout refers to keyboard [**input sources**](#keyboard-languages-in-menu-bar)._
 
+* System Preferences ➥ **Keyboard** ➥ Shortcuts : At the bottom, <kbd>Check</kbd>`✅ Use keyboard navigation to move focus between controls`
 * System Preferences ➥ **Keyboard** ➥ Shortcuts ➥ Input Sources  : 
    * <kbd>Check</kbd>`✅ Select the previous input source`,
    * <kbd>Check</kbd>`✅ Select next source in Input menu`,
