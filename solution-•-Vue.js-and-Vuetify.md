@@ -213,13 +213,14 @@ Locale culture lang strings are stored within jSon files
 
 ```js
 <template>
-  <p>{{ declaredString }}</p>
+  <p>{{ computedStringID }}</p>
+  <p>{{ $t("vueFile.vueComponent.inlineStringID") }}</p>
 </template>
 <script>
 export default {
   computed: {
     declaredString() {
-      return this.$t("i18nLang.vueFile.componentVue.stringIdentifier");
+      return this.$t("vueFile.vueComponent.computedStringID");
     }
   },
 };
