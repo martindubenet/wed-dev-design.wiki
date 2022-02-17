@@ -1,10 +1,4 @@
-### `::v-deep` CSS selector
-
-This is a [deep selector](https://vue-loader.vuejs.org/guide/scoped-css.html#deep-selectors) that allows to target styles that are located in a child component.
-
-```scss
-::v-deep .child-component .example { … }
-```
+https://forum.vuejs.org/
 
 &nbsp;
 
@@ -218,6 +212,14 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
 
 [`v-for`](https://vuejs.org/v2/api/#v-for) renders the element or template block multiple times based on the source data.
 
+
+## `::v-deep` CSS selector
+
+This is a [deep selector](https://vue-loader.vuejs.org/guide/scoped-css.html#deep-selectors) that allows to target styles that are located in a child component.
+
+```scss
+::v-deep .child-component .example { … }
+```
 
 ## Native Vue Components
 
