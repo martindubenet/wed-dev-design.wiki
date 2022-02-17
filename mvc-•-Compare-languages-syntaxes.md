@@ -10,5 +10,5 @@ Useful for doing fast « Search & Replace » actions in a temples page.
 | C# Kentico portal engine ASCX | `{%` `#%}` | if, elseif, else, end | # || `@*` `*@` |
 | PHP | `<?php`, `<?=` `?>` |||| `/*` `*/` |
 | PHP Silex or Symfony ||||| `/*` `*/` |
-| VueJS | `{{` `}}` | `:prop`, `:class="{ css-class: vueParameter }"`, `v-if` `v-else`
+| VueJS | `{{` `}}`, `@click=""`,<br>`return this.key;` | `:prop`, `:class="{ css-class: vueParameter }"`, `v-if` `v-else`
 
