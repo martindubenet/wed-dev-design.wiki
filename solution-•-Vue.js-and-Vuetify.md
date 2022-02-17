@@ -76,6 +76,8 @@ module.exports = {
 
 ### Configure Vuetify for multilingual
 
+Supporting multiple languages requires the i18n plugin.
+
 ```js
 module.exports = {
   …
@@ -202,6 +204,27 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
    <div v-bind:id="'list-' + id"></div>
    ```
 
+## i18n multilingual usage
+
+Locale culture lang strings are stored within jSon files
+
+* `./src/locales/en.json`
+* `./src/locales/fr.json`
+
+```js
+<template>
+  <p>{{ declaredString }}</p>
+</template>
+<script>
+export default {
+  computed: {
+    declaredString() {
+      return this.$t("i18nLang.vueFile.componentVue.stringIdentifier");
+    }
+  },
+};
+</script>
+```
 
 ## Conditional rendering props
 
