@@ -1,9 +1,10 @@
 ## Figma lexicon
 
-* **_Frames_** : Any designed element of a layer. Wether it is contained within a viewport or not.
-* _Viewport_ : _This is not official but I refer to this as a group of frames_.
-* **_Layers_**
-* **_Pages_** : 
+1. **_Frames_** : Any designed element of a layer. Wether it is contained within a viewport or not.
+1. **_Pages_** : Contains frames within a file. These are optional but useful in complexe mockups.
+1. **_Files_** : Contains pages and/or frames.
+1. **_Teams_** : Teams is a set of users grouped by access rights.
+1. **_Presentation_** : When clicking the «_Play_» icon (located in the upper-right corner) opens a new tab to display the mockups in a «**_preview mode_**» where dimension are adjusted to **viewport dimensions** and **animated events** are clickable.
 
 ## Shortcuts
 
