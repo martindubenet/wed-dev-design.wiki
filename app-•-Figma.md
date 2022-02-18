@@ -1,6 +1,6 @@
 ## Figma lexicon
 
-1. **_Frames_** : Any designed element of a layer. Wether it is contained within a viewport or not.
+1. **_Frames_** : Any designed element of a page. Wether it is contained within a page or in a file.
 1. **_Pages_** : Contains frames within a file. These are optional but useful in complexe mockups.
 1. **_Files_** : Contains pages and/or frames.
 1. **_Teams_** : Teams is a set of users grouped by access rights.
