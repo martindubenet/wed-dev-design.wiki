@@ -84,7 +84,7 @@
 
 ### Stay with legacy settings
 
-Go to menu Window ➥ Shapes then click at the top right of the panel that opens and in the drop down menu choose ["Legacy Shapes and More"](https://community.adobe.com/t5/photoshop/where-s-the-old-shapes-gone-from-photoshop-arrows-icons-etc-now-we-have-boats-really/td-p/10717677?page=2)
+Go to menu <kbd>Window<kbd> ➥ <kbd>Shapes</kbd> then click at the top right of the panel that opens and in the drop down menu choose ["Legacy Shapes and More"](https://community.adobe.com/t5/photoshop/where-s-the-old-shapes-gone-from-photoshop-arrows-icons-etc-now-we-have-boats-really/td-p/10717677?page=2)
 
 #### Bring back `Arrows` within my list of **Shapes**.
 
@@ -96,6 +96,14 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 
 1. Select a layer and press the « **_Move_** » (<kbd>V</kbd>) tool.
 1. From the « _Move_ » tool's Options Bar, above the artboard, <kbd>Uncheck</kbd>`⬜ Auto-select` option.
+
+
+### Disable left tools popup tutorials
+
+> <kbd>Preferences</kbd> ➥ <kbd>Tools</kbd> ➥ <kbd>Uncheck</kbd>`⬜ Show Rich Tooltips`
+>
+> ![screenshut](https://i.imgur.com/i1gAspi.png)
+
 
 ### Stop « _Save For Web_ » tool to rename the files by adding hyphen
 
