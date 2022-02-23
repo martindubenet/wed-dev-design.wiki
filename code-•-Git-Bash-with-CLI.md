@@ -59,21 +59,21 @@ git log
 
 ## [Branch](https://www.atlassian.com/git/tutorials/using-branches)
 
-Fetching retrieve logs from all branches and commits without pulling the files. Just the informations.<br>
-**Best practice :** Fetch before manipulating branches. It stops you from creating duplicates.
+### Fetch first!
+Fetching makes git retrieve logs from all branches and commits without pulling the files. Just the informations so git is aware of other branches.
+
+> **Best practice :** Fetch before manipulating branches. It stops you from creating duplicates.
 ```bash
 git fetch
 ```
 
 New local branch
 ```bash
-git fetch
+# List your existing local branch
+git branch
 
-# Create a new branch
-git branch {{MY_NEW_BRANCH}}
-
-# Change environment to the new branch
-git checkout {{MY_NEW_BRANCH}}
+# Create a new branch and switch to it
+git switch -c {{MY_NEW_LOCAL_BRANCH}}
 ```
 
 Look for remote branches
@@ -84,18 +84,10 @@ git fetch origin
 git branch -a
 ```
 
-
-
-Switch to a new local branch
-```bash
-git fetch
-git switch -c {{MY_NEW_BRANCH}}
-```
-
 Checkout a new local branch
 ```bash
 git fetch
-git checkout -b {{MY_NEW_BRANCH}}
+git checkout -b {{MY_NEW_LOCAL_BRANCH}}
 ```
 
 ### Pull a remote branch that does NOT exist on local
@@ -105,9 +97,9 @@ git checkout -b {{LOCAL_BRANCH}} origin/{{REMOTE_BRANCH}}
 ```
 
 ### Merging branches
-The following scenario is merging `otherBranch` **within** my local `checkedOutBranch`:
+The following scenario is merging `OTHER_REMOTE_BRANCH` **within** my local `CHECKEDOUT_LOCAL_BRANCH`:
 ```bash
-git merge CheckedOutBranch origin/OtherBranch
+git merge {{CHECKEDOUT_LOCAL_BRANCH}} origin/{{OTHER_REMOTE_BRANCH}}
 ```
 
 #### _Merge branch_ commit message!?
