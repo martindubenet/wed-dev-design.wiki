@@ -100,7 +100,7 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 
 ### Disable left tools popup tutorials
 
-> <kbd>Preferences</kbd> ➥ <kbd>Tools</kbd> ➥ <kbd>Uncheck</kbd>`⬜ Show Rich Tooltips`
+> Uncheck this option : <kbd>Preferences</kbd> ➥ <kbd>Tools</kbd> ➥  `⬜ Show Rich Tooltips`
 >
 > ![screenshut](https://i.imgur.com/i1gAspi.png)
 
