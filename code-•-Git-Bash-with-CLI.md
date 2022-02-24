@@ -117,6 +117,12 @@ The above message is **NOT a Git error** message, it’s the editor as git uses 
 1. Type «`:wq`» (for _Write &amp; Quit_)
 1. Then press <kbd>⏎ Return</kbd> key (_Enter_)
 
+### Push a your new local branch online
+
+```bash
+git push --set-upstream origin {{MY_NEW_LOCAL_BRANCH}}
+```
+
 ### Delete a local branch
 
 1. Switch to an other branch,
