@@ -57,6 +57,7 @@
 * **Tools**
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Show Tooltips`
    * <kbd>Uncheck</kbd>`⬜ Show Rich Tooltips`
+   * <kbd>Uncheck</kbd>`⬜ Overscroll`
    * <kbd>Uncheck</kbd>`⬜ Zoom with Scroll Wheel`
 * **File Handling ➥ Cloud Documents Local Working Directory**
    * Choose Directory : Select your **SSD external drive volume**
