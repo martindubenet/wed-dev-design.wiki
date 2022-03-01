@@ -67,6 +67,9 @@
    * Rulers + Types : Select <kbd>Pixels</kbd>
 * **Plugins**
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Developer Mode`
+* **Technology Previews**
+   * <kbd>Uncheck</kbd>`⬜ Enable Native Canvas Rulers`
+   * <kbd>Uncheck</kbd>`⬜ Enable Content Credentials (Beta)`
 
 ### Actions (`.atn`)
 * MacOS Terminal : `~/Library/Application Support/Adobe/Adobe Photoshop 2022/Presets/Actions`
