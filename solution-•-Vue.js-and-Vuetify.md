@@ -156,7 +156,7 @@ export default {
 
 ### Importing Vue file within Vue file
 
-> **`ChildComponent.vue` = `<child-component />`**<br>_Remember that VueJS components requires [PascalCase](/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding) nomenclature while within the `<template>` those same components are translated to [snake-case](/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding) nomenclature:_.
+> **`ImportThisComponentFile.vue` = `<import-this-component-file />`**<br>_Remember that VueJS components requires [PascalCase](/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding) nomenclature while within the `<template>` those same components are translated to [snake-case](/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding) nomenclature:_.
 
 `ChildComponent.vue`
 ```html
