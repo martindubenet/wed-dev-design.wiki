@@ -112,8 +112,9 @@ Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/lay
 
 
 
+## Vue template examples
 
-## Example `DemoFile.vue`
+### Typical `DemoFile.vue`
 ```js
 <!-- eslint-disable @intlify/vue-i18n/no-raw-text -->
 <template>
@@ -152,6 +153,46 @@ export default {
 }
 </style>
 ```
+
+### Importing Vue file within Vue file
+
+> **`ChildComponent.vue` = `<child-component />`**<br>_Remember that VueJS components requires [PascalCase](/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding) nomenclature while within the `<template>` those same components are translated to [snake-case](/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding) nomenclature:_.
+
+`ChildComponent.vue`
+```html
+<template>
+  <li>Child component item to be included</li>
+</template>
+<script>
+export default {
+  name: "ChildComponent",
+};
+</script>
+```
+`ParentComponent.vue`
+```html
+<template>
+  <h1>Parent component container</h1>
+  <ol>
+
+    <child-component />
+    <child-component />
+
+  </ol>
+</template>
+<script>
+import ChildComponent from "@/components/ChildComponent.vue";
+
+export default {
+  name: "ParentComponent",
+  components: {
+    ChildComponent,
+  },
+};
+</script>
+```
+
+&nbsp;
 
 ## Dealing with `{{ mustache.key }}`
 
