@@ -112,7 +112,24 @@ Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/lay
 
 
 
-## Vue template examples
+## Vue templates
+
+### Load on DOM ready
+
+`[v-cloak](https://vuejs.org/api/built-in-directives.html#v-cloak)` is an HTML attribute to add on the app container for preventing the rendering of the DOM until all Vue `{{…}}` is process in the browser. So the users don's see a jump effect in the page.
+```html
+<template>
+  <div id="app" v-cloak>
+    …
+  </div>
+</template>
+…
+<style>
+[v-cloak] {
+  display: none;
+}
+</style>
+```
 
 ### Typical `DemoFile.vue`
 ```js
@@ -254,14 +271,23 @@ Locale culture lang strings are stored within jSon files
 
 ```js
 <template>
-  <p>{{ computedStringID }}</p>
+  <fragment>
+
+  <p>{{ computedString }}</p>
   <p>{{ $t("vueFile.vueComponent.inlineStringID") }}</p>
+  <abbr :title="$t('common.requiredField')">*</abbr>
+
+  </fragment>
 </template>
 <script>
 export default {
+  name: "vueFileExample",
   computed: {
-    declaredString() {
-      return this.$t("vueFile.vueComponent.computedStringID");
+    computedString() {
+      return this.$t("vueFileExample.htmlContext.computedStringID");
+    },
+    conditionalString() {
+      return this.value !== null ? $t("vueFileExample.htmlContext.conditionalString.ifTrue") : $t("vueFileExample.htmlContext.conditionalString.ifNull");
     }
   },
 };
