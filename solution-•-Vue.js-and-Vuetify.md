@@ -273,9 +273,10 @@ Locale culture lang strings are stored within jSon files
 <template>
   <fragment>
 
-  <p>{{ computedString }}</p>
-  <p>{{ $t("vueFile.vueComponent.inlineStringID") }}</p>
+  <p>{{ $t("vueFile.htmlContext.textStringID") }}</p>
   <abbr :title="$t('common.requiredField')">*</abbr>
+  <p>{{ computedString }}</p>
+  <p>{{ conditionalString }}</p>
 
   </fragment>
 </template>
