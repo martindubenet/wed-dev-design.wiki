@@ -1,4 +1,4 @@
-&#91;&nbsp; [JavaScript Basics](/martindubenet/wed-dev-design/wiki/JavaScript-Basics)  &nbsp;&#93;&#91;&nbsp; _JavaScript Tricks_ &nbsp;&#93;
+&#91;&nbsp; [JavaScript Basics](/martindubenet/wed-dev-design/wiki/JavaScript-Basics)  &nbsp;&#93;&#91;&nbsp; _JavaScript Tricks_  &nbsp;&#93;&#91;&nbsp; [Vue.js &amp; Vuetify](/martindubenet/wed-dev-design/wiki/solution-•-Vue.js-and-Vuetify) &nbsp;&#93;
 
 # JavaScript Tricks
 
