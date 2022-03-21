@@ -45,13 +45,21 @@ From top menu bar: File > Preferences > Settings
 
 ### User Settings
 
+#### [Configuring auto closing tags](https://code.visualstudio.com/api/language-extensions/language-configuration-guide#autoclosing)
+This is set at a [LanguageConfiguration level for a specific language](https://github.com/Microsoft/vscode/issues/2871#issuecomment-338364014).
+
+```bash
+{
+    "autoClosingPairs": [
+        { "open": "<!--", "close": "-->", "notIn": ["comment"] }
+    ],
+}
+```
+
 > _My following personnal `settings.json` includes the [_Prettier_](#Prettier) extension_
 
 ```
 // USER SETTINGS
-    "autoClosingPairs": [
-        { "open": "<!--", "close": "-->", "notIn": ["comment"] }
-    ],
     "css.lint.ieHack": "warning",
     "editor.autoClosingBrackets": "always",
     "editor.codeLens": false,
@@ -91,11 +99,20 @@ From top menu bar: File > Preferences > Settings
 }
 ```
 
+### Theme Settings
+
+### [Nu Disco Theme](https://marketplace.visualstudio.com/items?itemName=dbanksdesign.nu-disco)
+```bash
+{
+    "workbench.colorTheme": "Nu Disco Dark",
+    "workbench.startupEditor": "none",
+}
+```
 
 ### Extension Settings
 
 #### [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
-```
+```bash
 {
     // If `Auto Close Tag` extension
     "auto-close-tag.SublimeText3Mode": true
