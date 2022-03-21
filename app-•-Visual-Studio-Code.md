@@ -14,15 +14,15 @@
 
 > _Keys reference are all (**en-US**)_
 
-| Comments | Windows keys | MacOS keys | fr-CA Logitech K800 | fr-CA Apple Magic Keyboard
-| --- | --- | --- | --- | ---
-| Comment line: Add | [<kbd>Ctrl</kbd>+<kbd>K</kbd>] ➥ [<kbd>Ctrl</kbd>+<kbd>C</kbd>] | [<kbd>⌘Command</kbd>+<kbd>K</kbd>] ➥ [<kbd>⌘Command</kbd>+<kbd>C</kbd>]
-| Comment line: Remove | [<kbd>Ctrl</kbd>+<kbd>K</kbd>] ➥ [<kbd>Ctrl</kbd>+<kbd>U</kbd>] | [<kbd>⌘Command</kbd>+<kbd>K</kbd>] ➥ [<kbd>⌘Command</kbd>+<kbd>U</kbd>]
-| Comment line: Toggle | <kbd>Ctrl</kbd>+<kbd>&sol;</kbd> | <kbd>⌘Command</kbd>+<kbd>&sol;</kbd> | <kbd>Ctrl</kbd>+<kbd>É</kbd>
-| Comment block: Toggle | <kbd>ꜛSHIFT</kbd>+<kbd>Alt</kbd>+<kbd>A</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>A</kbd> | <kbd>Ctrl</kbd>+<kbd>É</kbd>
+| Comments | Windows keys | MacOS keys | fr-CA Logitech K800
+| --- | --- | --- | ---
+| Add Line | [<kbd>Ctrl</kbd>+<kbd>K</kbd>] ➥ [<kbd>Ctrl</kbd>+<kbd>C</kbd>] | [<kbd>⌘Command</kbd>+<kbd>K</kbd>] ➥ [<kbd>⌘Command</kbd>+<kbd>C</kbd>]
+| Remove Line | [<kbd>Ctrl</kbd>+<kbd>K</kbd>] ➥ [<kbd>Ctrl</kbd>+<kbd>U</kbd>] | [<kbd>⌘Command</kbd>+<kbd>K</kbd>] ➥ [<kbd>⌘Command</kbd>+<kbd>U</kbd>]
+| Toggle Line | <kbd>Ctrl</kbd>+<kbd>&sol;</kbd> | <kbd>⌘Command</kbd>+<kbd>&sol;</kbd> | <kbd>Ctrl</kbd>+<kbd>É</kbd>
+| Toggle Block | <kbd>ꜛSHIFT</kbd>+<kbd>Alt</kbd>+<kbd>A</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>A</kbd> | <kbd>Ctrl</kbd>+<kbd>É</kbd>
 
-| Actions | Windows keys | MacOS keys | fr-CA Logitech K800 | fr-CA Apple Magic Keyboard
-| --- | --- | --- | --- | ---
+| Actions | Windows keys | MacOS keys | fr-CA Logitech K800
+| --- | --- | --- | ---
 | Open file | <kbd>Ctrl</kbd>+<kbd>P</kbd> ➥ … | <kbd>⌘Command</kbd>+<kbd>P</kbd> ➥ …
 | Jump to line number  | <kbd>Ctrl</kbd>+<kbd>G</kbd> | <kbd>↑</kbd>+<kbd>G</kbd> |
 | Jump to matching bracket | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>&bsol;</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>&bsol;</kbd> | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>&lt;</kbd>
