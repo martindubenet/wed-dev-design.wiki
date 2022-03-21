@@ -99,16 +99,6 @@ This is set at a [LanguageConfiguration level for a specific language](https://g
 }
 ```
 
-### Theme Settings
-
-### [Nu Disco Theme](https://marketplace.visualstudio.com/items?itemName=dbanksdesign.nu-disco)
-```bash
-{
-    "workbench.colorTheme": "Nu Disco Dark",
-    "workbench.startupEditor": "none",
-}
-```
-
 ### Extension Settings
 
 #### [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
@@ -163,6 +153,14 @@ The following setup, recommanded for WORKSPACE SETTINGS of a Wordpress Theme dev
         ".vscode/**",
         "._**"
     ]
+}
+```
+
+#### [Theme Nu Disco](https://marketplace.visualstudio.com/items?itemName=dbanksdesign.nu-disco)
+```bash
+{
+    "workbench.colorTheme": "Nu Disco Dark",
+    "workbench.startupEditor": "none",
 }
 ```
 
