@@ -106,6 +106,13 @@ References:
 
 ### Backgrounds
 
+#### Fixed background attachment
+
+The background is fixed **relative to the viewport**. Even if an element has a scrolling mechanism, the background doesn't move with the element.
+```css
+background-attachment: fixed;
+```
+
 #### Full page background
 This is a pure CSS recepy to get a parallax effect, where you scroll content over a fixed image.
 ```css
