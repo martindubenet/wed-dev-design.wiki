@@ -269,6 +269,18 @@ To generate a `<br>` effect within a `content` string you need :
 }
 ```
 
+### Links
+> `<a>` stands for HTML _Anchor_ tag
+```html
+a:not([class]),
+a:not([href]) {
+  text-decoration: none;
+}
+a:not([href]) {
+  cursor: pointer;
+}
+```
+
 
 ### Responsive aspect ratio
 
