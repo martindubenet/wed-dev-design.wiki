@@ -270,7 +270,8 @@ To generate a `<br>` effect within a `content` string you need :
 ```
 
 ### Links
-> `<a>` stands for HTML _Anchor_ tag
+> `<a>` stands for HTML _Anchor_ tag.
+**Never** use `href="javascript:void(0)"` just to get the UX benefit of a **hand pointer** `👆` on an anchor. Instead just don't set `href` at all and rely on CSS to fix the UX.
 ```html
 a:not([class]),
 a:not([href]) {
