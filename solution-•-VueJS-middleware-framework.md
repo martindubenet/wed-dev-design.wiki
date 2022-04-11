@@ -1,7 +1,5 @@
 &#91;&nbsp; _VueJS_  &nbsp;&#93;&#91;&nbsp; [Vuetify templates](/martindubenet/wed-dev-design/wiki/solution-•-Vuetify-templates)  &nbsp;&#93;&#91;&nbsp; [VueJS and Vuetify solution set-up](/martindubenet/wed-dev-design/wiki/)  &nbsp;&#93;
 
-&nbsp;
-
 # Vue.js
 
 Vue.JS is a JavaScript [middleware framework](https://www.sciencedirect.com/topics/computer-science/middleware-framework#:~:text=Basically%2C%20a%20middleware%20framework%20consists,and%20methods%20of%20a%20component.)
