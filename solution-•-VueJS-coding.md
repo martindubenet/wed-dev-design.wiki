@@ -21,10 +21,9 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 >
 > _[`calmelCase` -VS- `PascalCase` typographie](https://github.com/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding) : The later starts with a capital letter._
 
-####
-### [Props](https://vuejs.org/v2/guide/components-props.html)
+### Props
 
-Props are custom parameters that we can register on our components, which allow us to pass different types of settings to our rendered components.
+Props are custom parameters that we can register on a **customized component** which allow us to pass different types of settings and HTML attributes to the DOM of the rendered components.
 
 #### Types of Props
 
@@ -37,7 +36,18 @@ Props are custom parameters that we can register on our components, which allow 
 1. **_String_**
 1. _Symbol_.
 
+#### Add a new [dynamic prop](https://v2.vuejs.org/v2/guide/components-props.html#Passing-Static-or-Dynamic-Props)
 
+1. Make sure that you can NOT match the required result using existing Vue or Vuetify Props
+1. Within `<script>`, under the `name: "",` if not already existing, declare `props: {},`
+1. Within `props: {}`, add an array named according to the **_chamelCase_** nomenclature of you new prop:<br/>`myNewProp: {},`
+1. Declare the `type` (_pick one from the list above_),
+1. Set either a `default:` value (or `false` for an _opt-in_), or declare your prop `required: true` to **set validation**.
+1. Apply it within `<template>`. 
+
+
+
+&nbsp;
 
 ## Interpolation
 
