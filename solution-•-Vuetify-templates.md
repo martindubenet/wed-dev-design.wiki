@@ -2,7 +2,8 @@
 
 # Vuetify
 
-* [vuetifyjs.com}(https://vuetifyjs.com/)
+> https://vuetifyjs.com/
+
 * [Features guide](https://vuetifyjs.com/en/introduction/why-vuetify/#feature-guides)
    * [Sass.scss variables](https://vuetifyjs.com/en/features/sass-variables/)
    * [Programmatic scrolling](https://vuetifyjs.com/en/features/scrolling/) via `goTo()`.
