@@ -9,6 +9,20 @@
 * Components
    * [Application](https://vuetifyjs.com/en/components/application/) to help create the main [`<v-app.vue`](https://vuetifyjs.com/en/api/v-app/) file that will contain the [`<v-main>`](https://vuetifyjs.com/en/api/v-main/) and probably the [`<navigation-drawer>`](https://vuetifyjs.com/en/components/navigation-drawers/).
 
+
+&nbsp;
+
+## `::v-deep` CSS selector
+
+This is a [deep selector](https://vue-loader.vuejs.org/guide/scoped-css.html#deep-selectors) that allows to target styles that are located in a child component.
+
+```scss
+::v-deep .child-component .example { … }
+```
+
+
+&nbsp;
+
 ## @import Vuetify Sass
 
 This is how Vuetify propose in their doc about [_Sass Material Color Pack_](https://vuetifyjs.com/en/styles/colors/#sass-color-pack) to import their Sass files in order to customise some parameters for our solution **_BEFORE_ compiling** it.
