@@ -49,39 +49,7 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
    {{ key ? 'Yes' : 'No' }}
    <div v-bind:id="'list-' + id"></div>
    ```
-
-## i18n multilingual usage
-
-Locale culture lang strings are stored within jSon files
-
-* `./src/locales/en.json`
-* `./src/locales/fr.json`
-
-```js
-<template>
-  <fragment>
-
-  <p>{{ $t("vueFile.htmlContext.textStringID") }}</p>
-  <abbr :title="$t('common.requiredField')">*</abbr>
-  <p>{{ computedString }}</p>
-  <p>{{ conditionalString }}</p>
-
-  </fragment>
-</template>
-<script>
-export default {
-  name: "vueFileExample",
-  computed: {
-    computedString() {
-      return this.$t("vueFileExample.htmlContext.computedStringID");
-    },
-    conditionalString() {
-      return this.value !== null ? $t("vueFileExample.htmlContext.conditionalString.ifTrue") : $t("vueFileExample.htmlContext.conditionalString.ifNull");
-    }
-  },
-};
-</script>
-```
+&nbsp;
 
 ## Conditional rendering props
 
@@ -219,6 +187,40 @@ Props are custom HTML attributes that we can register on our components, which a
 1. _Symbol_.
 
 
+&nbsp;
+
+## i18n multilingual usage
+
+Locale culture lang strings are stored within jSon files
+
+* `./src/locales/en.json`
+* `./src/locales/fr.json`
+
+```js
+<template>
+  <fragment>
+
+  <p>{{ $t("vueFile.htmlContext.textStringID") }}</p>
+  <abbr :title="$t('common.requiredField')">*</abbr>
+  <p>{{ computedString }}</p>
+  <p>{{ conditionalString }}</p>
+
+  </fragment>
+</template>
+<script>
+export default {
+  name: "vueFileExample",
+  computed: {
+    computedString() {
+      return this.$t("vueFileExample.htmlContext.computedStringID");
+    },
+    conditionalString() {
+      return this.value !== null ? $t("vueFileExample.htmlContext.conditionalString.ifTrue") : $t("vueFileExample.htmlContext.conditionalString.ifNull");
+    }
+  },
+};
+</script>
+```
 
 
 
