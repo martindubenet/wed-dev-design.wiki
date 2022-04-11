@@ -54,11 +54,11 @@ The logic of using `$emit` is when you want to pass data from the child to its p
 * [Flex](https://vuetifyjs.com/en/styles/flex/)
 * [Spacing](https://vuetifyjs.com/en/styles/spacing/) margin and padding
 
-## [Vuetify Grid](https://vuetifyjs.com/en/components/grids/)
+## [Vuetify Responsive Grid](https://vuetifyjs.com/en/components/grids/)
 
 Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/layout/grid/) where you have a `<v-container>` within a `<v-row>` where the set of `<v-columns>` exists.
 
-![Vuetify Breakpoints](https://i.imgur.com/mypeTSX.png)
+<table><tbody><tr><th>XS</th><td>0 &gt; 599</td><td><code>@media screen and (min-width: 0) {…}</code></td><td rowspan="6"><img src="https://i.imgur.com/mWOeets.png" alt="Breakpoints"></td></tr><tr><th>SM</th><td>600 &gt; 959</td><td><code>@media screen and (min-width: 600px) {…}</code></td></tr><tr><th>MD</th><td>960 &gt; 1263</td><td><code>@media screen and (min-width: 960px) {…}</code></td></tr><tr><th>LG</th><td>1264 &gt; 1903</td><td><code>@media screen and (min-width: 1264px) {…}</code></td></tr><tr><th>XL</th><td>1904 &gt; ∞</td><td><code>@media screen and (min-width: 1904px) {…}</code></td></tr><tr><th>XXL</th><td>∞</td><td><mark></mark></td></tr></tbody></table>
 
 * Live examples:
    * Align: https://codepen.io/pen/?&editors=101
