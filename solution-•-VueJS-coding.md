@@ -209,6 +209,13 @@ export default {
 </script>
 ```
 
+### Dealing with `{{ mustache.key }}`
+
+#### [a11y](https://developer.mozilla.org/en-US/docs/Web/Accessibility) translated strings within ternary operators
+
+Passing down the necessary a11y options [through the **slots scope**](https://vuetifyjs.com/en/features/accessibility/#activator-slots) allow us to print mustache key `{{…}}` within ternary operator.
+
+
 &nbsp;
 
 ## `$emit`, Emitted event
