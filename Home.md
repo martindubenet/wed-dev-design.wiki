@@ -66,12 +66,12 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 #### Typographical convention for coding
 
-| name | spaces | cases
+| type | spaces | cases
 | :--- | :--- | :---
 | **chamelCase** | No white spaces | **First letter is lowercase**, the following words starts by uppercases.
 | **PascalCase** | No white spaces | All words starts with **uppercases**, including the first letter.
-| **snake_case** | White spaces are replaced by **underscores** (`_`) | All lowercases
-| **kebab-case** | White spaces are replaced by **hyphens** (`-`) | All lowercases
+| **kebab-case** | White spaces are replaced by **hyphens** (`-`) | All lowercases.
+| **snake_case** | White spaces are replaced by **underscores** (`_`) | All lowercases.
 
 ### Roles wording
 
