@@ -1,4 +1,4 @@
-&#91;&nbsp; _VueJS coding_  &nbsp;&#93;&#91;&nbsp; [Vuetify templates](/martindubenet/wed-dev-design/wiki/solution-•-Vuetify-templates)  &nbsp;&#93;&#91;&nbsp; [VueJS and Vuetify solution set-up](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-Vuetify-set-up)  &nbsp;&#93;
+&#91;&nbsp; _Vue.js coding_  &nbsp;&#93;&#91;&nbsp; [Vuetify templates](/martindubenet/wed-dev-design/wiki/solution-•-Vuetify-templates)  &nbsp;&#93;&#91;&nbsp; [VueJS and Vuetify solution set-up](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-Vuetify-set-up)  &nbsp;&#93;
 
 # Vue.js
 
