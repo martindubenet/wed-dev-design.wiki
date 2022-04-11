@@ -57,41 +57,23 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
 
 &nbsp;
 
-## Conditional rendering props
+## `<template>`
 
-### If, else and show
+### Conditional rendering props
+
+#### If, else and show
 [`v-if`](https://vuejs.org/v2/guide/conditional.html#v-if), [`v-else`](https://vuejs.org/v2/guide/conditional.html#v-else) and [`v-else-if`](https://vuejs.org/v2/guide/conditional.html#v-else-if) are available on elements as we could expect it. But we also have the simpler [**`v-show`**](https://vuejs.org/v2/guide/conditional.html#v-show) that always renders the content in the DOM then manage toggle its visibility with CSS `display` property.
 
 
-### For loop
+#### For loop
 
 [`v-for`](https://vuejs.org/v2/api/#v-for) renders the element or template block multiple times based on the source data.
 
 
-&nbsp;
+### File.vue
 
-## `<template>`
-
-### Load on DOM ready
-
-[`v-cloak`](https://vuejs.org/api/built-in-directives.html#v-cloak) is an HTML attribute to add on the app container for preventing the rendering of the DOM until all Vue `{{…}}` is process in the browser. So the users don's see a jump effect in the page.
-```html
-<template>
-  <div id="app" v-cloak>
-    …
-  </div>
-</template>
-…
-<style>
-[v-cloak] {
-  display: none;
-}
-</style>
-```
-
-### Typical `DemoFile.vue`
-
-> 
+<details>
+  <summary>Toggle <code>Exemple.vue</code> code</summary>
 
 ```js
 <!-- eslint-disable @intlify/vue-i18n/no-raw-text -->
@@ -131,6 +113,26 @@ export default {
 }
 </style>
 ```
+
+<hr /></details>
+
+#### Load on DOM ready
+
+[`v-cloak`](https://vuejs.org/api/built-in-directives.html#v-cloak) attribute added to the app container for prevents the rendering of the DOM until all Vue `{{…}}` is processed in the browser. So the users don’t experience a jump effect in the page.
+```html
+<template>
+  <div id="app" v-cloak>
+    …
+  </div>
+</template>
+…
+<style>
+[v-cloak] {
+  display: none;
+}
+</style>
+```
+
 
 ### Importing Vue file within Vue file
 
