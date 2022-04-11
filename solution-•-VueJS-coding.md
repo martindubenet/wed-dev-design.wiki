@@ -11,15 +11,15 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 
 ### Requirements
 
-#### Nomenclatures
+#### [Typographical convention](https://github.com/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding)
 
 1. **`camelCase`** : Within `<script>` parts of a file,
-1. **`PascalCase`** : `FileName.vue`,
-1. **`kebab-case`** : Within `<template>` and `<style>` parts of a file.
+1. **`kebab-case`** : Within `<template>` and `<style>` parts of a file,
+1. **`PascalCase`** : `FileName.vue`.
 
-**HTML** attribute names are **NOT case-sensitive**, so browsers will interpret any uppercase characters as lowercase. That means when you’re coding within `<template>` (and `<stryle>`), camelCased prop names need to use their kebab-cased (hyphen-delimited) equivalents.
-
-> _calmelCase -VS- PascalCase : The later starts with a capital letter._
+> _**HTML** attribute names are **NOT case-sensitive**, so browsers will interpret any uppercase characters as lowercase. That means when you’re coding within `<template>` (and `<style>`), `camelCased` nomenclature for prop names need to use their `kebab-cased` (hyphen-delimited) equivalents._
+>
+> _[`calmelCase` -VS- `PascalCase` typographie](https://github.com/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding) : The later starts with a capital letter._
 
 ####
 ### [Props](https://vuejs.org/v2/guide/components-props.html)
