@@ -1,21 +1,22 @@
-https://forum.vuejs.org/
-
-&nbsp;
-
-
-
-
-
-
-
+&#91;&nbsp; _VueJS_  &nbsp;&#93;&#91;&nbsp; [Vuetify templates](/martindubenet/wed-dev-design/wiki/solution-•-Vuetify-templates)  &nbsp;&#93;&#91;&nbsp; [VueJS and Vuetify solution set-up](/martindubenet/wed-dev-design/wiki/)  &nbsp;&#93;
 
 &nbsp;
 
 # Vue.js
 
-**Documentations**
+Vue.JS is a JavaScript [middleware framework](https://www.sciencedirect.com/topics/computer-science/middleware-framework#:~:text=Basically%2C%20a%20middleware%20framework%20consists,and%20methods%20of%20a%20component.)
 
-* Version 2 :
+> _Basically, a **middleware framework** consists of four parts: an interface definition language (IDL), an interoperability protocol, an object request broker (ORB), and additional supporting services._ - [sciencedirect.com](https://www.sciencedirect.com/topics/computer-science/middleware-framework#:~:text=Basically%2C%20a%20middleware%20framework%20consists,and%20methods%20of%20a%20component.)
+
+## References
+
+### Forums
+
+* https://forum.vuejs.org/
+
+### Official documentation
+
+* **Version 2** :
    * [Guide](https://vuejs.org/v2/guide/)
       * Vue [lifecycle diagram](https://vuejs.org/v2/guide/instance.html#Lifecycle-Diagram),
       * Mustache [`{{ * }}` and `v-*` interpolations](https://vuejs.org/v2/guide/syntax.html#Interpolations) for **templating**,
@@ -26,7 +27,7 @@ https://forum.vuejs.org/
    * [Style guide](https://vuejs.org/v2/style-guide/)
    * [Cookbook](https://vuejs.org/v2/cookbook/)
    * Examples : [Mardown editor](https://vuejs.org/v2/examples/index.html) / [Grid component](https://vuejs.org/v2/examples/grid-component.html) / [Tree view](https://vuejs.org/v2/examples/tree-view.html), [SVG graph](https://vuejs.org/v2/examples/svg.html)
-* Version 3 :
+* **Version 3** :
    * [Guide](https://v3.vuejs.org/guide/)
    * [Style guide](https://v3.vuejs.org/style-guide/)
    * [Cookbook](https://v3.vuejs.org/cookbook/)
