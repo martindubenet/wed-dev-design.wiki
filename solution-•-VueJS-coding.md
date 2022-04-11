@@ -67,7 +67,7 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
 
 ### Load on DOM ready
 
-`[v-cloak](https://vuejs.org/api/built-in-directives.html#v-cloak)` is an HTML attribute to add on the app container for preventing the rendering of the DOM until all Vue `{{…}}` is process in the browser. So the users don's see a jump effect in the page.
+[`v-cloak`](https://vuejs.org/api/built-in-directives.html#v-cloak) is an HTML attribute to add on the app container for preventing the rendering of the DOM until all Vue `{{…}}` is process in the browser. So the users don's see a jump effect in the page.
 ```html
 <template>
   <div id="app" v-cloak>
