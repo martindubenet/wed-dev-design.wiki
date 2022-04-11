@@ -6,33 +6,30 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 
 > _Basically, a **middleware framework** consists of four parts: an interface definition language (IDL), an interoperability protocol, an object request broker (ORB), and additional supporting services._ - [sciencedirect.com](https://www.sciencedirect.com/topics/computer-science/middleware-framework#:~:text=Basically%2C%20a%20middleware%20framework%20consists,and%20methods%20of%20a%20component.)
 
-&nbsp;
 
-## References
+## Native Vue Components
 
-### Forums
+### [Props](https://vuejs.org/v2/guide/components-props.html)
 
-* https://forum.vuejs.org/
+Props are custom HTML attributes that we can register on our components, which allow us to pass data to our components.
 
-### Official documentation
+#### camelCase (or PascalCase) vs kebab-case
 
-* **Version 2** :
-   * [Guide](https://vuejs.org/v2/guide/)
-      * Vue [lifecycle diagram](https://vuejs.org/v2/guide/instance.html#Lifecycle-Diagram),
-      * Mustache [`{{ * }}` and `v-*` interpolations](https://vuejs.org/v2/guide/syntax.html#Interpolations) for **templating**,
-      * [`v-bind`, `v-if`, `v-on:*`](https://vuejs.org/v2/guide/syntax.html#Directives) and other **directives**,
-      * [`v-on:click`, `v-on:submit`](https://vuejs.org/v2/guide/syntax.html#Dynamic-Arguments) and other **event** [modifiers like `event.preventDefault()`](https://vuejs.org/v2/guide/syntax.html#Modifiers),
-      * [`computed:`](https://vuejs.org/v2/guide/computed.html#Basic-Example) and [basic `watch:`](https://vuejs.org/v2/guide/computed.html#Computed-vs-Watched-Property) **properties**,
-      * [`watch`ers](https://vuejs.org/v2/guide/computed.html#Watchers), a generic way to react to **data changes**,
-   * [Style guide](https://vuejs.org/v2/style-guide/)
-   * [Cookbook](https://vuejs.org/v2/cookbook/)
-   * Examples : [Mardown editor](https://vuejs.org/v2/examples/index.html) / [Grid component](https://vuejs.org/v2/examples/grid-component.html) / [Tree view](https://vuejs.org/v2/examples/tree-view.html), [SVG graph](https://vuejs.org/v2/examples/svg.html)
-* **Version 3** :
-   * [Guide](https://v3.vuejs.org/guide/)
-   * [Style guide](https://v3.vuejs.org/style-guide/)
-   * [Cookbook](https://v3.vuejs.org/cookbook/)
-   * Examples : [Markdown editor](https://v3.vuejs.org/examples/markdown.html) / [Grid component](https://v3.vuejs.org/examples/grid-component.html) / [Tree view](https://v3.vuejs.org/examples/tree-view.html), [SVG graph](https://v3.vuejs.org/examples/svg.html)
-> [Migrating from v2 to v3](https://v3.vuejs.org/guide/migration/introduction.html)
+**HTML** attribute names are **NOT case-sensitive**, so browsers will interpret any uppercase characters as lowercase. That means when you’re using in-DOM templates, camelCased prop names need to use their kebab-cased (hyphen-delimited) equivalents.
+
+> _calmelCase vs PascalCase : The later starts with a capital letter._
+
+#### Types of Props
+
+1. **_Array_**
+1. **_Boolean_**
+1. _Date_
+1. _Function_
+1. _Number_
+1. **_Object_**
+1. **_String_**
+1. _Symbol_.
+
 
 
 ## Interpolation
@@ -49,6 +46,8 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
    {{ key ? 'Yes' : 'No' }}
    <div v-bind:id="'list-' + id"></div>
    ```
+
+
 &nbsp;
 
 ## Conditional rendering props
@@ -61,6 +60,10 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
 
 [`v-for`](https://vuejs.org/v2/api/#v-for) renders the element or template block multiple times based on the source data.
 
+
+&nbsp;
+
+## `<template>`
 
 ### Load on DOM ready
 
@@ -163,29 +166,6 @@ export default {
 
 &nbsp;
 
-## Native Vue Components
-
-### [Props](https://vuejs.org/v2/guide/components-props.html)
-
-Props are custom HTML attributes that we can register on our components, which allow us to pass data to our components.
-
-#### camelCase (or PascalCase) vs kebab-case
-
-**HTML** attribute names are **NOT case-sensitive**, so browsers will interpret any uppercase characters as lowercase. That means when you’re using in-DOM templates, camelCased prop names need to use their kebab-cased (hyphen-delimited) equivalents.
-
-> _calmelCase vs PascalCase : The later starts with a capital letter._
-
-#### Types of Props
-
-1. **_Array_**
-1. **_Boolean_**
-1. _Date_
-1. _Function_
-1. _Number_
-1. **_Object_**
-1. **_String_**
-1. _Symbol_.
-
 
 &nbsp;
 
@@ -222,7 +202,43 @@ export default {
 </script>
 ```
 
+&nbsp;
 
+## `$emit`, Emitted event
+
+Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/components-custom-events.html) names don’t provide any automatic case transformation. Instead, the name of an **emitted event** must exactly match the name used to listen to that event. For example, if emitting a camelCased event name:
+
+The logic of using `$emit` is when you want to pass data from the child to its parent against a normal «_prop flow_», where info usually pass from parent to child.
+
+
+
+&nbsp;
+
+## References
+
+### Forums
+
+* https://forum.vuejs.org/
+
+### Official documentation
+
+* **Version 2** :
+   * [Guide](https://vuejs.org/v2/guide/)
+      * Vue [lifecycle diagram](https://vuejs.org/v2/guide/instance.html#Lifecycle-Diagram),
+      * Mustache [`{{ * }}` and `v-*` interpolations](https://vuejs.org/v2/guide/syntax.html#Interpolations) for **templating**,
+      * [`v-bind`, `v-if`, `v-on:*`](https://vuejs.org/v2/guide/syntax.html#Directives) and other **directives**,
+      * [`v-on:click`, `v-on:submit`](https://vuejs.org/v2/guide/syntax.html#Dynamic-Arguments) and other **event** [modifiers like `event.preventDefault()`](https://vuejs.org/v2/guide/syntax.html#Modifiers),
+      * [`computed:`](https://vuejs.org/v2/guide/computed.html#Basic-Example) and [basic `watch:`](https://vuejs.org/v2/guide/computed.html#Computed-vs-Watched-Property) **properties**,
+      * [`watch`ers](https://vuejs.org/v2/guide/computed.html#Watchers), a generic way to react to **data changes**,
+   * [Style guide](https://vuejs.org/v2/style-guide/)
+   * [Cookbook](https://vuejs.org/v2/cookbook/)
+   * Examples : [Mardown editor](https://vuejs.org/v2/examples/index.html) / [Grid component](https://vuejs.org/v2/examples/grid-component.html) / [Tree view](https://vuejs.org/v2/examples/tree-view.html), [SVG graph](https://vuejs.org/v2/examples/svg.html)
+* **Version 3** :
+   * [Guide](https://v3.vuejs.org/guide/)
+   * [Style guide](https://v3.vuejs.org/style-guide/)
+   * [Cookbook](https://v3.vuejs.org/cookbook/)
+   * Examples : [Markdown editor](https://v3.vuejs.org/examples/markdown.html) / [Grid component](https://v3.vuejs.org/examples/grid-component.html) / [Tree view](https://v3.vuejs.org/examples/tree-view.html), [SVG graph](https://v3.vuejs.org/examples/svg.html)
+> [Migrating from v2 to v3](https://v3.vuejs.org/guide/migration/introduction.html)
 
 &nbsp;
 
