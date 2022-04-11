@@ -60,7 +60,7 @@ Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/lay
 
 ### Default Breakpoints
 
-<table><tbody><tr><th>XS</th><td>0</td><td><code>@media screen and (min-width: 0)</code></td><td rowspan="6"><img src="https://i.imgur.com/mWOeets.png" alt="Breakpoints"></td></tr><tr><th>SM</th><td>600</td><td><code>@media screen and (min-width: 600px)</code></td></tr><tr><th>MD</th><td>960</td><td><code>@media screen and (min-width: 960px)</code></td></tr><tr><th>LG</th><td>1264</td><td><code>@media screen and (min-width: 1264px)</code></td></tr><tr><th>XL</th><td>1904 &gt; ∞</td><td><code>@media screen and (min-width: 1904px)</code></td></tr><tr><th>XXL</th><td colspan="2"><code>&lt;* class="container-fluid"&gt;</code></td></tr></tbody></table>
+<table><tbody><tr><th>XS</th><td>0</td><td><code>@media screen and (min-width:0)</code></td><td rowspan="6"><img src="https://i.imgur.com/mWOeets.png" alt="Breakpoints"></td></tr><tr><th>SM</th><td>600</td><td><code>@media screen and (min-width:600px)</code></td></tr><tr><th>MD</th><td>960</td><td><code>@media screen and (min-width:960px)</code></td></tr><tr><th>LG</th><td>1264</td><td><code>@media screen and (min-width:1264px)</code></td></tr><tr><th>XL</th><td>1904</td><td><code>@media screen and (min-width:1904px)</code></td></tr><tr><th>XXL</th><td colspan="2"><code>&lt;* class="container-fluid"&gt;</code></td></tr></tbody></table>
 
 * Live examples:
    * Align: https://codepen.io/pen/?&editors=101
