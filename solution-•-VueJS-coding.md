@@ -220,11 +220,24 @@ Passing down the necessary a11y options [through the **slots scope**](https://vu
 
 &nbsp;
 
-## `$emit`, Emitted event
+## `$emit`, Emitted event flow
 
-Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/components-custom-events.html) names don’t provide any automatic case transformation. Instead, the name of an **emitted event** must exactly match the name used to listen to that event. For example, if emitting a camelCased event name:
+The logic of using `$emit` is when you want to pass data **from the child to its parent** against a normal «_prop flow_», where info usually pass from parent to child.
 
-The logic of using `$emit` is when you want to pass data from the child to its parent against a normal «_prop flow_», where info usually pass from parent to child.
+```js
+…
+  computed: {
+    …
+    show: {
+      set(value) {
+        this.$emit("input", value);
+      },
+    },
+  …
+…
+```
+
+Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/components-custom-events.html) names don’t provide any automatic case transformation. Instead, the name of an **emitted event must exactly match the name used to listen to that event**. For example, if emitting a camelCased event name:
 
 
 
