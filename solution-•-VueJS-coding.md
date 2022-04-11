@@ -193,6 +193,30 @@ export default {
 ```
 
 
+&nbsp;
+
+## Native Vue Components
+
+### [Props](https://vuejs.org/v2/guide/components-props.html)
+
+Props are custom HTML attributes that we can register on our components, which allow us to pass data to our components.
+
+#### camelCase (or PascalCase) vs kebab-case
+
+**HTML** attribute names are **NOT case-sensitive**, so browsers will interpret any uppercase characters as lowercase. That means when you’re using in-DOM templates, camelCased prop names need to use their kebab-cased (hyphen-delimited) equivalents.
+
+> _calmelCase vs PascalCase : The later starts with a capital letter._
+
+#### Types of Props
+
+1. **_Array_**
+1. **_Boolean_**
+1. _Date_
+1. _Function_
+1. _Number_
+1. **_Object_**
+1. **_String_**
+1. _Symbol_.
 
 
 
