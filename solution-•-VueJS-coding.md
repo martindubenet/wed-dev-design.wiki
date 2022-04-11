@@ -7,17 +7,24 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 > _Basically, a **middleware framework** consists of four parts: an interface definition language (IDL), an interoperability protocol, an object request broker (ORB), and additional supporting services._ - [sciencedirect.com](https://www.sciencedirect.com/topics/computer-science/middleware-framework#:~:text=Basically%2C%20a%20middleware%20framework%20consists,and%20methods%20of%20a%20component.)
 
 
-## Native Vue Components
+## Working with Vue Components
 
+### Requirements
+
+#### Nomenclatures
+
+1. **`camelCase`** : Within `<script>` parts of a file,
+1. **`PascalCase`** : `FileName.vue`,
+1. **`kebab-case`** : Within `<template>` and `<style>` parts of a file.
+
+**HTML** attribute names are **NOT case-sensitive**, so browsers will interpret any uppercase characters as lowercase. That means when you’re coding within `<template>` (and `<stryle>`), camelCased prop names need to use their kebab-cased (hyphen-delimited) equivalents.
+
+> _calmelCase -VS- PascalCase : The later starts with a capital letter._
+
+####
 ### [Props](https://vuejs.org/v2/guide/components-props.html)
 
-Props are custom HTML attributes that we can register on our components, which allow us to pass data to our components.
-
-#### camelCase (or PascalCase) vs kebab-case
-
-**HTML** attribute names are **NOT case-sensitive**, so browsers will interpret any uppercase characters as lowercase. That means when you’re using in-DOM templates, camelCased prop names need to use their kebab-cased (hyphen-delimited) equivalents.
-
-> _calmelCase vs PascalCase : The later starts with a capital letter._
+Props are custom parameters that we can register on our components, which allow us to pass different types of settings to our rendered components.
 
 #### Types of Props
 
