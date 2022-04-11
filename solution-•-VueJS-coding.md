@@ -93,41 +93,105 @@ export default {
 [`v-for`](https://vuejs.org/v2/api/#v-for) renders the element or template block multiple times based on the source data.
 
 
-## `::v-deep` CSS selector
+&nbsp;
 
-This is a [deep selector](https://vue-loader.vuejs.org/guide/scoped-css.html#deep-selectors) that allows to target styles that are located in a child component.
+## Vue <template>
 
-```scss
-::v-deep .child-component .example { … }
+### Load on DOM ready
+
+`[v-cloak](https://vuejs.org/api/built-in-directives.html#v-cloak)` is an HTML attribute to add on the app container for preventing the rendering of the DOM until all Vue `{{…}}` is process in the browser. So the users don's see a jump effect in the page.
+```html
+<template>
+  <div id="app" v-cloak>
+    …
+  </div>
+</template>
+…
+<style>
+[v-cloak] {
+  display: none;
+}
+</style>
 ```
 
-## Native Vue Components
+### Typical `DemoFile.vue`
+```js
+<!-- eslint-disable @intlify/vue-i18n/no-raw-text -->
+<template>
+  <div class="container" :class="">
+    <h3>{{ propStringExample }}</h3>
+    <p>{{ dataStringExample }}</p>
+  </div>
+</template>
 
-### [Props](https://vuejs.org/v2/guide/components-props.html)
+<script>
+import RequiredComponent from "@/components/RequiredComponent";
 
-Props are custom HTML attributes that we can register on our components, which allow us to pass data to our components.
+export default {
+  name: "DemoFile",
+  components: { RequiredComponent },
+  
+  props: {
+    propStringExample: {
+      type: String,
+      default: "This is a string example",
+    },
+  },
+  data() {
+    return {
+      dataStringExample: "Static Data String",
+    };
+  },
+};
+</script>
 
-#### camelCase (or PascalCase) vs kebab-case
+<style lang="scss" scoped>
+.container {
+  h3 {
+    color: red;
+  }
+}
+</style>
+```
 
-**HTML** attribute names are **NOT case-sensitive**, so browsers will interpret any uppercase characters as lowercase. That means when you’re using in-DOM templates, camelCased prop names need to use their kebab-cased (hyphen-delimited) equivalents.
+### Importing Vue file within Vue file
 
-> _calmelCase vs PascalCase : The later starts with a capital letter._
+> **`ImportThisComponentFile.vue` = `<import-this-component-file />`**<br>_Remember that VueJS components requires [PascalCase](/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding) nomenclature while within the `<template>` those same components are translated to [snake-case](/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding) nomenclature:_.
 
-#### Types of Props
+`ChildComponent.vue`
+```html
+<template>
+  <li>Child component item to be included</li>
+</template>
+<script>
+export default {
+  name: "ChildComponent",
+};
+</script>
+```
+`ParentComponent.vue`
+```html
+<template>
+  <h1>Parent component container</h1>
+  <ol>
 
-1. **_Array_**
-1. **_Boolean_**
-1. _Date_
-1. _Function_
-1. _Number_
-1. **_Object_**
-1. **_String_**
-1. _Symbol_.
+    <child-component />
+    <child-component />
 
+  </ol>
+</template>
+<script>
+import ChildComponent from "@/components/ChildComponent.vue";
 
-## Form
+export default {
+  name: "ParentComponent",
+  components: {
+    ChildComponent,
+  },
+};
+</script>
+```
 
-v-model
 
 
 
