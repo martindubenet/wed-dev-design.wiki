@@ -56,14 +56,11 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
 ### If, else and show
 [`v-if`](https://vuejs.org/v2/guide/conditional.html#v-if), [`v-else`](https://vuejs.org/v2/guide/conditional.html#v-else) and [`v-else-if`](https://vuejs.org/v2/guide/conditional.html#v-else-if) are available on elements as we could expect it. But we also have the simpler [**`v-show`**](https://vuejs.org/v2/guide/conditional.html#v-show) that always renders the content in the DOM then manage toggle its visibility with CSS `display` property.
 
+
 ### For loop
 
 [`v-for`](https://vuejs.org/v2/api/#v-for) renders the element or template block multiple times based on the source data.
 
-
-&nbsp;
-
-## Vue <template>
 
 ### Load on DOM ready
 
@@ -83,6 +80,9 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
 ```
 
 ### Typical `DemoFile.vue`
+
+> 
+
 ```js
 <!-- eslint-disable @intlify/vue-i18n/no-raw-text -->
 <template>
