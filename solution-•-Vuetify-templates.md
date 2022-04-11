@@ -30,67 +30,7 @@ Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/c
 The logic of using `$emit` is when you want to pass data from the child to its parent against a normal «_prop flow_», where info usually pass from parent to child.
 
 
-&nbsp;
 
-## vue.config.js
-
-This file is located at the root of the project.
-
-Basic config
-```js
-module.exports = {
-  …
-  chainWebpack: (config) => {
-    config.plugin("html").tap((args) => {
-      args[0].title = "HTML_HEAD_TITLE";
-      return args;
-    });
-  },
-
-  runtimeCompiler: true,
-};
-```
-
-### Configure Vuetify to import your custom Sass files globally
-
-The `prependData` will load `_app.variables.scss` and `_app.mixins.scss` first in the stylesheets cascade to make them [globally available](https://vueschool.io/articles/vuejs-tutorials/globally-load-sass-into-your-vue-js-applications/) with component's `<style lang="scss" scoped>`.
-
-```js
-module.exports = {
-  …
-  css: {
-    sourceMap: true,
-    loaderOptions: {
-      scss: {
-        prependData: `@import "@/styles/_app.variables.scss";`,
-        prependData: `@import "@/styles/_app.mixins.scss";`,
-      },
-    },
-  },
-  …
-  runtimeCompiler: true,
-};
-```
-
-### Configure Vuetify for multilingual
-
-Supporting multiple languages requires the i18n plugin.
-
-```js
-module.exports = {
-  …
-  pluginOptions: {
-    i18n: {
-      locale: "en",
-      fallbackLocale: "en",
-      localeDir: "locales",
-      enableInSFC: false,
-    },
-  },
-  …
-  runtimeCompiler: true,
-};
-```
 
 
 ## Utility classes
