@@ -6,6 +6,29 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 
 > _Basically, a **middleware framework** consists of four parts: an interface definition language (IDL), an interoperability protocol, an object request broker (ORB), and additional supporting services._ - [sciencedirect.com](https://www.sciencedirect.com/topics/computer-science/middleware-framework#:~:text=Basically%2C%20a%20middleware%20framework%20consists,and%20methods%20of%20a%20component.)
 
+## Vue Life Cycle Hooks
+
+1. **Creation**
+   1. [`beforeCreated()`](https://vuejs.org/api/options-lifecycle.html#beforecreate) : _Called when the instance **is initialized**._
+   1. [`created()`](https://vuejs.org/api/options-lifecycle.html#created) : _Called after the instance **has finished** processing all state-related options._
+1. **Mounting**
+   1. [`beforeMount()`](https://vuejs.org/api/options-lifecycle.html#beforemount) : _Called right before the component **is to be** mounted._
+   1. [`mounted()`](https://vuejs.org/api/options-lifecycle.html#mounted) : _Called after the component **has been** mounted._
+1. **Updating**
+   1. [`beforeUpdate()`](https://vuejs.org/api/options-lifecycle.html#beforeupdate) : _Called right before the component is **about to update its DOM** tree due to a reactive state change._
+   1. [`updated()`](https://vuejs.org/api/options-lifecycle.html#updated) : _Called after the component **has updated its DOM** tree due to a reactive state change._
+1. **Unmounting**
+   1. [`beforeUnmount()`](https://vuejs.org/api/options-lifecycle.html#beforeunmount) : _Called right before a component instance **is to be** unmounted._
+   1. [`unmounted()`](https://vuejs.org/api/options-lifecycle.html#unmounted) : _Called after the component has been unmounted._
+1. **_Miscellaneous_**
+   * [`<KeepAlive>`](https://vuejs.org/api/built-in-components.html#keepalive) (_caches dynamically toggled components wrapped inside_)
+      1. [`activated()`](https://vuejs.org/api/options-lifecycle.html#activated) : _Called after the component instance is **inserted** into the DOM._
+      1. [`deactivated()`](https://vuejs.org/api/options-lifecycle.html#deactivated) : _Called after the component instance is **removed** from the DOM._
+   1. [`errorCaptured()`](https://vuejs.org/api/options-lifecycle.html#errorcaptured) : _Called when an error propagating **from a descendent component** has been captured._
+   1. [`renderTracked()`](https://vuejs.org/api/options-lifecycle.html#rendertracked) : _Called when a reactive dependency **has been tracked** by the component's render effect._
+   1. [`renderTriggered()`](https://vuejs.org/api/options-lifecycle.html#rendertriggered) : _Called when a reactive **dependency triggers the component**'s render effect to be re-run._
+
+> An other 
 
 ## Working with Vue Components
 
