@@ -40,11 +40,31 @@ Props are custom parameters that we can register on a **customized component** w
 
 1. Make sure that you can NOT match the required result using existing Vue or Vuetify Props
 1. Within `<script>`, under the `name: "",` if not already existing, declare `props: {},`
-1. Within `props: {}`, add an array named according to the **_chamelCase_** nomenclature of you new prop:<br/>`myNewProp: {},`
+1. Within `props: {}`, add an array named according to the **_chamelCase_** nomenclature of your `myNewProp: {},`.
 1. Declare the `type` (_pick one from the list above_),
+1. For validation set your prop `required: true,` or `required: false,`
 1. Set either a `default:` value (or `false` for an _opt-in_), or declare your prop `required: true` to **set validation**.
 1. Apply it within `<template>`. 
 
+> ```html
+> <template>
+>   <p class="static-class" :class="{ myDynamicClass: myDynamicClass }">{{ myDynamicString }}</p>
+> <template>
+> <script>
+> export default {
+>   props: {
+>     myDynamicClass: { 
+>       type: String,
+>       required: false,
+>     },
+>     myDynamicString: { 
+>       type: String,
+>       default: "Hello world!",
+>     },
+>   },
+> },
+> </script>
+> ```
 
 
 &nbsp;
