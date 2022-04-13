@@ -28,7 +28,9 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
    1. [`renderTracked()`](https://vuejs.org/api/options-lifecycle.html#rendertracked) : _Called when a reactive dependency **has been tracked** by the component's render effect._
    1. [`renderTriggered()`](https://vuejs.org/api/options-lifecycle.html#rendertriggered) : _Called when a reactive **dependency triggers the component**'s render effect to be re-run._
 
-> An other 
+
+
+&nbsp;
 
 ## Working with Vue Components
 
