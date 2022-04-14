@@ -52,7 +52,7 @@ $color-pack: false;
 
 ## [Vuetify Responsive Grid](https://vuetifyjs.com/en/components/grids/)
 
-Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/layout/grid/) with it's own methods of declaring [Breakpoints](https://vuetifyjs.com/en/features/breakpoints/) where you have a `<v-container>` within a `<v-row>` where the set of `<v-columns>` exists.
+Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/layout/grid/) with it's own methods of declaring [Breakpoints](https://vuetifyjs.com/en/features/breakpoints/) where you have a [`<v-container fluid>`](https://vuetifyjs.com/en/api/v-container/) within a [`<v-row>`](https://vuetifyjs.com/en/api/v-row/) where the set of [`<v-col cols="12">`](https://vuetifyjs.com/en/api/v-col/) exists. We also have a [`<v-spacer>`](https://vuetifyjs.com/en/api/v-spacer/) to offset some containers if required.
 
 ### Default Breakpoints
 
