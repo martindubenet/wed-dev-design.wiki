@@ -1,11 +1,42 @@
-### Dart is the new ~~libSass~~
+## Compiling via Dart Sass
+
+> #### Dart is the new ~~libSass~~
 > _[LibSASS](https://sass-lang.com/blog/libsass-is-deprecated) is now depricated in favor of [Dart Sass](https://sass-lang.com/sass).<br>Run [`npm i sass --save-dev`](https://www.npmjs.com/package/sass)_
-```json
+> ```json
+>   "devDependencies": {
+>     "sass": "^1.42.1"
+>   },
+> ```
+
+A common practice is to compile SASS and Javascript sources files « **`./src`** » to a « **`./dist`** » repository.
+
+| Originals | Compiled |
+| :--- | :--- |
+| `/src/sass/`<br>`/src/javascript/main.js` | `/dist/css/`<br>`/dist/js/main.js` |
+
+### Setup Sass for npm CLI
+
+Set npm «<kbd>./package.json</kbd>» to compile from/to the two common repositories.
+```js
+{
+  "name": "theme",
+  "version": "1.0.1",
+  "description": "PROJECT_DESCRIPTION",
+  "author": "PROJECT_AUTHOR",
+  "license": "ISC",
+  "main": "assets/js/main.js",
   "devDependencies": {
     "sass": "^1.42.1"
   },
+  "scripts": {
+    "watch": "sass src/sass:assets/css --embed-sources --style=compressed --quiet --watch",
+    "compile": "sass src/sass:assets/css --embed-sources --style=compressed"
+  },
+  "dependencies": {
+    "webp-converter": "^2.3.3"
+  }
+}
 ```
-
 
 &nbsp;
 
@@ -44,39 +75,6 @@ $array-name: (
 }
 ```
 
-&nbsp;
-
-## Compiling via Dart Sass
-
-A common practice is to compile SASS and Javascript sources files « **`./src`** » to a « **`./dist`** » repository.
-
-| Originals | Compiled |
-| :--- | :--- |
-| `/src/sass/`<br>`/src/javascript/main.js` | `/dist/css/`<br>`/dist/js/main.js` |
-
-### Setup Sass for npm CLI
-
-Set npm «<kbd>./package.json</kbd>» to compile from/to the two common repositories.
-```js
-{
-  "name": "theme",
-  "version": "1.0.1",
-  "description": "PROJECT_DESCRIPTION",
-  "author": "PROJECT_AUTHOR",
-  "license": "ISC",
-  "main": "assets/js/main.js",
-  "devDependencies": {
-    "sass": "^1.42.1"
-  },
-  "scripts": {
-    "watch": "sass src/sass:assets/css --embed-sources --style=compressed --quiet --watch",
-    "compile": "sass src/sass:assets/css --embed-sources --style=compressed"
-  },
-  "dependencies": {
-    "webp-converter": "^2.3.3"
-  }
-}
-```
 
 ### Migration tool
 
