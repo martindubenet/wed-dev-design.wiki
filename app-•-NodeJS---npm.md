@@ -13,7 +13,7 @@ npm -v
 
 &nbsp;
 
-## npm (_Node Package Management_)
+# npm (_Node Package Management_)
 
 * _To update to latest [npm](https://www.npmjs.com/get-npm) version :_ `npm install npm@latest -g`<br>
 * _To launch NPM in a project :_ `npm init`
@@ -23,23 +23,6 @@ npm -v
 1. _NPM_ keeps track of all the packages and their versions and allows the developer to easily update or remove these dependencies.
 1. Yarn is a superset of _NPM_ that solves many problems the later has.
 1. [NPM vs Webpack](https://stackshare.io/stackups/npm-vs-webpack)
-
-
-### npm parameters
-
-> _If you don't need the package on the remote server it is a good practice to set that package as a « _save for development only_ » by adding the following [`--save-dev` instruction](https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file#adding-dependencies-to-a-packagejson-file-from-the-command-line) at the end of the install command line of a package._
-
-| Normal | Shorthand | Definition
-| :--- | :---: | :---
-| `install` | `i` | _Self explanatory_
-| `--global` | `-g` | Global installation for all users of your workstation. May **required `sudo`** as prefix.
-| `--no-save` || Prevents saving to `dependencies`.
-| `--save` | | List the package within `dependencies`. This package is core dependency for the solution. **It is required** on the server either for **build scripts** or simply for the solution to **run on the servers**.
-| `--save-dev` | `-D` | List the package within `devDependencies. This package is required **for developers work stations ONLY**. It is not required to run the solution on the server so no need to push on the servers.`
-| `--save-exact` | `-E` | Saved dependencies will be configured with an exact version rather than using npm's default semver range operator.
-| `--save-prod` | `-P` | Installs the package in the root directory.
-
-* [Shorthands and Other CLI Niceties](https://docs.npmjs.com/misc/config#shorthands-and-other-cli-niceties) related to **npm-config**.
 
 
 
@@ -73,6 +56,26 @@ If you get the following message from npm it simply means that you are missing `
 > npm install --save-dev "{whatever}"
 >```
 
+
+&nbsp;
+
+## npm parameters
+
+> _By default a package is saved as a core dependency for the solution. Therefor it is expected as required on the server either for build scripts or simply for the solution to run on the servers._
+>
+> _**If you don't need the package on the remote server** for any reason; Example maybe your Sass files are compiled locally so only CSS are required on server. Then it is a good practice to set that package as a « save for development only » by adding the following [`--save-dev` instruction](https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file#adding-dependencies-to-a-packagejson-file-from-the-command-line) at the end of the install command line of a package._
+
+| Normal | Shorthand | Definition
+| :--- | :---: | :---
+| `install` | `i` | _Self explanatory_
+| `--global` | `-g` | Global installation for all users of your workstation. May **required `sudo`** as prefix.
+| `--no-save` || Prevents saving to `dependencies`.
+| `--save` | | List the package within `dependencies`. This .
+| `--save-dev` | `-D` | List the package within `devDependencies. This package is required **for developers work stations ONLY**. It is not required to run the solution on the server so no need to push on the servers.`
+| `--save-exact` | `-E` | Saved dependencies will be configured with an exact version rather than using npm's default semver range operator.
+| `--save-prod` | `-P` | Installs the package in the root directory.
+
+* [Shorthands and Other CLI Niceties](https://docs.npmjs.com/misc/config#shorthands-and-other-cli-niceties) related to **npm-config**.
 
 
 &nbsp;
