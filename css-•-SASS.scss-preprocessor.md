@@ -1,12 +1,13 @@
 ## Compiling via Dart Sass
 
-> #### Dart is the new ~~libSass~~
-> Since 2021 _[LibSASS](https://sass-lang.com/blog/libsass-is-deprecated) is deprecated in favor of [Dart Sass](https://sass-lang.com/sass).<br>Run [`npm i sass --save-dev`](https://www.npmjs.com/package/sass)_
-> ```json
->   "devDependencies": {
->     "sass": "^1.42.1"
->   },
-> ```
+> _**Dart is the new ~~libSass~~**<br>Since 2021 [LibSASS is deprecated](https://sass-lang.com/blog/libsass-is-deprecated) in favor of [Dart Sass](https://sass-lang.com/sass)_.
+
+Run [`npm i sass --save-dev`](https://www.npmjs.com/package/sass)
+```json
+  "devDependencies": {
+      "sass": "^1.50.0"
+  },
+```
 
 A common practice is to compile SASS and Javascript sources files « **`./src`** » to a « **`./dist`** » repository.
 
