@@ -10,7 +10,9 @@ node -v
 npm -v
 ```
 
-# npm (_Node Package Management_)
+&nbsp;
+
+## npm (_Node Package Management_)
 
 * _To update to latest [npm](https://www.npmjs.com/get-npm) version :_ `npm install npm@latest -g`<br>
 * _To launch NPM in a project :_ `npm init`
@@ -21,14 +23,16 @@ npm -v
 1. Yarn is a superset of _NPM_ that solves many problems the later has.
 1. [NPM vs Webpack](https://stackshare.io/stackups/npm-vs-webpack)
 
-## npm common parameters
+### npm common parameters
 
 | parameter | title | description |
 | :--- | :--- | :---
 | `--save`  | Save this dependancy | _This package is core dependency for the solution. **It is required** on the server either for **build scripts** or simply for the solution to **run on the servers**._
 | `--save-dev` | Saves as development dependancy | _This package is required **for developpers work stations ONLY**. It is not required to run the solution on the server so no need to push on the servers._
 
-# Start a project
+&nbsp;
+
+## Start a project
 
 This example is for a new Wordpress Theme
 
@@ -46,34 +50,27 @@ If you get an error message about **Access Rights** (on macOS probebly) copy/pas
 sudo chown -R $USER /usr/local/lib/node_modules
 ```
 
-### « _You must install peer dependencies yourself_ »
-If you get this type of message: « `npm WARN {this} requires a peer of {whatever} but none is installed. You must install peer dependencies yourself.` » it simply means that you are missing `{whatever}` in your « package.json➥`devDependencies` ». To fix this simply use the following syntaxe:
+#### « _You must install peer dependencies yourself_ »
 
-```
-npm install --save-dev "{whatever}"
-```
+If you get the following message from npm it simply means that you are missing `{whatever}` in your « package.json➥`devDependencies` ». To fix this simply use the following command line syntaxe.
 
-# Options
+> « _`npm WARN {this} requires a peer of {whatever} but none is installed. You must install peer dependencies yourself.`_ »
+>
+> ```
+> npm install --save-dev "{whatever}"
+>```
 
-## Useful packages
 
-> The present set of package is « saved for development » since the CSS will be compiled locally **before uploaded** to the server.
+&nbsp;
 
-* `npm install --save-dev bootstrap` : Install [bootstrap](https://www.npmjs.com/package/bootstrap) in my project.
-* `npm install --save-dev sass` : Install [Dart Sass](https://www.npmjs.com/package/sass) in your project as a developpement dependancy.
-* `npm install --save-dev concat` : Install [concat](https://www.npmjs.com/package/concat) in your project as a developpement dependancy.
-* `npm install --save-dev @fortawesome/fontawesome-free`: Install [FontAwesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free) in my project.
-
-***
-
-# Tutorials
+## Tutorials
 
 * « [_An Absolute Beginner's Guide to Using npm_](https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/) » from nodesource.com.
 * « [_11 Simple npm Tricks That Will Knock Your Wombat Socks Off_](https://nodesource.com/blog/eleven-npm-tricks-that-will-knock-your-wombat-socks-off) » from nodesource.com.
 * « [_Using NPM script as a build tool_](https://deliciousbrains.com/npm-build-script/) » from deliciousbrains.com.
 * « [_How to use node-sass to compile Sass files in an npm script_](https://sunlightmedia.org/using-node-sass-to-compile-sass-files-in-an-npm-script/) » from sunlightmedia.org.
 
-## References
+### References
 
 * [Shorthands and Other CLI Niceties](https://docs.npmjs.com/misc/config#shorthands-and-other-cli-niceties) related to **npm-config**.
 
@@ -86,12 +83,26 @@ npm install --save-dev "{whatever}"
 | --save-dev | | List the package within `devDependencies` |
 | install | i | _Self explanatory_ |
 
-# Great npm packages
+
+
+&nbsp;
+
+## Common npm packages
+
+> If you don't need the package on the remote server it is a good practice to set that package as a « _save for development only_ » by adding the following [`--save-dev` instruction](https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file#adding-dependencies-to-a-packagejson-file-from-the-command-line) at the end of the install command line of a package.
+
+
 
 * [bootstrap](https://www.npmjs.com/package/bootstrap)
-* [fontawesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free)
-* [clean-css-cli](https://www.npmjs.com/package/clean-css-cli) CSS optimizer for Node.
 * [cli-real-favicon](https://www.npmjs.com/package/cli-real-favicon) generates a multiplatform favicon with [RealFaviconGenerator](https://realfavicongenerator.net/).
 * [concat](https://www.npmjs.com/package/concat) to Concatenate multiple files into one.
-* [node-sass](https://www.npmjs.com/package/node-sass) but install it globally : `npm install -g node-sass`.
+* [fontawesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free)
+* [dart sass](https://www.npmjs.com/package/sass) but install it globally : `npm install -g node-sass`.
+* [prettier](https://www.npmjs.com/package/prettier)
 * [webp-converter](https://www.npmjs.com/package/webp-converter) to convert `base64`, `gif`, `png`, `jpg` image files to or from `*.webp`. images.
+
+
+&nbsp;
+
+&nbsp;
+
