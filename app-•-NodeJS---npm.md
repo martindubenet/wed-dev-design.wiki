@@ -60,9 +60,9 @@ npm install --save-dev "{whatever}"
 > The present set of package is « saved for development » since the CSS will be compiled locally **before uploaded** to the server.
 
 * `npm install --save-dev bootstrap` : Install [bootstrap](https://www.npmjs.com/package/bootstrap) in my project.
-* `npm install --save-dev @fortawesome/fontawesome-free`: Install [FontAwesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free) in my project.
+* `npm install --save-dev sass` : Install [Dart Sass](https://www.npmjs.com/package/sass) in your project as a developpement dependancy.
 * `npm install --save-dev concat` : Install [concat](https://www.npmjs.com/package/concat) in your project as a developpement dependancy.
-* `npm install --save-dev dart-sass` : Install [Dar Sasssass](https://www.npmjs.com/package/dart-sass) in your project as a developpement dependancy.
+* `npm install --save-dev @fortawesome/fontawesome-free`: Install [FontAwesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free) in my project.
 
 ***
 
