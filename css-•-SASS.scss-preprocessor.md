@@ -1,7 +1,7 @@
 ## Compiling via Dart Sass
 
 > #### Dart is the new ~~libSass~~
-> _[LibSASS](https://sass-lang.com/blog/libsass-is-deprecated) is now since 2021 in favor of [Dart Sass](https://sass-lang.com/sass).<br>Run [`npm i sass --save-dev`](https://www.npmjs.com/package/sass)_
+> Since 2021 _[LibSASS](https://sass-lang.com/blog/libsass-is-deprecated) is deprecated in favor of [Dart Sass](https://sass-lang.com/sass).<br>Run [`npm i sass --save-dev`](https://www.npmjs.com/package/sass)_
 > ```json
 >   "devDependencies": {
 >     "sass": "^1.42.1"
