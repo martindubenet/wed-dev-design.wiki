@@ -32,9 +32,6 @@ Set npm «<kbd>./package.json</kbd>» to compile from/to the two common reposito
   "scripts": {
     "watch": "sass src/sass:assets/css --embed-sources --style=compressed --quiet --watch",
     "compile": "sass src/sass:assets/css --embed-sources --style=compressed"
-  },
-  "dependencies": {
-    "webp-converter": "^2.3.3"
   }
 }
 ```
