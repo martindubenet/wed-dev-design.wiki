@@ -27,7 +27,7 @@ Set npm «<kbd>./package.json</kbd>» to compile from/to the two common reposito
   "license": "ISC",
   "main": "assets/js/main.js",
   "devDependencies": {
-    "sass": "^1.42.1"
+    "sass": "^1.50.0"
   },
   "scripts": {
     "watch": "sass src/sass:assets/css --embed-sources --style=compressed --quiet --watch",
