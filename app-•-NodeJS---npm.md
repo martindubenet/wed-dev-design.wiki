@@ -82,12 +82,14 @@ If you get the following message from npm it simply means that you are missing `
 
 ## Common npm packages
 
+* [serve](https://www.npmjs.com/package/serve) 
 * [bootstrap](https://www.npmjs.com/package/bootstrap)
 * [cli-real-favicon](https://www.npmjs.com/package/cli-real-favicon) generates a multiplatform favicon with [RealFaviconGenerator](https://realfavicongenerator.net/).
 * [concat](https://www.npmjs.com/package/concat) to Concatenate multiple files into one.
 * [dart sass](https://www.npmjs.com/package/sass) but install it globally : `npm install -g node-sass`.
 * [eslint](https://www.npmjs.com/package/eslint)
 * [fontawesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free)
+* [npm-run-all](https://www.npmjs.com/package/npm-run-all)
 * [prettier](https://www.npmjs.com/package/prettier)
 * [webp-converter](https://www.npmjs.com/package/webp-converter) to convert `base64`, `gif`, `png`, `jpg` image files to or from `*.webp`. images.
 
