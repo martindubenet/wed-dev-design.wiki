@@ -31,8 +31,8 @@ Scoping the stylesheets adds [specificity](/martindubenet/wed-dev-design/wiki/CS
 This is a [deep selector](https://vue-loader.vuejs.org/guide/scoped-css.html#deep-selectors) that allows to target styles from within a parent or grand-parent to a child component. We _could_ resume the logic of `::v-deep` to some kind of CSS `!important` declaration where they both kind of bypass the cascading logic of CSS.
 
 ```scss
-::v-deep .child-component .example { … }
-.parent-component::v-deep .child-component .example { … }
+::v-deep .child-component-selector .example { … }
+.parent-selector::v-deep .child-component-selector .example { … }
 ```
 
 
