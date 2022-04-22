@@ -13,12 +13,17 @@
 
 &nbsp;
 
-## `::v-deep` CSS selector
+## [Scoped CSS selector](https://vue-loader.vuejs.org/guide/scoped-css.html)
+
+> `<style lang="scss" scoped>`
+
+### `::v-deep`
 
 This is a [deep selector](https://vue-loader.vuejs.org/guide/scoped-css.html#deep-selectors) that allows to target styles from within a parent or grand-parent to a child component. We _could_ resume the logic of `::v-deep` to some kind of CSS `!important` declaration where they both kind of bypass the cascading logic of CSS.
 
 ```scss
 ::v-deep .child-component .example { … }
+.parent-component::v-deep .child-component .example { … }
 ```
 
 
