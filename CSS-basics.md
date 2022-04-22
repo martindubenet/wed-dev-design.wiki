@@ -283,6 +283,12 @@ a:not([href]) {
 ```
 
 
+### Specificity Formula
+
+Read more about this on « [**_Specifics on CSS Specificity_**](https://css-tricks.com/specifics-on-css-specificity/) » on CSS-Tricks.com
+
+![graph](https://i.imgur.com/GNy321z.png)
+
 ### Responsive aspect ratio
 
 Bootstrap with their [_Ratio_ helper](https://getbootstrap.com/docs/5.0/helpers/ratio/) propose the best solution to apply an image-ratio (without JavaScript) on a container that change height according to viewport width (responsive)
@@ -428,13 +434,6 @@ writing-mode: vertical-lr;
 writing-mode: initial;
 ```
 
-&nbsp;
-
-## CSS Specificity Formula
-
-Read more about this on « [**_Specifics on CSS Specificity_**](https://css-tricks.com/specifics-on-css-specificity/) » on CSS-Tricks.com
-
-![graph](https://i.imgur.com/GNy321z.png)
 
 
 
