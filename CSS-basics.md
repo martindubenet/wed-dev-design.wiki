@@ -432,9 +432,10 @@ writing-mode: initial;
 
 ## CSS Specificity Formula
 
+Read more about this on « [**_Specifics on CSS Specificity_**](https://css-tricks.com/specifics-on-css-specificity/) » on CSS-Tricks.com
+
 ![graph](https://i.imgur.com/GNy321z.png)
 
-Read more about this on « [**_Specifics on CSS Specificity_**]()https://css-tricks.com/specifics-on-css-specificity/) » on CSS-Tricks.com
 
 
 
