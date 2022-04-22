@@ -428,6 +428,15 @@ writing-mode: vertical-lr;
 writing-mode: initial;
 ```
 
+&nbsp;
+
+## CSS Specificity Formula
+
+![graph](https://i.imgur.com/GNy321z.png)
+
+Read more about this on « [**_Specifics on CSS Specificity_**]()https://css-tricks.com/specifics-on-css-specificity/) » on CSS-Tricks.com
+
+
 
 &nbsp;
 
