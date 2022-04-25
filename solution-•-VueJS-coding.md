@@ -91,6 +91,13 @@ Props are custom parameters that we can register on a **customized component** w
 > </script>
 > ```
 
+#### `:*` Colon prefix for dynamic attributes
+
+Any HTML attributes expected to be interpreted by _Vue.js_ requires **colon as prefix** (`:*`) otherwise you get either an error or Vue will simply not read it.
+
+```html
+<div class="static-class" :class="dynamic-class">
+```
 
 &nbsp;
 
