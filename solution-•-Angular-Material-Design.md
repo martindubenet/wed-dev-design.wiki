@@ -198,7 +198,15 @@ In Angular Material, a theme is created by composing multiple palettes. In parti
 1. A **background** palette: colors used for element backgrounds.
 
 
-<p>&nbsp;</p>
+&nbsp;
+
+### [MDI (_Material Design Icons_)](/martindubenet/contents/wiki/Icons-•-Material-Design-Icons-(mdi))
+
+* https://fonts.google.com/icons
+* https://materialdesignicons.com/
+  * https://pictogrammers.github.io/@mdi/font/6.5.95/
+
+&nbsp;
 
 ### Dark mode
 
