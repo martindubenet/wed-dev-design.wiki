@@ -115,6 +115,79 @@ From now on we will differentiate « _**Mobile Phones**_ » `isMobilePhone` from
 >   },
 > ```
 
+### Responsive cascading Sass logic
+
+_values.scss
+```scss
+$breakpoints: (
+  "smBreakpoint": 600px,
+  "mdBreakpoint": 960px,
+  "lgBreakpoint": 1264px,
+  "xlBreakpoint": 1904px,
+);
+```
+
+app_breakpoints.scss
+```scss
+@use "sass:map";
+@import "_values";
+
+$vw-breakpoint-sm: map.get($breakpoints, "smBreakpoint");
+$vw-breakpoint-md: map.get($breakpoints, "mdBreakpoint");
+$vw-breakpoint-lg: map.get($breakpoints, "lgBreakpoint");
+$vw-breakpoint-xl: map.get($breakpoints, "xlBreakpoint");
+
+/** -----------------------
+ * Media queries to be used within `Component.vue` file
+ * ex: `@media ($vw-min-md) {}`
+ */
+
+// Maximum viewport width (for smartphones)
+$vw-max-xs: "max-width: " + ($vw-breakpoint-sm - 1px);
+
+// Minimum viewport widths
+$vw-min-sm: "min-width: " + $vw-breakpoint-sm;
+$vw-min-md: "min-width: " + $vw-breakpoint-md;
+$vw-min-lg: "min-width: " + $vw-breakpoint-lg;
+$vw-min-xl: "min-width: " + $vw-breakpoint-xl;
+
+/** -----------------------
+ * Breakpoint related variables
+ */
+$vw-grid-gutter-xs: 12px;
+$vw-grid-gutter-sm: 20px;
+$vw-grid-gutter-md: 24px;
+$vw-grid-gutter-lg: 32px;
+$vw-grid-gutter-xl: 40px;
+
+$vw-font-size-xs: 0.875rem;
+$vw-font-size-sm: 1rem;
+$vw-font-size-xl: 1.25rem;
+```
+app_variables.scss
+```scss
+@import "_values";
+
+:root {
+  // Wx Spacing
+  --font-size-base: #{$vw-font-size-xs};
+  --grid-gutter: #{$vw-gutter-xs};
+  @media ($wx-sm-min) {
+    --font-size-base: #{$vw-font-size-sm};
+    --grid-gutter: #{$vw-gutter-sm};
+  }
+  @media ($wx-md-min) {
+    --grid-gutter: #{$vw-gutter-md};
+  }
+  @media ($wx-lg-min) {
+    --grid-gutter: #{$vw-gutter-lg};
+  }
+  @media ($wx-xl-min) {
+    --font-size-base: #{$vw-font-size-xl};
+    --grid-gutter: #{$vw-gutter-xl};
+  }
+```
+
 
 &nbsp;
 
