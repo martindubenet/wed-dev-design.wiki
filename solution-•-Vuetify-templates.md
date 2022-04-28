@@ -73,6 +73,46 @@ Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/lay
 <table><tbody><tr><th>XS</th><td>0</td><td><code>@media screen and (min-width:0)</code></td><td rowspan="6"><img src="https://i.imgur.com/mWOeets.png" alt="Breakpoints"></td></tr><tr><th>SM</th><td>600</td><td><code>@media screen and (min-width:600px)</code></td></tr><tr><th>MD</th><td>960</td><td><code>@media screen and (min-width:960px)</code></td></tr><tr><th>LG</th><td>1264</td><td><code>@media screen and (min-width:1264px)</code></td></tr><tr><th>XL</th><td>1904</td><td><code>@media screen and (min-width:1904px)</code></td></tr><tr><th>XXL</th><td colspan="2"><code>&lt;* class="container-fluid"&gt;</code></td></tr></tbody></table>
 
 
+### Vuetify script for responsive design
+
+So far we used «`isMobile`» statement proposed by Vuetify to differentiate **any** mobile device screens (_Tablets_ and _Phones_ included) from _**Monitors**_ screen’s viewport dimensions.
+
+From now on we will differentiate « _**Mobile Phones**_ » `isMobilePhone` from « _**Mobile Tablets**_ » `isMobileTable` where the «xs» breakpoint is exclusive for smartphones de vices.
+
+> ```html
+> <template>
+>   <fragment>
+>     <artile v-if="isMobilePhone">
+>       <section>
+>         @media XS : Smartphones only!
+>       </section>
+>     </artile>
+>     <artile v-if="!isMobilePhone">
+>       <section v-if="isMobileTablet">
+>         @media SM ≥ MD : Tablets and reduced browser windows on computers.
+>       </section>
+>       <section v-if="!isMobileTablet">
+>         @media LG ≥ ∞ : Computer’s monitor screens.
+>       </section>
+>     </artile>
+> </template>
+> ```
+> ```js
+>   …
+>   computed: {
+>     isMobileTablet() {
+>       return this.$vuetify.breakpoint.mobile;
+>     },
+>     isMobilePhone() {
+>       const vbpName = this.$vuetify.breakpoint.name;
+>       let phoneBreakpoint = false;
+>       if (vbpName === "xs") {
+>         phoneBreakpoint = true;
+>       }
+>       return phoneBreakpoint;
+>     },
+>   },
+> ```
 
 
 &nbsp;
