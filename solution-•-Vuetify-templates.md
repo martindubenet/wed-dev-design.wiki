@@ -186,6 +186,7 @@ app_variables.scss
     --font-size-base: #{$vw-font-size-xl};
     --grid-gutter: #{$vw-gutter-xl};
   }
+}
 ```
 
 
