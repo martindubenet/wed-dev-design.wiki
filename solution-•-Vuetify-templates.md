@@ -98,6 +98,7 @@ From now on we will differentiate « _**Mobile Phones**_ » `isMobilePhone` from
 > </template>
 > ```
 > ```js
+> <script>
 >   …
 >   computed: {
 >     isMobileTablet() {
