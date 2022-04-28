@@ -77,7 +77,7 @@ Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/lay
 
 So far we used «`isMobile`» statement proposed by Vuetify to differentiate **any** mobile device screens (_Tablets_ and _Phones_ included) from _**Monitors**_ screen’s viewport dimensions.
 
-From now on we will differentiate « _**Mobile Phones**_ » `isMobilePhone` from « _**Mobile Tablets**_ » `isMobileTable` where the «xs» breakpoint is exclusive for smartphones de vices.
+From now on we will differentiate « _**Mobile Phones**_ » `isMobilePhone` from « _**Mobile Tablets**_ » `isMobileTable` where the «`xs`» breakpoint is exclusive for smartphones de vices.
 
 > ```html
 > <template>
