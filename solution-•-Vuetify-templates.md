@@ -127,7 +127,7 @@ $breakpoints: (
 );
 ```
 
-app_breakpoints.scss
+_responsive-breakpoints.scss
 ```scss
 @use "sass:map";
 @import "_values";
