@@ -86,4 +86,4 @@ Useful for template layouts
 
 | Macro name | Description (En) | French name | French description |
 | :---: | --- | :---: | --- |
-| **Widget Connector** | Embed YouTube videos, Flickr slideshows, Twitter streams, Google Docs and other content from the web. | **Connecteur de gadgets** | Intégrez des vidéos YouTube, des diaporamas Flickr, des fils Twitter, des Google Docs and d'autre contenus depuis le web. |
+| **Widget Connector** | Embed YouTube videos, CodePen emulators, Flickr slideshows, Twitter streams, Google Docs and other content from the web. | **Connecteur de gadgets** | Intégrez des vidéos YouTube, des émulateurs de CodePen, des diaporamas Flickr, des fils Twitter, des Google Docs and d'autre contenus depuis le web. |
