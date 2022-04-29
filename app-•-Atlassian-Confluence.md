@@ -81,7 +81,6 @@ Useful for template layouts
 | :---: | --- | :---: | --- |
 | **Code Snippet** | _Macro to format blocks of source-code or XML._ | **Bloc de code** | _Macro pour formater les blocs de code source ou XML._
 | **Iframe** | _Add a URL source to be contained within an iframe to your page._ | **Inclusion d’HTML** | _Permet l’inclusion d’un fichier HTML externe dans une page Confluence._
-| **Widget Connector** | Embed YouTube videos, Flickr slideshows, Twitter streams, Google Docs etc… |||
 
 ### Inserting widgets
 
