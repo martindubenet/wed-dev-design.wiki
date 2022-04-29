@@ -335,6 +335,17 @@ Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/c
    * Examples : [Markdown editor](https://v3.vuejs.org/examples/markdown.html) / [Grid component](https://v3.vuejs.org/examples/grid-component.html) / [Tree view](https://v3.vuejs.org/examples/tree-view.html), [SVG graph](https://v3.vuejs.org/examples/svg.html)
 > [Migrating from v2 to v3](https://v3.vuejs.org/guide/migration/introduction.html)
 
+
+&nbsp;
+
+## Vue plugins
+
+### isMobile
+
+Vue.js prototype function `this.$isMobile()` that returns a Boolean value depending on whether or not the user is browsing with a mobile
+
+* [`npm i vue-mobile-detection`](https://www.npmjs.com/package/vue-mobile-detection)
+
 &nbsp;
 
 &nbsp;
