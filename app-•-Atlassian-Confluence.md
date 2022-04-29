@@ -62,6 +62,8 @@
 
 Useful for template layouts
 
+![Excerpt vs Extrait](https://i.imgur.com/Pr9GAft.png)
+
 | Macro name | Description (En) | French name | French description |
 | :---: | --- | :---: | --- |
 | **Children Display** | Lists a page's children and their descendant pages. | **Affichage des enfants** | Répertorier tous les enfants d’une page (et peut-être leurs enfants). |
