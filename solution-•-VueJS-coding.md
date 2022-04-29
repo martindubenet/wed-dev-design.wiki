@@ -342,7 +342,9 @@ Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/c
 
 ### isMobile
 
-Vue.js prototype function `this.$isMobile()` that returns a Boolean value depending on whether or not the user is browsing with a mobile
+Vue.js prototype function `this.$isMobile()` that returns a boolean (`true`/`false`) value depending on whether or not the user is browsing with a mobile phone.
+
+> This function is imbeded within [Vuetify](/martindubenet/wed-dev-design/wiki/solution-%E2%80%A2-Vuetify-templates#vuetify-script-for-responsive-design) «`$vuetify.breakpoint.mobile`»
 
 * [`npm i vue-mobile-detection`](https://www.npmjs.com/package/vue-mobile-detection)
 
