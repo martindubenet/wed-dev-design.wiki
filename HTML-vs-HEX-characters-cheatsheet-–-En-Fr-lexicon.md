@@ -146,7 +146,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | ⏸ | `&#9208;` | 23f8 | Double vertical bars (or pipes) for PAUSE of media | Double barres verticales pour PAUSE du média | [fa](https://fontawesome.com/icons/pause-circle?style=solid) |
 | ⏹ | `&#9209;` | 23f9 | Black square for STOP of media | Carré noir pour ARRÊT du média | [fa](https://fontawesome.com/icons/stop-circle?style=solid) |
 | ⏺ | `&#9210;` | 23fa | Black circle for RECORD of media | Cercle noir pour ENREGISTREMENT du média | [fa](https://fontawesome.com/icons/scrubber?style=solid) |
-| 🔀 | `` | 1f500 | Twisted rightwards arrows, Suffle radom music | Écoute aléatoire | [fa](https://fontawesome.com/v5.15/icons/random?style=solid)
+| 🔀 | `` | 1f500 | Twisted rightwards arrows, shuffle random music | Écoute aléatoire | [fa](https://fontawesome.com/v5.15/icons/random?style=solid)
 | ♫ | `&#9835;` | 266b | Music note | Note de musique | [fa](https://fontawesome.com/icons/music?style=regular) |
 | 🎵 | `&#127925;` | 1f3b5 | Music note | Note de musique | [fa](https://fontawesome.com/icons/music?style=regular) |
 | 🔈 | `&#128264;` | 1f508 | Speaker, Volume off, Sound | Haut-parleur, Volume éteint, Son | [fa](https://fontawesome.com/icons/volume-off?style=solid) |
