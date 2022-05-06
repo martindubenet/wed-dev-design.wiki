@@ -12,6 +12,7 @@ When using accesskeys it would be wise to add a footnote or a dedicated help pag
 
 > _Link to a [plain HTML page to test basic usages of different accesskeys](http://www.martindube.net/doc/poc/html-accesskeys/) attribute within the context of a webapp._
 
+![Github showes the it's search accesskey in the header](https://i.imgur.com/pU1uW6g.png)
 
 &nbsp;
 
