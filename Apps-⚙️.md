@@ -58,13 +58,13 @@
 ----
 <p>&nbsp;</p>
 
-## [For macOS](https://github.com/martindubenet/wed-dev/wiki/setup-•-macOS)
+## [For macOS](https://github.com/martindubenet/wed-dev/wiki/setup-•-macOS) ![Mac](https://i.imgur.com/rdfvSOy.png)
 
 ### OS system tools
 
 1. [Sensei](https://sensei.app/) : All in one Mac system overview + TRIM allow SSD disc maintenance.
 
-### Design tools on macOS
+### Design tools on macOS 
 
 1. [Sketch App](https://www.sketchapp.com/) is the leader standalone applications on the market for designing UI mockups.
 
@@ -74,7 +74,7 @@
 
 <p>&nbsp;</p>
 
-## [For Windows](https://github.com/martindubenet/wed-dev/wiki/setup-•-Windows)
+## [For Windows](https://github.com/martindubenet/wed-dev/wiki/setup-•-Windows) ![Win](https://i.imgur.com/Ioagf7b.png)
 
 ### OS system tools
 
