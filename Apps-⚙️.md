@@ -58,7 +58,7 @@
 ----
 <p>&nbsp;</p>
 
-## [For macOS](https://github.com/martindubenet/wed-dev/wiki/setup-•-macOS) ![Mac](https://i.imgur.com/rdfvSOy.png)
+## [For macOS](https://github.com/martindubenet/wed-dev/wiki/setup-•-macOS) ![Mac](https://i.imgur.com/W2tCIov.png)
 
 ### OS system tools
 
@@ -74,7 +74,7 @@
 
 <p>&nbsp;</p>
 
-## [For Windows](https://github.com/martindubenet/wed-dev/wiki/setup-•-Windows) ![Win](https://i.imgur.com/Ioagf7b.png)
+## [For Windows](https://github.com/martindubenet/wed-dev/wiki/setup-•-Windows) ![Win](https://i.imgur.com/YabaCzU.png)
 
 ### OS system tools
 
