@@ -236,7 +236,8 @@ chsh -s /bin/zsh
 
 ### Audio set-up for multiple external microphones
 
-> Using the utility app Audio MIDI Setup allows us to [connect multiple audio input source at once](https://medium.com/@brandonaaskov/using-multiple-usb-mics-on-a-mac-27f7847a0560) by creating a custom _**Aggregated Device**_ that we then use in the app where needed.
+> Using the utility app « **Audio MIDI Setup** » allows us to [connect multiple audio input source at once](https://medium.com/@brandonaaskov/using-multiple-usb-mics-on-a-mac-27f7847a0560) by creating a custom _**Aggregated Device**_ that we then use in the app where needed.<br>
+> ![Create Aggregate Device](https://i.imgur.com/1pt8JVP.png)
 
 
 &nbsp;
