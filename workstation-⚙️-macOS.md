@@ -234,6 +234,10 @@ chsh -s /bin/zsh
  [Code Zsh Terminal](https://github.com/martindubenet/wed-dev/wiki/code-%E2%80%A2-Zsh-Terminal) | [Upgrading Bash on macOS](https://itnext.io/upgrading-bash-on-macos-7138bd1066ba)
 
 
+### Audio set-up for multiple external microphones
+
+> Using the utility app Audio MIDI Setup allows us to [connect multiple audio input source at once](https://medium.com/@brandonaaskov/using-multiple-usb-mics-on-a-mac-27f7847a0560) by creating a custom _**Aggregated Device**_ that we then use in the app where needed.
+
 
 &nbsp;
 
