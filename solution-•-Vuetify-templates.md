@@ -189,6 +189,13 @@ app_variables.scss
 }
 ```
 
+&nbsp;
+
+## Tricks
+
+### Share Variables
+* [How to Share Variables Between Javascript and Sass](https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass)
+* [Share SCSS Variables with Javascript](https://til.hashrocket.com/posts/sxbrscjuqu-share-scss-variables-with-javascript)
 
 &nbsp;
 
