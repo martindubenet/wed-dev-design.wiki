@@ -281,6 +281,17 @@ This is useful to replicate a common macro style accros many contexts without du
 
 &nbsp;
 
+## Looping examples
+
+1. [@for](https://www.ice-dev.com/decoupe-html-css/sass-lecon-5-les-conditions-et-les-boucles/#gist28191127)
+1. [@while](https://www.ice-dev.com/decoupe-html-css/sass-lecon-5-les-conditions-et-les-boucles/#gist28191134)
+1. [@each](https://www.ice-dev.com/decoupe-html-css/sass-lecon-5-les-conditions-et-les-boucles/#gist28191163)
+
+
+
+
+&nbsp;
+
 ## Useful mixins
 
 ### Animated transition
