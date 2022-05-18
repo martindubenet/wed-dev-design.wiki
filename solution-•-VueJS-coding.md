@@ -107,6 +107,17 @@ Any HTML attributes expected to be interpreted by _Vue.js_ requires **colon as p
 
 Slots are perfect container of repetitive HTML elements that you repeat in different templates. We can see then as kind-of static components all do the y are not static, simply less flexible the component's `<template>`.
 
+```html
+<template>
+  <fragment>
+    …
+    <template v-slot:selection="{ item }">
+      <span class="time-selector-option">{{ item.title }} </span>
+      <span class="time-selector-date ml-1">{{ timeSelectorOptionSuffix(item.queryFor) }}</span>
+    </template>
+    …
+```
+
 * [Using Vue.js slots to pass HTML content to components](https://blog.logrocket.com/using-vue-js-slots-pass-html-content-components/)
 
 
