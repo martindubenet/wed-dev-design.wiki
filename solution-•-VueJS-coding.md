@@ -105,7 +105,7 @@ Any HTML attributes expected to be interpreted by _Vue.js_ requires **colon as p
 
 ### Slots (`<slot>` or `v-slot`)
 
-Slots are perfect container of repetitive HTML elements that you repeat in different templates. We can see then as kind-of static components all do the y are not static, simply less flexible the component's `<template>`.
+Slots are perfect container of repetitive HTML elements that you distribute in different templates. We can see then as kind-of static components all do the y are not static, simply less flexible the component's `<template>`.
 
 ```html
 <template>
