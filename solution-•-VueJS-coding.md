@@ -103,6 +103,13 @@ Any HTML attributes expected to be interpreted by _Vue.js_ requires **colon as p
 <a class="static-class dynamic-class" title="Click this link example">
 ```
 
+### Slots (`<slot>` or `v-slot`)
+
+Slots are perfect container of repetitive HTML elements that you repeat in different templates. We can see then as kind-of static components all do the y are not static, simply less flexible the component's `<template>`.
+
+* [Using Vue.js slots to pass HTML content to components](https://blog.logrocket.com/using-vue-js-slots-pass-html-content-components/)
+
+
 &nbsp;
 
 ## Interpolation
