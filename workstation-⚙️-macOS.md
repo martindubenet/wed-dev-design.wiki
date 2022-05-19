@@ -365,7 +365,7 @@ Here is my [list of « **_Useful workstation tools_** »](/martindubenet/wed-dev
 1. [Magnet](https://magnet.crowdcafe.com/)
 1. [Paste Plain Text](https://apps.apple.com/ca/app/paste-plain-text/id1407015686?mt=12) : Pasting clipboard copied text as plain text, available right from the top menu bar.
 1. [PDFpen](https://pdfpen.com/pdfpen/) **$** : _(available within [SetApp](https://setapp.com/) package)_.
-1. [Skitch](https://apps.apple.com/au/app/skitch-snap-mark-up-share/id425955336) : Better then the native _Preview_ app for screnshots.
+1. [Skitch](https://apps.apple.com/au/app/skitch-snap-mark-up-share/id425955336) : Better then the native _Preview_ app for screenshots. Available on [iOS devices](https://apps.apple.com/ca/app/skitch-prendre-une-photo-marquage-envoyer/id490505997?l=fr)
 
 ### Worth mentionning apps
 
