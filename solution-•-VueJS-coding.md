@@ -6,6 +6,22 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 
 > _Basically, a **middleware framework** consists of four parts: an interface definition language (IDL), an interoperability protocol, an object request broker (ORB), and additional supporting services._ - [sciencedirect.com](https://www.sciencedirect.com/topics/computer-science/middleware-framework#:~:text=Basically%2C%20a%20middleware%20framework%20consists,and%20methods%20of%20a%20component.)
 
+&nbsp;
+
+## JavaScript Properties
+
+When advanced conditions requires more then a simple inline [ternary operator](/martindubenet/wed-dev-design/wiki/JavaScript-Basics#conditional-ternary-operator) we create a function within either the `computed: {}` or `methods: {}` properties.
+
+### Computed
+
+For complex logic that includes reactive data, it is recommended to use a `computed: {}` property. Those properties are cached based on their reactive dependencies. This means a `computed` property will **only re-evaluate when some of its reactive dependencies have changed**.
+
+Computed properties are by default getter-only. If you attempt to assign a new value to a computed property, you will receive a runtime warning. In the rare cases where you need a "_writable_" computed property, you can create one by providing both a getter (`get()`) and a setter (`set()`) within your `computed` function.
+
+### Methods
+
+&nbsp;
+
 ## Vue Life Cycle Hooks
 
 1. **Creation**
