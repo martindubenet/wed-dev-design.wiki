@@ -365,17 +365,18 @@ Here is my [list of « **_Useful workstation tools_** »](/martindubenet/wed-dev
 1. [Magnet](https://magnet.crowdcafe.com/)
 1. [Paste Plain Text](https://apps.apple.com/ca/app/paste-plain-text/id1407015686?mt=12) : Pasting clipboard copied text as plain text, available right from the top menu bar.
 1. [PDFpen](https://pdfpen.com/pdfpen/) **$** : _(available within [SetApp](https://setapp.com/) package)_.
-1. [Skitch](https://apps.apple.com/au/app/skitch-snap-mark-up-share/id425955336) : A companion app for **Evernote**. Better then the native _Preview_ app for screenshots. Available on [iOS devices](https://apps.apple.com/ca/app/skitch-prendre-une-photo-marquage-envoyer/id490505997?l=fr)
+1. [Skitch](https://apps.apple.com/au/app/skitch-snap-mark-up-share/id425955336) : A companion app for **Evernote**. Better then the native _Preview_ app for screenshots. Available on [iOS devices](https://apps.apple.com/ca/app/skitch-prendre-une-photo-marquage-envoyer/id490505997?l=fr).
 
 ### Worth mentionning apps
 
-* [ApoloOne](https://apps.apple.com/us/app/apolloone-photo-video-viewer/id1044484672?mt=12) photoviewer.
 * [Gemini](https://macpaw.com/gemini) **$** : Find and manage file duplicatas on your station.
 * [SetApp](https://setapp.com/) **$**.
 * [Spark](https://sparkmailapp.com/) **$** : Mail reader that includes TEAM CHATS associated with a "by email" silos.
-* [Tot](https://tot.rocks/) **$** on iOS, Free on macOS : Cloud note taking micro-app accross all Apple devices and support Markdown`.md` format.
+* **Markdown note taker** :
+   * [Obsidian](https://obsidian.md/) on both macOs and [iOS devices](https://apps.apple.com/ca/app/obsidian-connected-notes/id1557175442?l=fr).
+   * [Tot](https://tot.rocks/) **$** on iOS, Free on macOS : Cloud note taking micro-app accross all Apple devices and support Markdown`.md` format.
 
-Mac system overview :
+### Mac system overview :
 
 * [iStat Menus](https://bjango.com/mac/istatmenus/) **$** : Minimalistic Mac system overview. (_Or see **Sensei** below for a more advance app_)
 * [Sensei](https://sensei.app/) **$** : All in one Mac system overview that comes with the included [Trim Enabler](https://cindori.org/trimenabler/) app that allow SSD disc maintenance.
