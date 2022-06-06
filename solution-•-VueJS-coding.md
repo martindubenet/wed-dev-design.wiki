@@ -350,8 +350,12 @@ Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/c
 <template>
   <fragment>
     <v-checkbox
-      v-model="vModelExample"
-      value="whatever"
+      v-model="inspectCheckedValues"
+      value="firstCheckBoxValue"
+    ></v-checkbox>
+    <v-checkbox
+      v-model="inspectCheckedValues"
+      value="secondCheckBoxValue"
     ></v-checkbox>
   </fragment>
 </template>
@@ -360,12 +364,12 @@ export default {
   …
   data() {
     return {
-      vModelExample: [],
+      inspectCheckedValues: [],
     };
   },
   watch: {
-    vModelExample() {
-      console.log(this.vModelExample);
+    inspectCheckedValues() {
+      console.log(this.inspectCheckedValues);
     },
   },
 };
