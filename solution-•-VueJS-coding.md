@@ -340,6 +340,39 @@ The logic of using `$emit` is when you want to pass data **from the child to its
 Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/components-custom-events.html) names don’t provide any automatic case transformation. Instead, the name of an **emitted event must exactly match the name used to listen to that event**. For example, if emitting a camelCased event name:
 
 
+&nbsp;
+
+## Tips &amp; Tricks
+
+### Using `console.log` within Vue
+
+```html
+<template>
+  <fragment>
+    <v-checkbox
+      v-model="vModelExample"
+      value="whatever"
+    ></v-checkbox>
+  </fragment>
+</template>
+<script>
+export default {
+  …
+  data() {
+    return {
+      vModelExample: [],
+    };
+  },
+  watch: {
+    vModelExample() {
+      console.log(this.vModelExample);
+    },
+  },
+};
+</script>
+```
+
+
 
 &nbsp;
 
