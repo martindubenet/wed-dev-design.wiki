@@ -104,6 +104,9 @@ _Drag&Drop_ it in your opened **Startup** repository.
 
 * [Update drivers in Windows 10](https://support.microsoft.com/en-us/help/4028443/windows-10-update-drivers)
 
+## Win11
+
+* [Toggle hidden files visibility](https://pureinfotech.com/show-hidden-files-windows-11-file-explorer/)
 
 
 <p>&nbsp;</p>
