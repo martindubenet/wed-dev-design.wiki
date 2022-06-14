@@ -25,14 +25,16 @@ chsh -s /bin/zsh
 | `pwd` | Show the full path from root |
 | `which zsh` | Validate that you have **Zsh*** intalled |
 
-## Personnalize my Terminal
+## [Customize your Terminal](https://www.maketecheasier.com/customize-mac-terminal/)
 
-Go to the Zsh setting file
-```bash
-~/.zshrc
-```
-Edit the file by adding this line at the end. Doing so will make the default command color `{cyan}`.
-```bash
-## Coloring my prompt `maketecheasier.com/customize-mac-terminal/`
-PROMPT="%F{cyan}%n %1~ %# %f"
-```
+### Add color
+
+1. Go to the Zsh setting file
+   ```bash
+   ~/.zshrc
+   ```
+1. Edit the file by adding this line at the end. Doing so will make the default command color `{cyan}`.
+   ```bash
+   ## Coloring my prompt `maketecheasier.com/customize-mac-terminal/`
+   PROMPT="%F{cyan}%n %1~ %# %f"
+   ```
