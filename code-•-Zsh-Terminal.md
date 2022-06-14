@@ -24,3 +24,15 @@ chsh -s /bin/zsh
 | `cd /Volumes/Your_External_Drive` | The « _Volumes_ » is required to change directory to other then the « _Macintosh HD_ » root drive. |
 | `pwd` | Show the full path from root |
 | `which zsh` | Validate that you have **Zsh*** intalled |
+
+## Personnalize my Terminal
+
+Go to the Zsh setting file
+```bash
+~/.zshrc
+```
+Edit the file by adding this line at the end. Doing so will make the default command color `{cyan}`.
+```bash
+## Coloring my prompt `maketecheasier.com/customize-mac-terminal/`
+PROMPT="%F{cyan}%n %1~ %# %f"
+```
