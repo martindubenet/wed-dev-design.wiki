@@ -25,6 +25,8 @@ chsh -s /bin/zsh
 | `pwd` | Show the full path from root |
 | `which zsh` | Validate that you have **Zsh*** intalled |
 
+&nbsp;
+
 ## [Customize your Terminal](https://www.maketecheasier.com/customize-mac-terminal/)
 
 ### Add color
