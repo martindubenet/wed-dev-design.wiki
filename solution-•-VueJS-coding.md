@@ -97,6 +97,7 @@ Props are custom parameters that we can register on a **customized component** w
 >     myDynamicClass: { 
 >       type: String,
 >       required: false,
+>       default: null,
 >     },
 >     myDynamicString: { 
 >       type: String,
