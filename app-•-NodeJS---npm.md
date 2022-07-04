@@ -93,7 +93,7 @@ For versioning `node_modules` listed in **package.json**
 | `<` | You accept any version **lower than** the one you specify.
 | `=` | You accept that **exact version**.
 | `-` | You accept a **range of versions**. Example: `2.1.0 - 2.6.2`.
-| `‖` | You **combine** sets. Example: `< 2.1 || > 2.6`.
+| `‖` | You **combine** sets. Example: `< 2.1 ‖ > 2.6`.
 
 
 &nbsp;
