@@ -220,7 +220,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | / | `&sol;` | 002f | Solidus, Slash, Forward slash mark | Barre oblique | [fa](https://fontawesome.com/icons/slash-forward?s=solid) |
 | \ | `&bsol;` | 005c | Backward solidus, Backslash, Backward slash, Escaping slash | Barre oblique inversée | [fa](https://fontawesome.com/icons/slash-back?s=solid) |
 | &vert;  | `&vert;` | 007c | Vertical line, Vertical bar, Pipe character | Barre verticale _(signe de ponctuation anglo-saxon)_, Tube | |
-| ‖ | `&Vert;` | 2016 | Double vertical line, Script operator | Doubles lignes verticales | [fa](https://fontawesome.com/icons?d=gallery&q=Grip-lines) |
+| \|\| | `&Vert;` | 2016 | (`‖`) Double vertical line, Script operator | Doubles lignes verticales | [fa](https://fontawesome.com/icons?d=gallery&q=Grip-lines) |
 | ( | `&lpar;` | 0028 | Left opening parenthesis | Parenthése gauche d’ouverture | |
 | ) | `&rpar;` | 0029 | Right closing parenthesis | Parenthése droite de fermeture | |
 | [ | `&lbrack;` | 005b | Left opening square bracket | Crochet gauche d’ouverture | |
