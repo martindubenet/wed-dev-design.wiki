@@ -370,7 +370,6 @@ Here is my [list of « **_Useful workstation tools_** »](/martindubenet/wed-dev
 ### Worth mentionning apps
 
 * [Gemini](https://macpaw.com/gemini) **$** : Find and manage file duplicatas on your station.
-* [SetApp](https://setapp.com/) **$**.
 * [Spark](https://sparkmailapp.com/) **$** : Mail reader that includes TEAM CHATS associated with a "by email" silos.
 * **Markdown note taker** :
    * [Obsidian](https://obsidian.md/) on both macOs and [iOS devices](https://apps.apple.com/ca/app/obsidian-connected-notes/id1557175442?l=fr).
