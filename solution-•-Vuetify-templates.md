@@ -82,6 +82,7 @@ From now on we will differentiate « _**Mobile Phones**_ » `isMobilePhone` from
 > ```html
 > <template>
 >   <fragment>
+>     <figure :class="isMobilePhone ? 'is-mobile-phone' : 'is-not-phone-'"></figure>
 >     <artile v-if="isMobilePhone">
 >       <section>
 >         @media XS : Smartphones only!
