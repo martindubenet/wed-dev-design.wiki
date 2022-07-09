@@ -20,6 +20,8 @@ Computed properties are by default getter-only. If you attempt to assign a new v
 
 ### Methods
 
+### Mounted
+
 &nbsp;
 
 ## Vue Life Cycle Hooks
@@ -29,7 +31,7 @@ Computed properties are by default getter-only. If you attempt to assign a new v
    1. [`created()`](https://vuejs.org/api/options-lifecycle.html#created) : _Called after the instance **has finished** processing all state-related options._
 1. **Mounting**
    1. [`beforeMount()`](https://vuejs.org/api/options-lifecycle.html#beforemount) : _Called right before the component **is to be** mounted._
-   1. [`mounted()`](https://vuejs.org/api/options-lifecycle.html#mounted) : _Called after the component **has been** mounted._
+   1. [`mounted()`](https://vuejs.org/api/options-lifecycle.html#mounted) : _Called after the component **has been** mounted. Could be seen as the javascript `onload` event._
 1. **Updating**
    1. [`beforeUpdate()`](https://vuejs.org/api/options-lifecycle.html#beforeupdate) : _Called right before the component is **about to update its DOM** tree due to a reactive state change._
    1. [`updated()`](https://vuejs.org/api/options-lifecycle.html#updated) : _Called after the component **has updated its DOM** tree due to a reactive state change._
