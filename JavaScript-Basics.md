@@ -2,6 +2,11 @@
 
 # JavaScript Basics
 
+&nbsp;
+
+## Lexicon
+
+1. **CRUD** : Create, Read, Update, and Delete
 
 &nbsp;
 
