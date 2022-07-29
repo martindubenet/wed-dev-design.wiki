@@ -302,7 +302,7 @@ To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.
 xcode-select --install
 ```
 
-### #3 **Rosetta 2**
+### #3 [**Rosetta 2**](https://support.apple.com/en-ca/HT211861)
 
 To install Rosetta 2 copy/paste the following command within the **Terminal**:
 
