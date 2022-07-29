@@ -210,9 +210,9 @@ cd /Volumes/usbT7r/Projects/www/
 
 ### Terminal ➥ Preferences
 
-1. General ➥ New window profile : `Homebrew`
-1. General ➥ Shells open with : Command (complete path) : `/bin/bash` (default was `/bin/zsh`)
-1. General ➥ <kbd>Check</kbd>`✅  Use ⌘-1 through ⌘-9 to switch tabs`
+1. General ➥ New window profile : `Homebrew`.
+1. General ➥ Shells open with : Command (complete path) : `/bin/zsh` (_IF you want Bash replace by_ `/bin/bash`).
+1. General ➥ <kbd>Check</kbd>`✅  Use ⌘-1 through ⌘-9 to switch tabs`.
 
 #### Terminal shell : Zsh VS Bash
 
