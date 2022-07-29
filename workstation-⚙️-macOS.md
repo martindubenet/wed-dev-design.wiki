@@ -242,7 +242,7 @@ chsh -s /bin/zsh
 
 &nbsp;
 
-## ⚙️ Development setup on Apple Silicon M1 ARM64 processor
+## ⚙️ Development setup on Apple Silicon ARM64 processor
 
 
 ### #1 [**Homebrew**](https://brew.sh)
@@ -251,7 +251,7 @@ chsh -s /bin/zsh
 >
 > _Homebrew is a package manager for macOS. It is one of the first tools you'll need to set up a local development environment for programming on a Mac. Use it to install (and remove) software programs for the terminal, or command line. It is like an app store for programming tools (but everything is free)._ Learn more : « [_**Install Homebrew**_](https://mac.install.guide/homebrew/index.html) » by [Daniel Kehoe](https://twitter.com/yaxdotcom).
 >
-> _For macOS on Apple Silicon M1/ARM64 [the `$PATH` has been changed to /opt/homebrew/](https://docs.brew.sh/FAQ#why-should-i-install-homebrew-in-the-default-location) and since December 1st 2021 the [~~`brew cask`~~ now: `brew`](https://github.com/ansible-collections/community.general/issues/1524#:~:text=brew%20cask%20commands%20were%20deprecated,also%20provides%20the%20appropriate%20replacement.)._
+> _For macOS on Apple Silicon ARM64 [the `$PATH` has been changed to /opt/homebrew/](https://docs.brew.sh/FAQ#why-should-i-install-homebrew-in-the-default-location) and since December 1st 2021 the [~~`brew cask`~~ now: `brew`](https://github.com/ansible-collections/community.general/issues/1524#:~:text=brew%20cask%20commands%20were%20deprecated,also%20provides%20the%20appropriate%20replacement.)._
 
 
 #### Is Homebrew already installed?
@@ -267,14 +267,14 @@ chsh -s /bin/zsh
 
 #### [Install Homebrew](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#step-1-install-homebrew-and-the-command-line-tools)
 
-> _If your own an **M1 ARM64 equipped workstations** you should consider [properly **uninstallling Xcode** from your computer](https://macpaw.com/how-to/uninstall-xcode-on-macos) BEFORE installing Homebrew. It seems to be the source of installation problems EVEN if the path of it’s location does not contains «white spaces». Anyway the Homebrew installer includes the installation of missing «`Command Line Tools for Xcode`» in it’s script._
+> _If your own an **Silicon ARM64 equipped workstations** you should consider [properly **uninstallling Xcode** from your computer](https://macpaw.com/how-to/uninstall-xcode-on-macos) BEFORE installing Homebrew. It seems to be the source of installation problems EVEN if the path of it’s location does not contains «white spaces». Anyway the Homebrew installer includes the installation of missing «`Command Line Tools for Xcode`» in it’s script._
 
 Run the following command line (_as proposed on the official website:_ https://brew.sh)
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-##### For M1 ARM64 equipped workstations :
+##### For Silicon ARM64 equipped workstations :
 Those 3 hidden files located under «`/Users/{{username}}/`» containing specific path are required since Homebrew version 3 (December 2021).
 
 |Hidden file|Command line to create it  | Should contain this
