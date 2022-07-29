@@ -240,12 +240,35 @@ chsh -s /bin/zsh
 > ![Create Aggregate Device](https://i.imgur.com/1pt8JVP.png)
 
 
+
+
 &nbsp;
 
-## ⚙️ Development setup on Apple Silicon ARM64 processor
+## ⚙️ Setup your new Mac running on Apple Silicon ARM64 processor
+
+> _Except for _Rosetta 2_ most of these instructions are for a developer's workstation._
 
 
-### #1 [**Homebrew**](https://brew.sh)
+
+### #1 [**Rosetta 2**](https://support.apple.com/en-ca/HT211861)
+
+To install Rosetta 2 copy/paste the following command within the **Terminal**:
+
+```bash
+softwareupdate --install-rosetta
+```
+
+
+### #2 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
+
+To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal:
+
+```bash
+xcode-select --install
+```
+
+
+### #3 [**Homebrew**](https://brew.sh)
 
 > _**About brew**_
 >
@@ -293,22 +316,6 @@ At the end these brew lines should now print something.
 
 
 
-
-### #2 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
-
-To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal:
-
-```bash
-xcode-select --install
-```
-
-### #3 [**Rosetta 2**](https://support.apple.com/en-ca/HT211861)
-
-To install Rosetta 2 copy/paste the following command within the **Terminal**:
-
-```bash
-softwareupdate --install-rosetta
-```
 
 ### #4 Use _Homebrew_ to install these globally
 
