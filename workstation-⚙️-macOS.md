@@ -244,7 +244,7 @@ chsh -s /bin/zsh
 
 &nbsp;
 
-## ⚙️ Setup your new Mac running on Apple Silicon ARM64 processor
+## ⚙️ Setup Macs running on Apple Silicon ARM64 processor for development
 
 > _Except for _Rosetta 2_ most of these instructions are for a developer's workstation._
 
