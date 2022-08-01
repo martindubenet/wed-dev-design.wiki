@@ -166,6 +166,14 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 
 * [**Clippy** webapp](https://bennettfeely.com/clippy/)
 
+### Curent Color 
+
+> _The `currentcolor` CSS keyword represents the value of an element's color property. This lets you use the (text) color value (from a parent to a child) on properties that do not receive it by default._ ([mdn](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#currentcolor_keyword))
+
+```css
+.parent { color: red; }
+.parent .child { background-color: currentcolor; }
+```
 
 ### Font shorthand
 
