@@ -18,3 +18,8 @@
 | Zoom reset | <kbd>Ctrl</kbd>+<kbd>0</kbd> | <kbd>⌘Command</kbd>+<kbd>0</kbd> | `Main menu`➥`View`➥`Zoom to 100%`
 | Zoom out to view all frames |-| <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | `Main menu`➥`View`➥`Zoom to fit`
 | Zoom in to the active element |-| <kbd>ꜛSHIFT</kbd>+<kbd>2</kbd> | `Main menu`➥`View`➥`Zoom to selection`
+
+## Tutorials
+
+* [**DesignCourse**](https://www.youtube.com/c/DesignCourse)
+   1. [The UI/UX of Designing Effective Search Bars](https://www.youtube.com/watch?v=iLWaIx7tMnU)
