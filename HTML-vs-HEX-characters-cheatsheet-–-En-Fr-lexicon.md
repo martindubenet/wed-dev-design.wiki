@@ -157,6 +157,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character), `%20` in URLs | Espacement, espace blanc | |
+| , | `&comma;` | 002c | Comma | Virgule
 | * | `&ast;` | 002a | Asterisk, Star | Astérisque | [fa](https://fontawesome.com/icons?d=gallery&q=Asterisk) |
 | ✱ | `&#10033;` | 2731 | Heavy asterisk, Star | Astérisque gras | [fa](https://fontawesome.com/icons?d=gallery&q=Asterisk) |
 | ⋮ | `&#8942;` | 22ee | Vertical ellipsis (three dots), Menu | Trois points verticaux, Navigation | [fa](https://fontawesome.com/icons/ellipsis-v?style=solid) |
