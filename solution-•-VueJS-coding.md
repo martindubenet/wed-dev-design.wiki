@@ -326,6 +326,12 @@ export default {
 Passing down the necessary a11y options [through the **slots scope**](https://vuetifyjs.com/en/features/accessibility/#activator-slots) allow us to print mustache key `{{…}}` within ternary operator.
 
 
+### Integrating multilingual stings
+
+#### As data
+
+
+
 &nbsp;
 
 ## `$emit`, Emitted event flow
