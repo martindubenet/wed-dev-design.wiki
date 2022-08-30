@@ -4,7 +4,13 @@ NodeJS includs _NPM_ but these are two different applications. _NPM_ is known to
 
 **Download and install**
 
-> Latest [**NodeJS**](https://nodejs.org/en/download/)<br>_-OR-_<br>you can also rely on [**nvm** app](https://github.com/nvm-sh/nvm#installing-and-updating) (_Node Version Manager_) to manage different versions of node (and npm) for specific repositories on your workstation.
+* Latest (LTS) version :
+   * Windows : [NodeJS.org ➥ Download](https://nodejs.org/en/download/)
+   *  macOS _via [Homebrew](https://github.com/martindubenet/wed-dev-design/wiki/workstation-%E2%9A%99%EF%B8%8F-macOS-%EF%A3%BF#3-homebrew)_ : `brew install node`
+* Any versions via [**nvm** app](https://github.com/nvm-sh/nvm#installing-and-updating) : `nvm use 14`
+
+> _You can also rely on_ « **nvm** » _(Node Version Manager) to [switch to different versions of node (and npm)](https://github.com/nvm-sh/nvm#intro) for specific repositories on your workstation._
+
 
 **Check your versions**
 ```bash
