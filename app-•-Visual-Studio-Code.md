@@ -45,16 +45,8 @@ From top menu bar: File > Preferences > Settings
 
 ### User Settings
 
-#### [Configuring auto closing tags](https://code.visualstudio.com/api/language-extensions/language-configuration-guide#autoclosing)
-This is set at a [LanguageConfiguration level for a specific language](https://github.com/Microsoft/vscode/issues/2871#issuecomment-338364014).
+It is useful to refer to the [**VS Code default `settings.json`**](https://code.visualstudio.com/docs/getstarted/settings#_default-settings) to better understand the following parameters.
 
-```bash
-{
-    "autoClosingPairs": [
-        { "open": "<!--", "close": "-->", "notIn": ["comment"] }
-    ],
-}
-```
 
 > _My following personnal `settings.json` includes the [_Prettier_](#Prettier) extension_
 
@@ -328,3 +320,22 @@ Visual Studio Code has built-in support for editing style sheets in CSS `.css`, 
 
 1. [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 1. [IIS Express](https://marketplace.visualstudio.com/items?itemName=warren-buckley.iis-express)
+
+
+
+&nbsp;
+
+## Developing tools for VS Code
+
+### Language configuration guide
+
+[Configuring auto closing tags](https://code.visualstudio.com/api/language-extensions/language-configuration-guide#autoclosing)
+This is set at a [LanguageConfiguration level for a specific language](https://github.com/Microsoft/vscode/issues/2871#issuecomment-338364014).
+
+```bash
+{
+    "autoClosingPairs": [
+        { "open": "<!--", "close": "-->", "notIn": ["comment"] }
+    ],
+}
+```
