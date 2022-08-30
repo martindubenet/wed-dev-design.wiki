@@ -1,8 +1,14 @@
 # NodeJS
 
-NodeJS includs _NPM_ but these are two different applications. _NPM_ is known to be the best **package management system for javascript** but it is not the only option for doing so. **Yarn**, **Webpack**
+NodeJS includs _NPM_ but these are two different applications. _NPM_ is known to be the best **package management system for javascript** but it is not the only option for doing so. **Yarn**, **Webpack** are the latest trends.
 
-**Download and install**
+#### Check your versions
+```bash
+node -v
+npm -v
+```
+
+#### Download and install
 
 * Latest (LTS) version :
    * Windows : [NodeJS.org ➥ Download](https://nodejs.org/en/download/)
@@ -11,12 +17,6 @@ NodeJS includs _NPM_ but these are two different applications. _NPM_ is known to
 
 > _You can also rely on_ « **nvm** » _(Node Version Manager) to [switch to different versions of node (and npm)](https://github.com/nvm-sh/nvm#intro) for specific repositories on your workstation._
 
-
-**Check your versions**
-```bash
-node -v
-npm -v
-```
 
 
 &nbsp;
