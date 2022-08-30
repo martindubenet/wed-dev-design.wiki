@@ -41,6 +41,21 @@ This example is for a new Wordpress Theme
 
 > _Note: At the 2nd command line above, the «_`-y`_» stands for «answer yes to all questions»_
 
+
+&nbsp;
+
+## Maintenance of your dependencies
+
+List which package depend on a specific package
+```
+npm ls {PACKAGE_NAME}
+```
+
+Get an overview of your packages
+```
+npm audit
+```
+
 ### Getting an ERROR !?
 
 If you get an error message about **Access Rights** (on macOS probebly) copy/paste the following line. You can read more here : « [_How to fix the "Missing write access" error when using npm_](https://flaviocopes.com/npm-fix-missing-write-access-error/) ».
