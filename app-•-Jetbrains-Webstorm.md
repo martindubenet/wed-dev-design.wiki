@@ -27,6 +27,8 @@
 # Plugins
 
 * [Autoscroll Save](https://plugins.jetbrains.com/plugin/7575-autoscroll-save)
+* [Prettier]() :
+   * [Run _Prettier_ on Save](https://www.jetbrains.com/help/webstorm/prettier.html#ws_prettier_run_automatically_in_current_project)
 * [Markdown](https://plugins.jetbrains.com/plugin/7896-markdown-navigator)
 
 # Webstorms's required settings for projects
