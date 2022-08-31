@@ -30,6 +30,10 @@
 | Move line Up _-or-_ Down | <kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>]
 | Copy line Up _-or-_ Down | <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>ꜛSHIFT</kbd>+<kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>]
 
+| View (_toggle panels_) | MacOS keys (en-CA) | Windows keys (en-CA) | (fr-CA Win) Logitech K800
+| --- | --- | --- | ---
+| Terminal | <kbd>Ctrl</kbd>+<kbd>`</kbd> || ∅
+
 ### Emmet abbreviations
 
 https://docs.emmet.io/cheat-sheet/
