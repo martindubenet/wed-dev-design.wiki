@@ -217,6 +217,7 @@ If you are in a **PHP project** (this MAMP path is personnal):
 1. [CSS in JS](https://marketplace.visualstudio.com/items?itemName=paulmolluzzo.convert-css-in-js)
 1. [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) : Debug your JavaScript code in the Google Chrome browser.
 1. [Emmet Live](https://marketplace.visualstudio.com/items?itemName=ysemeniuk.emmet-live) : Expand your [_Emmet abbreviation_](https://docs.emmet.io/abbreviations/) dynamically while typing. Trigger it using `[F1]` > `Emmet Live`.
+1. [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) uses the [ESLint](https://eslint.org/) library installed in the opened workspace folder to find and fix JavaScript problems.
 1. [Formatting Toggle](https://marketplace.visualstudio.com/items?itemName=tombonnike.vscode-status-bar-format-toggle)
 1. [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple) : Directly _Open_, _Edit_ and _Save_ files live on the server.
 1. [Remote SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) by Microsoft : Open any folder on a remote machine using SSH and take advantage of VS Code's full feature set.
