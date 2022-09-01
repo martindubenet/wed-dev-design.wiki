@@ -1,16 +1,27 @@
 * `C:\Program Files (x86)\Google\Chrome\Application\` **chrome.exe**
 * URL to password settings : `chrome://settings/passwords`
 
-## Force Chrome to show `http` and `www.` in the adress bar
+## Using Chrome
+
+### Force Chrome to show `http` and `www.` in the adress bar
 
 1. Open a new tab,
 1. Paste this shortcut in the adress bar : `chrome://flags/#omnibox-ui-hide-steady-state-url-scheme-and-subdomains`
 1. In the paragraph titled « _**Omnibox UI Sometimes Hide Steady-State URL Subdomains Beyond Registrable Domain**_ »,
    * Set the option to « `Disabled` ».
 
-## Inspect @media print
+### Inspect @media print
 
 [Force Chrome DevTools Into Print Preview Mode (CSS Print Media Type)](https://developers.google.com/web/tools/chrome-devtools/css/print-preview)
+
+### Clear Chrome datas for developers
+
+#### Clear applications tokens
+
+![How to clear applications token in Google Chrome](https://i.imgur.com/mGWev9g.png)
+
+
+&nbsp;
 
 ## Recommended Extensions
 
