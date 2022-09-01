@@ -18,6 +18,8 @@
 
 #### Clear applications tokens
 
+This is important for developers that works on webapps. If you have too much tokens in your browser's memory some applications will stop working properly.
+
 ![How to clear applications token in Google Chrome](https://i.imgur.com/mGWev9g.png)
 
 
