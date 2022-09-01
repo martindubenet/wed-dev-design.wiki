@@ -40,6 +40,11 @@ Group multiple Bash terminal windows as TABs within a single app
 ![View multiple GitBash Terminals within one split screens view](https://i.imgur.com/z2hVvM6.png)
 
 
+&nbsp;
+
+## Set default merge and diff toll for Git
+
+Using git config file we can [set Visual Studio Code (VSCode) as the default tool](https://code.visualstudio.com/docs/getstarted/tips-and-tricks#_set-vs-code-as-default-merge-tool)
 
 &nbsp;
 
