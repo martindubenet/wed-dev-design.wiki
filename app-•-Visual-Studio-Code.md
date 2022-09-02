@@ -2,7 +2,7 @@
 
 ### <https://code.visualstudio.com/>
 
-* [Live Share Extension Pack](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-pack) plugin.
+> _How to [install and Sign In the **Live Share Extension Pack**](https://docs.microsoft.com/en-ca/visualstudio/liveshare/use/install-live-share-visual-studio-code)_.
 
 <p>&nbsp;</p>
 
