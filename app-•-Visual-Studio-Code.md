@@ -2,7 +2,7 @@
 
 ### <https://code.visualstudio.com/>
 
-> _How to [install and Sign In the **Live Share Extension Pack**](https://docs.microsoft.com/en-ca/visualstudio/liveshare/use/install-live-share-visual-studio-code)_.
+> _[How to install and Sign In](https://docs.microsoft.com/en-ca/visualstudio/liveshare/use/install-live-share-visual-studio-code) the [**Live Share Extension Pack**](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-pack)_.
 
 <p>&nbsp;</p>
 
