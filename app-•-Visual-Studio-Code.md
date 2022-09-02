@@ -2,6 +2,8 @@
 
 ### <https://code.visualstudio.com/>
 
+* [Live Share Extension Pack](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-pack) plugin.
+
 <p>&nbsp;</p>
 
 ## Shortcuts
@@ -224,6 +226,7 @@ If you are in a **PHP project** (this MAMP path is personnal):
 1. [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) uses the [ESLint](https://eslint.org/) library installed in the opened workspace folder to find and fix JavaScript problems.
 1. [Formatting Toggle](https://marketplace.visualstudio.com/items?itemName=tombonnike.vscode-status-bar-format-toggle)
 1. [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple) : Directly _Open_, _Edit_ and _Save_ files live on the server.
+1. [Live Share Extension Pack](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-pack) plugin for pair programming. Read instructions on [_how to install and sign in_](https://docs.microsoft.com/en-ca/visualstudio/liveshare/use/install-live-share-visual-studio-code).
 1. [Remote SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) by Microsoft : Open any folder on a remote machine using SSH and take advantage of VS Code's full feature set.
 1. [gettext](https://marketplace.visualstudio.com/items?itemName=mrorz.language-gettext) : Adds syntax highlight to `.po`, `.pot` and `.potx` files.
 1. [HEX-to-RGBA](https://marketplace.visualstudio.com/items?itemName=dakshmiglani.hex-to-rgba) : Allows designers to easily convert selected Hex Code to RGBA on VSCode.
