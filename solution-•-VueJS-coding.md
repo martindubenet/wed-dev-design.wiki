@@ -6,6 +6,56 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 
 > _Basically, a **middleware framework** consists of four parts: an interface definition language (IDL), an interoperability protocol, an object request broker (ORB), and additional supporting services._ - [sciencedirect.com](https://www.sciencedirect.com/topics/computer-science/middleware-framework#:~:text=Basically%2C%20a%20middleware%20framework%20consists,and%20methods%20of%20a%20component.)
 
+## Vue file skeleton
+
+| DOM | JavaScript | CSS | Scoped SCSS
+| :--- | :--- | :--- | :---
+| `<template>`<br>`</template>` | `<script>`<br>`</script>` | `<style>`<br>`</style>` | `<style lang="scss" scoped>`<br>`</style>`
+
+
+&nbsp;
+
+## Templating markup
+
+### Template containers : `<template>`
+
+A Vue file requires a root `<template>` tag
+
+### Fragment tags : `<fragment>`
+
+Fragments are basically a root-less components, invisible wrapper tags that do not affect the node structure of the DOM, thereby achieving accessibility. They come useful in many situations where you don't want to pollute the DOM with an other useless `<div>` container, or you want to return many elements at once.
+
+### Slots : `<slot>` tag or `v-slot`
+
+Slots are perfect container of repetitive HTML elements that you distribute in different templates. We can see then as kind-of static components all do the y are not static, simply less flexible the component's `<template>`.
+
+```html
+<template>
+  <fragment>
+    …
+    <template v-slot:selection="{ item }">
+      <span class="time-selector-option">{{ item.title }} </span>
+      <span class="time-selector-date ml-1">{{ timeSelectorOptionSuffix(item.queryFor) }}</span>
+    </template>
+    …
+```
+
+* Watch the [video tutorial about `slot`](https://vueschool.io/lessons/vue-3-component-slots)
+* [Using Vue.js slots to pass HTML content to components](https://blog.logrocket.com/using-vue-js-slots-pass-html-content-components/)
+
+
+### Attribute Bindings
+
+[`v-bind`](https://vuejs.org/api/built-in-directives.html#v-bind) : Binding dynamic parameters as attribute to an HTML tag or Vue component.
+
+Syntaxe :
+
+* Default : `v-bind:*`
+* Shorthand : `:*` or `.` (when using `.prop` modifier)
+
+
+
+
 &nbsp;
 
 ## JavaScript Properties
@@ -126,24 +176,6 @@ Any HTML attributes expected to be interpreted by _Vue.js_ requires **colon as p
 // Rendered in DOM
 <a class="static-class dynamic-class" title="Click this link example">
 ```
-
-### Slots (`<slot>` or `v-slot`)
-
-Slots are perfect container of repetitive HTML elements that you distribute in different templates. We can see then as kind-of static components all do the y are not static, simply less flexible the component's `<template>`.
-
-```html
-<template>
-  <fragment>
-    …
-    <template v-slot:selection="{ item }">
-      <span class="time-selector-option">{{ item.title }} </span>
-      <span class="time-selector-date ml-1">{{ timeSelectorOptionSuffix(item.queryFor) }}</span>
-    </template>
-    …
-```
-
-* [Using Vue.js slots to pass HTML content to components](https://blog.logrocket.com/using-vue-js-slots-pass-html-content-components/)
-
 
 &nbsp;
 
@@ -432,6 +464,14 @@ Vue.js prototype function `this.$isMobile()` that returns a boolean (`true`/`fal
 > This function is imbeded within [Vuetify](/martindubenet/wed-dev-design/wiki/solution-%E2%80%A2-Vuetify-templates#vuetify-script-for-responsive-design) «`$vuetify.breakpoint.mobile`»
 
 * [`npm i vue-mobile-detection`](https://www.npmjs.com/package/vue-mobile-detection)
+
+
+&nbsp;
+
+## References and tutorials
+
+1. https://vueschool.io/lessons
+
 
 &nbsp;
 
