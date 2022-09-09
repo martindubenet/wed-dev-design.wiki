@@ -75,9 +75,15 @@ Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/lay
 
 ### Vuetify script for responsive design
 
-So far we used «`isMobile`» statement proposed by Vuetify to differentiate **any** mobile device screens (_Tablets_ and _Phones_ included) from _**Monitors**_ screen’s viewport dimensions.
+### isMobile
 
-From now on we will differentiate « _**Mobile Phones**_ » `isMobilePhone` from « _**Mobile Tablets**_ » `isMobileTable` where the «`xs`» breakpoint is exclusive for smartphones de vices.
+Vuetify comes with a `mobile` variable to trigger the **mobile breakpoint** for its components to switch from « **Mobile VS Desktop** » layout styles.
+
+This variable can then be computed in a template via the «`isMobile`» statement to differentiate **any** mobile device viewport dimensions, both _Tablets_ and _Phones_, from larger _Computers_ browser viewport dimensions.
+
+### isMobilePhone
+
+With the «`isMobile`» we are missing a granular statement to differentiate _**Smartphones**_ from other « _mobile devices_ » (tablets). Therefor the «`isMobilePhone`» statement below rely on the «`xs`» breakpoint to get his `true` statement.
 
 > ```html
 > <template>
@@ -89,10 +95,10 @@ From now on we will differentiate « _**Mobile Phones**_ » `isMobilePhone` from
 >       </section>
 >     </artile>
 >     <artile v-if="!isMobilePhone">
->       <section v-if="isMobileDevice">
+>       <section v-if="isMobile">
 >         @media SM ≥ MD : Tablets and reduced browser windows on computers.
 >       </section>
->       <section v-if="!isMobileDevice">
+>       <section v-if="!isMobile">
 >         @media LG ≥ ∞ : Computer’s monitor screens.
 >       </section>
 >     </artile>
@@ -102,7 +108,7 @@ From now on we will differentiate « _**Mobile Phones**_ » `isMobilePhone` from
 > <script>
 >   …
 >   computed: {
->     isMobileDevice() {
+>     isMobile() {
 >       return this.$vuetify.breakpoint.mobile;
 >     },
 >     isMobilePhone() {
