@@ -134,65 +134,65 @@ $breakpoints: (
 );
 ```
 
-#### _responsive-breakpoints.scss
+#### _responsive-variables.scss
 ```scss
 @use "sass:map";
 @import "_values";
 
-$vw-breakpoint-sm: map.get($breakpoints, "smBreakpoint");
-$vw-breakpoint-md: map.get($breakpoints, "mdBreakpoint");
-$vw-breakpoint-lg: map.get($breakpoints, "lgBreakpoint");
-$vw-breakpoint-xl: map.get($breakpoints, "xlBreakpoint");
+$rv-breakpoint-sm: map.get($breakpoints, "smBreakpoint");
+$rv-breakpoint-md: map.get($breakpoints, "mdBreakpoint");
+$rv-breakpoint-lg: map.get($breakpoints, "lgBreakpoint");
+$rv-breakpoint-xl: map.get($breakpoints, "xlBreakpoint");
 
 /** -----------------------
  * Media queries to be used within `Component.vue` file
- * ex: `@media ($vw-min-md) {}`
+ * ex: `@media ($rv-min-md) {}`
  */
 
 // Maximum viewport width (for smartphones)
-$vw-max-xs: "max-width: " + ($vw-breakpoint-sm - 1px);
+$rv-max-xs: "max-width: " + ($rv-breakpoint-sm - 1px);
 
 // Minimum viewport widths
-$vw-min-sm: "min-width: " + $vw-breakpoint-sm;
-$vw-min-md: "min-width: " + $vw-breakpoint-md;
-$vw-min-lg: "min-width: " + $vw-breakpoint-lg;
-$vw-min-xl: "min-width: " + $vw-breakpoint-xl;
+$rv-min-sm: "min-width: " + $rv-breakpoint-sm;
+$rv-min-md: "min-width: " + $rv-breakpoint-md;
+$rv-min-lg: "min-width: " + $rv-breakpoint-lg;
+$rv-min-xl: "min-width: " + $rv-breakpoint-xl;
 
 /** -----------------------
  * Breakpoint related variables
  */
-$vw-grid-gutter-xs: 12px;
-$vw-grid-gutter-sm: 20px;
-$vw-grid-gutter-md: 24px;
-$vw-grid-gutter-lg: 32px;
-$vw-grid-gutter-xl: 40px;
+$rv-grid-gutter-xs: 12px;
+$rv-grid-gutter-sm: 20px;
+$rv-grid-gutter-md: 24px;
+$rv-grid-gutter-lg: 32px;
+$rv-grid-gutter-xl: 40px;
 
-$vw-font-size-xs: 0.875rem;
-$vw-font-size-sm: 1rem;
-$vw-font-size-xl: 1.25rem;
+$rv-font-size-xs: 1rem;
+$rv-font-size-sm: 1.25rem;
+$rv-font-size-xl: 2rem;
 ```
-#### app_variables.scss
+#### _app-variables.scss
 ```scss
 @import "_values";
-@import "_responsive-breakpoints";
+@import "_responsive-variables";
 
 :root {
   // Responsive variables
-  --font-size-base: #{$vw-font-size-xs};
-  --grid-gutter: #{$vw-gutter-xs};
+  --font-size-base: #{$rv-font-size-xs};
+  --grid-gutter: #{$rv-gutter-xs};
   @media ($wx-sm-min) {
-    --font-size-base: #{$vw-font-size-sm};
-    --grid-gutter: #{$vw-gutter-sm};
+    --font-size-base: #{$rv-font-size-sm};
+    --grid-gutter: #{$rv-gutter-sm};
   }
   @media ($wx-md-min) {
-    --grid-gutter: #{$vw-gutter-md};
+    --grid-gutter: #{$rv-gutter-md};
   }
   @media ($wx-lg-min) {
-    --grid-gutter: #{$vw-gutter-lg};
+    --grid-gutter: #{$rv-gutter-lg};
   }
   @media ($wx-xl-min) {
-    --font-size-base: #{$vw-font-size-xl};
-    --grid-gutter: #{$vw-gutter-xl};
+    --font-size-base: #{$rv-font-size-xl};
+    --grid-gutter: #{$rv-gutter-xl};
   }
 }
 ```
