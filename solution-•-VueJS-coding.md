@@ -124,22 +124,7 @@ Props are custom parameters that we can register on a **customized component** w
 > </script>
 > ```
 
-&nbsp;
 
-## Interpolation
-
-Binding the rendered DOM to the underlying Vue instance’s data using these interpolation options:
-
-1. `{{ rawHtml }}` Double curly brackets, or  as I call them, are the default syntaxe to render as **raw text** within DOM.
-1. `v-html="rawHtml"` on any HTML tags renders the same as double curly brackets (_mustache_) `{{ }}`
-1. [`v-bind`](https://v2.vuejs.org/v2/api/#v-bind) directive as attributes for HTML tags.
-   * In case of boolean condition, use **`disable`** attribute on `<span v-bind:disabled>` to render a negative context (`null`, `undefined`, or `false`)
-1. We can [use JavaScript Expressions within data bindings](https://v2.vuejs.org/v2/guide/syntax?redirect=true#Using-JavaScript-Expressions).
-   ```html
-   {{ key ? true : false }}
-   {{ key ? 'Yes' : 'No' }}
-   <div v-bind:id="'list-' + id"></div>
-   ```
 
 
 &nbsp;
@@ -210,7 +195,22 @@ Slots are perfect container of repetitive HTML elements that you distribute in d
 
 Fragments are basically a root-less components, invisible wrapper tags that do not affect the node structure of the DOM, thereby achieving accessibility. They come useful in many situations where you don't want to pollute the DOM with an other useless `<div>` container, or you want to return many elements at once.
 
-### Conditional rendering props
+### Conditional rendering markup
+
+#### Interpolation
+
+Binding the rendered DOM to the underlying Vue instance’s data using these interpolation options:
+
+1. `{{ rawHtml }}` Double curly brackets, or  as I call them, are the default syntaxe to render as **raw text** within DOM.
+1. `v-html="rawHtml"` on any HTML tags renders the same as double curly brackets (_mustache_) `{{ }}`
+1. [`v-bind`](https://v2.vuejs.org/v2/api/#v-bind) directive as attributes for HTML tags.
+   * In case of boolean condition, use **`disable`** attribute on `<span v-bind:disabled>` to render a negative context (`null`, `undefined`, or `false`)
+1. We can [use JavaScript Expressions within data bindings](https://v2.vuejs.org/v2/guide/syntax?redirect=true#Using-JavaScript-Expressions).
+   ```html
+   {{ key ? true : false }}
+   {{ key ? 'Yes' : 'No' }}
+   <div v-bind:id="'list-' + id"></div>
+   ```
 
 #### If, else and show
 [`v-if`](https://vuejs.org/v2/guide/conditional.html#v-if), [`v-else`](https://vuejs.org/v2/guide/conditional.html#v-else) and [`v-else-if`](https://vuejs.org/v2/guide/conditional.html#v-else-if) are available on elements as we could expect it. But we also have the simpler [**`v-show`**](https://vuejs.org/v2/guide/conditional.html#v-show) that always renders the content in the DOM then manage toggle its visibility with CSS `display` property.
@@ -219,6 +219,7 @@ Fragments are basically a root-less components, invisible wrapper tags that do n
 #### For loop
 
 [`v-for`](https://vuejs.org/v2/api/#v-for) renders the element or template block multiple times based on the source data.
+
 
 
 ### File.vue
