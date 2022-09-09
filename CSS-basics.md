@@ -313,6 +313,25 @@ To generate a `<br>` effect within a `content` string you need :
     white-space: pre;
 }
 ```
+### Data grid
+
+Display an inline data-grid
+```css
+dl.data-inline-grid {
+  width: 100%;
+}
+.data-inline-grid > dt,
+.data-inline-grid > dd {
+    display: inline-block;
+    width: calc(50% - 0.25rem);
+    margin: 0;
+    padding: 0;
+}
+.data-inline-grid > dd {
+    margin-left: 0.5rem;
+    text-align: right;
+}
+```
 
 ### Line breaks
 
@@ -633,23 +652,7 @@ Contents gets hidden (invisible) but still accessible for [web crawler](https://
 }
 ```
 
-### Display an inline data-grid
-```css
-dl.data-inline-grid {
-  width: 100%;
-}
-.data-inline-grid > dt,
-.data-inline-grid > dd {
-    display: inline-block;
-    width: calc(50% - 0.25rem);
-    margin: 0;
-    padding: 0;
-}
-.data-inline-grid > dd {
-    margin-left: 0.5rem;
-    text-align: right;
-}
-```
+
 
 &nbsp;
 
