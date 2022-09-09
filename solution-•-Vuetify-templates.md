@@ -140,6 +140,16 @@ $breakpoints: (
   "lgBreakpoint": 1264px,
   "xlBreakpoint": 1904px,
 );
+
+:export {
+  /**
+   * Remove quotes (required by Sass) so JavaScript won't read these as strings.
+   * Divide value by 1px to get a unitless value, stripping the "px". ex: 600px / 1px = 600
+   */
+  @each $key, $value in $breakpoints {
+    #{unquote($key)}: $value / 1px;
+  }
+}
 ```
 
 #### _sass-responsive-variables.scss
