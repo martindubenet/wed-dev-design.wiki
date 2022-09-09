@@ -77,6 +77,8 @@ export default {
 
 When advanced conditions requires more then a simple inline [ternary operator](/martindubenet/wed-dev-design/wiki/JavaScript-Basics#conditional-ternary-operator) we create a function within either the `computed: {}` or `methods: {}` properties or other life cycle hooks.
 
+> _See basic examples of [`computed:`](https://vuejs.org/v2/guide/computed.html#Basic-Example) and [`watch:`](https://vuejs.org/v2/guide/computed.html#Computed-vs-Watched-Property) **properties**_.
+
 ### computed:
 
 For complex logic that includes reactive data, it is recommended to use a `computed: {}` property. Those properties are cached based on their reactive dependencies. This means a `computed` property will **only re-evaluate when some of its reactive dependencies have changed**.
@@ -90,6 +92,8 @@ A Vue _method_ is an object associated with the Vue instance. Functions are defi
 ### watch:
 
 With _Options API_, replaced by [Composition API](https://www.educative.io/answers/how-to-implement-the-composition-api-in-vue3) since Vue v.3, we can use the watch option to trigger a function whenever a reactive property changes.
+
+> «[_Watchers, a generic way to react to **data changes**_](https://vuejs.org/v2/guide/computed.html#Watchers)»
 
 ### Vue Life Cycle Hooks
 
@@ -117,7 +121,10 @@ With _Options API_, replaced by [Composition API](https://www.educative.io/answe
 
 &nbsp;
 
-## Working with Vue Components
+## Dealing with Vue Components
+
+> « _Components allow us to split the UI into independent and reusable pieces, and think about each piece in isolation._ »<br/>
+> Read more on the [Vue Essentials Guide](https://vuejs.org/guide/essentials/component-basics.html)
 
 ### Requirements
 
@@ -184,7 +191,7 @@ Props are custom parameters that we can register on a **customized component** w
 
 ## Vue templating 
 
-### Template markup
+### [Template syntaxe](https://vuejs.org/guide/essentials/template-syntax.html)
 
 #### Attribute Bindings
 
@@ -464,23 +471,21 @@ This function is imbedded within [Vuetify](/martindubenet/wed-dev-design/wiki/so
 
 ### Official documentation
 
-* **Version 2** :
-   * [Guide](https://vuejs.org/v2/guide/)
+> [Migrating from v2 to v3 guide](https://v3.vuejs.org/guide/migration/introduction.html)
+
+* **Guides** :
+   * **v.3 Guide** : https://v3.vuejs.org/guide/
+   * **v.2 Guide** : https://vuejs.org/v2/guide/
       * Vue [lifecycle diagram](https://vuejs.org/v2/guide/instance.html#Lifecycle-Diagram),
-      * Mustache [`{{ * }}` and `v-*` interpolations](https://vuejs.org/v2/guide/syntax.html#Interpolations) for **templating**,
-      * [`v-bind`, `v-if`, `v-on:*`](https://vuejs.org/v2/guide/syntax.html#Directives) and other **directives**,
+      * Mustache [`{{ * }}` and `v-*` text interpolations](https://vuejs.org/v2/guide/syntax.html#Interpolations) for **templating**,
       * [`v-on:click`, `v-on:submit`](https://vuejs.org/v2/guide/syntax.html#Dynamic-Arguments) and other **event** [modifiers like `event.preventDefault()`](https://vuejs.org/v2/guide/syntax.html#Modifiers),
       * [`computed:`](https://vuejs.org/v2/guide/computed.html#Basic-Example) and [basic `watch:`](https://vuejs.org/v2/guide/computed.html#Computed-vs-Watched-Property) **properties**,
       * [`watch`ers](https://vuejs.org/v2/guide/computed.html#Watchers), a generic way to react to **data changes**,
    * [Style guide](https://vuejs.org/v2/style-guide/)
    * [Cookbook](https://vuejs.org/v2/cookbook/)
    * Examples : [Mardown editor](https://vuejs.org/v2/examples/index.html) / [Grid component](https://vuejs.org/v2/examples/grid-component.html) / [Tree view](https://vuejs.org/v2/examples/tree-view.html), [SVG graph](https://vuejs.org/v2/examples/svg.html)
-* **Version 3** :
-   * [Guide](https://v3.vuejs.org/guide/)
-   * [Style guide](https://v3.vuejs.org/style-guide/)
-   * [Cookbook](https://v3.vuejs.org/cookbook/)
-   * Examples : [Markdown editor](https://v3.vuejs.org/examples/markdown.html) / [Grid component](https://v3.vuejs.org/examples/grid-component.html) / [Tree view](https://v3.vuejs.org/examples/tree-view.html), [SVG graph](https://v3.vuejs.org/examples/svg.html)
-> [Migrating from v2 to v3](https://v3.vuejs.org/guide/migration/introduction.html)
+
+
 
 
 
