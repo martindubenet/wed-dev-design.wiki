@@ -26,38 +26,10 @@ $scssVar: #fefefe;       /* if sass var declared it previous to the `:root` */
 > _More about [**CSS Colors** here](/martindubenet/wed-dev-design/wiki/css-•-Colors)_
 
 
+
 &nbsp;
 
-## _Aide mémoire_
-
-
-
-### Accesskey attribute layout
-
-This attribute allow us to set a **keyboard shortcut** combination associated with the browser that we use. See each [browser’s shortcut on Wikipedia](https://en.wikipedia.org/wiki/Access_key) for a reference. **Bootstrap** use it as a feature of their [v.5 documentation](https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements). See [how they integrated it](https://i.imgur.com/ysKvUeF.png).
-
-```css
-*[accesskey] {
-    position: relative;
-}
-*[accesskey]:after {
-    content: 'Ctrl + /';  /* replace the latest by your accesskey value */
-    position: absolute;
-    top: .4rem;
-    right: .4rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 1.5rem;
-    padding-right: .25rem;
-    padding-left: .25rem;
-    font-size: .75rem;
-    border: 1px solid gray;
-    border-radius: .125rem;
-}
-```
-
-### At root rule ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
+## At root rule ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
 > _This «[At rule](https://sass-lang.com/documentation/at-rules)» causes everything within it to be interpolated at the root of the document instead of using the normal nesting. We can NOT nest multiple level of `@at-root`. [Reference](https://sass-lang.com/documentation/at-rules/at-root)_
 
@@ -75,7 +47,7 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 ```
 
 
-### At media queries (_for responsive break points_)
+## At media queries (_for responsive break points_)
 
 ```css
 // Breakpoint values based on Bootstrap Grid
@@ -104,16 +76,19 @@ References:
 1. More from [MDN about @media](https://developer.mozilla.org/fr/docs/Web/CSS/@media),
 1. « [_Media Queries Demystified: CSS Min-Width and Max-Width_](https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width/) » on EmailOnAcid.com.
 
-### Backgrounds
+&nbsp;
 
-#### Fixed background attachment
+## Backgrounds
+
+### Fixed background attachment
 
 The background is fixed **relative to the viewport**. Even if an element has a scrolling mechanism, the background doesn't move with the element.
 ```css
 background-attachment: fixed;
 ```
 
-#### Full page background
+### Full page background
+
 This is a pure CSS recepy to get a parallax effect, where you scroll content over a fixed image.
 ```css
 * {
@@ -124,8 +99,7 @@ This is a pure CSS recepy to get a parallax effect, where you scroll content ove
 }
 ```
 
-
-#### Background gradient _barberpole_ style
+### Background gradient _barberpole_ style
 
 > Based on «[_A Striped Barberpole Animation_](https://css-tricks.com/books/fundamental-css-tactics/striped-barberpole-animation/)» post on CSS-tricks.com
 
@@ -150,7 +124,9 @@ This is a pure CSS recepy to get a parallax effect, where you scroll content ove
 }
 ```
 
-### Click event disabled
+&nbsp;
+
+## Click event disabled
 
 The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to a clicking events. It is a pure CSS solution to disables links on CTA and more without requiring JavaScript.
 
@@ -162,11 +138,16 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 }
 ```
 
-### Clip-path
+&nbsp;
+
+## Clip-path
 
 * [**Clippy** webapp](https://bennettfeely.com/clippy/)
 
-### Curent Color 
+
+&nbsp;
+
+## Curent Color 
 
 > _The `currentcolor` CSS keyword represents the value of an element's color property. This lets you use the (text) color value (from a parent to a child) on properties that do not receive it by default._ ([mdn](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#currentcolor_keyword))
 
@@ -175,7 +156,9 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 .parent .child { background-color: currentcolor; }
 ```
 
-### Font shorthand
+&nbsp;
+
+## Font shorthand
 
 `font-size` and `font-family` are the minimum requirement for the shorthand to work, otherwise it'll just be a syntax error and do nothing.
 
@@ -185,7 +168,7 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 }
 ```
 
-#### Upper case
+### Upper case
 
 ```css
 text-transform: uppercase;
@@ -194,7 +177,9 @@ text-transform: capitalize;
 text-transform: none;
 ```
 
-### Flex display
+&nbsp;
+
+## Flex display
 
 > CSS-Tricks [_Complete Guide to Flexbox_](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) is a must read.
 
@@ -211,7 +196,9 @@ text-transform: none;
 See flex [utility classes](#utility-classes) at the end
 
 
-### Grids
+&nbsp;
+
+## Grids
 
 > CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/complete-guide-grid/) is an other must read for this subject. Also they have an [introduction to `fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) that is pretty useful for creating grids via _grid_ property.
 
@@ -237,7 +224,15 @@ dl.display-grig dd { margin-bottom:0; margin-left:0; }
 </dl>
 ```
 
-#### Media Speech
+&nbsp;
+
+## Specificity Formula
+
+Read more about this on « [**_Specifics on CSS Specificity_**](https://css-tricks.com/specifics-on-css-specificity/) » on CSS-Tricks.com
+
+![graph](https://i.imgur.com/GNy321z.png)
+
+### Media Speech
 
 1. [Web Speech API Specification](https://w3c.github.io/speech-api/speechapi.html)
 2. [The SpeechRecognition Interface](https://w3c.github.io/speech-api/speechapi.html#speechreco-section)
@@ -250,20 +245,34 @@ dl.display-grig dd { margin-bottom:0; margin-left:0; }
 * http://www.moreawesomeweb.com/demos/speech_translate.html
 
 
-### Line breaks
+## Tips &amp; Tricks
 
-In HTML we rely on either the _white space character_ (`&nbsp;`) or `<br>` and/or `<pre>…</pre>` tags to control rendering of text requiring controled line breaks. But since _responsive design_ is a thing it is safer to rely on CSS to manage those special rendering requests within `@media{}` queries.
+### Accesskey attribute layout
 
-#### No wrap
+This attribute allow us to set a **keyboard shortcut** combination associated with the browser that we use. See each [browser’s shortcut on Wikipedia](https://en.wikipedia.org/wiki/Access_key) for a reference. **Bootstrap** use it as a feature of their [v.5 documentation](https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements). See [how they integrated it](https://i.imgur.com/ysKvUeF.png).
 
 ```css
-white-space: nowrap;   /* brutal one liner */
-white-space: pre;      /* keeps tabing and/or white space. Same as HTML <pre> tag. */
-white-space: normal;   /* revert */
+*[accesskey] {
+    position: relative;
+}
+*[accesskey]:after {
+    content: 'Ctrl + /';  /* replace the latest by your accesskey value */
+    position: absolute;
+    top: .4rem;
+    right: .4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 1.5rem;
+    padding-right: .25rem;
+    padding-left: .25rem;
+    font-size: .75rem;
+    border: 1px solid gray;
+    border-radius: .125rem;
+}
 ```
-> _In depricated HTML formats we use to rely on the HTML tag `<nobr>…</nobr>` to force the rendering of text as a one liner like (at the risk of breaking the layout) `nowrap` does in CSS. So it makes sense to use this nomenclature as a **utility class** in your stylesheets :_ `.nobr{ white-space: nowrap; }`.
 
-#### Break line within CSS content
+### Break line within CSS content
 
 To generate a `<br>` effect within a `content` string you need :
 
@@ -277,7 +286,22 @@ To generate a `<br>` effect within a `content` string you need :
 }
 ```
 
-### Links
+### Line breaks
+
+In HTML we rely on either the _white space character_ (`&nbsp;`) or `<br>` and/or `<pre>…</pre>` tags to control rendering of text requiring controled line breaks. But since _responsive design_ is a thing it is safer to rely on CSS to manage those special rendering requests within `@media{}` queries.
+
+### No wrap
+
+```css
+white-space: nowrap;   /* brutal one liner */
+white-space: pre;      /* keeps tabing and/or white space. Same as HTML <pre> tag. */
+white-space: normal;   /* revert */
+```
+> _In depricated HTML formats we use to rely on the HTML tag `<nobr>…</nobr>` to force the rendering of text as a one liner like (at the risk of breaking the layout) `nowrap` does in CSS. So it makes sense to use this nomenclature as a **utility class** in your stylesheets :_ `.nobr{ white-space: nowrap; }`.
+
+&nbsp;
+
+## Links
 > `<a>` stands for HTML _Anchor_ tag.
 **Never** use `href="javascript:void(0)"` just to get the UX benefit of a **hand pointer** `👆` on an anchor. Instead just don't set `href` at all and rely on CSS to fix the UX.
 ```html
@@ -289,13 +313,6 @@ a:not([href]) {
   cursor: pointer;
 }
 ```
-
-
-### Specificity Formula
-
-Read more about this on « [**_Specifics on CSS Specificity_**](https://css-tricks.com/specifics-on-css-specificity/) » on CSS-Tricks.com
-
-![graph](https://i.imgur.com/GNy321z.png)
 
 ### Responsive aspect ratio
 
@@ -538,6 +555,13 @@ a:not([class]) {
   text-decoration-skip-ink: auto;
 }
 
+/* Anything disabled should not be clickable */
+.disabled,
+*[disabled] {
+  pointer-events: none;
+  cursor: auto;
+}
+
 /* Remove all animations, transitions and smooth scroll for people that prefer not to see them */
 @media (prefers-reduced-motion: reduce) {
   html:focus-within {
@@ -568,11 +592,9 @@ Utility classes (sometimes referred to as «_helper classes_») help you work wi
 * [tailwindcss.com](https://tailwindcss.com/)
 
 ### Custom utility classes
-```css
-/**
- * Utility classes
- */
 
+#### Flex
+```css
 .d-flex, d-grid {
   gap: var(--gap, 1rem);
 }
@@ -582,20 +604,16 @@ Utility classes (sometimes referred to as «_helper classes_») help you work wi
 .d-grid {
   display: grid;
 }
-
 .d-flex-centers {
-    display: flex;
-    align-items: center;
-    text-align: center;
+  display: flex;
+  align-items: center;
+  text-align: center;
 }
+```
+#### Screen Readers Only
 
-.container {
-  max-width: 1400px; /* arbitrary value, adjust to your need */
-  margin-inline: auto;
-  padding-inline: 2em;
-}
-
-/* Screen Readers Only : contents is hidden but accessible (WCAG complient) */
+Contents gets hidden (invisible) but still accessible for [web crawler](https://en.wikipedia.org/wiki/Web_crawler) and screen reader devices (WCAG compliant).
+```
 .sr-only {
   position: absolute;
   overflow: hidden;
