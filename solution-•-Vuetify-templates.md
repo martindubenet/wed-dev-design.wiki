@@ -223,7 +223,7 @@ export default new Vuetify({
       lg: Values.xlBreakpoint,
     },
     scrollBarWidth: 0,
-    mobileBreakpoint: "sm", // default
+    mobileBreakpoint: "sm", // default: Larger then this = Desktop style
   },
 });
 ```
