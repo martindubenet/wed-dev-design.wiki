@@ -6,11 +6,11 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 
 > _Basically, a **middleware framework** consists of four parts: an interface definition language (IDL), an interoperability protocol, an object request broker (ORB), and additional supporting services._ - [sciencedirect.com](https://www.sciencedirect.com/topics/computer-science/middleware-framework#:~:text=Basically%2C%20a%20middleware%20framework%20consists,and%20methods%20of%20a%20component.)
 
-## Vue file skeleton
+**Vue file skeleton**
 
-| DOM | JavaScript | CSS | Scoped SCSS
-| :--- | :--- | :--- | :---
-| `<template>`<br>`</template>` | `<script>`<br>`</script>` | `<style>`<br>`</style>` | `<style lang="scss" scoped>`<br>`</style>`
+| HTML (DOM) | JavaScript | CSS
+| :--- | :--- | :---
+| `<template>`<br>`</template>` | `<script>`<br>`</script>` | `<style>`<br>`</style>`
 
 
 
@@ -124,18 +124,6 @@ Props are custom parameters that we can register on a **customized component** w
 > </script>
 > ```
 
-#### `:*` Colon prefix for dynamic attributes
-
-Any HTML attributes expected to be interpreted by _Vue.js_ requires **colon as prefix** (`:*`) otherwise you get either an error or Vue will simply not read it.
-
-```html
-// Vue template
-<a class="static-class" :class="dynamic-class" :title="$t('example.actionTitle')">
-
-// Rendered in DOM
-<a class="static-class dynamic-class" title="Click this link example">
-```
-
 &nbsp;
 
 ## Interpolation
@@ -167,6 +155,16 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
 Syntaxe :
 * Default : `v-bind:*`
 * Shorthand : `:*` or `.` (when using `.prop` modifier)
+
+Any HTML attributes expected to be interpreted by _Vue.js_ requires the binding shorthand **colon as prefix** (`:*`) otherwise you get either an error or Vue will simply not read it.
+
+```html
+// Vue template
+<a class="static-class" :class="dynamic-class" :title="$t('example.actionTitle')">
+
+// Rendered in DOM
+<a class="static-class dynamic-class" title="Click this link example">
+```
 
 #### Template containers : `<template>`
 
@@ -310,7 +308,79 @@ export default {
 ```
 
 
+### `$emit`, Emitted event flow
+
+The logic of using `$emit` is when you want to pass data **from the child to its parent** against a normal «_prop flow_», where info usually pass from parent to child.
+
+```js
+…
+  computed: {
+    …
+    show: {
+      set(value) {
+        this.$emit("input", value);
+      },
+    },
+  …
+…
+```
+
+Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/components-custom-events.html) names don’t provide any automatic case transformation. Instead, the name of an **emitted event must exactly match the name used to listen to that event**. For example, if emitting a camelCased event name:
+
+
+
+
 &nbsp;
+
+## Styling templates
+
+### CSS
+
+All stylesheets are declared within a `<style>` tag, usually the last of the 3 root tags.
+
+### Scoped CSS
+
+When a `<style>` tag has the optional `scoped` attribute, its CSS will apply to elements of the current component only. This is similar to the style encapsulation found in Shadow DOM.
+
+* https://vue-loader.vuejs.org/guide/scoped-css.html
+
+
+
+&nbsp;
+
+## Tips &amp; Tricks
+
+### Using `console.log` within Vue
+
+```html
+<template>
+  <fragment>
+    <v-checkbox
+      v-model="inspectCheckedValues"
+      value="firstCheckBoxValue"
+    ></v-checkbox>
+    <v-checkbox
+      v-model="inspectCheckedValues"
+      value="secondCheckBoxValue"
+    ></v-checkbox>
+  </fragment>
+</template>
+<script>
+export default {
+  …
+  data() {
+    return {
+      inspectCheckedValues: [],
+    };
+  },
+  watch: {
+    inspectCheckedValues() {
+      console.log(this.inspectCheckedValues);
+    },
+  },
+};
+</script>
+```
 
 
 &nbsp;
@@ -358,69 +428,6 @@ Passing down the necessary a11y options [through the **slots scope**](https://vu
 ### Integrating multilingual stings
 
 #### As data
-
-
-
-&nbsp;
-
-## `$emit`, Emitted event flow
-
-The logic of using `$emit` is when you want to pass data **from the child to its parent** against a normal «_prop flow_», where info usually pass from parent to child.
-
-```js
-…
-  computed: {
-    …
-    show: {
-      set(value) {
-        this.$emit("input", value);
-      },
-    },
-  …
-…
-```
-
-Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/components-custom-events.html) names don’t provide any automatic case transformation. Instead, the name of an **emitted event must exactly match the name used to listen to that event**. For example, if emitting a camelCased event name:
-
-
-
-&nbsp;
-
-## Tips &amp; Tricks
-
-### Using `console.log` within Vue
-
-```html
-<template>
-  <fragment>
-    <v-checkbox
-      v-model="inspectCheckedValues"
-      value="firstCheckBoxValue"
-    ></v-checkbox>
-    <v-checkbox
-      v-model="inspectCheckedValues"
-      value="secondCheckBoxValue"
-    ></v-checkbox>
-  </fragment>
-</template>
-<script>
-export default {
-  …
-  data() {
-    return {
-      inspectCheckedValues: [],
-    };
-  },
-  watch: {
-    inspectCheckedValues() {
-      console.log(this.inspectCheckedValues);
-    },
-  },
-};
-</script>
-```
-
-
 
 &nbsp;
 
