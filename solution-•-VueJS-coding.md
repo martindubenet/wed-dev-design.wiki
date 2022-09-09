@@ -13,44 +13,7 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 | `<template>`<br>`</template>` | `<script>`<br>`</script>` | `<style>`<br>`</style>` | `<style lang="scss" scoped>`<br>`</style>`
 
 
-&nbsp;
 
-## Templating markup
-
-### Attribute Bindings
-
-[`v-bind`](https://vuejs.org/api/built-in-directives.html#v-bind) : Binding dynamic parameters as attribute to an HTML tag or Vue component.
-
-Syntaxe :
-* Default : `v-bind:*`
-* Shorthand : `:*` or `.` (when using `.prop` modifier)
-
-### Template containers : `<template>`
-
-Template tags are DOM containers. The first level **root** `<template>` is required to interfere within the DOM of an HTML file. Where child `<template>` tags are usually **slot** containers.
-
-
-### Slots : `<slot>` tag or `v-slot:`
-
-Slots are perfect container of repetitive HTML elements that you distribute in different templates. We can see then as kind-of static components all do the y are not static, simply less flexible the component's `<template>`.
-
-```html
-<template>
-  <fragment>
-    …
-    <template v-slot:selection="{ item }">
-      <span class="time-selector-option">{{ item.title }} </span>
-      <span class="time-selector-date ml-1">{{ timeSelectorOptionSuffix(item.queryFor) }}</span>
-    </template>
-    …
-```
-
-* Watch the [video tutorial about `slot`](https://vueschool.io/lessons/vue-3-component-slots)
-* [Using Vue.js slots to pass HTML content to components](https://blog.logrocket.com/using-vue-js-slots-pass-html-content-components/)
-
-### Fragment tags : `<fragment>`
-
-Fragments are basically a root-less components, invisible wrapper tags that do not affect the node structure of the DOM, thereby achieving accessibility. They come useful in many situations where you don't want to pollute the DOM with an other useless `<div>` container, or you want to return many elements at once.
 
 
 
@@ -59,7 +22,7 @@ Fragments are basically a root-less components, invisible wrapper tags that do n
 
 ## JavaScript Properties
 
-When advanced conditions requires more then a simple inline [ternary operator](/martindubenet/wed-dev-design/wiki/JavaScript-Basics#conditional-ternary-operator) we create a function within either the `computed: {}` or `methods: {}` properties.
+When advanced conditions requires more then a simple inline [ternary operator](/martindubenet/wed-dev-design/wiki/JavaScript-Basics#conditional-ternary-operator) we create a function within either the `computed: {}` or `methods: {}` properties or other life cycle hooks.
 
 ### computed:
 
@@ -75,10 +38,7 @@ A Vue _method_ is an object associated with the Vue instance. Functions are defi
 
 With _Options API_, replaced by [Composition API](https://www.educative.io/answers/how-to-implement-the-composition-api-in-vue3) since Vue v.3, we can use the watch option to trigger a function whenever a reactive property changes.
 
-
-&nbsp;
-
-## Vue Life Cycle Hooks
+### Vue Life Cycle Hooks
 
 1. **Creation**
    1. [`beforeCreated()`](https://vuejs.org/api/options-lifecycle.html#beforecreate) : _Called when the instance **is initialized**._
@@ -196,7 +156,61 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
 
 &nbsp;
 
-## `<template>`
+## Vue templating 
+
+### Template markup
+
+#### Attribute Bindings
+
+[`v-bind`](https://vuejs.org/api/built-in-directives.html#v-bind) : Binding dynamic parameters as attribute to an HTML tag or Vue component.
+
+Syntaxe :
+* Default : `v-bind:*`
+* Shorthand : `:*` or `.` (when using `.prop` modifier)
+
+#### Template containers : `<template>`
+
+Template tags are DOM containers. The first level **root** `<template>` is required to interfere within the DOM of an HTML file. Where child `<template>` tags are usually **slot** containers.
+
+
+##### Load on DOM ready
+
+[`v-cloak`](https://vuejs.org/api/built-in-directives.html#v-cloak) attribute added to the app container for prevents the rendering of the DOM until all Vue `{{…}}` is processed in the browser. So the users don’t experience a jump effect in the page.
+```html
+<template>
+  <div id="app" v-cloak>
+    …
+  </div>
+</template>
+…
+<style>
+[v-cloak] {
+  display: none;
+}
+</style>
+```
+
+#### Slots : `<slot>` tag or `v-slot:`
+
+Slots are perfect container of repetitive HTML elements that you distribute in different templates. We can see then as kind-of static components all do the y are not static, simply less flexible the component's `<template>`.
+
+```html
+<template>
+  <fragment>
+    …
+    <template v-slot:selection="{ item }">
+      <span class="time-selector-option">{{ item.title }} </span>
+      <span class="time-selector-date ml-1">{{ timeSelectorOptionSuffix(item.queryFor) }}</span>
+    </template>
+    …
+```
+
+* Watch the [video tutorial about `slot`](https://vueschool.io/lessons/vue-3-component-slots)
+* [Using Vue.js slots to pass HTML content to components](https://blog.logrocket.com/using-vue-js-slots-pass-html-content-components/)
+
+#### Fragment tags : `<fragment>`
+
+Fragments are basically a root-less components, invisible wrapper tags that do not affect the node structure of the DOM, thereby achieving accessibility. They come useful in many situations where you don't want to pollute the DOM with an other useless `<div>` container, or you want to return many elements at once.
 
 ### Conditional rendering props
 
@@ -255,22 +269,6 @@ export default {
 
 <hr /></details>
 
-#### Load on DOM ready
-
-[`v-cloak`](https://vuejs.org/api/built-in-directives.html#v-cloak) attribute added to the app container for prevents the rendering of the DOM until all Vue `{{…}}` is processed in the browser. So the users don’t experience a jump effect in the page.
-```html
-<template>
-  <div id="app" v-cloak>
-    …
-  </div>
-</template>
-…
-<style>
-[v-cloak] {
-  display: none;
-}
-</style>
-```
 
 
 ### Importing Vue file within Vue file
@@ -385,6 +383,7 @@ The logic of using `$emit` is when you want to pass data **from the child to its
 Unlike components and props, [(_emitted_) event](https://v2.vuejs.org/v2/guide/components-custom-events.html) names don’t provide any automatic case transformation. Instead, the name of an **emitted event must exactly match the name used to listen to that event**. For example, if emitting a camelCased event name:
 
 
+
 &nbsp;
 
 ## Tips &amp; Tricks
@@ -425,7 +424,24 @@ export default {
 
 &nbsp;
 
+## Vue plugins
+
+### isMobile
+
+Vue.js prototype function `this.$isMobile()` that returns a boolean (`true`/`false`) value depending on whether or not the user is browsing with a mobile phone.
+
+This function is imbedded within [Vuetify](/martindubenet/wed-dev-design/wiki/solution-%E2%80%A2-Vuetify-templates#vuetify-script-for-responsive-design) «`$vuetify.breakpoint.mobile`»
+
+* [`npm i vue-mobile-detection`](https://www.npmjs.com/package/vue-mobile-detection)
+* Or `npm i vue-mobile-detection@1.0.0` for Vue v.2
+
+
+
+&nbsp;
+
 ## References
+
+* https://vueschool.io/lessons
 
 ### Forums
 
@@ -451,26 +467,6 @@ export default {
    * Examples : [Markdown editor](https://v3.vuejs.org/examples/markdown.html) / [Grid component](https://v3.vuejs.org/examples/grid-component.html) / [Tree view](https://v3.vuejs.org/examples/tree-view.html), [SVG graph](https://v3.vuejs.org/examples/svg.html)
 > [Migrating from v2 to v3](https://v3.vuejs.org/guide/migration/introduction.html)
 
-
-&nbsp;
-
-## Vue plugins
-
-### isMobile
-
-Vue.js prototype function `this.$isMobile()` that returns a boolean (`true`/`false`) value depending on whether or not the user is browsing with a mobile phone.
-
-This function is imbedded within [Vuetify](/martindubenet/wed-dev-design/wiki/solution-%E2%80%A2-Vuetify-templates#vuetify-script-for-responsive-design) «`$vuetify.breakpoint.mobile`»
-
-* [`npm i vue-mobile-detection`](https://www.npmjs.com/package/vue-mobile-detection)
-* Or `npm i vue-mobile-detection@1.0.0` for Vue v.2
-
-
-&nbsp;
-
-## References and tutorials
-
-1. https://vueschool.io/lessons
 
 
 &nbsp;
