@@ -77,7 +77,7 @@ Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/lay
 
 #### isMobile()
 
-Vuetify comes with a `mobile` variable to trigger the **mobile breakpoint** for its components to switch from « **Mobile VS Desktop** » layout styles.
+Vuetify comes with a `mobileBreakpoint` variable to trigger the styles for its components to switch from « **Mobile VS Desktop** » layout.
 
 This variable can then be computed in a template via the «`isMobile`» statement to differentiate **any** mobile device viewport dimensions, both _Tablets_ and _Phones_, from larger _Computers_ browser viewport dimensions.
 
@@ -122,9 +122,17 @@ With the «`isMobile`» we are missing a granular statement to differentiate _**
 >   },
 > ```
 
-### Responsive cascading Sass logic
+### Responsive cascading logic
+
+1. `styles/_values.scss`
+1. `styles/_sass-responsive-variables.scss`
+1. `styles/responsive-variables.scss`
+1. `plugins/vuetify.js`
 
 #### _values.scss
+
+The values from this file can be mapped within other Sass and/or **exported** to JavaScript so no values from this Sass document are duplicated in our project making it _THE SOURCE OF TRUTH_ to import where needed, like in Vuetify config file (`vuetify.js`) where they then get exported within the breakpoint thresholds.
+
 ```scss
 $breakpoints: (
   "smBreakpoint": 600px,
@@ -134,7 +142,7 @@ $breakpoints: (
 );
 ```
 
-#### _responsive-variables.scss
+#### _sass-responsive-variables.scss
 ```scss
 @use "sass:map";
 @import "_values";
@@ -144,7 +152,7 @@ $rv-breakpoint-md: map.get($breakpoints, "mdBreakpoint");
 $rv-breakpoint-lg: map.get($breakpoints, "lgBreakpoint");
 $rv-breakpoint-xl: map.get($breakpoints, "xlBreakpoint");
 
-/** -----------------------
+/** ----------------------
  * Media queries to be used within `Component.vue` file
  * ex: `@media ($rv-min-md) {}`
  */
@@ -158,7 +166,7 @@ $rv-min-md: "min-width: " + $rv-breakpoint-md;
 $rv-min-lg: "min-width: " + $rv-breakpoint-lg;
 $rv-min-xl: "min-width: " + $rv-breakpoint-xl;
 
-/** -----------------------
+/** ----------------------
  * Breakpoint related variables
  */
 $rv-grid-gutter-xs: 12px;
@@ -171,31 +179,55 @@ $rv-font-size-xs: 1rem;
 $rv-font-size-sm: 1.25rem;
 $rv-font-size-xl: 2rem;
 ```
-#### _app-variables.scss
+
+#### responsive-variables.scss
+
+The following responsive variables are safe to use within any component since they will be compiled as CSS.
+
 ```scss
 @import "_values";
-@import "_responsive-variables";
+@import "_sass-variables";
 
 :root {
-  // Responsive variables
-  --font-size-base: #{$rv-font-size-xs};
-  --grid-gutter: #{$rv-gutter-xs};
+  // Responsive Variables
+  --rv-font-size-base: #{$rv-font-size-xs};
+  --rv-grid-gutter: #{$rv-gutter-xs};
   @media ($wx-sm-min) {
-    --font-size-base: #{$rv-font-size-sm};
-    --grid-gutter: #{$rv-gutter-sm};
+    --rv-font-size-base: #{$rv-font-size-sm};
+    --rv-grid-gutter: #{$rv-gutter-sm};
   }
   @media ($wx-md-min) {
-    --grid-gutter: #{$rv-gutter-md};
+    --rv-grid-gutter: #{$rv-gutter-md};
   }
   @media ($wx-lg-min) {
-    --grid-gutter: #{$rv-gutter-lg};
+    --rv-grid-gutter: #{$rv-gutter-lg};
   }
   @media ($wx-xl-min) {
-    --font-size-base: #{$rv-font-size-xl};
-    --grid-gutter: #{$rv-gutter-xl};
+    --rv-font-size-base: #{$rv-font-size-xl};
+    --rv-grid-gutter: #{$rv-gutter-xl};
   }
 }
 ```
+
+#### vuetify.js
+
+```js
+import Values from "@/styles/_values.scss";
+
+export default new Vuetify({
+  breakpoint: {
+    thresholds: {
+      xs: Values.smBreakpoint,
+      sm: Values.mdBreakpoint,
+      md: Values.lgBreakpoint,
+      lg: Values.xlBreakpoint,
+    },
+    scrollBarWidth: 0,
+    mobileBreakpoint: "sm", // default
+  },
+});
+```
+
 
 &nbsp;
 
