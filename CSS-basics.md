@@ -211,6 +211,7 @@ See flex [utility classes](#utility-classes) at the end
 
 > CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/complete-guide-grid/) is an other must read for this subject. Also they have an [introduction to `fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) that is pretty useful for creating grids via _grid_ property.
 
+### Display an inline data-grid
 ```css
 .display-grid {
     display: grid;
@@ -632,7 +633,7 @@ Contents gets hidden (invisible) but still accessible for [web crawler](https://
 }
 ```
 
-### Display a 2 columns inline data-grid
+### Display an inline data-grid
 ```css
 dl.data-inline-grid {
   width: 100%;
