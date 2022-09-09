@@ -39,6 +39,8 @@ Common quote characters ➥ <kbd title="Mathematical single quote for coding">'<
    * **AngularJS** is a JavaScript based framework released in 2010. We can refer to it as «_Angular version 1_».
    * **Angular** is a TypeScript based web framework. Launch in 2016 as «_Angular 2+_», contrary to the name may suggest it was a complete make-over of the previous version. This as it’s own UI library, [_Angular Material Design_](/martindubenet/wed-dev-design/wiki/solution-•-Angular-Material-Design), branched from Google’s [_Material Design_](https://material.io/design)
 
+* **BEM** is a popular naming convention (_nomenclature_) for CSS class names.
+
 * **CSS (_Cascading Style Sheets_)** is a style sheet language used for describing the user interface (UI) of a document written in a markup language such as HTML. The CSS specifications are maintained by the World Wide Web Consortium (W3C).
 
 * **ES6 (_ECMAScript 6_)**, officially known as «_ECMAScript 2015_», is the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented (OOJS)_](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
