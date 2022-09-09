@@ -75,13 +75,13 @@ Same logic as [Bootsatrp (v4) Grid System](https://getbootstrap.com/docs/4.0/lay
 
 ### Vuetify script for responsive design
 
-### isMobile
+#### isMobile()
 
 Vuetify comes with a `mobile` variable to trigger the **mobile breakpoint** for its components to switch from « **Mobile VS Desktop** » layout styles.
 
 This variable can then be computed in a template via the «`isMobile`» statement to differentiate **any** mobile device viewport dimensions, both _Tablets_ and _Phones_, from larger _Computers_ browser viewport dimensions.
 
-### isMobilePhone
+#### isMobilePhone()
 
 With the «`isMobile`» we are missing a granular statement to differentiate _**Smartphones**_ from other « _mobile devices_ » (tablets). Therefor the «`isMobilePhone`» statement below rely on the «`xs`» breakpoint to get his `true` statement.
 
