@@ -124,7 +124,7 @@ With the «`isMobile`» we are missing a granular statement to differentiate _**
 
 ### Responsive cascading Sass logic
 
-_values.scss
+#### _values.scss
 ```scss
 $breakpoints: (
   "smBreakpoint": 600px,
@@ -134,7 +134,7 @@ $breakpoints: (
 );
 ```
 
-_responsive-breakpoints.scss
+#### _responsive-breakpoints.scss
 ```scss
 @use "sass:map";
 @import "_values";
@@ -171,9 +171,10 @@ $vw-font-size-xs: 0.875rem;
 $vw-font-size-sm: 1rem;
 $vw-font-size-xl: 1.25rem;
 ```
-app_variables.scss
+#### app_variables.scss
 ```scss
 @import "_values";
+@import "_responsive-breakpoints";
 
 :root {
   // Wx Spacing
