@@ -75,6 +75,15 @@ References:
 1. « [_Media queries for standard devices_](https://css-tricks.com/snippets/css/media-queries-for-standard-devices/) » on CSS-tricks,
 1. More from [MDN about @media](https://developer.mozilla.org/fr/docs/Web/CSS/@media),
 1. « [_Media Queries Demystified: CSS Min-Width and Max-Width_](https://www.emailonacid.com/blog/article/email-development/emailology_media_queries_demystified_min-width_and_max-width/) » on EmailOnAcid.com.
+1. Media Speech :
+   * [Web Speech API Specification](https://w3c.github.io/speech-api/speechapi.html) - w3c
+   * [The SpeechRecognition Interface](https://w3c.github.io/speech-api/speechapi.html#speechreco-section) - w3c
+   * [The SpeechSynthesis Interface](https://w3c.github.io/speech-api/speechapi.html#tts-section) - w3c
+   * [Voice Driven Web Apps: Introduction to the Web Speech API](https://developers.google.com/web/updates/2013/01/Voice-Driven-Web-Apps-Introduction-to-the-Web-Speech-API) - Google Developers
+   * [Web apps that talk - Introduction to the Speech Synthesis API](https://developers.google.com/web/updates/2014/01/Web-apps-that-talk-Introduction-to-the-Speech-Synthesis-API) - Google Developers
+   * [Best Practices](https://cloud.google.com/speech-to-text/docs/best-practices) - cloud.google.com
+   * «[_Let’s Talk About Speech CSS_](https://css-tricks.com/lets-talk-speech-css/)» - css-tricks.com
+   * «[_Best Translation Tools For Your Website_](http://www.moreawesomeweb.com/demos/speech_translate.html)» - Henley Griffin
 
 &nbsp;
 
@@ -226,24 +235,42 @@ dl.display-grig dd { margin-bottom:0; margin-left:0; }
 
 &nbsp;
 
+## Links
+> `<a>` stands for HTML _Anchor_ tag.
+**Never** use `href="javascript:void(0)"` just to get the UX benefit of a **hand pointer** `👆` on an anchor. Instead just don't set `href` at all and rely on CSS to fix the UX.
+```html
+a:not([class]),
+a:not([href]) {
+  text-decoration: none;
+}
+a:not([href]) {
+  cursor: pointer;
+}
+```
+
+&nbsp;
+
 ## Specificity Formula
 
 Read more about this on « [**_Specifics on CSS Specificity_**](https://css-tricks.com/specifics-on-css-specificity/) » on CSS-Tricks.com
 
 ![graph](https://i.imgur.com/GNy321z.png)
 
-### Media Speech
 
-1. [Web Speech API Specification](https://w3c.github.io/speech-api/speechapi.html)
-2. [The SpeechRecognition Interface](https://w3c.github.io/speech-api/speechapi.html#speechreco-section)
-3. [The SpeechSynthesis Interface](https://w3c.github.io/speech-api/speechapi.html#tts-section)
-4. [Voice Driven Web Apps: Introduction to the Web Speech API](https://developers.google.com/web/updates/2013/01/Voice-Driven-Web-Apps-Introduction-to-the-Web-Speech-API)
+&nbsp;
 
-* https://css-tricks.com/lets-talk-speech-css/
-* https://developers.google.com/web/updates/2014/01/Web-apps-that-talk-Introduction-to-the-Speech-Synthesis-API
-* https://cloud.google.com/speech-to-text/docs/best-practices
-* http://www.moreawesomeweb.com/demos/speech_translate.html
+## Utility classes
 
+Utility classes (sometimes referred to as «_helper classes_») help you work within the constraints of a system instead of littering your stylesheets with arbitrary values. They make it easy to be consistent with color choices, spacing, typography, shadows, and everything else that makes up a well-engineered design system. […Read more](https://tailwindcss.com/docs/utility-first)
+
+### Tail Wind library
+
+> _A utility-first CSS framework packed with classes like `flex`, `pt-4`, `text-center` and `rotate-90` that can be composed to build any design, directly in your markup._
+
+* [tailwindcss.com](https://tailwindcss.com/)
+
+
+&nbsp;
 
 ## Tips &amp; Tricks
 
@@ -299,20 +326,6 @@ white-space: normal;   /* revert */
 ```
 > _In depricated HTML formats we use to rely on the HTML tag `<nobr>…</nobr>` to force the rendering of text as a one liner like (at the risk of breaking the layout) `nowrap` does in CSS. So it makes sense to use this nomenclature as a **utility class** in your stylesheets :_ `.nobr{ white-space: nowrap; }`.
 
-&nbsp;
-
-## Links
-> `<a>` stands for HTML _Anchor_ tag.
-**Never** use `href="javascript:void(0)"` just to get the UX benefit of a **hand pointer** `👆` on an anchor. Instead just don't set `href` at all and rely on CSS to fix the UX.
-```html
-a:not([class]),
-a:not([href]) {
-  text-decoration: none;
-}
-a:not([href]) {
-  cursor: pointer;
-}
-```
 
 ### Responsive aspect ratio
 
@@ -478,6 +491,7 @@ svg.icon path { fill: Red; }
 svg.icon .any { fill: transparent; }
 ```
 
+
 &nbsp;
 
 ## Useful links
@@ -501,7 +515,9 @@ svg.icon .any { fill: transparent; }
 
 &nbsp;
 
-## CSS resets
+## My CSS 
+
+### Custom resets
 
 * «[_CSS Remedy - rethinking the approach to CSS resets_](https://www.kevinpowell.co/article/css-remedy/)» by Kevin Powell about the [_CSS Remedy_](https://github.com/jensimmons/cssremedy) project on Github,
 * «[_A Modern CSS Reset_](https://piccalil.li/blog/a-modern-css-reset/)» by Andy Bell.
@@ -579,19 +595,7 @@ a:not([class]) {
 }
 ```
 
-&nbsp;
-
-## Utility classes
-
-Utility classes (sometimes referred to as «_helper classes_») help you work within the constraints of a system instead of littering your stylesheets with arbitrary values. They make it easy to be consistent with color choices, spacing, typography, shadows, and everything else that makes up a well-engineered design system. […Read more](https://tailwindcss.com/docs/utility-first)
-
-### Tail Wind library
-
-> _A utility-first CSS framework packed with classes like `flex`, `pt-4`, `text-center` and `rotate-90` that can be composed to build any design, directly in your markup._
-
-* [tailwindcss.com](https://tailwindcss.com/)
-
-### Custom utility classes
+### Common utility classes
 
 #### Flex
 ```css
@@ -627,3 +631,25 @@ Contents gets hidden (invisible) but still accessible for [web crawler](https://
   border: 0;
 }
 ```
+
+### Display a 2 columns inline data-grid
+```css
+dl.data-inline-grid {
+  width: 100%;
+}
+.data-inline-grid > dt,
+.data-inline-grid > dd {
+    display: inline-block;
+    width: calc(50% - 0.25rem);
+    margin: 0;
+    padding: 0;
+}
+.data-inline-grid > dd {
+    margin-left: 0.5rem;
+    text-align: right;
+}
+```
+
+&nbsp;
+
+&nbsp;
