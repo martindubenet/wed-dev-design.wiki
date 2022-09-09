@@ -177,7 +177,7 @@ $vw-font-size-xl: 1.25rem;
 @import "_responsive-breakpoints";
 
 :root {
-  // Wx Spacing
+  // Responsive variables
   --font-size-base: #{$vw-font-size-xs};
   --grid-gutter: #{$vw-gutter-xs};
   @media ($wx-sm-min) {
