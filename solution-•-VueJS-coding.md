@@ -13,7 +13,7 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 | `<template>`<br>`</template>` | `<script>`<br>`</script>` | `<style>`<br>`</style>`
 
 <details>
-  <summary><mark><b>Toggle</b> to view <code>FileExample.vue</code></mark></summary>
+  <summary><mark><b>Click</b> to toggle <code>FileExample.vue</code> code</mark></summary>
 
 ```html
 <!-- eslint-disable @intlify/vue-i18n/no-raw-text -->
