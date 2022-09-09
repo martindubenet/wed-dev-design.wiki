@@ -17,11 +17,20 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 
 ## Templating markup
 
+### Attribute Bindings
+
+[`v-bind`](https://vuejs.org/api/built-in-directives.html#v-bind) : Binding dynamic parameters as attribute to an HTML tag or Vue component.
+
+Syntaxe :
+* Default : `v-bind:*`
+* Shorthand : `:*` or `.` (when using `.prop` modifier)
+
 ### Template containers : `<template>`
 
-Template tags are DOM containers. The first level **root** `<template>` is required to interfere within the DOM of an HTML file. Where child `<template>` tags are usually **slot** containers. 
+Template tags are DOM containers. The first level **root** `<template>` is required to interfere within the DOM of an HTML file. Where child `<template>` tags are usually **slot** containers.
 
-#### Slots : `<slot>` tag or `v-slot:`
+
+### Slots : `<slot>` tag or `v-slot:`
 
 Slots are perfect container of repetitive HTML elements that you distribute in different templates. We can see then as kind-of static components all do the y are not static, simply less flexible the component's `<template>`.
 
@@ -42,15 +51,6 @@ Slots are perfect container of repetitive HTML elements that you distribute in d
 ### Fragment tags : `<fragment>`
 
 Fragments are basically a root-less components, invisible wrapper tags that do not affect the node structure of the DOM, thereby achieving accessibility. They come useful in many situations where you don't want to pollute the DOM with an other useless `<div>` container, or you want to return many elements at once.
-
-### Attribute Bindings
-
-[`v-bind`](https://vuejs.org/api/built-in-directives.html#v-bind) : Binding dynamic parameters as attribute to an HTML tag or Vue component.
-
-Syntaxe :
-
-* Default : `v-bind:*`
-* Shorthand : `:*` or `.` (when using `.prop` modifier)
 
 
 
