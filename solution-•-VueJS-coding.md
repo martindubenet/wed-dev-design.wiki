@@ -6,13 +6,66 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 
 > _Basically, a **middleware framework** consists of four parts: an interface definition language (IDL), an interoperability protocol, an object request broker (ORB), and additional supporting services._ - [sciencedirect.com](https://www.sciencedirect.com/topics/computer-science/middleware-framework#:~:text=Basically%2C%20a%20middleware%20framework%20consists,and%20methods%20of%20a%20component.)
 
-**Vue file skeleton**
+#### File skeleton
 
 | HTML (DOM) | JavaScript | CSS
 | :--- | :--- | :---
 | `<template>`<br>`</template>` | `<script>`<br>`</script>` | `<style>`<br>`</style>`
 
+<details>
+  <summary><mark><b>Toggle</b> to view <code>FileExample.vue</code></mark></summary>
 
+```html
+<!-- eslint-disable @intlify/vue-i18n/no-raw-text -->
+<template>
+  <fragment>
+    <div class="container" :class="{ 'value-is-true' : valueState }">
+      <h3>{{ propStringExample }}</h3>
+      <p>{{ dataStringExample }}</p>
+    </div>
+
+    <required-component />
+
+  </fragment>
+</template>
+
+<script>
+import RequiredComponent from "@/components/RequiredComponent";
+
+export default {
+  name: "FileExample",
+  components: { RequiredComponent },
+  
+  props: {
+    propStringExample: {
+      type: String,
+      default: "This is a string example",
+    },
+  },
+  data() {
+    return {
+      dataStringExample: "Static Data String",
+      valueState: true,
+    };
+  },
+};
+</script>
+
+<style lang="scss" scoped>
+.container {
+  h3 {
+    color: Red;
+  }
+  &.value-is-true {
+    h3 {
+      color: Green;
+    }
+  }
+}
+</style>
+```
+
+<hr /></details>
 
 
 
@@ -221,54 +274,6 @@ But we also have the simpler [**`v-show`**](https://vuejs.org/v2/guide/condition
 #### For loop
 
 [`v-for`](https://vuejs.org/v2/api/#v-for) renders the element or template block multiple times based on the source data.
-
-
-
-### File.vue
-
-<details>
-  <summary>Toggle <code>Exemple.vue</code> code</summary>
-
-```js
-<!-- eslint-disable @intlify/vue-i18n/no-raw-text -->
-<template>
-  <div class="container" :class="">
-    <h3>{{ propStringExample }}</h3>
-    <p>{{ dataStringExample }}</p>
-  </div>
-</template>
-
-<script>
-import RequiredComponent from "@/components/RequiredComponent";
-
-export default {
-  name: "DemoFile",
-  components: { RequiredComponent },
-  
-  props: {
-    propStringExample: {
-      type: String,
-      default: "This is a string example",
-    },
-  },
-  data() {
-    return {
-      dataStringExample: "Static Data String",
-    };
-  },
-};
-</script>
-
-<style lang="scss" scoped>
-.container {
-  h3 {
-    color: red;
-  }
-}
-</style>
-```
-
-<hr /></details>
 
 
 
