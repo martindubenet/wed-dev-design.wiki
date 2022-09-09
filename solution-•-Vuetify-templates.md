@@ -89,10 +89,10 @@ From now on we will differentiate « _**Mobile Phones**_ » `isMobilePhone` from
 >       </section>
 >     </artile>
 >     <artile v-if="!isMobilePhone">
->       <section v-if="isMobileTablet">
+>       <section v-if="isMobileDevice">
 >         @media SM ≥ MD : Tablets and reduced browser windows on computers.
 >       </section>
->       <section v-if="!isMobileTablet">
+>       <section v-if="!isMobileDevice">
 >         @media LG ≥ ∞ : Computer’s monitor screens.
 >       </section>
 >     </artile>
@@ -102,7 +102,7 @@ From now on we will differentiate « _**Mobile Phones**_ » `isMobilePhone` from
 > <script>
 >   …
 >   computed: {
->     isMobileTablet() {
+>     isMobileDevice() {
 >       return this.$vuetify.breakpoint.mobile;
 >     },
 >     isMobilePhone() {
