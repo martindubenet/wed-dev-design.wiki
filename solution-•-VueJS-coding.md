@@ -124,7 +124,7 @@ With _Options API_, replaced by [Composition API](https://www.educative.io/answe
 ## Dealing with Vue Components
 
 > « _Components allow us to split the UI into independent and reusable pieces, and think about each piece in isolation._ »<br/>
-> Read more on the [Vue Essentials Guide](https://vuejs.org/guide/essentials/component-basics.html)
+> — [Vue Essentials Guide](https://vuejs.org/guide/essentials/component-basics.html)
 
 ### Requirements
 
