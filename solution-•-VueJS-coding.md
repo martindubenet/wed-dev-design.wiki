@@ -461,9 +461,10 @@ export default {
 
 Vue.js prototype function `this.$isMobile()` that returns a boolean (`true`/`false`) value depending on whether or not the user is browsing with a mobile phone.
 
-> This function is imbeded within [Vuetify](/martindubenet/wed-dev-design/wiki/solution-%E2%80%A2-Vuetify-templates#vuetify-script-for-responsive-design) «`$vuetify.breakpoint.mobile`»
+This function is imbedded within [Vuetify](/martindubenet/wed-dev-design/wiki/solution-%E2%80%A2-Vuetify-templates#vuetify-script-for-responsive-design) «`$vuetify.breakpoint.mobile`»
 
 * [`npm i vue-mobile-detection`](https://www.npmjs.com/package/vue-mobile-detection)
+* Or `npm i vue-mobile-detection@1.0.0` for Vue v.2
 
 
 &nbsp;
