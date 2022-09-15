@@ -20,7 +20,16 @@
 | **Templates** | Layout of common site block or pages based on a purpose | Site `<header>`, `<footer>` and common `<main>` contents  — Index of articles (list) pages — Detailed article pages — Media player pages — Search results pages — Interactive form pages |
 | **Pages** | A unique page that as it’s own mockup or specifications | Homepage — Contact us — 404 Error — Legal terms of usage and/or privacy statements |
 
-<p>&nbsp;</p>
+### Maintenance of design systems
+
+![Atomic design system components responsibility](https://i.imgur.com/LIrDPG9.png)
+
+Once a mockup is developed, tested and on live on production servers, coming from a design system or not, the designers should not be allowed to do design request on an existing (web) product without a proper request to do so.
+
+Therefor when editing _Atoms_, _Molecules_ and _Organisms_ styles it is the **designers responsibility** to validate with (front-end) developers that the new styles don't break **existing _Components_**.
+
+
+&nbsp;
 
 ## Systems
 
