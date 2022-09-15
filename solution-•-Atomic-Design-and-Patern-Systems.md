@@ -22,7 +22,7 @@
 
 ### Maintenance of design systems
 
-![Atomic design system components responsibility](https://i.imgur.com/LIrDPG9.png)
+![Atomic design system components responsibility](https://i.imgur.com/xQjplkX.png)
 
 Once a mockup is developed, tested and on live on production servers, coming from a design system or not, the designers should not be allowed to do design request on an existing (web) product without a proper request to do so.
 
