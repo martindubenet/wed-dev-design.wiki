@@ -144,6 +144,8 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 
 > _How to move files or folders using the_ [Linux `mv` command](https://www.computerhope.com/unix/umv.htm).
 
+
+
 &nbsp;
 
 &nbsp;
@@ -193,6 +195,8 @@ In macOS the naming convention cascade:
    * Locations ➥ <kbd>Check</kbd>`✅ External disks`
 1. Finder Preferences ➥ Advanced:
    * <kbd>Check</kbd>`✅ Show all filename extensions`
+1. Finder ➥ View ➥ Show View Options (<kbd>⌘Command</kbd>+<kbd>J</kbd>)
+   * In the _Info_ window, <kbd>Check</kbd>`✅ Claculate all sizes` : _This will display the folder's cumulative contents weight to display in the Finder's **Sizes** columns._
 
 ### My git repositories
 
