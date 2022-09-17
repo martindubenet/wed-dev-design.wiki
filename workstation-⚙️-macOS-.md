@@ -21,6 +21,7 @@
    * <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Focus on the Search field within **Finder** window.
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
+   * <kbd>⌘Command</kbd>+<kbd>J</kbd> : Show View Options ➥ <kbd>Check</kbd>`✅ Calculate all sizes` : Display folder sizes in Finder’s **Sizes** columns
 1. **Notifications**
    * Click on the date and time to toggle the _Notifications_ window.
    * Scroll down the _Notifications_ window and click on Edit Widgets to customize the view to your needs.
@@ -196,7 +197,7 @@ In macOS the naming convention cascade:
 1. Finder Preferences ➥ Advanced:
    * <kbd>Check</kbd>`✅ Show all filename extensions`
 1. Finder ➥ View ➥ Show View Options (<kbd>⌘Command</kbd>+<kbd>J</kbd>)
-   * In the _Info_ window, <kbd>Check</kbd>`✅ Claculate all sizes` : _This will display the folder's cumulative contents weight to display in the Finder's **Sizes** columns._
+   * In the _Info_ window, <kbd>Check</kbd>`✅ Calculate all sizes` : _This will display the folder’s cumulative contents weight to display in the Finder’s **Sizes** columns._
 
 ### My git repositories
 
