@@ -428,14 +428,15 @@ export default {
   data() {
     return {
       chartOptions: {
-        footer: function dataRow(tooltipItem, data) {
+        footer: function dataRow(dataRowItem, data) {
           …
-          const concatenatedString = `${i18n.t( "computedString", )}: ${dynamicString.toFixed(1)}%`;
+          const concatenatedString = `${i18n.t( "computedString", )} : ${liveValue} %`;
           …
-          title: function title() {
+          title: function getString() {
             return i18n.t("computedString");
           },
           …
+          return dataRowItem.yLabel.toFixed(1) + concatenatedString;
         }
       }
     }
