@@ -415,12 +415,27 @@ Locale culture lang strings are stored within jSon files
   <abbr :title="$t('common.requiredField')">*</abbr>
   <p>{{ this.computedString }}</p>
   <p>{{ this.conditionalString }}</p>
+  <chart-component :options="chartOptions" />
 
   </fragment>
 </template>
 <script>
+import ChartComponent from "@/components/ChartComponent";
+import i18n from "@/i18n";
+
 export default {
   name: "vueFileExample",
+  data() {
+    return {
+      chartOptions: {
+        footer: function dataRow(tooltipItem, data) {
+          …
+          const availability = `${i18n.t( "chart.tooltip.availability", )}: ${point.availability.toFixed(1)}%`;
+          …
+        }
+      }
+    }
+  }
   computed: {
     computedString() {
       return this.$t("vueFileExample.htmlContext.computedStringID");
