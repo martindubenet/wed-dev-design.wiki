@@ -430,7 +430,11 @@ export default {
       chartOptions: {
         footer: function dataRow(tooltipItem, data) {
           …
-          const availability = `${i18n.t( "chart.tooltip.availability", )}: ${point.availability.toFixed(1)}%`;
+          const concatenatedString = `${i18n.t( "computedString", )}: ${dynamicString.toFixed(1)}%`;
+          …
+          title: function title() {
+            return i18n.t("computedString");
+          },
           …
         }
       }
