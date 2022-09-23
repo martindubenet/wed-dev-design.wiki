@@ -93,6 +93,21 @@ $btn-color: $color; // buttons.$color without a namespace
 $form-border: f.$input-border; // forms.$input-border with a custom namespace
 ```
 
+&nbsp;
+
+## Mixins
+
+> _Mixin names, like all Sass identifiers, treat hyphens and underscores as identical. This means that reset-list and reset_list both refer to the same mixin. This is a historical holdover from the very early days of Sass, when it only allowed underscores in identifier names. Once Sass added support for hyphens to match CSS’s syntax, the two were made equivalent to make migration easier._
+
+### How to use mixins
+
+1. Declare a mixin : `@mixin mixinExample(…){…}`
+1. Use that mixin within SCSS : `@include mixinExample`
+
+Learn more about using [`#{$arguments}` as an array](https://sass-lang.com/documentation/at-rules/mixin#arguments) or how to use [`@content` blocks](https://sass-lang.com/documentation/at-rules/mixin#content-blocks) as a slot from the official documentation. All this to ad flexibility to your mixins.
+
+&nbsp;
+
 ## Important logic of `!default`
 
 Adding `!default` at the end of a Sass variable means that this variable is likely to be redefined later in the cascade of the imported files, in which case the other declared variable will be prioritized regardless of its position in the reading cascade logic.
