@@ -154,7 +154,7 @@ The following setup, recommanded for WORKSPACE SETTINGS of a Wordpress Theme dev
 }
 ```
 
-#### [Theme Nu Disco](https://marketplace.visualstudio.com/items?itemName=dbanksdesign.nu-disco)
+#### Theme [Nu Disco](https://marketplace.visualstudio.com/items?itemName=dbanksdesign.nu-disco)
 ```bash
 {
     "workbench.colorTheme": "Nu Disco Dark",
@@ -226,6 +226,7 @@ If you are in a **PHP project** (this MAMP path is personnal):
 1. [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) uses the [ESLint](https://eslint.org/) library installed in the opened workspace folder to find and fix JavaScript problems.
 1. [Formatting Toggle](https://marketplace.visualstudio.com/items?itemName=tombonnike.vscode-status-bar-format-toggle)
 1. [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple) : Directly _Open_, _Edit_ and _Save_ files live on the server.
+1. [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) : Launch a development local Server with live reload feature for static & dynamic pages.
 1. [Live Share Extension Pack](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-pack) plugin for pair programming. Read instructions on [_how to install and sign in_](https://docs.microsoft.com/en-ca/visualstudio/liveshare/use/install-live-share-visual-studio-code).
 1. [Remote SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) by Microsoft : Open any folder on a remote machine using SSH and take advantage of VS Code's full feature set.
 1. [gettext](https://marketplace.visualstudio.com/items?itemName=mrorz.language-gettext) : Adds syntax highlight to `.po`, `.pot` and `.potx` files.
@@ -236,7 +237,6 @@ If you are in a **PHP project** (this MAMP path is personnal):
 1. [HTMLHint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint)
 1. [jQuery Code Snippets](https://marketplace.visualstudio.com/items?itemName=donjayamanne.jquerysnippets)
 1. [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
-1. [Nu Disco Theme](https://marketplace.visualstudio.com/items?itemName=dbanksdesign.nu-disco)
 1. [Npm Dependency](https://marketplace.visualstudio.com/items?itemName=howardzuo.vscode-npm-dependency) to easily update dependencies to latest versions via contextual menu.
 1. [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
 1. [Placeholder Images](https://marketplace.visualstudio.com/items?itemName=JakeWilson.vscode-placeholder-images)
@@ -249,6 +249,12 @@ If you are in a **PHP project** (this MAMP path is personnal):
 1. [Vue VSCode Snippets](https://marketplace.visualstudio.com/items?itemName=sdras.vue-vscode-snippets#snippets) ads common Vue tags as shortcuts.
 1. [Wordpress Snippets](https://marketplace.visualstudio.com/items?itemName=wordpresstoolbox.wordpress-toolbox)
 1. [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
+
+### Themes
+
+1. [Atom One Dark Theme](https://marketplace.visualstudio.com/items?itemName=akamud.vscode-theme-onedark)
+1. [Nu Disco Theme](https://marketplace.visualstudio.com/items?itemName=dbanksdesign.nu-disco)
+
 
 ### CSS preprocessors
 
