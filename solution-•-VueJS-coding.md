@@ -400,12 +400,25 @@ export default {
 
 &nbsp;
 
-## i18n multilingual usage
+## i18n multilingual dynamic strings
 
 Locale culture lang strings are stored within jSon files
 
 * `./src/locales/en.json`
 * `./src/locales/fr.json`
+
+### Supported string syntaxes
+
+| vue | context
+| :--- | :---
+| `{{ string }}` | Mustache templating syntaxe (default in Vue)
+| `{{ $t("string") }}`
+| `${ string }`
+| &grave;`backtick-concatenated-${ string }`&grave; | Wrapping within [backticks](https://en.wikipedia.org/wiki/Backtick) allow concatenating static code with a dynamic string.
+| `{{ this.computedString }}`
+| `{{ this.conditionalString }}`
+
+Code exmples
 
 ```js
 <template>
