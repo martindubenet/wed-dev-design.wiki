@@ -212,7 +212,7 @@ If you are in a **PHP project** (this MAMP path is personnal):
 > _To install an extension use the shortcut_ **Ctrl**+**Shift**+**P**.
 
 1. [Alphabetical Sorter](https://marketplace.visualstudio.com/items?itemName=ue.alphabetical-sorter)
-1. [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
+1. [Auto Rename Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag)
 1. [AutoFileName](https://marketplace.visualstudio.com/items?itemName=JerryHong.autofilename)
 1. [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
 1. [Bootstrap 3 Snippets](https://marketplace.visualstudio.com/items?itemName=wcwhitehead.bootstrap-3-snippets)
@@ -234,7 +234,7 @@ If you are in a **PHP project** (this MAMP path is personnal):
 1. [HTML Boilerplate](https://marketplace.visualstudio.com/items?itemName=sidthesloth.html5-boilerplate)
 1. [HTML CSS Support](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css)
 1. [HTMLHint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint)
-1. [jQUery Code Snippets](https://marketplace.visualstudio.com/items?itemName=donjayamanne.jquerysnippets)
+1. [jQuery Code Snippets](https://marketplace.visualstudio.com/items?itemName=donjayamanne.jquerysnippets)
 1. [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
 1. [Nu Disco Theme](https://marketplace.visualstudio.com/items?itemName=dbanksdesign.nu-disco)
 1. [Npm Dependency](https://marketplace.visualstudio.com/items?itemName=howardzuo.vscode-npm-dependency) to easily update dependencies to latest versions via contextual menu.
