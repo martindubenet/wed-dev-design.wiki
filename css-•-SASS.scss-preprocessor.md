@@ -197,7 +197,7 @@ Prepending module paths with a **`~`** tells **webpack** and/or **npm** loader t
 
 # BEM my SCSS
 
-([🔗](https://tinyurl.com/bem-scss))
+[🔗](https://tinyurl.com/bem-scss)
 
 How to code CSS using [BEM nomenclature](http://getbem.com/introduction/) on SASS preprocessor stylesheets. Here is a real world tutorial from [CSS-Tricks](https://css-tricks.com/using-sass-control-scope-bem-naming/).
 
