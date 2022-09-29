@@ -39,7 +39,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 
 # LEXICON
 
-([🔗](https://tinyurl.com/hex-characters-lexicon))
+[🔗](https://tinyurl.com/hex-characters-lexicon)
 
 ## Device
 
