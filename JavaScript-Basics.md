@@ -46,7 +46,7 @@ We use these variable statements only the first time we declare a variable. Once
 1. ★☆☆ **P**ascalCase
 1. ☆☆☆ kebab-case ❌
 
-All tho *PascalCase* is NOT an error, Good Practice is to **start with a lower chamelCase** character since Uppercase refers to a class.
+Although *PascalCase* is NOT an error, Good Practice is to **start with a lower chamelCase** character since Uppercase refers to a class.
 
 #### Prefixes: a > z
 
