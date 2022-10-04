@@ -314,7 +314,7 @@ This is useful to replicate a common macro style accros many contexts without du
 ### Animated transition
 
 ```scss
-@mixin anim($speed:0.3, $toWhat:all, $animStyle:ease) {
+@mixin anim_transition($speed:0.3, $toWhat:all, $animStyle:ease) {
     $speed_s: $speed + s; //string interpolation as seconds
     //
     transition: $toWhat $speed_s $animStyle;
