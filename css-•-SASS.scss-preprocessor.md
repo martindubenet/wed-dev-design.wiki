@@ -380,7 +380,7 @@ This is useful to replicate a common macro style accros many contexts without du
 ### Chevron shape via CSS
 
 ```scss
-@mixin chevron-shape ($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
+@mixin chevron_shape ($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
     display: inline-block;
     width: $size;
     height: $size;
@@ -397,11 +397,11 @@ This is useful to replicate a common macro style accros many contexts without du
 .icon {
     &__pointing-arrow {
         &--to-right {
-            @include chevron-shape(5px, 2px);
+            @include chevron_shape(5px, 2px);
             margin-left: 0.75rem;
         }
         &--to-left {
-            @include chevron-shape(5px, 2px, 135deg);
+            @include chevron_shape(5px, 2px, 135deg);
             margin-right: 0.75rem;
         }
     }
