@@ -313,25 +313,27 @@ This is useful to replicate a common macro style accros many contexts without du
 
 ### Animated transition
 
+> Choose your _easing function_ from [easings.net](https://easings.net/)
+
 ```scss
-@mixin anim_transition($speed:0.3, $toWhat:all, $animStyle:ease) {
-    $speed_s: $speed + s; //string interpolation as seconds
+@mixin anim_transition($duration:0.3, $cssProperty:all, $easingFunction:ease) {
+    $duration_s: $duration + s; //string interpolation as seconds
     //
-    transition: $toWhat $speed_s $animStyle;
+    transition: $cssProperty $duration_s $easingFunction;
 }
 ```
 
 ### Animations
 
 ```scss
-@mixin anim_opacity( $speed:1, $keyFrameName:blink, $animStyle:infinite ) {
-    $speed_s: $speed + s;
+@mixin anim_opacity( $duration:1, $keyFrameName:blink, $animStyle:infinite ) {
+    $duration_s: $duration + s;
     //
     @keyframes #{$keyFrameName} {
           0% { opacity: 1; }
         100% { opacity: 0; }
     }
-    animation: $keyFrameName $speed_s $animStyle;
+    animation: $keyFrameName $duration_s $animStyle;
 }
 ```
 ```scss
