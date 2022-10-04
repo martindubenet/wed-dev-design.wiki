@@ -357,10 +357,32 @@ This is useful to replicate a common macro style accros many contexts without du
 }
 ```
 
-### CSS arrows
+### « _Barber style_ » stripped background pattern
 
 ```scss
-@mixin arrow-setup ($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
+@mixin backgroundPatternImage(
+  $stroke1color: transparent,
+  $stroke2color: rgba(255, 255, 255, 0.25),
+  $stroke1width: 20px,
+  $stroke2width: 20px,
+  $patternAngle: 315deg
+) {
+  background-image: repeating-linear-gradient(
+    $patternAngle,
+    $stroke1color 0,
+    $stroke1color $stroke2width,
+    $stroke2color $stroke2width,
+    $stroke2color ($stroke1width + $stroke2width)
+  );
+}
+```
+
+### Chevron shape via CSS
+
+Useful for creating pointing arrows to a direction
+
+```scss
+@mixin chevron-shape ($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
     display: inline-block;
     width: $size;
     height: $size;
@@ -374,22 +396,14 @@ This is useful to replicate a common macro style accros many contexts without du
 .icon {
     &-arrow-to {
         &-right {
-            @include arrow-setup(5px, 2px);
+            @include chevron-shape(5px, 2px);
             margin-left: 0.75rem;
         }
         &-left {
-            @include arrow-setup(5px, 2px, 135deg);
+            @include chevron-shape(5px, 2px, 135deg);
             margin-right: 0.75rem;
         }
     }
-}
-```
-
-### « _Barber style_ » stripped background pattern
-
-```scss
-@mixin backgroundPatternImage ($color1:transparent, $color2:rgba(255,255,255, 0.25), $strokeWidth:20px, $strokeSpace:20px, $patternAngle: 315deg) {
-    background-image: repeating-linear-gradient($patternAngle, $color1 0, $color1 $strokeSpace, $color2 $strokeSpace, $color2 ($strokeWidth + $strokeSpace));
 }
 ```
 
