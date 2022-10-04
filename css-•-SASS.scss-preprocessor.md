@@ -379,8 +379,6 @@ This is useful to replicate a common macro style accros many contexts without du
 
 ### Chevron shape via CSS
 
-Useful for creating pointing arrows to a direction
-
 ```scss
 @mixin chevron-shape ($size, $borderWidth:1px, $rotation:-45deg, $padding: floor($size /2)) {
     display: inline-block;
@@ -391,15 +389,18 @@ Useful for creating pointing arrows to a direction
     border-width: 0 $borderWidth $borderWidth 0;
     transform: rotate($rotation);
 }
-// <i.icon-arrow-to-right>,
-// <i.icon-arrow-to-left>
+/*
+ * Useful for creating pointing arrows to a direction
+ * <i.icon__pointing-arrow--to-right>,
+ * <i.icon__pointing-arrow--to-left>
+ */
 .icon {
-    &-arrow-to {
-        &-right {
+    &__pointing-arrow {
+        &--to-right {
             @include chevron-shape(5px, 2px);
             margin-left: 0.75rem;
         }
-        &-left {
+        &--to-left {
             @include chevron-shape(5px, 2px, 135deg);
             margin-right: 0.75rem;
         }
