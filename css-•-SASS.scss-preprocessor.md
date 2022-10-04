@@ -349,7 +349,7 @@ This is useful to replicate a common macro style accros many contexts without du
 ### Background size with vendor prefix
 
 ```scss
-@mixin bg-size ($value: 100%) {
+@mixin bg_size ($value: 100%) {
     -webkit-background-size: $value;
     -moz-background-size: $value;
     -o-background-size: $value;
@@ -360,7 +360,7 @@ This is useful to replicate a common macro style accros many contexts without du
 ### « _Barber style_ » stripped background pattern
 
 ```scss
-@mixin backgroundPatternImage(
+@mixin background_pattern_image(
   $stroke1color: transparent,
   $stroke2color: rgba(255, 255, 255, 0.25),
   $stroke1width: 20px,
