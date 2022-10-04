@@ -385,11 +385,11 @@ This is useful to replicate a common macro style accros many contexts without du
 }
 ```
 
-### Background « Barber style » stripped gradient
+### « _Barber style_ » stripped background pattern
 
 ```scss
-@mixin backgroundStriped ($color1: transparent, $color2: rgba(255, 255, 255, 0.25)) {
-    background-image: repeating-linear-gradient(-45deg, $color1 0rem, $color1 1.5rem, $color2 1.5rem, $color2 3rem);
+@mixin backgroundPatternImage ($color1:transparent, $color2:rgba(255,255,255, 0.25), $strokeWidth:20px, $strokeSpace:20px, $patternAngle: 315deg) {
+    background-image: repeating-linear-gradient($patternAngle, $color1 0, $color1 $strokeSpace, $color2 $strokeSpace, $color2 ($strokeWidth + $strokeSpace));
 }
 ```
 
