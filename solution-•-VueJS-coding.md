@@ -417,6 +417,7 @@ Locale culture lang strings are stored within jSon files
 | &grave;`backtick-concatenated-${ string }`&grave; | Wrapping within [backticks](https://en.wikipedia.org/wiki/Backtick) (instead of single quotes) allow concatenating static code with a dynamic string.
 | `{{ this.computedString }}`
 | `{{ this.conditionalString }}`
+| `:label="stringViaProp"` | Prop `type: String`
 
 Code exmples
 
