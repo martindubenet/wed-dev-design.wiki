@@ -1,4 +1,6 @@
-## Compiling via Dart Sass
+## Setting-up Sass.scss
+
+### Compiling via Dart Sass
 
 > _**Dart is the new ~~libSass~~**<br>Since 2021 [LibSASS is deprecated](https://sass-lang.com/blog/libsass-is-deprecated) in favor of [Dart Sass](https://sass-lang.com/sass)_.
 
@@ -36,43 +38,6 @@ Set npm «<kbd>./package.json</kbd>» to compile from/to the two common reposito
 }
 ```
 
-&nbsp;
-
-## Sass to CSS variables
-
-#### Interpolation #{$}
-
-Since _Dart_ compiler is the standard `#{$}` [interpolation is required](https://sass-lang.com/documentation/breaking-changes/css-vars) for parsing Sass variables as CSS `var()`.
-
-Read this post about «[_CSS4 Variables with Fallbacks Using Sass_](https://codepen.io/jakealbaugh/post/css4-variables-with-fallbacks-using-sass)» from [Jake Albaugh](https://twitter.com/jake_albaugh) to understand how to interpolate Sass variables within `:@root{}` CSS variables.
-
-```scss
-// Sass variable
-$sass_var: #FEFEFE;
-
-// Sass map
-$array-name: (
-  "array-key0": #FEFEFE,
-  "array-key1": #EEE,
-  "array-key2": #FFF,
-);
-
-// CSS variables
-:root {
-  @each $arrayKey, $arrayValue in $array-name {
-    --cssVar-#{$arrayKey}: #{$arrayValue};
-  }
-  --cssVar: map-get($array-name, "array-key0");
-  --cssVar: #{$sass_var};
-  --cssVar: #FEFEFE;
-}
-
-// CSS Style
-.selector{
-  .color: var(--varCss);
-}
-```
-
 
 ### Migration tool
 
@@ -92,6 +57,68 @@ a{ color: variables.$primary; }
 $btn-color: $color; // buttons.$color without a namespace
 $form-border: f.$input-border; // forms.$input-border with a custom namespace
 ```
+
+&nbsp;
+
+## At root rule ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
+
+> _This «[At rule](https://sass-lang.com/documentation/at-rules)» causes everything within it to be interpolated at the root of the document instead of using the normal nesting. We can NOT nest multiple level of `@at-root`. [Reference](https://sass-lang.com/documentation/at-rules/at-root)_
+
+```scss
+/* scss */
+.selector {
+  @at-root .parent #{&} { … }
+  @at-root .sibling#{&} { … }
+  @at-root #{&} .child { … }
+}
+/* compiled css */
+.parent .selector { … }
+.selector.sibling { … }
+.selector .child { … }
+```
+
+&nbsp;
+
+## Sass to CSS custom properties
+
+### Interpolation #{$}
+
+Since _Dart_ compiler is the standard `#{$}` [interpolation is required](https://sass-lang.com/documentation/breaking-changes/css-vars) for parsing Sass variables as CSS `var()`.
+
+Read this post about «[_CSS4 Variables with Fallbacks Using Sass_](https://codepen.io/jakealbaugh/post/css4-variables-with-fallbacks-using-sass)» from [Jake Albaugh](https://twitter.com/jake_albaugh) to understand how to interpolate Sass variables within `:@root{}` CSS variables.
+
+```scss
+// Sass variable
+$sass_var: #FEFEFE;
+
+// Sass map
+$array-name: (
+  "array-key0": #FEFEFE,
+  "array-key1": #EEE,
+  "array-key2": #FFF,
+);
+
+/**
+ * From Sass to CSS ↴
+ */
+
+// CSS variables
+:root {
+  @each $arrayKey, $arrayValue in $array-name {
+    --cssVar-#{$arrayKey}: #{$arrayValue};
+  }
+  --cssVar: map-get($array-name, "array-key0");
+  --cssVar: #{$sass_var};
+  --cssVar: #FEFEFE;
+}
+
+// CSS Style
+.selector{
+  .color: var(--varCss);
+}
+```
+
+
 
 &nbsp;
 
