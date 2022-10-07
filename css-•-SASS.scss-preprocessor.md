@@ -89,6 +89,14 @@ The [`@import`](https://sass-lang.com/documentation/at-rules/import) rule extend
 
 ### @use and @forward
 
+These two rules are confusing because they kind of do the same task but
+
+The rule is written @forward "<url>". It loads the module at the given URL just like @use, but it makes the public members of the loaded module available to users of your module as though they were defined directly in your module. Those members aren’t available in your module, though—if you want that, you’ll need to write a @use rule as well. Don’t worry, it’ll only load the module once!
+
+If you do write both a @forward and a @use for the same module in the same file, it’s always a good idea to write the @forward first. That way, if your users want to configure the forwarded module, that configuration will be applied to the @forward before your @use loads it without any configuration.
+
+
+
 > _A stylesheet’s `@use` rules must come before any rules other than `@forward`, including style rules. However, you can declare variables before `@use` rules to use when [configuring modules](https://sass-lang.com/documentation/at-rules/use#configuration)._
 
 The [`@use`](https://sass-lang.com/documentation/at-rules/use) rule loads mixins, functions, and variables from other Sass stylesheets, and combines CSS from multiple stylesheets together.
