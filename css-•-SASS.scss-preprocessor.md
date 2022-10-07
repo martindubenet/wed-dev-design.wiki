@@ -60,9 +60,13 @@ $form-border: f.$input-border; // forms.$input-border with a custom namespace
 
 &nbsp;
 
-## At root rule ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
+## [_`@`_ Rules](https://sass-lang.com/documentation/at-rules)
 
-> _This «[At rule](https://sass-lang.com/documentation/at-rules)» causes everything within it to be interpolated at the root of the document instead of using the normal nesting. We can NOT nest multiple level of `@at-root`. [Reference](https://sass-lang.com/documentation/at-rules/at-root)_
+### @at-root
+
+The [`@at-root`](https://sass-lang.com/documentation/at-rules/at-root) causes everything within it to be interpolated at the root of the document instead of using the normal nesting. 
+
+> _We can NOT nest multiple level of `@at-root`._
 
 ```scss
 /* scss */
@@ -76,6 +80,22 @@ $form-border: f.$input-border; // forms.$input-border with a custom namespace
 .selector.sibling { … }
 .selector .child { … }
 ```
+
+### @import
+
+> _Sass will gradually phase out `@import` over the next few years, and eventually remove it from the language entirely. Prefer the `@use` rule instead._
+
+The [`@import`](https://sass-lang.com/documentation/at-rules/import) rule extends the CSS `at-rule` to load styles, mixins, functions, and variables from other stylesheets. Unlike plain CSS imports, which require the browser to make multiple HTTP requests as it renders your page, Sass imports are handled entirely during compilation.
+
+### @use and @forward
+
+> _A stylesheet’s `@use` rules must come before any rules other than `@forward`, including style rules. However, you can declare variables before `@use` rules to use when [configuring modules](https://sass-lang.com/documentation/at-rules/use#configuration)._
+
+The [`@use`](https://sass-lang.com/documentation/at-rules/use) rule loads mixins, functions, and variables from other Sass stylesheets, and combines CSS from multiple stylesheets together.
+
+Using [`@forward`](https://sass-lang.com/documentation/at-rules/forward) rule loads a Sass stylesheet and makes its mixins, functions, and variables available when your stylesheet is loaded with the `@use` rule. It makes it possible to organize Sass libraries across many files, while allowing their users to load a single entrypoint file.
+
+
 
 &nbsp;
 
