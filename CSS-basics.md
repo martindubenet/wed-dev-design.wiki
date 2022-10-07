@@ -27,26 +27,6 @@ $scssVar: #fefefe;       /* if sass var declared it previous to the `:root` */
 
 
 
-&nbsp;
-
-## At root rule ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
-
-> _This «[At rule](https://sass-lang.com/documentation/at-rules)» causes everything within it to be interpolated at the root of the document instead of using the normal nesting. We can NOT nest multiple level of `@at-root`. [Reference](https://sass-lang.com/documentation/at-rules/at-root)_
-
-```scss
-/* scss */
-.selector {
-  @at-root .parent #{&} { … }
-  @at-root .sibling#{&} { … }
-  @at-root #{&} .child { … }
-}
-/* compiled css */
-.parent .selector { … }
-.selector.sibling { … }
-.selector .child { … }
-```
-
-
 ## At media queries (_for responsive break points_)
 
 ```css
