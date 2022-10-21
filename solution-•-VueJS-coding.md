@@ -367,6 +367,24 @@ When a `<style>` tag has the optional `scoped` attribute, its CSS will apply to 
 
 ### Using `console.log` within Vue
 
+Get console.log on @click event
+
+```
+<template>
+  <v-btn color="info" x-large @click="atClick_consoleLog">atClick_consoleLog</v-btn>
+</template>
+<script>
+export default {
+  methods: {
+    atClick_consoleLog() {
+      console.log(this.$vuetify.application.top);
+    },
+  },
+};
+</script>
+```
+To validate form fields
+
 ```html
 <template>
   <fragment>
