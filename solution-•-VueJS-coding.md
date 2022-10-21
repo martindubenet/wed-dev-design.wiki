@@ -371,7 +371,9 @@ Get console.log on @click event
 
 ```
 <template>
-  <v-btn color="info" x-large @click="atClick_consoleLog">atClick_consoleLog</v-btn>
+  <v-btn color="info" x-large @click="atClick_consoleLog">
+    atClick_consoleLog
+  </v-btn>
 </template>
 <script>
 export default {
