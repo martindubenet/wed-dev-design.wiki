@@ -92,10 +92,15 @@ Using git config file we can [set Visual Studio Code (VSCode) as the default too
 
 To know where your `git.exe` is located on your workstation type this in your **Bash terminal**:
 
-*  macOS
-   > `cd / && pwd -W`
-* 🪟 Windows OS
-   > `explorer .`
+> _Launching a file in [VS Code](/martindubenet/wed-dev-design/wiki/app-•-Visual-Studio-Code) from the command line requires Linux terminal (Mac) users to first [install the `code` CLI](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line)._
+
+* Look for it:
+   * Linux terminal ( macOS)
+      * `cd ~/ && ls -la`
+   * 🪟 Windows OS
+      * `explorer .`
+* Edit it in VS Code from command line:
+   * `cd ~/ && code .gitconfig`
 
 #### 👤 User name and email
 
