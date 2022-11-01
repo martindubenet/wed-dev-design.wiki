@@ -35,7 +35,7 @@
 4. Follow this tutorial « [_How To Customize The Git For Windows Bash Shell Prompt_ by Alan Barber](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) »
 
 
-### [![ConEmu](https://conemu.github.io/img/logo.png)<br>ConEmu](https://conemu.github.io/)
+### [![ConEmu](https://conemu.github.io/img/logo.png)<br>ConEmu](https://conemu.github.io/) _for Windows OS_
 
 Group multiple Bash terminal windows as TABs within a single app
 
@@ -220,16 +220,5 @@ Atlassian offers a very well documented complete tutorial :
 
 1. [Getting started](https://www.atlassian.com/git/tutorials/setting-up-a-repository)
 2. [Collaborating](https://www.atlassian.com/git/tutorials/syncing)
-3. Migrating to Git
-4. Advanced Tips
-    * [merge — rebase](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)
-    * [reset — checkout — revert](https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting)
-    * [log](https://www.atlassian.com/git/tutorials/git-log)
-    * [hooks](https://www.atlassian.com/git/tutorials/git-hooks)
-    * [refs — reflog](https://www.atlassian.com/git/tutorials/refs-and-the-reflog)
-    * [lfs](https://www.atlassian.com/git/tutorials/git-lfs)
-    * [gc](https://www.atlassian.com/git/tutorials/git-gc)
-    * [prune](https://www.atlassian.com/git/tutorials/git-prune)
-    * [bash](https://www.atlassian.com/git/tutorials/git-bash)
-    * [dotfiles](https://www.atlassian.com/git/tutorials/dotfiles)
-    * [cherry pick](https://www.atlassian.com/git/tutorials/cherry-pick)
+3. [Migrating to Git](https://www.atlassian.com/git/tutorials/migrating-overview)
+4. Advanced Tips : [merge/rebase](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)  —  [reset/checkout/revert](https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting)  —  [log](https://www.atlassian.com/git/tutorials/git-log)  —  [hooks](https://www.atlassian.com/git/tutorials/git-hooks)  —  [refs/reflog](https://www.atlassian.com/git/tutorials/refs-and-the-reflog)  —  [lfs](https://www.atlassian.com/git/tutorials/git-lfs)  —  [gc](https://www.atlassian.com/git/tutorials/git-gc)  —  [prune](https://www.atlassian.com/git/tutorials/git-prune)  —  [bash](https://www.atlassian.com/git/tutorials/git-bash)  —  [dotfiles](https://www.atlassian.com/git/tutorials/dotfiles)  —  [cherry pick](https://www.atlassian.com/git/tutorials/cherry-pick)
