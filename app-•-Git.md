@@ -76,7 +76,9 @@ Using git config file we can [set Visual Studio Code (VSCode) as the default too
 
 &nbsp;
 
-## Git configurations (`~/.gitconfig`)
+## Git configurations 
+
+### `~/.gitconfig` file
 
 * Windows: `/c/Users/<UserName>/.gitconfig`
 * macOS: `/Volumes/Macintosh HD/Users/<UserName>/.gitconfig`
@@ -86,31 +88,32 @@ Using git config file we can [set Visual Studio Code (VSCode) as the default too
 1. If you have any, create the file
    * `touch .gitconfig`
 
-#### _Where is located my Git.exe on my computer?_
+#### 📄 _Where is located my Git.exe on my computer?_
 
 To know where your `git.exe` is located on your workstation type this in your **Bash terminal**:
-* Windows: `explorer .`
-* macOS: `cd / && pwd -W`
 
-#### User name and email
+*  macOS
+   > `cd / && pwd -W`
+* 🪟 Windows OS
+   > `explorer .`
+
+#### 👤 User name and email
 
 Get the git config info:
-1. `git config user.name`
-1. `git config user.email`
+```bash
+git config user.name
+git config user.email
+```
 
-Set your new user name and email:
+Set-up your new user name and email:
 ```bash
 git config --global user.name {{MyName}}
-```
-```bash
 git config --global user.email {{MyName@exemple.com}}
 ```
 
-Set your **GitHub** user and token:
+Set-up your **GitHub** user and token:
 ```bash
 git config --global github.user {{MyUserName}}
-```
-```bash
 git config --global github.token {{MyUserToken}}
 ```
 
