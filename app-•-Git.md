@@ -28,20 +28,18 @@
 
 [**MinGW64** app](https://mingw-w64.org/) is an open source Linux Terminal emulator for Windows PC. It allows you to run Git with Bash command lines (CLI) just like the Terminal from macOS.
 
-### Rename the app window
+#### Rename the app window
 1. `C:\Program Files\Git\etc\profile.d\`
 2. Launch your code editor **_run as administrator_**.
 3. Open **git-prompt.sh** with your code editor.
 4. Follow this tutorial « [_How To Customize The Git For Windows Bash Shell Prompt_ by Alan Barber](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) »
 
 
-&nbsp;
-
-## [![ConEmu](https://conemu.github.io/img/logo.png)<br>ConEmu](https://conemu.github.io/)
+### [![ConEmu](https://conemu.github.io/img/logo.png)<br>ConEmu](https://conemu.github.io/)
 
 Group multiple Bash terminal windows as TABs within a single app
 
-### To view multiple GitBash Terminals [within one split-screen](https://conemu.github.io/en/SplitScreen.html):
+#### To view multiple GitBash Terminals [within one split-screen](https://conemu.github.io/en/SplitScreen.html):
 
 1. Do the shortcut [WIndows] + [Shift] + [W]
 1. Select from the « _New console split_ » dialog options.
@@ -57,7 +55,7 @@ Using git config file we can [set Visual Studio Code (VSCode) as the default too
 
 &nbsp;
 
-# SSH key
+## SSH key
 > _Read my document regarding [setting up my SSH key](/martindubenet/wed-dev/wiki/setup-•-SSH-key)._
 
 
