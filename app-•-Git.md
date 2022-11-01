@@ -149,14 +149,19 @@ Very useful for repetitive Git command lines.
 
 **Via the Terminal** by copy/pasting the lines below (the last two are optional).
 
-1. `git config --global alias.get pull`
-1. `git config --global alias.jump switch $1 && git branch`
-1. `git config --global alias.ss status`
-1. `git config --global alias.bss branch && git status`
-1. `git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"`
+1. git **get**
+   > _By experience it gets very confusing between_ `git pull` _and_ `git push` _command lines when using the_ [**arrow up**] _button to navigate within your previous command lines._<br/>
+   > `git config --global alias.get pull`
+1. git **jump**
+   > `git config --global alias.jump switch $1 && git branch`
+1. git **ss**
+   > `git config --global alias.ss status`
+1. git **logg**
+   > _Display logs as graph for a visual and faster comprehension._<br/>
+   > `git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"`
 1. _Less relevant_
-   1. `git config --global alias.type 'cat-file -t'`
-   1. `git config --global alias.dump 'cat-file -p'`
+   1. **type** `git config --global alias.type 'cat-file -t'`
+   1. **dump** `git config --global alias.dump 'cat-file -p'`
 
 
 ### Git ignore (`.gitignore`)
