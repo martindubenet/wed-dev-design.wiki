@@ -152,22 +152,31 @@ git config --global core.autocrlf false
 
 &nbsp;
 
-### Custom `global alias`
+### Custom macOS terminal aliases
+
+1. Edit the terminal in _VS Code_ from command line:
+   > `cd ~/ && code .zshrc`
+1. **cdgit** = _Change directory to the root of my git repositories_
+   > `alias cdgit="cd ~/Projects"`
+
+### Custom Git `global alias`
 
 Very useful for repetitive Git command lines.
 
 **Via the Terminal**, copy/pasting the code lines below (_the last two are optional_).
 
+1. git **br**
+   > `git config --global alias.br branch`
 1. git **get**
    > _By experience it gets very confusing between_ `git pull` _and_ `git push` _command lines when using the_ [**arrow up**] _button to navigate within your previous command lines._<br/>
    > `git config --global alias.get pull`
 1. git **jump**
    > `git config --global alias.jump switch $1 && git branch`
-1. git **ss**
-   > `git config --global alias.ss status`
 1. git **logg**
    > _Display logs as graph for a visual and faster comprehension._<br/>
    > `git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"`
+1. git **ss**
+   > `git config --global alias.ss status`
 1. _Less relevant_
    1. **type** `git config --global alias.type 'cat-file -t'`
    1. **dump** `git config --global alias.dump 'cat-file -p'`
