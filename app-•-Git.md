@@ -10,10 +10,11 @@
 
 > _This official app installer includes the **Git Bash** app._
 
-### 🍎 macOS users
-> _First you need to install Appel's **Xcode** on your station. It's weird since you will probably not use it but buy installing this app you enable some kind of obscure modification that will allow Git to work properly:_ <https://developer.apple.com/xcode/>
->
-> _Then copy/paste the following command line within the Terminal:_ `git --version`.<br>_**IF**, after installing Xcode, your git version ends with `(Apple Git-128)` then you'll need the following command line to manually set our path to the local git distro instead of the Apple one:_ `export PATH=/usr/local/bin:$PATH`.
+###  macOS users
+> _First you need to install Appel's **Xcode** command lines on your station. It's weird since you will probably not use Xcode app but by installing this app you enable some kind of obscure modification that will allow Git to work properly:_ <https://developer.apple.com/xcode/>
+> ```
+> xcode-select --install
+> ```
 
 ## [![Git For Windows logo](https://i.imgur.com/uInamlF.png)<br>Git For Windows (MinGW-w64)](https://gitforwindows.org/)
 
