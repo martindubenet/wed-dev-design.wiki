@@ -14,7 +14,7 @@
 | :--- | :---
 | `git clone --filter=blob:none`&nbsp;_url..._ | [...](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/)_the initial git clone will download all reachable commits and trees, and only download the blobs for commits when you do a git checkout. This includes the first checkout inside the git clone operation._ [...](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/)
 | `git stash` | Discard all local changes, but save them for possible re-use later by running `git stash pop` command line.
-| `git checkout -- <file>` | Discarding local changes (permanently) to a specific file.
+| `git checkout -- <file>` | Discarding local changes (**_permanently_**) to a specific file by replacing it with the latest version from the `origin` (sources server).
 | `git reset --hard` | Discard ALL local changes to ALL files permanently.
 
 > _Many **UNDO** possibilities are available for local changes. [_Read this doc from GitLab to learn them_](https://docs.gitlab.com/ee/topics/git/numerous_undo_possibilities_in_git/#undo-local-changes) in Git._
