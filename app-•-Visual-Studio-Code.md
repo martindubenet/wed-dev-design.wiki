@@ -10,20 +10,20 @@
 
 [Keyboard Shortcuts Reference](https://code.visualstudio.com/docs/customization/keybindings#_keyboard-shortcuts-reference)
 
-1. Windows: <https://go.microsoft.com/fwlink/?linkid=832145>
-1. Mac OS : <https://go.microsoft.com/fwlink/?linkid=832143>
-1. Linux: <https://go.microsoft.com/fwlink/?linkid=832144>
+1. Windows OS : <https://go.microsoft.com/fwlink/?linkid=832145>
+1.  Mac OS : <https://go.microsoft.com/fwlink/?linkid=832143>
+1. Linux OS : <https://go.microsoft.com/fwlink/?linkid=832144>
 
 > _Keys reference are all (**en-US**)_
 
-| Comments | MacOS keys (en-CA) | Windows keys (en-CA) | (fr-CA Win) Logitech K800
+| Comments |  macOS keys (en-CA) | Windows keys (en-CA) | (fr-CA Win) Logitech K800
 | --- | --- | --- | ---
 | Add Line | [<kbd>⌘Command</kbd>+<kbd>K</kbd>] ➥ [<kbd>⌘Command</kbd>+<kbd>C</kbd>] | [<kbd>Ctrl</kbd>+<kbd>K</kbd>] ➥ [<kbd>Ctrl</kbd>+<kbd>C</kbd>]
 | Remove Line | [<kbd>⌘Command</kbd>+<kbd>K</kbd>] ➥ [<kbd>⌘Command</kbd>+<kbd>U</kbd>] | [<kbd>Ctrl</kbd>+<kbd>K</kbd>] ➥ [<kbd>Ctrl</kbd>+<kbd>U</kbd>]
 | Toggle Line | <kbd>⌘Command</kbd>+<kbd>&sol;</kbd> | <kbd>Ctrl</kbd>+<kbd>&sol;</kbd> | <kbd>Ctrl</kbd>+<kbd>É</kbd>
 | Toggle Block | <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>A</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>Alt</kbd>+<kbd>A</kbd> | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>É</kbd>
 
-| Actions | MacOS keys (en-CA) | Windows keys (en-CA) | (fr-CA Win) Logitech K800
+| Actions |  macOS keys (en-CA) | Windows keys (en-CA) | (fr-CA Win) Logitech K800
 | --- | --- | --- | ---
 | Open file | <kbd>⌘Command</kbd>+<kbd>P</kbd> ➥ … | <kbd>Ctrl</kbd>+<kbd>P</kbd> ➥ …
 | Jump to line number | <kbd>↑</kbd>+<kbd>G</kbd> | <kbd>Ctrl</kbd>+<kbd>G</kbd>
@@ -32,7 +32,7 @@
 | Move line Up _-or-_ Down | <kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>]
 | Copy line Up _-or-_ Down | <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>ꜛSHIFT</kbd>+<kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>]
 
-| View (_toggle panels_) | MacOS keys (en-CA) | Windows keys (en-CA) | (fr-CA Win) Logitech K800
+| View (_toggle panels_) |  macOS keys (en-CA) | Windows keys (en-CA) | (fr-CA Win) Logitech K800
 | --- | --- | --- | ---
 | Terminal | <kbd>Ctrl</kbd>+<kbd>`</kbd> || ∅
 
@@ -45,7 +45,7 @@ https://docs.emmet.io/cheat-sheet/
 
 ## Enable VS Code CLI (_Command Line Interface_)
 
-Linux terminal (macOS) users can run VS Code from the terminal. This is very useful for users that rely [Git to manage their sources](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git).
+Linux terminal ( macOS) users can run _VS Code_ from the terminal. This is very useful for users that rely [Git app](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git) to manage their sources.
 
 1. Launch _VS Code_,
 1. Open the _Command Palette_ (<kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>P</kbd>)
