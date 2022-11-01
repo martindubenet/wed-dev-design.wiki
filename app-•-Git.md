@@ -76,9 +76,7 @@ Using git config file we can [set Visual Studio Code (VSCode) as the default too
 
 &nbsp;
 
-## Configurations
-
-### Git configurations (`~/.gitconfig`)
+## Git configurations (`~/.gitconfig`)
 
 * Windows: `/c/Users/<UserName>/.gitconfig`
 * macOS: `/Volumes/Macintosh HD/Users/<UserName>/.gitconfig`
@@ -117,6 +115,8 @@ git config --global github.token {{MyUserToken}}
 ```
 
 
+&nbsp;
+
 ### Automate rebase to prevent _git merge commits_ mistakes
 
 This force Git to automatically execute a set of « `stash`, `pull` then `stash pop` » everytime you run a `git pull` command. [Read more](https://www.viget.com/articles/only-you-can-prevent-git-merge-commits/).
@@ -131,6 +131,7 @@ git config branch.master.rebase true
     autosetuprebase = always
 ```
 
+&nbsp;
 
 ### Fix Windows «`LF`» vs «`CRLF`» warning message
 
@@ -141,13 +142,13 @@ git config --global core.autocrlf false
 > _Read more about this issue: «[Resolving Git line ending issues in WSL (resulting in many modified files)](https://code.visualstudio.com/docs/remote/troubleshooting#_resolving-git-line-ending-issues-in-wsl-resulting-in-many-modified-files)»_
 
 
+&nbsp;
+
 ### Custom `global alias`
 
 Very useful for repetitive Git command lines.
 
-> _Main reason to create these alias is, by experience, the confusion between_ `git pull` _and_ `git push` _command lines when using the_ [**arrow up**] _button to navigate within your previous command lines._
-
-**Via the Terminal** by copy/pasting the lines below (the last two are optional).
+**Via the Terminal**, copy/pasting the code lines below (_the last two are optional_).
 
 1. git **get**
    > _By experience it gets very confusing between_ `git pull` _and_ `git push` _command lines when using the_ [**arrow up**] _button to navigate within your previous command lines._<br/>
@@ -164,9 +165,12 @@ Very useful for repetitive Git command lines.
    1. **dump** `git config --global alias.dump 'cat-file -p'`
 
 
-### Git ignore (`.gitignore`)
 
-#### Prevent conflicts in CSS files
+&nbsp;
+
+## Git ignore (`.gitignore`)
+
+### Prevent conflicts in CSS files
 
 > _Projects that rely on Sass (`.scss`) stylesheets should NOT track the compiled CSS files in the projects sources on DEV servers. Otherwise you get conflicts overtime a developer edit a stylesheet. Instead a script should be execute on the server when running the «Build» to compile the latest `.scss` files to `.css`._
 
@@ -175,7 +179,7 @@ Very useful for repetitive Git command lines.
 *.css
 ```
 
-#### [For macOS](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)
+### [For macOS](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)
 
 ```bash
 # Folder view configuration files
