@@ -10,13 +10,21 @@
 
 > _This official app installer includes the **Git Bash** app._
 
-###  macOS users
+
+&nbsp;
+
+##  macOS users
 > _First you need to install Appel's **Xcode** command lines on your station. It's weird since you will probably not use Xcode app but by installing this app you enable some kind of obscure modification that will allow Git to work properly:_ <https://developer.apple.com/xcode/>
 > ```
 > xcode-select --install
 > ```
 
-## [![Git For Windows logo](https://i.imgur.com/uInamlF.png)<br>Git For Windows (MinGW-w64)](https://gitforwindows.org/)
+
+&nbsp;
+
+## 🪟 Windows OS users
+
+### [![Git For Windows logo](https://i.imgur.com/uInamlF.png)<br>Git For Windows (MinGW-w64)](https://gitforwindows.org/)
 
 [**MinGW64** app](https://mingw-w64.org/) is an open source Linux Terminal emulator for Windows PC. It allows you to run Git with Bash command lines (CLI) just like the Terminal from macOS.
 
