@@ -187,7 +187,9 @@ Very useful for repetitive Git command lines.
 *.css
 ```
 
-### [For macOS](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)
+### For  macOS
+
+> _Based on [gitignore by _Sourabh Bajaj_](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)_
 
 ```bash
 # Folder view configuration files
