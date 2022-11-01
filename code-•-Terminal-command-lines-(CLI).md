@@ -15,8 +15,9 @@
 | `cd` | « Change Directory&#160;»&#160;: _Moving to a different driver or folder._ | Win: `cd /c/`<br>Mac: `cd /Volumes/Macintosh HD/`
 | `echo "String" >> file.txt` | Adds the « _String_ » as content within the file | `echo "# Hello World >> example.md`
 | <kbd>⌃Ctrl</kbd>+<kbd>L</kbd> | Clear the terminal viewport.
-| <kbd>⌃Ctrl</kbd>+<kbd>Z</kbd> | Stop the running command.
-| <kbd>⌃Ctrl</kbd>+<kbd>X</kbd> | Stop the running command.
+| <kbd>⌃Ctrl</kbd>+<kbd>Z</kbd> | Stops the running command.
+| <kbd>⌃Ctrl</kbd>+<kbd>X</kbd> | Stops the running command.
+| <kbd>⌃Ctrl</kbd>+<kbd>C</kbd> | () Stops the running `.sh` command.
 
 ### Change directory to another disk
 
