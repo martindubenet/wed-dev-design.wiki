@@ -40,7 +40,22 @@
 
 https://docs.emmet.io/cheat-sheet/
 
-<p>&nbsp;</p>
+
+&nbsp;
+
+## Enable VS Code CLI (_Command Line Interface_)
+
+Linux terminal (macOS) users can run VS Code from the terminal. This is very useful for users that rely [Git to manage their sources](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git).
+
+1. Launch _VS Code_,
+1. Open the _Command Palette_ (<kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>P</kbd>)
+1. Fill in «`Shell Command:`», then select «`Shell Command: Install 'code' command in PATH`».
+
+![shell command](https://code.visualstudio.com/assets/docs/setup/mac/shell-command.png)
+
+
+
+&nbsp;
 
 ## Settings.json
 
