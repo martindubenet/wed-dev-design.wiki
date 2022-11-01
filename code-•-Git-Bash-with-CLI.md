@@ -198,9 +198,8 @@ git config --global core.autocrlf false
 > _Main reason to create these alias is, by experience, the confusion between_ `git pull` _and_ `git push` _command lines when using the_ [**arrow up**] _button to navigate within your previous command lines._
 
 1. **Via the Terminal** by copy/pasting the lines below (the last two are optional).
-   1. `git config --global alias.get pull`
-   1. `git config --global alias.chc checkout`
-   1. `git config --global alias.ss status`
+   1. `git config --global alias.jump switch $1 && git branch`
    1. `git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"`
-   1. `git config --global alias.type 'cat-file -t'`
-   1. `git config --global alias.dump 'cat-file -p'`
+   1. `git config --global alias.ss status`
+   1. ~`git config --global alias.type 'cat-file -t'`~
+   1. ~`git config --global alias.dump 'cat-file -p'`~
