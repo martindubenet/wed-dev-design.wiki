@@ -21,7 +21,7 @@ npm -v
 
 &nbsp;
 
-# npm (_Node Package Management_)
+## npm (_Node Package Management_)
 
 * _To update to latest [npm](https://www.npmjs.com/get-npm) version :_ `npm install npm@latest -g`<br>
 * _To launch NPM in a project :_ `npm init`
@@ -32,6 +32,18 @@ npm -v
 1. Yarn is a superset of _NPM_ that solves many problems the later has.
 1. [NPM vs Webpack](https://stackshare.io/stackups/npm-vs-webpack)
 
+### _NPM_'s package files
+
+| file | edit | description
+| :--- | :---: | :--
+| [`package.json`](https://docs.npmjs.com/cli/v6/configuring-npm/package-json) | manually | The main file for npm to install `npm_modules` and execute npm scripts.
+| [`package-lock.json`](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks) | **auto-generated** | _NPM_ generates this child file based on what is configure in the parent `package.json` file. _NPM_ [highly recommend to commit the generated package lock](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks#using-locked-packages) to (git) source control, so **do NOT** list this file in ~`.gitignore`~.
+
+List of common [CLI shorthands](https://docs.npmjs.com/cli/v6/using-npm/config#shorthands-and-other-cli-niceties):
+1. `-v` = `--version`
+1. `-g` = `--global` : Install packages on your Workstation. Forcing every developers to work with the same tools.
+1. `-S` = `--save` : Generates `"dependencies": {}`. Project’s packages required by your application in production server.
+1. `-D` = `--save-dev` : Generates `"devDependencies": {}`. Project’s packages that are only needed for local development and/or testing.
 
 
 &nbsp;
