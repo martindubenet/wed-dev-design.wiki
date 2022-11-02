@@ -36,14 +36,9 @@ npm -v
 
 | file | edit | description
 | :--- | :---: | :--
-| [`package.json`](https://docs.npmjs.com/cli/v6/configuring-npm/package-json) | manually | The main file for npm to install `npm_modules` and execute npm scripts.
-| [`package-lock.json`](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks) | **auto-generated** | _NPM_ generates this child file based on what is configure in the parent `package.json` file. _NPM_ [highly recommend to commit the generated package lock](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks#using-locked-packages) to (git) source control, so **do NOT** list this file in ~`.gitignore`~.
+| <pre>[package.json](https://docs.npmjs.com/cli/v6/configuring-npm/package-json)</pre> | manually | <p>The main file for npm to install `npm_modules` and execute npm scripts.</p><p>Commands like `npm install` and the dependency sections in the `package.json` use a package name specifier. This can be many different things that all refer to a «`package`». Examples include a package name, git url, tarball, or local directory. These will generally be referred to as «[package-spec](https://docs.npmjs.com/cli/v8/using-npm/package-spec)» in the help output for the npm commands that use this package name specifier.</p>
+| <pre>[package-lock.json](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks)</pre> | **auto-generated** | <p>_NPM_ generates this child file based on what is configure in the parent `package.json` file.</p><p>_NPM_ [highly recommend to commit the generated package lock](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks#using-locked-packages) to (git) source control, so **do NOT** list this file in ~`.gitignore`~.</p>
 
-List of common [CLI shorthands](https://docs.npmjs.com/cli/v6/using-npm/config#shorthands-and-other-cli-niceties):
-1. `-v` = `--version`
-1. `-g` = `--global` : Install packages on your Workstation. Forcing every developers to work with the same tools.
-1. `-S` = `--save` : Generates `"dependencies": {}`. Project’s packages required by your application in production server.
-1. `-D` = `--save-dev` : Generates `"devDependencies": {}`. Project’s packages that are only needed for local development and/or testing.
 
 
 &nbsp;
@@ -105,12 +100,13 @@ If you get the following message from npm it simply means that you are missing `
 | `install` | `i` | _Self explanatory_
 | `--global` | `-g` | Global installation for all users of your workstation. May **required `sudo`** as prefix.
 | `--no-save` || Prevents saving to `dependencies`.
-| `--save` | | List the package within `dependencies`. This .
-| `--save-dev` | `-D` | List the package within `devDependencies. This package is required **for developers work stations ONLY**. It is not required to run the solution on the server so no need to push on the servers.`
+| `--save` | | List the package within `dependencies`. Project’s packages required by your application in production server.
+| `--save-dev` | `-D` | List the package within `devDependencies`. This package is required **for developers work stations ONLY**. It is not required to run the solution on the server so no need to push on the servers.`
 | `--save-exact` | `-E` | Saved dependencies will be configured with an exact version rather than using npm's default semver range operator.
 | `--save-prod` | `-P` | Installs the package in the root directory.
 
-* [Shorthands and Other CLI Niceties](https://docs.npmjs.com/misc/config#shorthands-and-other-cli-niceties) related to **npm-config**.
+* [Shorthands and Other CLI Niceties](https://docs.npmjs.com/cli/v8/using-npm/config#shorthands-and-other-cli-niceties) related to **npm-config**.
+
 
 ### Rules for modules
 
