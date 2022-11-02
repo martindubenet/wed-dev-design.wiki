@@ -32,13 +32,6 @@ npm -v
 1. Yarn is a superset of _NPM_ that solves many problems the later has.
 1. [NPM vs Webpack](https://stackshare.io/stackups/npm-vs-webpack)
 
-### _NPM_'s package files
-
-| file | edit | description
-| :--- | :---: | :--
-| <pre>[package.json](https://docs.npmjs.com/cli/v6/configuring-npm/package-json)</pre> | manually | <p>The main file for npm to install `npm_modules` and execute npm scripts.</p><p>Commands like `npm install` and the dependency sections in the `package.json` use a package name specifier. This can be many different things that all refer to a «`package`». Examples include a package name, git url, tarball, or local directory. These will generally be referred to as «[package-spec](https://docs.npmjs.com/cli/v8/using-npm/package-spec)» in the help output for the npm commands that use this package name specifier.</p>
-| <pre>[package-lock.json](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks)</pre> | **auto-generated** | <p>_NPM_ generates this child file based on what is configure in the parent `package.json` file.</p><p>_NPM_ [highly recommend to commit the generated package lock](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks#using-locked-packages) to (git) source control, so **do NOT** list this file in ~`.gitignore`~.</p>
-
 
 
 &nbsp;
@@ -89,7 +82,16 @@ If you get the following message from npm it simply means that you are missing `
 
 &nbsp;
 
-## npm parameters
+## npm files and parameters
+
+### Package files
+
+| file | edit | description
+| :--- | :---: | :--
+| <pre>[package.json](https://docs.npmjs.com/cli/v6/configuring-npm/package-json)</pre> | manually | <p>The main file for npm to install `npm_modules` and execute npm scripts.</p><p>Commands like `npm install` and the dependency sections in the `package.json` use a package name specifier. This can be many different things that all refer to a «`package`». Examples include a package name, git url, tarball, or local directory. These will generally be referred to as «[package-spec](https://docs.npmjs.com/cli/v8/using-npm/package-spec)» in the help output for the npm commands that use this package name specifier.</p>
+| <pre>[package-lock.json](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks)</pre> | **auto-generated** | <p>_NPM_ generates this child file based on what is configure in the parent `package.json` file.</p><p>_NPM_ [highly recommend to commit the generated package lock](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks#using-locked-packages) to (git) source control, so **do NOT** list this file in ~`.gitignore`~.</p>
+
+### Parameters
 
 > _By default a package is saved as a core dependency for the solution. Therefor it is expected as required on the server either for build scripts or simply for the solution to run on the servers._
 >
@@ -106,6 +108,7 @@ If you get the following message from npm it simply means that you are missing `
 | `--save-prod` | `-P` | Installs the package in the root directory.
 
 * [Shorthands and Other CLI Niceties](https://docs.npmjs.com/cli/v8/using-npm/config#shorthands-and-other-cli-niceties) related to **npm-config**.
+
 
 
 ### Rules for modules
