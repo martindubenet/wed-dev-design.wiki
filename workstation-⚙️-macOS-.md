@@ -3,6 +3,8 @@
 
 ### [Fast shortcuts](https://support.apple.com/en-us/HT201236)
 
+1. **Safari**
+   * <kbd>⌘Command</kbd>+<kbd>L</kbd> : Set focus in address bar.
 1. **Search**
    * <kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens **Spot light** (_floating window_) to search on macOS.
    * <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens the Search field within **Finder** window.
