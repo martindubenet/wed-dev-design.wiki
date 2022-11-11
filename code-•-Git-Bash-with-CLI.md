@@ -159,6 +159,27 @@ If you just want to discard local modifications and replace it with the online o
 git checkout HEAD -- …
 ```
 
+&nbsp;
+
+## Revert to previous version
+
+To revert to a specific SHA key or Hash (#) number
+
+1. Position yourself in the proper branch
+   > `git fetch`
+   > `git switch [YOUR_BRANCH]`
+1. Get the latest version of the branch
+   > `git pull`
+1. Get the 7 digits Hash number from the logs (`ba177fc` in this example).
+   > `git log`
+1. Reset the index and working tree to the desired tree. Ensure you have no uncommitted changes that you want to keep
+   > `git reset --hard ba177fc`
+1. Move the branch pointer back to the previous HEAD
+   > `git reset --soft "HEAD@{1}"`
+1. Make that old version new
+   > `git commit -m 'Revert to ba177fc'`
+1. Push it
+
 
 
 &nbsp;
