@@ -163,7 +163,13 @@ git checkout HEAD -- …
 
 ## Revert to previous version
 
-To revert to a specific SHA key or Hash (#) number
+### Undo commits (_documentation from Microsoft_)
+
+1. [_Revert a branch to a prior state_](https://learn.microsoft.com/en-us/azure/devops/repos/git/undo?view=azure-devops&tabs=git-command-line#revert-a-branch-to-a-prior-state)
+1. [_Undo the changes made by a shared commit_](https://learn.microsoft.com/en-us/azure/devops/repos/git/undo?view=azure-devops&tabs=git-command-line#undo-the-changes-made-by-a-shared-commit)
+
+
+### To revert to a specific commit SHA key or Hash (#) number
 
 1. Position yourself in the proper branch
    > `git fetch`
