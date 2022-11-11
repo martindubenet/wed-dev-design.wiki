@@ -180,8 +180,7 @@ git checkout HEAD -- …
    > `git log`
 1. Reset the index and working tree to the desired tree. Ensure you have no uncommitted changes that you want to keep
    > `git reset --hard ba177fc`
-1. Move the branch pointer back to the previous HEAD
-   > `git reset --soft "HEAD@{1}"`
+   * **OR** _Move the branch pointer back to the previous HEAD_ : `git reset --soft "HEAD@{1}"`
 1. Make that old version new
    > `git commit -m 'Revert to ba177fc'`
 1. Push it
