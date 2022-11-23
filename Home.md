@@ -16,7 +16,7 @@ Common quote characters ➥ <kbd title="Mathematical single quote for coding">'<
 
 * **Atomic Design** consist of (1) _Atoms_, (2) _Molecules_, (3) _Organisms_, (4) _Templates_ and (5) _Pages_ concurrently working together to create effective interface design systems. †Atomic design is not a linear process, but rather a mental model to help us think of our UIs (_User Interfaces_) as both a cohesive whole and a collection of parts at the same time.
 
-* **Data Visualization** discipline involves designing (static) **infographics** or **interactive charts** out of analysis by [data-driven journalisme (_DDJ_)](https://en.wikipedia.org/wiki/Data_journalism) to emphasis on details that humans can’t see without filtering out a large volume of data. 
+* **Data Visualization** discipline involves designing (static) **infographics** or **interactive charts** out of analysis by [data-driven journalisme (_DDJ_)⌝](https://en.wikipedia.org/wiki/Data_journalism) to emphasis on details that humans can’t see without filtering out a large volume of data. 
 
 * **Design Sprint**† is a creative methodology inspired by the _Agile Scrum_ approach of breaking down big stories as small doable tasks where is _Design Sprint_ is oriented toward isolating the fondamental problem to solve using ideas that are developped and prototyped as a team within a limited time frame (usually five days).
 
@@ -26,28 +26,28 @@ Common quote characters ➥ <kbd title="Mathematical single quote for coding">'<
 
 * **Slot** is a window within a content that contains or includes a duplicated part of content or code (known as _partials_ in .NET, modules, widgets or _content fragment_).
 
-* **Template** is a reusable page layout. A matrix for an internet layout. Not to be confused with the [&lt;template&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) HTML tag.
+* **Template** is a reusable page layout. A matrix for an internet layout. Not to be confused with the [&lt;template&gt;⌝](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) HTML tag.
 
 * **UI** is the accronyme of «_**User Interface**_» which is the graphical aspect of a digital product.
 
-* **UX** is the accronyme of «_**User Experience**_» which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_. It is the equivalence of [_Customer Experience_ (CX)](https://en.wikipedia.org/wiki/Customer_experience) but for the internet context.
+* **UX** is the accronyme of «_**User Experience**_» which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_. It is the equivalence of [_Customer Experience_ (CX)⌝](https://en.wikipedia.org/wiki/Customer_experience) but for the internet context.
 
 
 ### Front-end development lexicon
 
 * **Angular** is a framework developed by Google for building **user interfaces (UI)**.
    * **AngularJS** is a JavaScript based framework released in 2010. We can refer to it as «_Angular version 1_».
-   * **Angular** is a TypeScript based web framework. Launch in 2016 as «_Angular 2+_», contrary to the name may suggest it was a complete make-over of the previous version. This as it’s own UI library, [_Angular Material Design_](/martindubenet/wed-dev-design/wiki/solution-•-Angular-Material-Design), branched from Google’s [_Material Design_](https://material.io/design)
+   * **Angular** is a TypeScript based web framework. Launch in 2016 as «_Angular 2+_», contrary to the name may suggest it was a complete make-over of the previous version. This as it’s own UI library, [_Angular Material Design_](/martindubenet/wed-dev-design/wiki/solution-•-Angular-Material-Design), branched from Google’s [_Material Design_⌝](https://material.io/design)
 
 * **BEM** is a popular naming convention (_nomenclature_) for CSS class names.
 
 * **CSS (_Cascading Style Sheets_)** is a style sheet language used for describing the user interface (UI) of a document written in a markup language such as HTML. The CSS specifications are maintained by the World Wide Web Consortium (W3C).
 
-* **ES6 (_ECMAScript 6_)**, officially known as «_ECMAScript 2015_», is the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented (OOJS)_](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
+* **ES6 (_ECMAScript 6_)**, officially known as «_ECMAScript 2015_», is the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented (OOJS)_⌝](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
 
 * **JavaScript** is a (the only) scripted language that can be executed on a user’s device. It is universally supported by all browsers on any devices, from computers to mobile phones. JavaScript evolved as frameworks (NodeJS/npm, Angular, React, VueJS, etc…) on which the modern (mobile and web) applications are executed. Alongside HTML and CSS, JavaScript is one of the core technologies of the World Wide Web. (_TypeScript_ is a superset of the JavaScript language)
 
-* **jQuery**, created in 2006, is a fast, small, and feature-rich library that simplify JavaScript coding learning curve. Victim of its success with junior developers it has fallen out of favor with industry professionals. Since [ECMAScript 2015](https://www.w3schools.com/js/js_es6.asp) is supported by modern browsers, this library should be avoided as much as possible for performance concerns.
+* **jQuery**, created in 2006, is a fast, small, and feature-rich library that simplify JavaScript coding learning curve. Victim of its success with junior developers it has fallen out of favor with industry professionals. Since [ECMAScript 2015⌝](https://www.w3schools.com/js/js_es6.asp) is supported by modern browsers, this library should be avoided as much as possible for performance concerns.
 
 * **MVC**† is the accronyme of «_**Modal Viewer Controller**_». This model or "pattern" is commonly used by developers for coding modern user interfaces. It provides the fundamental pieces for designing a program and/or a web application using object-oriented programming, since the different models, views, and controllers can be treated as objects and reused within an application. 
 _MVC_ was first described way back in 1979, before the "www" era when there was no concept of web applications. The architecture used today for web applications is an adaptation of the original pattern.
@@ -81,16 +81,16 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
    * **UX designer** is an ergonomic and/or cognitive science specialist that layouts how a user is expected to navigate witnin an entire web site or application. After validating with front-end dev team lead they usually render grayed out mockups with specifications and requirements for developpers. They tends to be rational cartesian minded designers.
    * **UI designer** is a graphic designer for the web. They know design trends and use them to render layouts that are pleasent for the users. They create moodboards, icons, SVG images, decide the proper fonts and apply color themes and graphical styles to images.
-   * **Animation designer**, or **Motion designer**, is a niche that sites between UX and UI. They used to be about [Flash ActionScript](https://fr.wikipedia.org/wiki/ActionScript) specialists but since mobiles devices killed that technologie their expertise evolved to ecmascript (JavaScript) for rendering animated SVG images accross all devices and browsers
+   * **Animation designer**, or **Motion designer**, is a niche that sites between UX and UI. They used to be about [Flash ActionScript⌝](https://fr.wikipedia.org/wiki/ActionScript) specialists but since mobiles devices killed that technologie their expertise evolved to ecmascript (JavaScript) for rendering animated SVG images accross all devices and browsers
 
 * **Developer** (_web developer_) is mastering scripted languages for developping coded solutions and managing datas issues. All developper’s scripts are subject to unitary testing for solution stability. Algorithms been the backbone of all scripts, _web developers_ tends to be cartesian minded people.
 
    * **Back-end developer** masters scripting languages for/from database that gets **executed on a server** (_back-end_). Languages like .Net, Java, PHP, Python or Perl among others.
    * **Front-end developer** is above all a «_developper_». As so he also masters scripting languages but the ones that **rendered by the servers** (_front-end_), frameworks like among others NodeJS/npm, Angular, React or VueJS, that executes on the users devices.
 
-* **Information Architect (_AI_)** analytic individues that first digest owner’s (customers and/or product owners) needs then goes trough all contents to regroup them. From there they validate the value of those contents with **metrics📊** from Search Engin Specialists [(_SEO_) specialists](https://en.wikipedia.org/wiki/Search_engine_optimization) and _UX Designers_. Usually, if the owner has not done it yet, they define **user personas** that helps the design team and copywriter to visualize their customers and their needs.
+* **Information Architect (_AI_)** analytic individues that first digest owner’s (customers and/or product owners) needs then goes trough all contents to regroup them. From there they validate the value of those contents with **metrics📊** from Search Engin Specialists [(_SEO_) specialists⌝](https://en.wikipedia.org/wiki/Search_engine_optimization) and _UX Designers_. Usually, if the owner has not done it yet, they define **user personas** that helps the design team and copywriter to visualize their customers and their needs.
 
-* **Integrator** (_web integrator_) are translating UI mockups in HTML markup for the web browsers. They are W3C accessibility ([_WCAG_](https://www.w3.org/WAI/standards-guidelines/wcag/)) and organic SEO specialist. They master HTML, CSS/Sass for responsive layout accros different devices screens, SVG image coding, and use JavaScript for UI (jQuery) but rely on a Front-end devs to set-up JavaScript frameworks for them to use in a solution. Their JavaScript lines do NOT pass by unitary testing as long as it does not put the solution stability on jeopardy.
+* **Integrator** (_web integrator_) are translating UI mockups in HTML markup for the web browsers. They are W3C accessibility ([_WCAG_⌝](https://www.w3.org/WAI/standards-guidelines/wcag/)) and organic SEO specialist. They master HTML, CSS/Sass for responsive layout accros different devices screens, SVG image coding, and use JavaScript for UI (jQuery) but rely on a Front-end devs to set-up JavaScript frameworks for them to use in a solution. Their JavaScript lines do NOT pass by unitary testing as long as it does not put the solution stability on jeopardy.
 
 #### Flow examples
 
@@ -103,9 +103,9 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 ### Agile
 
-* **Kanban** is a popular [lean method](https://en.wikipedia.org/wiki/Lean_software_development) used to implement agile and DevOps software development based on a [board view](https://www.atlassian.com/agile/kanban/boards). Work is **pulled as capacity permits**, rather than work being pushed into the process when requested (like _Scrum_). This makes this method more appropriate in a make-over project where a new UX or logic is implemented in an already existing application resulting in an unstable solution during the development process.
+* **Kanban** is a popular [lean method⌝](https://en.wikipedia.org/wiki/Lean_software_development) used to implement agile and DevOps software development based on a [board view⌝](https://www.atlassian.com/agile/kanban/boards). Work is **pulled as capacity permits**, rather than work being pushed into the process when requested (like _Scrum_). This makes this method more appropriate in a make-over project where a new UX or logic is implemented in an already existing application resulting in an unstable solution during the development process.
 
-* **Scrum** is a lightweight, iterative and incremental method for developing, delivering, and sustaining complex products. It is designed to break a small team’s work into goals that can be completed within **time-boxed iterations**, called «_Sprints_», no longer than one month and most commonly two weeks where developers democratically assign **poker points** to each task based on its complexity and their own personnal ability to tackle it. Refer to the official [_Glossary of Scrum Terms_ available on Scrum.org](https://www.scrum.org/resources/scrum-glossary) for more info.
+* **Scrum** is a lightweight, iterative and incremental method for developing, delivering, and sustaining complex products. It is designed to break a small team’s work into goals that can be completed within **time-boxed iterations**, called «_Sprints_», no longer than one month and most commonly two weeks where developers democratically assign **poker points** to each task based on its complexity and their own personnal ability to tackle it. Refer to the official [_Glossary of Scrum Terms_ available on Scrum.org⌝](https://www.scrum.org/resources/scrum-glossary) for more info.
 
 
 &nbsp;
