@@ -37,13 +37,13 @@ Common quote characters ➥ <kbd title="Mathematical single quote for coding">'<
 
 * **Angular** is a framework developed by Google for building **user interfaces (UI)**.
    * **AngularJS** is a JavaScript based framework released in 2010. We can refer to it as «_Angular version 1_».
-   * **Angular** is a TypeScript based web framework. Launch in 2016 as «_Angular 2+_», contrary to the name may suggest it was a complete make-over of the previous version. This as it’s own UI library, [_Angular Material Design_](/martindubenet/wed-dev-design/wiki/solution-•-Angular-Material-Design), branched from Google’s [_Material Design_⌝](https://material.io/design)
+   * **Angular** is a TypeScript based web framework. Launch in 2016 as «_Angular 2+_», contrary to the name may suggest it was a complete make-over of the previous version. This as it’s own UI library, [_Angular Material Design_](/martindubenet/wed-dev-design/wiki/solution-•-Angular-Material-Design), branched from Google’s [_Material Design_ ⌝](https://material.io/design)
 
 * **BEM** is a popular naming convention (_nomenclature_) for CSS class names.
 
 * **CSS (_Cascading Style Sheets_)** is a style sheet language used for describing the user interface (UI) of a document written in a markup language such as HTML. The CSS specifications are maintained by the World Wide Web Consortium (W3C).
 
-* **ES6 (_ECMAScript 6_)**, officially known as «_ECMAScript 2015_», is the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented (OOJS)_⌝](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
+* **ES6 (_ECMAScript 6_)**, officially known as «_ECMAScript 2015_», is the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented (OOJS)_ ⌝](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
 
 * **JavaScript** is a (the only) scripted language that can be executed on a user’s device. It is universally supported by all browsers on any devices, from computers to mobile phones. JavaScript evolved as frameworks (NodeJS/npm, Angular, React, VueJS, etc…) on which the modern (mobile and web) applications are executed. Alongside HTML and CSS, JavaScript is one of the core technologies of the World Wide Web. (_TypeScript_ is a superset of the JavaScript language)
 
@@ -90,7 +90,7 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 * **Information Architect (_AI_)** analytic individues that first digest owner’s (customers and/or product owners) needs then goes trough all contents to regroup them. From there they validate the value of those contents with **metrics📊** from Search Engin Specialists [(_SEO_) specialists⌝](https://en.wikipedia.org/wiki/Search_engine_optimization) and _UX Designers_. Usually, if the owner has not done it yet, they define **user personas** that helps the design team and copywriter to visualize their customers and their needs.
 
-* **Integrator** (_web integrator_) are translating UI mockups in HTML markup for the web browsers. They are W3C accessibility ([_WCAG_⌝](https://www.w3.org/WAI/standards-guidelines/wcag/)) and organic SEO specialist. They master HTML, CSS/Sass for responsive layout accros different devices screens, SVG image coding, and use JavaScript for UI (jQuery) but rely on a Front-end devs to set-up JavaScript frameworks for them to use in a solution. Their JavaScript lines do NOT pass by unitary testing as long as it does not put the solution stability on jeopardy.
+* **Integrator** (_web integrator_) are translating UI mockups in HTML markup for the web browsers. They are W3C accessibility ([_WCAG_ ⌝](https://www.w3.org/WAI/standards-guidelines/wcag/)) and organic SEO specialist. They master HTML, CSS/Sass for responsive layout accros different devices screens, SVG image coding, and use JavaScript for UI (jQuery) but rely on a Front-end devs to set-up JavaScript frameworks for them to use in a solution. Their JavaScript lines do NOT pass by unitary testing as long as it does not put the solution stability on jeopardy.
 
 #### Flow examples
 
