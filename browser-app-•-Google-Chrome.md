@@ -10,6 +10,22 @@
 1. In the paragraph titled « _**Omnibox UI Sometimes Hide Steady-State URL Subdomains Beyond Registrable Domain**_ »,
    * Set the option to « `Disabled` ».
 
+## Chrome Web Inspector
+
+> Windows: `[Ctrl]+[Shift]+[c]`<br/>
+>  macOS: `[Cmd]+[Option]+[c]`
+
+### Google Developers Tips
+* [_Inspect and Debug CSS Flexbox Layouts_](https://developer.chrome.com/docs/devtools/css/flexbox/ )(https://youtu.be/J5n2aS37rpE) [youtube](https://www.youtube.com/watch?v=J5n2aS37rpE)
+* [_Run commands with Chrome DevTools Command Menu_](https://developers.google.com/web/tools/chrome-devtools/command-menu/)
+   > Windows: `[Ctrl]+[Shift]+[p]`
+* [Disable Javascript](https://developer.chrome.com/docs/devtools/javascript/disable/)
+
+### Use the built-in **Accessibility audits** in Chrome DevTools
+1. **_Lighthouse_** audits panel,
+1. **_Elements_** panel contains accessibility debugging tools.
+
+
 ### Inspect @media print
 
 [Force Chrome DevTools Into Print Preview Mode (CSS Print Media Type)](https://developers.google.com/web/tools/chrome-devtools/css/print-preview)
@@ -61,13 +77,7 @@ This is important for developers that works on webapps. If you have too much tok
 1. [Awesome Screenshot](https://chrome.google.com/webstore/detail/awesome-screenshot-screen/nlipoenfbbikpbjkfpfillcgkoblgpmj?hl=en-US&utm_source=chrome-ntp-launcher)
 1. [Fireshot](https://chrome.google.com/webstore/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg?hl=en) : Options > Nomenclature model: `%y%m%d_%Hh%M • %t • %S`
 
-## Chrome Web Inspector tips
 
-* [_CSS Flexbox debugging tools_](https://youtu.be/J5n2aS37rpE) (youtube)
-* Use the built-in **Accessibility audits** in Chrome DevTools
-   1. **_Lighthouse_** audits panel,
-   1. **_Elements_** panel contains accessibility debugging tools.
-* [Run commands with Chrome DevTools Command Menu](https://developers.google.com/web/tools/chrome-devtools/command-menu/) : [Ctrl]+[Shift]+[p]
 
 ## Chrome Canary
 
