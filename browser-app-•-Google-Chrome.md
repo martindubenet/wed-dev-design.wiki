@@ -63,6 +63,7 @@ This is important for developers that works on webapps. If you have too much tok
 
 ## Chrome Web Inspector tips
 
+* [_CSS Flexbox debugging tools_](https://youtu.be/J5n2aS37rpE) (youtube)
 * Use the built-in **Accessibility audits** in Chrome DevTools
    1. **_Lighthouse_** audits panel,
    1. **_Elements_** panel contains accessibility debugging tools.
