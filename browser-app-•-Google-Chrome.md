@@ -16,10 +16,14 @@
 >  macOS: `[Cmd]+[Option]+[c]`
 
 ### Google Developers Tips
-* [_Inspect and Debug CSS Flexbox Layouts_](https://developer.chrome.com/docs/devtools/css/flexbox/ )(https://youtu.be/J5n2aS37rpE) [youtube](https://www.youtube.com/watch?v=J5n2aS37rpE)
-* [_Run commands with Chrome DevTools Command Menu_](https://developers.google.com/web/tools/chrome-devtools/command-menu/)
-   > Windows: `[Ctrl]+[Shift]+[p]`
-* [Disable Javascript](https://developer.chrome.com/docs/devtools/javascript/disable/)
+
+Use Chrome DevTools for:
+* [Inspecting and Debuging CSS Flexbox Layouts](https://developer.chrome.com/docs/devtools/css/flexbox/ )
+   > [youtube](https://youtu.be/J5n2aS37rpE)
+* [Run commands in the «_Command Menu_»](https://developer.chrome.com/docs/devtools/command-menu/)
+   > Windows: `[Ctrl]+[Shift]+[p]`<br/>
+   >  macOS: `[Cmd]+[Option]+[p]`
+   * [Disable Javascript](https://developer.chrome.com/docs/devtools/javascript/disable/)
 
 ### Use the built-in **Accessibility audits** in Chrome DevTools
 1. **_Lighthouse_** audits panel,
