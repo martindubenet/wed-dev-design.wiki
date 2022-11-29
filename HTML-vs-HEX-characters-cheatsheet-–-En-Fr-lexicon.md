@@ -1,6 +1,19 @@
 * **EN:** Lexicon of HTML characters, including some latin characters commonly used in French.
 * **FR:** _Lexique des caractères HTML incluant les caractères latins communément utilisés en français._
 
+## Curly apostrophe «`’`» VS strait «`'`» single quote character
+
+The curly apostrophe typography **IS** the proper character used in written languages. If you open a book printed with a serif font type you usually see curved apostrophe not strait ones.
+
+The practice is time consuming but writers, editor and programmers are encourage to **use the (_real_) curly apostrophe** in human reading text content instead of the strait single quote from your computer keyboard device.
+
+By doing so you get two benefits at once when you make the effort of copy and pasting the real curved apostrophe quotation mark in your document:
+1. **SEO**: Curly apostrophe character will NOT be replaced by unreadable chains of alphanumeric characters when
+1. **Code**: Curly apostrophe does NOT break a script when used within a string of JavaScript, PHP or any other programming language. So programmers, no need to pollute your code with all those not human readable escaping backslash in your strings.
+
+
+&nbsp;
+
 ## Tips and Tricks
 
 ### Common sets of characters
