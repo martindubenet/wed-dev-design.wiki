@@ -31,7 +31,7 @@ Setting up a browser to navigate the web on an Amazon FireStick.
 
 Enabling a mouse device on your FireOS so you can navigate in a window with a cursor.
 
-* **Mouse Toggle** app using one of these two URLs in the _Downloader's Home search bar,
+* **Mouse Toggle** app using one of these two URLs in the _Downloader_'s Home search bar,
    * https://www.firesticktricks.com/mouse : For `Fire Stick Gen 1` and `Gen 2`, `Fire TV 1` and `2` or `Fire TV Cube`.
    * http://bit.ly/mousefire : For `FireStick 4K`, `FireStick Lite` or the `New FireStick`.
 * [_How to install **Mouse Toggle** on Fire TV_](https://www.firesticktricks.com/mouse-toggle-firestick.html) (firesticktricks.com)
