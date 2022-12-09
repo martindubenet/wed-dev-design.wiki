@@ -54,12 +54,26 @@ This value takes the computed value of the property from its parent element. ([D
 
 #### CSS
 
-> `{ hsl(` HUE, Saturation`%`, Lightness`%` `); }`<br/>
-> `{ hsla(` HUE, Saturation`%`, Lightness`%` `/` Alpha`%` `); }`
+HSL
+
+> `{ hsl(` HUE`°`, Saturation`%`, Lightness`%` `); }`<br/>
+> `{ hsl(` HUE`°` Saturation`%` Lightness`%` `) }`<br/>
+> `{ hsl(` HUE`deg` Saturation`%` Lightness`%` `) }`
 
 ```
-{ hsl( 0, 100%, 100%); }
-{ hsla( 0, 100%, 100% / 100%); }
+{ hsl( 0, 100%, 100%) }
+{ hsl( 0 100% 100%) }
+{ hsl( 0deg, 100%, 100%) }
+```
+
+> `{ hsla(` HUE`°`, Saturation`%`, Lightness`%`, Alpha`%` `) }`<br/>
+> `{ hsla(` HUE`°` Saturation`%` Lightness`%` `/` Alpha`%` `) }`<br/>
+> `{ hsla(` HUE`deg`, Saturation`%`, Lightness`%`, Alpha`%` `) }`
+
+```
+{ hsla( 0, 100%, 100%, 100%) }
+{ hsla( 0 100% 100% / 100%) }
+{ hsla( 0deg, 100%, 100%, 100%) }
 ```
 
 #### HUE color scale
