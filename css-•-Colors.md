@@ -49,6 +49,9 @@ This value takes the computed value of the property from its parent element. ([D
 
 ### HSL model
 
+> « **_The best color model for (CSS) developers_** » _according to_ [Kevin Powell
+](https://www.youtube.com/watch?v=Ab9pHqhsfcc)
+
 #### CSS
 
 > `{ hsl(` HUE, Saturation`%`, Lightness`%` `); }`<br/>
