@@ -49,7 +49,7 @@ This value takes the computed value of the property from its parent element. ([D
 
 ### HSL model
 
-![Color wheel](https://i.imgur.com/Yr6yoXU.png)
+![HUE color wheel](https://i.imgur.com/HP5ZJo5.png) ![HSB color wheel](https://i.imgur.com/Yr6yoXU.png)
 
 #### HSL relative lightness color variable : [_Comming but not yet_](https://www.w3.org/standards/history/css-color-5)
 
