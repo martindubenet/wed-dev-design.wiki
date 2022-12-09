@@ -49,7 +49,23 @@ This value takes the computed value of the property from its parent element. ([D
 
 ### HSL model
 
-![HUE color wheel](https://i.imgur.com/HP5ZJo5.png) ![HSB color wheel](https://i.imgur.com/Yr6yoXU.png)
+#### CSS
+
+> `{ hsl(` HUE, Saturation`%`, Lightness`%` `); }`<br/>
+> `{ hsla(` HUE, Saturation`%`, Lightness`%` `/` Alpha`%` `); }`
+
+```
+{ hsl( 0, 100%, 100%); }
+{ hsla( 0, 100%, 100% / 100%); }
+```
+
+#### HUE color scale
+
+![HUE color scale](https://i.imgur.com/CyNX7JY.png)
+
+HUE values are based on the 360° HSB color wheel.
+
+![HSB color wheel](https://i.imgur.com/Yr6yoXU.png)
 
 #### HSL relative lightness color variable : [_Comming but not yet_](https://www.w3.org/standards/history/css-color-5)
 
