@@ -58,6 +58,8 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 
 * **TypeScript**, developped by Google, is a typed programming language that relies on NodeJS to run a build process that translate it to JavaScript.
 
+* **Tree Shaking** is a term commonly used within a JavaScript context to describe the removal of dead code.
+
 * **Vue** is a JavaScript framework developed Evan You in 2013 after he experienced coding with _AngularJS_ for building **user interfaces (UI)**. Known to have a **less steep learning curve** than the other two main JavaScript frameworks (_React_ and _Angular_), Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects.
 
 * **Sass** is a preprocessor scripting language for style sheets that requires to be compiled into CSS files to be interpreted by the web browsers.
