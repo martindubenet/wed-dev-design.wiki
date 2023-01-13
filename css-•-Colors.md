@@ -49,11 +49,10 @@ Optional 4th value is Alpha:
 
 ### HUE color scale
 
-![HUE color scale](https://i.imgur.com/CyNX7JY.png)
-
 HUE values are based on the 360° HSB color wheel.
 
-![HSB color wheel](https://i.imgur.com/Yr6yoXU.png)
+![HUE color scale](https://i.imgur.com/DORs3GA.png)
+
 
 ### HSL relative lightness color variable : [_Comming but not yet_](https://www.w3.org/standards/history/css-color-5)
 
