@@ -19,6 +19,8 @@
 
 « _[The best color model for (CSS) developers!](https://www.youtube.com/watch?v=Ab9pHqhsfcc)_ », according to Kevin Powell, because the values are more human readable and refers to a 3D space
 
+![hsl cheatsheet](https://i.imgur.com/9DynsrD.png)
+
 ### CSS syntaxes
 
 Default is 3 values with or without comma:
