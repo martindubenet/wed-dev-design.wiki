@@ -44,7 +44,7 @@ git branch
 git checkout {{BRANCH}}
 ```
 
-Edit and save your modifications.
+Edit and save your modifications (to GitHub).
 ```bash
 git stash
 git pull -r origin master
