@@ -11,7 +11,7 @@
 [Keyboard Shortcuts Reference](https://code.visualstudio.com/docs/customization/keybindings#_keyboard-shortcuts-reference)
 
 1. Windows OS : <https://go.microsoft.com/fwlink/?linkid=832145>
-1.  Mac OS : <https://go.microsoft.com/fwlink/?linkid=832143>
+1.  macOS : <https://go.microsoft.com/fwlink/?linkid=832143>
 1. Linux OS : <https://go.microsoft.com/fwlink/?linkid=832144>
 
 > _Keys reference are all (**en-US**)_
@@ -59,14 +59,22 @@ Linux terminal ( macOS) users can run _VS Code_ from the terminal. This is ve
 
 ## Settings.json
 
-From top menu bar: File > Preferences > Settings
+From app menu: File > Preferences > Settings
 
-* Windows : `%APPDATA%\Code\User\settings.json`
-* MacOS : `~/Library/Application Support/Code/User/settings.json`
+### Workspace Settings
+
+* `projectRoot` > `.vscode` > `settings.json`
+
+We customize settings to [identifying VS Code window](https://gparlakov.medium.com/identifying-vs-code-window-c7bed57100fc) and even differentiate it with this [Window Colors](https://marketplace.visualstudio.com/items?itemName=stuart.unique-window-colors) plugin.
 
 ### User Settings
 
 It is useful to refer to the [**VS Code default `settings.json`**](https://code.visualstudio.com/docs/getstarted/settings#_default-settings) to better understand the following parameters.
+
+| OS | Menu navigation | jSon file
+| --- | --- | ---
+|  macOS | _Code_ > _Preferences_ > _Settings_<br><kbd>⌘Command</kbd>+<kbd>,</kbd> | `~/Library/Application Support/Code/User/settings.json`
+| Windows | _File_ > _Preferences_ > _Settings_ | `%APPDATA%\Code\User\settings.json`
 
 
 > _My following personnal `settings.json` includes the [_Prettier_](#Prettier) extension_
