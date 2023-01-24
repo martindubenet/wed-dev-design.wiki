@@ -68,7 +68,17 @@ export default {
 <hr /></details>
 
 
+### vDOM and refs
 
+Vue, like some other frameworks, uses a _**virtual DOM**_ (VDOM) to manage elements. This means that Vue keeps a representation of all of the nodes in our app in memory. Any updates are first performed on the in-memory nodes, and then all the changes that need to be made to the actual nodes on the page are synced in a batch.
+
+Since reading and writing actual DOM nodes is often more expensive than virtual nodes, this can result in better performance. However, it also means you often should not edit your HTML elements directly through native browser APIs (like [`Document.getElementById`](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById)) when using frameworks, because it results in the VDOM and real DOM going out of sync.
+
+Instead, if you need to access the **underlying DOM nodes** (like when setting focus), you can use [Vue `refs`](https://vuejs.org/guide/essentials/template-refs.html). For custom Vue components, you can also use refs to directly access the internal structure of a child component, however this should be done with caution as it can make code harder to reason about and understand.
+
+To use a `ref` in a component, you add a ref attribute to the element that you want to access, with a string identifier for the value of the attribute. It's important to note that a ref **needs to be unique** (id) within a component. No two elements rendered at the same time should have the same ref.
+
+— source [MDN](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Vue_refs_focus_management#virtual_dom_and_refs)
 
 
 &nbsp;
