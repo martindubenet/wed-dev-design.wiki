@@ -247,6 +247,23 @@ export default new Vuetify({
 * [How to Share Variables Between Javascript and Sass](https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass)
 * [Share SCSS Variables with Javascript](https://til.hashrocket.com/posts/sxbrscjuqu-share-scss-variables-with-javascript)
 
+
+### Override Vuetify's Default CSS Values
+
+If you want your UI controls  (links, switchs, sliders and form elements as `button`, `input`, `select`, `textarea`, `fieldset`, `legend`) and _disabled_ to match you need to control the text `color`, `border-color` and `background-color` CSS values that are applied on **ALL** Vuetify components « _as a all_ ». In Vuetify v.2.6 this is manage by `src/styles/styles.scss` that loads `src/styles/tools/*` and `src/styles/settings/*`.
+
+#### Material Theme Driven Colors
+
+Any color that is trigged by [**_Dark_** or **_Light_** Modes](https://m2.material.io/design/color/dark-theme.html) refers to [Google's _Material Design_ theming](https://m2.material.io/design/material-theming/implementing-your-theme.html).
+
+| Sass variable | npm package file
+| :--- | :---
+| `$material-dark:()` | [~/node_mobules/vuetify/src/styles/settings/_dark.scss](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/styles/settings/_dark.scss)
+| `$material-light:()` | [~/node_mobules/vuetify/src/styles/settings/_light.scss](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/styles/settings/_light.scss)
+
+
+
+
 &nbsp;
 
 &nbsp;
