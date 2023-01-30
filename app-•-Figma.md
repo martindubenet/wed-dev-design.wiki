@@ -19,6 +19,29 @@
 | Zoom out to view all frames |-| <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | `Main menu`➥`View`➥`Zoom to fit`
 | Zoom in to the active element |-| <kbd>ꜛSHIFT</kbd>+<kbd>2</kbd> | `Main menu`➥`View`➥`Zoom to selection`
 
+&nbsp;
+
+## Plugins
+
+1. [Anima](https://www.figma.com/community/plugin/857346721138427857), by Anima, to export from Figma to HTML for React or Vue code.
+1. [Material Symbols](https://www.figma.com/community/plugin/1088610476491668236), by Google Fonts.
+1. [Material Design Icons](https://www.figma.com/community/plugin/740272380439725040), by [icons8](https://icons8.com/).
+1. [Material Theme Builder](https://www.figma.com/community/plugin/1034969338659738588), by Material Design, built to assist in exploring the possibilities of dynamic color, harmonizing brand colors, and providing a type scale
+   1. [Material Theme Switcher](https://www.figma.com/community/plugin/1197529767444553259), by ThingOS, helps you to switch seamlessly between _Light_ and _Dark_ mode themes of your design library.
+1. [Streamline Icons, Illustrations, Elements, Emoji](https://www.figma.com/community/plugin/852192486284901337), by Streamline.
+
+## Widget
+
+1. [Table](https://www.figma.com/community/widget/1027585818512741999), by Gavin McFarland, to generate data-grid tables in your mockup.
+
+## Templates
+
+1. [Android App Icons](https://www.figma.com/community/file/1131374111452281708), by Material Design, easily create all the system assets needed for your Android app, including the new adaptive color icons.
+1. [Material 3 Design Kit](https://www.figma.com/community/file/1035203688168086460), by Material Design, provides a comprehensive introduction to the Material 3 Design system, with styles and components to help you get started.
+
+
+&nbsp;
+
 ## Tutorials
 
 * [**DesignCourse**](https://www.youtube.com/c/DesignCourse)
