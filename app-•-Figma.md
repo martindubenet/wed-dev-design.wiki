@@ -23,7 +23,7 @@
 
 ## Plugins
 
-1. [Anima](https://www.figma.com/community/plugin/857346721138427857), by Anima, to export from Figma to HTML for React or Vue code.
+1. [Anima](https://www.figma.com/community/plugin/857346721138427857), is to export from Figma to HTML for React or Vue code.
 1. [Material Symbols](https://www.figma.com/community/plugin/1088610476491668236), by Google Fonts.
 1. [Material Design Icons](https://www.figma.com/community/plugin/740272380439725040), by [icons8](https://icons8.com/).
 1. [Material Theme Builder](https://www.figma.com/community/plugin/1034969338659738588), by Material Design, built to assist in exploring the possibilities of dynamic color, harmonizing brand colors, and providing a type scale
