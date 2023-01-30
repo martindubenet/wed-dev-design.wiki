@@ -24,7 +24,7 @@
 ## Plugins
 
 1. [Anima](https://www.figma.com/community/plugin/857346721138427857), is to export from Figma to HTML for React or [Vue](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-coding) code.
-1. [Material Symbols](https://www.figma.com/community/plugin/1088610476491668236), by Google Fonts.
+1. [Material Symbols](https://www.figma.com/community/plugin/1088610476491668236), by **Google Fonts**.
 1. [Material Design Icons](https://www.figma.com/community/plugin/740272380439725040), by [icons8](https://icons8.com/).
 1. [Material Theme Builder](https://www.figma.com/community/plugin/1034969338659738588), by Material Design, built to assist in exploring the possibilities of dynamic color, harmonizing brand colors, and providing a type scale
    1. [Material Theme Switcher](https://www.figma.com/community/plugin/1197529767444553259), by ThingOS, helps you to switch seamlessly between _Light_ and _Dark_ mode themes of your design library.
