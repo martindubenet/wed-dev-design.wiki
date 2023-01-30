@@ -21,9 +21,12 @@
 
 &nbsp;
 
-## Plugins
+## Extensions for Figma
 
-1. [**Anima**](https://www.figma.com/community/plugin/857346721138427857), is to export from Figma to HTML for React or [Vue](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-coding) code.
+* [**Anima**](https://www.figma.com/community/plugin/857346721138427857), by [AnimaApp.com](https://www.animaapp.com/pricing), is a **paid solution** to export from Figma to HTML for React or [Vue](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-coding) code.
+
+### Free Plugins
+
 1. [**Font Awesome Official Icon Component**](https://www.figma.com/community/file/994237671938398148), by 
 [Font Awesome](https://www.figma.com/@fontawesome) and Jory Raphael, an official FontAwesome 5 + 6 icon component that uses OTF files and ligatures to make adding icons (and swapping styles) simple and easy.
 1. [**Material Symbols**](https://www.figma.com/community/plugin/1088610476491668236), by [Google Fonts](https://www.figma.com/@googlefonts).
@@ -32,11 +35,11 @@
    1. [**Material Theme Switcher**](https://www.figma.com/community/plugin/1197529767444553259), by ThingOS, helps you to switch seamlessly between _Light_ and _Dark_ mode themes of your design library.
 1. [**Streamline Icons, Illustrations, Elements, Emoji**](https://www.figma.com/community/plugin/852192486284901337), by Streamline.
 
-## Widget
+### Free Widgets
 
 1. [**Table**](https://www.figma.com/community/widget/1027585818512741999), by Gavin McFarland, to generate data-grid tables in your mockup.
 
-## Templates
+### Free Templates
 
 1. [**Android App Icons**](https://www.figma.com/community/file/1131374111452281708), by [Material Design](https://www.figma.com/@materialdesign), easily create all the system assets needed for your Android app, including the new adaptive color icons.
 1. [**Material 3 Design Kit**](https://www.figma.com/community/file/1035203688168086460), by [Material Design](https://www.figma.com/@materialdesign), provides a comprehensive introduction to the Material 3 Design system, with styles and components to help you get started.
