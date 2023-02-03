@@ -40,7 +40,7 @@ This is a [deep selector](https://vue-loader.vuejs.org/guide/scoped-css.html#dee
 
 ## @import Vuetify Sass
 
-This is how Vuetify propose in their doc about [_Sass Material Color Pack_](https://vuetifyjs.com/en/styles/colors/#sass-color-pack) to import their Sass files in order to customise some parameters for our solution **_BEFORE_ compiling** it.
+This is how Vuetify propose in their doc about [_Sass Material Color Pack_](https://vuetifyjs.com/en/styles/colors/#sass-color-pack) : Set the Sass variable [`$color-pack`](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/styles/settings/_variables.scss) to `false` so we don't import all Vuetify Material Colors Sass files in order to customise some parameters for our solution **_BEFORE_ compiling** it.
 
 ```scss
 // src/sass/yourFile.scss 
@@ -52,7 +52,7 @@ $color-pack: false;
 @import '~vuetify/src/styles/main.sass';
 ```
 
-### Override Vuetify's Default CSS Values
+### Over-rule Vuetify's Default CSS Values
 
 If you want your UI controls  (links, switchs, sliders and form elements as `button`, `input`, `select`, `textarea`, `fieldset`, `legend`) in their _default_, _disabled_ and _active_ states to match, you need to control the text `color`, `border-color` and `background-color` CSS values that are applied on **ALL** Vuetify components « _as a all_ ». In Vuetify v.2.6 this is manage by `src/styles/styles.scss` that loads `src/styles/tools/*` and `src/styles/settings/*`.
 
@@ -62,6 +62,8 @@ Any color that is trigged by [**_Dark_** or **_Light_** Modes](https://m2.materi
 
 | Sass variable | npm package file
 | :--- | :---
+| `$color-pack` | [~/node_mobules/vuetify/src/styles/settings/_variables.scss](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/styles/settings/_variables.scss)
+| `$grey:()`<br />`$shades:()` | [~/node_mobules/vuetify/src/styles/settings/_colors.scss](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/styles/settings/_colors.scss)
 | `$material-dark:()` | [~/node_mobules/vuetify/src/styles/settings/_dark.scss](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/styles/settings/_dark.scss)
 | `$material-light:()` | [~/node_mobules/vuetify/src/styles/settings/_light.scss](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/styles/settings/_light.scss)
 
