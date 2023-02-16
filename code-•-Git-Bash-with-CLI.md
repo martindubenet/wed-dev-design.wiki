@@ -117,6 +117,19 @@ The above message is **NOT a Git error** message, it’s the editor as git uses 
 1. Type «`:wq`» (for _Write &amp; Quit_)
 1. Then press <kbd>⏎ Return</kbd> key (_Enter_)
 
+### Renamed an existing branch
+
+If you get the following error message when trying to `git pull` a renamed branch.
+> « _Your configuration specifies to merge with the ref '[OBSOLETE_BRANCH_NAME]'<br>from the remote, but no such ref was fetched._ »
+> — reference on [stackoverflow](https://stackoverflow.com/questions/36984371/your-configuration-specifies-to-merge-with-the-branch-name-from-the-remote-bu#answer-48100062)
+
+1. `git checkout {{NEW_BRANCH_NAME}}`
+1. `git branch --unset-upstream`
+1. `git branch --set-upstream-to=origin/{{NEW_BRANCH_NAME}}`
+1. `git pull`
+
+
+
 ### Push your new branch
 
 Do this if the current branch has no upstream branch
