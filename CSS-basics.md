@@ -384,6 +384,19 @@ q {
 }
 ```
 
+### Truncate text
+
+Truncate string of text with hellips (`…`) within the end.
+
+```css
+.truncate-text {
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+```
+
 ### Triangle shapes ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
 * https://css-tricks.com/the-shapes-of-css/
