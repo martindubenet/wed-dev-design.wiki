@@ -6,7 +6,7 @@
 
 Custom properties (sometimes referred to as «_CSS variables_» or «_cascading variables_») are entities defined by CSS authors that contain specific values to be reused throughout a document.
 
-> _Since [**Dart Sass** compiler is the standard](https://sass-lang.com/documentation/breaking-changes/css-vars), interpolation is required for parsing Sass variables as CSS custom properties._
+> _Since [**Dart Sass** compiler is the standard](https://sass-lang.com/documentation/breaking-changes/css-vars), interpolation is required for parsing Sass variables as CSS custom properties.<br>More about [**CSS Colors** here](/martindubenet/wed-dev-design/wiki/css-•-Colors)._
 
 ```scss
 /* First declaring the vars */
@@ -23,8 +23,16 @@ $scssVar: #fefefe;       /* if sass var declared it previous to the `:root` */
 }
 ```
 
-> _More about [**CSS Colors** here](/martindubenet/wed-dev-design/wiki/css-•-Colors)_
 
+To use an existing custom variable as a negative value, multiply it by `-1`
+```css
+:root {
+  --positive-value: 20px;
+}
+.container {
+  margin-inline: calc(-1 * (var(--positive-value)));
+}
+```
 
 
 ## At media queries (_for responsive break points_)
