@@ -384,18 +384,6 @@ q {
 }
 ```
 
-### Truncate text
-
-Truncate string of text with hellips (`…`) within the end.
-
-```css
-.truncate-text {
-    max-width: 100%;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-```
 
 ### Triangle shapes ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
@@ -642,6 +630,20 @@ Contents gets hidden (invisible) but still accessible for [web crawler](https://
   white-space: nowrap;
   border-width: 0;
   border: 0;
+}
+```
+
+
+#### Truncate text
+
+Truncate string of text with hellips (`…`) within the end.
+
+```css
+.truncate-text {
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 ```
 
