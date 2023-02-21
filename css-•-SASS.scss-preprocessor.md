@@ -2,7 +2,7 @@
 
 ### Compiling via Dart Sass
 
-> _**Dart is the new ~~libSass~~**<br>Since 2021 [LibSASS is deprecated](https://sass-lang.com/blog/libsass-is-deprecated) in favor of [Dart Sass](https://sass-lang.com/sass)_.
+> _**Dart is the new ~~libSass~~**<br>Since 2021 [LibSASS is deprecated](https://sass-lang.com/blog/libsass-is-deprecated) in favor of [Dart Sass](https://sass-lang.com/dart-sass)_.
 
 Run [`npm i sass --save-dev`](https://www.npmjs.com/package/sass)
 ```json
