@@ -68,6 +68,11 @@ export default {
 <hr /></details>
 
 
+### Debugging in VS Code
+
+https://v2.vuejs.org/v2/cookbook/debugging-in-vscode.html
+
+
 ### vDOM and refs
 
 Vue, like some other frameworks, uses a _**virtual DOM**_ (VDOM) to manage elements. This means that Vue keeps a representation of all of the nodes in our app in memory. Any updates are first performed on the in-memory nodes, and then all the changes that need to be made to the actual nodes on the page are synced in a batch.
