@@ -143,6 +143,11 @@ If you install _Beautify_ extension (instead of [_Prettier_](#Prettier))
     },
 ```
 
+#### JavaScript Debugger
+
+> https://github.com/microsoft/vscode-js-debug
+
+
 #### [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md)
 
 The following setup, recommanded for WORKSPACE SETTINGS of a Wordpress Theme development, expect the SASS files to be within a dedicated folder (ex: `/css-sources`) located at the same level as the `/css` folder.
