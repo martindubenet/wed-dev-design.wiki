@@ -1,0 +1,6 @@
+To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-) or [Windows](/martindubenet/wed-dev-design/wiki/workstation-%E2%9A%99%EF%B8%8F-Windows) development workstation you will need to first install the **Android Studio** solution.
+
+1. Download [Android Studio](https://developer.android.com/studio),
+1. [Build and run your app](https://developer.android.com/studio/run) within Visual Studio,
+1. [Run apps on the Android Emulator](https://developer.android.com/studio/run/emulator),
+   1. [Create and manage an Android Virtual Device (AVD)](https://developer.android.com/studio/run/managing-avds),
