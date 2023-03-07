@@ -143,10 +143,6 @@ If you install _Beautify_ extension (instead of [_Prettier_](#Prettier))
     },
 ```
 
-#### JavaScript Debugger
-
-> https://github.com/microsoft/vscode-js-debug
-
 
 #### [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md)
 
@@ -237,6 +233,10 @@ If you are in a **PHP project** (this MAMP path is personnal):
 
 ## Extensions for front-end development
 
+> ### JavaScript Debugger
+> This extension in included by default
+> * https://github.com/microsoft/vscode-js-debug
+> ### Others
 > _To install an extension use the shortcut_ **Ctrl**+**Shift**+**P**.
 
 1. [Alphabetical Sorter](https://marketplace.visualstudio.com/items?itemName=ue.alphabetical-sorter)
