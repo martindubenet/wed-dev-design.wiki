@@ -31,6 +31,11 @@ Use «**_Chrome DevTools_**», ounce the Web Inspector window is opened, for
 1. **_Elements_** panel contains accessibility debugging tools.
 
 
+### Simulate mobile devices with _Device Mode_
+
+1. **[Viewport](https://developer.chrome.com/docs/devtools/device-mode/#viewport) :** Test responsiveness of the layout on different viewport dimensions
+1. **[Set device pixel ratio](https://developer.chrome.com/docs/devtools/device-mode/#dpr) :** DPR is the ratio between physical pixels on the hardware screen and logical (CSS) pixels.
+
 ### Inspect @media print
 
 [Force Chrome DevTools Into Print Preview Mode (CSS Print Media Type)](https://developers.google.com/web/tools/chrome-devtools/css/print-preview)
