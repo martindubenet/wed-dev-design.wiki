@@ -6,6 +6,10 @@ To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wi
 1. [Run apps on the Android Emulator](https://developer.android.com/studio/run/emulator),
    1. [Create and manage an Android Virtual Device (AVD)](https://developer.android.com/studio/run/managing-avds),
 
-### Tutorial
+## Set-up Android Studio Emulator on MacOS
 
 *  « _How to TEST YOUR WEBSITE on ANY ANDROID DEVICE on your Mac_ » [step by step images](https://imgur.com/gallery/m1ewlZY) or [video](https://www.youtube.com/embed/EB0ouwctPGY)
+
+## Inspect a website on Google Chrome within the Emulator
+
+Enter this in the browser to Enable Web Inspector on Chrome : `chrome://inspect`
