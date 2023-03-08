@@ -5,3 +5,7 @@ To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wi
 1. [Build and run any proposed app](https://developer.android.com/studio/run) within Visual Studio,
 1. [Run apps on the Android Emulator](https://developer.android.com/studio/run/emulator),
    1. [Create and manage an Android Virtual Device (AVD)](https://developer.android.com/studio/run/managing-avds),
+
+### Tutorial
+
+* [_How to TEST YOUR WEBSITE on ANY ANDROID DEVICE on your Mac_](https://www.youtube.com/embed/EB0ouwctPGY)
