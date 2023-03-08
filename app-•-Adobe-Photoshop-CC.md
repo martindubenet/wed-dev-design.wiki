@@ -132,6 +132,14 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 
 For the **_Fade Smart Sharpen_** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>[F]</kbd>) option to be available you to use it immediately after applying a brush or filter. If you do anything else this option is disabled and appears as grayed out.
 
+### Batch Actions
+
+[_Editing images using the Batch tool_](https://www.ias.edu/itg/content/editing-batch-images-photoshop)
+
+#### Downsize 4K screenshots to 72 DPI
+
+[_How to use the Script tool to resize in batch_](https://expertphotography.com/batch-resize-photoshop/)
+
 ### Warp a sticker on a cylinder shaped bottle [youtube](https://www.youtube.com/watch?v=UOe4WWmujRw)
 
 ![Imgur](https://i.imgur.com/fwBOCfI.png)
