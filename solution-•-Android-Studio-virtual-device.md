@@ -12,7 +12,8 @@ To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wi
 
 ## Inspect a website on Google Chrome within the Emulator
 
-Enter this in the browser to Enable Web Inspector on Chrome : `chrome://inspect`
+1. In your Chrome browser (from your macOS) enter this in the browser : `chrome://inspect/#devices`
+1. 
 
 * [How To Debug Chrome for Android With Android Studio](https://youtu.be/QjUXZTZW2MY)
 * [Debug your layout with Emulator's **Layout Inspector** and **Layout Validation**](https://developer.android.com/studio/debug/layout-inspector)
