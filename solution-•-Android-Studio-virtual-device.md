@@ -8,4 +8,4 @@ To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wi
 
 ### Tutorial
 
-* [_How to TEST YOUR WEBSITE on ANY ANDROID DEVICE on your Mac_](https://www.youtube.com/embed/EB0ouwctPGY)
+*  « _How to TEST YOUR WEBSITE on ANY ANDROID DEVICE on your Mac_ » [step by step images](https://imgur.com/gallery/m1ewlZY) or [video](https://www.youtube.com/embed/EB0ouwctPGY)
