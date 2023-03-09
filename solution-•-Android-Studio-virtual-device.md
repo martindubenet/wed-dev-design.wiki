@@ -1,4 +1,16 @@
-To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-) or [Windows](/martindubenet/wed-dev-design/wiki/workstation-%E2%9A%99%EF%B8%8F-Windows) development workstation you will need to first install the **Android Studio** solution.
+To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-) or [Windows](/martindubenet/wed-dev-design/wiki/workstation-%E2%9A%99%EF%B8%8F-Windows) development workstation you will need to first install and set-up the **Android Studio** solution (_see next section below_) to use it's Android Device Emulator from which you launch Google Chrome for Android.
+
+## How to inspect a website on Google Chrome within the Emulator on your Mac
+
+1. Go back to your macOS's Chrome browser,
+1. In your Chrome browser (from your macOS) enter this in the browser : `chrome://inspect/#devices`,
+1. From that window, click the « _**inspect**_ » blue link under the device you want to inspect.
+
+<a href="https://ibb.co/k52ccB7"><img src="https://i.ibb.co/PFGCCjL/How-to-INSPECT-a-website-from-within-ANDROID-STUDIO-Emulator-on-Mac-OS.png" alt="How to INSPECT a website from within ANDROID STUDIO Emulator on MacOS in 3 steps" border="0"></a>
+
+&nbsp;
+
+## Set-up Android Studio Emulator on macOS
 
 1. Download and install [Android Studio](https://developer.android.com/studio),
    > _During installation preferably install the new project repository on a remote drive since it will more take many gigabytes of storage._
@@ -13,10 +25,7 @@ To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wi
 
 >  « _How to view your website on ANY Android DEVICE on your Mac_ » [video](https://www.youtube.com/embed/EB0ouwctPGY)
 
-## How to inspect a website on Google Chrome within the Emulator
 
-1. In your Chrome browser (from your macOS) enter this in the browser : `chrome://inspect/#devices`
-1. From that window, click the « _**inspect**_ » blue link under the device you want to inspect.
+&nbsp;
 
-* [How To Debug Chrome for Android With Android Studio](https://youtu.be/QjUXZTZW2MY)
-* [Debug your layout with Emulator's **Layout Inspector** and **Layout Validation**](https://developer.android.com/studio/debug/layout-inspector)
+&nbsp;
