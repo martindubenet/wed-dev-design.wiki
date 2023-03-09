@@ -2,12 +2,6 @@ To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wi
 
 1. Download and install [Android Studio](https://developer.android.com/studio),
    > _During installation preferably install the new project repository on a remote drive since it will more take many gigabytes of storage._
-1. [Build and run any proposed app](https://developer.android.com/studio/run) within Visual Studio,
-1. [Run apps on the Android Emulator](https://developer.android.com/studio/run/emulator),
-   1. [Create and manage an Android Virtual Device (AVD)](https://developer.android.com/studio/run/managing-avds),
-
-## Set-up Android Studio Emulator on MacOS
-
 1. Launch VDM (Virtual Device Manager) from the welcome screen<br/>![1st](https://i.ibb.co/LZNDNzd/Android-Studio-setup-step00-launch-VDM-Virtual-Device-Manager-from-the-welcome-screen.jpg)
 1. Choose a device type and size<br/>![2nd](https://i.ibb.co/5r4bdty/Android-Studio-VDM-setup-2nd-step-Choose-a-device-type-and-size.jpg)
 1. Select a system image<br/>![3rd](https://i.ibb.co/8zKDm7H/Android-Studio-VDM-setup-3rd-step-Select-a-system-image.jpg)
