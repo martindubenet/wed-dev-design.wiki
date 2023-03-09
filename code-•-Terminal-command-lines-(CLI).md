@@ -8,7 +8,7 @@
 | `ls -la` | List all files from the repository (including hidden files) sorted by name
 | `ls -d */` | List all (sub)directories within the current path
 | `&&` | « AND » : _Combine two command on one line._ | `pwd && ls -la`
-| `touch` | Creating a new file | `touch NewFile.txt`
+| `touch` | Creating a new file. _This command has its own [subset of commands to edit a file](https://phoenixnap.com/kb/touch-command-in-linux)_ | `touch NewFile.txt`
 | `mkdir`| « Make Directory&#160;»&#160;: _Creating a new folder_. | `mkdir NewFolder`
 | `mv` | « [Move](https://www.macworld.com/article/2080814/master-the-command-line-copying-and-moving-files.html)&#160;» one or multiple files or folders. Allowing to rename at the same time. | `mv ~/Desktop/NewFile.txt /Volumes/USB Drive/AnyFolder`
 | `~/` | Root of the active user | `cd ~/Sites/`
