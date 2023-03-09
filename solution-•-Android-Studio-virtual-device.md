@@ -8,9 +8,16 @@ To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wi
 
 ## Set-up Android Studio Emulator on MacOS
 
-![](https://i.ibb.co/LZNDNzd/Android-Studio-setup-step00-launch-VDM-Virtual-Device-Manager-from-the-welcome-screen.jpg)
+1. Launch VDM (Virtual Device Manager) from the welcome screen<br/>![1st](https://i.ibb.co/LZNDNzd/Android-Studio-setup-step00-launch-VDM-Virtual-Device-Manager-from-the-welcome-screen.jpg)
+1. Choose a device type and size<br/>![2nd](https://i.ibb.co/5r4bdty/Android-Studio-VDM-setup-2nd-step-Choose-a-device-type-and-size.jpg)
+1. Select a system image<br/>![3rd](https://i.ibb.co/8zKDm7H/Android-Studio-VDM-setup-3rd-step-Select-a-system-image.jpg)
+1. Download the image<br/>![4th](https://i.ibb.co/pr3TJZc/Android-Studio-VDM-setup-4th-step-Download-the-image.jpg)
+1. Set AVD default orientation<br/>![5th](https://i.ibb.co/7V3k0Rv/Android-Studio-VDM-setup-5th-step-Set-AVD-default-orientation.jpg)
+1. Run AVD<br/>![6th](https://i.ibb.co/vDPXv8V/Android-Studio-VDM-setup-6th-step-Run-AVD.jpg)
+1. View AVD in a self contained Emulator window<br/>![7th](https://i.ibb.co/gShxwf5/Android-Studio-VDM-setup-7th-step-View-AVD-as-a-window.jpg)
+1. View AVD fullsize within the Emulator window<br/>![8th](https://i.ibb.co/NCRcvRG/Android-Studio-VDM-setup-8th-step-View-AVD-fullsize.jpg)
 
-*  « _How to TEST YOUR WEBSITE on ANY ANDROID DEVICE on your Mac_ » [step by step images](https://imgur.com/gallery/m1ewlZY) or [video](https://www.youtube.com/embed/EB0ouwctPGY)
+*  « _How to TEST YOUR WEBSITE on ANY ANDROID DEVICE on your Mac_ » [video](https://www.youtube.com/embed/EB0ouwctPGY)
 
 ## Inspect a website on Google Chrome within the Emulator
 
