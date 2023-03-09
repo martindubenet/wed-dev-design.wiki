@@ -48,3 +48,10 @@ Move to my MAMP document root repository on my remote disk
 ```
 cd /Volumes/usbT7r/Projects/www/
 ```
+
+### [Terminal text editors on macOS](https://support.apple.com/en-ca/guide/terminal/apdb02f1133-25af-4c65-8976-159609f99817/mac)
+
+1. **Nano**, now replaced by **Pico**, a simple command-line editor. It’s a good introduction to using a command-line editor because it includes easy-to-follow on-screen help.<br/>Paste this line in your browser to launch `pico` (or `nino` on older version) in your Terminal app:
+   * [`x-man-page://nano`](x-man-page://nano)
+1. **Vim** is a vi-compatible text editor. It has many powerful enhancements for moving around, searching, and editing documents. Basic editing is simple to learn, and there’s additional functionality to explore. You can access most of the functionality by using keystroke combinations that trigger certain behavior. vim, or the editor it’s modeled after, vi, is found in most UNIX-based operating systems.<br/>Paste this line in your browser to launch `vim` in your Terminal app:
+   * [`x-man-page://vim`](x-man-page://vim)
