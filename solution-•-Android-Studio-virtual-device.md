@@ -6,7 +6,7 @@ To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wi
 1. In your Chrome browser (from your macOS) enter this in the browser : `chrome://inspect/#devices`,
 1. From that window, click the « _**inspect**_ » blue link under the device you want to inspect.
 
-<a href="https://ibb.co/k52ccB7"><img src="https://i.ibb.co/PFGCCjL/How-to-INSPECT-a-website-from-within-ANDROID-STUDIO-Emulator-on-Mac-OS.png" alt="How to INSPECT a website from within ANDROID STUDIO Emulator on MacOS in 3 steps" border="0"></a>
+<a href="https://ibb.co/k52ccB7"><img src="https://i.ibb.co/ySjFMN5/How-to-INSPECT-a-website-from-within-ANDROID-STUDIO-Emulator-to-Mac-OS-Chrome-browser-inspecter.jpg" alt="How to INSPECT a website from within ANDROID STUDIO Emulator on MacOS in 3 steps" border="0"></a>
 
 &nbsp;
 
