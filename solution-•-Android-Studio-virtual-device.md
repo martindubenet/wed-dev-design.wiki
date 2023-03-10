@@ -22,7 +22,7 @@ To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wi
 1. Run AVD<br/>![6th](https://i.ibb.co/vDPXv8V/Android-Studio-VDM-setup-6th-step-Run-AVD.jpg)
 1. View AVD in a self contained Emulator window<br/>![7th](https://i.ibb.co/gShxwf5/Android-Studio-VDM-setup-7th-step-View-AVD-as-a-window.jpg)
 1. View AVD fullsize within the Emulator window<br/>![8th](https://i.ibb.co/NCRcvRG/Android-Studio-VDM-setup-8th-step-View-AVD-fullsize.jpg)
-1. ![Google Chrome for Android (CHA) browser from within AndroidStudio AVD Emulator](https://i.ibb.co/DDp1NfV/Google-Chrome-for-Android-CHA-from-within-Android-Studio-AVD-Emulator.png)
+1. Google Chrome for Android (CHA) browser from within AndroidStudio AVD Emulator<br/>![9th](https://i.ibb.co/DDp1NfV/Google-Chrome-for-Android-CHA-from-within-Android-Studio-AVD-Emulator.png)
 
 >  « _How to view your website on ANY Android DEVICE on your Mac_ » [video](https://www.youtube.com/embed/EB0ouwctPGY)
 
