@@ -8,6 +8,11 @@ To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wi
 
 <img src="https://i.ibb.co/233qYd8/How-to-INSPECT-a-website-on-Chrome-For-Android-from-within-ANDROID-STUDIO-Emulator-on-Mac-OS.png" alt="How to INSPECT a website on Chrome For Android from within ANDROID STUDIO Emulator on MacOS" border="0">
 
+### Know issue
+
+1. Use `@input` instead of ~`@keyup`~ or ~`@keydown`~:
+   > _This event is a limitation for Chrome-For-Android since this [browser does NOT support `@keyup` or `@keydown`](https://bugs.chromium.org/p/chromium/issues/detail?id=118639)._
+
 &nbsp;
 
 ![Google Chrome for Android](https://i.ibb.co/NyzQX3h/Google-Chrome-for-Android.png)
