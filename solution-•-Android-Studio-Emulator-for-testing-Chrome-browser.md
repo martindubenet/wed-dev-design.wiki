@@ -6,12 +6,12 @@ To emulate an Android device on your [macOS](/martindubenet/wed-dev-design/wi
 1. In your Chrome browser (from your macOS) enter this in the browser : `chrome://inspect/#devices`,
 1. From that window, click the « _**inspect**_ » blue link under the device you want to inspect.
 
-<img src="https://i.ibb.co/233qYd8/How-to-INSPECT-a-website-on-Chrome-For-Android-from-within-ANDROID-STUDIO-Emulator-on-Mac-OS.png" alt="How to INSPECT a website on Chrome For Android from within ANDROID STUDIO Emulator on MacOS" border="0">
+![How to INSPECT a website on Chrome For Android from within ANDROID STUDIO Emulator on MacOS](https://i.ibb.co/233qYd8/How-to-INSPECT-a-website-on-Chrome-For-Android-from-within-ANDROID-STUDIO-Emulator-on-Mac-OS.png)
 
 ### Know issue
 
-1. Use `@input` instead of ~`@keyup`~ or ~`@keydown`~:
-   > _This event is a limitation for Chrome-For-Android since this [browser does NOT support `@keyup` or `@keydown`](https://bugs.chromium.org/p/chromium/issues/detail?id=118639)._
+1. Use `@input` instead of ~`@keyup`~ or ~`@keydown`~ : _This event is a limitation for Chrome-For-Android since this [browser does NOT support `@keyup` or `@keydown`](https://bugs.chromium.org/p/chromium/issues/detail?id=118639)._
+1. Use `event.key` instead of ~`event.code`~ : _The `code` event is **always** empty on Chrome For Android browser._
 
 &nbsp;
 
