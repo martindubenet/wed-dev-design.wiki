@@ -266,6 +266,70 @@ Slots are perfect container of repetitive HTML elements that you distribute in d
 * Watch the [video tutorial about `slot`](https://vueschool.io/lessons/vue-3-component-slots)
 * [Using Vue.js slots to pass HTML content to components](https://blog.logrocket.com/using-vue-js-slots-pass-html-content-components/)
 
+### Conditional slots
+
+Use a conditional statement that if `true` will dynamically load CSS classes on the parent container as well as the slot itself:
+
+#### `ChildComponentFile.vue` : _Where the slot is declared_
+```html
+<template>
+  <section v-if="setDisplayOptionalSection()" :class="optionalSectionClass" class="child-slot-container">
+    <slot name="optional-child-container"></slot>
+  </section>
+</template>
+<script>
+export default {
+  name: "ChildComponentName",
+  props: {
+    displayOptionalSection: {
+      type: Boolean,
+      default: () => false,
+    },
+    optionalSectionClass: {
+      type: String,
+      default: () => "",
+    },
+  },
+  methods: {
+    setDisplayOptionalSection() {
+      return this.displayOptionalSection;
+    },
+  },
+};
+</script>
+```
+#### `ParentComponentFile.vue` : _Where the slot is used_
+```html
+<template>
+  <article>
+    <h1>Page Example</h1>
+
+    <child-component-file
+      :display-optional-section="true"
+      optional-section-class="d-flex align-center"
+    >
+      <template v-slot:optional-child-container>
+        …
+      </template>
+    </child-component-file>
+  </article>
+</template>
+<script>
+import ChildComponentFile from "@/components/ChildComponentFile";
+export default {
+  name: "ParentComponentFile",
+};
+</script>
+<style lang="scss" scoped>
+// this class is hard coded in ChildComponentFile.vue
+::v-deep .child-slot-container {
+  width: 50%;
+}
+</style>
+```
+
+
+
 #### Fragment tags : `<fragment>`
 
 Fragments are basically a root-less components, invisible wrapper tags that do not affect the node structure of the DOM, thereby achieving accessibility. They come useful in many situations where you don't want to pollute the DOM with an other useless `<div>` container, or you want to return many elements at once.
