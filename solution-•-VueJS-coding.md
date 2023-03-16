@@ -474,8 +474,6 @@ Use a conditional statement that if `true` will dynamically load CSS classes on 
 > ```html
 > <template>
 >   <article>
->     <h1>Page Example</h1>
-> 
 >     <child-component-file
 >       :display-optional-section="true"
 >       optional-section-class="d-flex align-center"
@@ -488,15 +486,18 @@ Use a conditional statement that if `true` will dynamically load CSS classes on 
 > </template>
 > <script>
 > import ChildComponentFile from "@/components/ChildComponentFile";
+>
 > export default {
 >   name: "ParentComponentFile",
 > };
 > </script>
 > <style lang="scss" scoped>
+>
 > // this class is hard coded in ChildComponentFile.vue
 > ::v-deep .child-slot-container {
 >   width: 50%;
 > }
+>
 > </style>
 > ```
 
