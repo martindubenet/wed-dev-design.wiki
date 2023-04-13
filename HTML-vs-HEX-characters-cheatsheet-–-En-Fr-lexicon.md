@@ -326,6 +326,7 @@ The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at th
 | ÷ | `&divide;` | 00f7 | Obelus, Literal division sign | Obélus, Symbole litéraire de division | [fa](https://fontawesome.com/icons?d=gallery&q=Divide) |
 | √ | `&radic;` | 221A | Square root | Racine carrée | [fa](https://fontawesome.com/icons?d=gallery&q=Square-root) |
 | = | `&equals;` | 003d | Equal | Égal | [fa](https://fontawesome.com/icons?d=gallery&q=Equals) |
+| ≠ | `&ne;` | 2260 | Not equal to | Non égal à | |
 | ≅ | `&cong;` | 2245 | Approximately equal to | Aproximativement égale à | |
 | ~ | `&tilde;` | 007e | Tilde dash | | |
 | ⁄ | `&#8725;` | 2215 | Division slash | Barre oblique de division | |
