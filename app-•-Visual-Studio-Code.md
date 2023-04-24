@@ -86,7 +86,7 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
     "editor.codeLens": false,
     "editor.fontSize": 16,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "SimonSiefke.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.insertSpaces": false, // false =tabs, true =spaces
     "editor.parameterHints.enabled": true,
     "editor.quickSuggestions": true,
