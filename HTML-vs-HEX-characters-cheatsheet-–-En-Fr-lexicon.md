@@ -9,7 +9,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 # LEXICON
 
-[🔗](https://tinyurl.com/hex-characters-lexicon) &#91; [Device](#device) &#93;&#91; [Computer keyboard keys](#computer-keyboard-keys) &#93;&#91; [Ui](#ui) &#93;&#91; [Ui Rating](#ui-rating) &#93;&#91; [Ui Medias](#ui-medias) &#93;&#91; [Punctuation](#punctuation) &#93;&#91; [Units](#units) &#93;&#91; [Coding utilities](#Coding-utilities) &#93;&#91; [Validation states &amp; form actions](#validation-states--form-actions) &#93;&#91; [Arrows](#arrows) &#93;&#91; [Mathematical characters](#mathematical-characters) &#93;&#91; [Latin characters with accent](#latin-characters-with-accent) &#93;&#91; [_More_](https://unicode-table.com/en/) &#93;
+[🔗](https://tinyurl.com/hex-characters-lexicon) &#91; [Device](#device) &#93;&#91; [Computer keyboard keys](#computer-keyboard-keys) &#93;&#91; [Ui](#ui) &#93;&#91; [Ui Rating](#ui-rating) &#93;&#91; [Ui Medias](#ui-medias) &#93;&#91; [Punctuation](#punctuation) &#93;&#91; [Units](#units) &#93;&#91; [Coding utilities](#Coding-utilities) &#93;&#91; [Validation states &amp; form actions](#validation-states--form-actions) &#93;&#91; [Arrows](#arrows) &#93;&#91; [Mathematical characters](#mathematical-characters) &#93;&#91; [Latin characters with accent](#latin-characters-with-accent) &#93;&#91; [_+Unicode˃_](https://old.unicode-table.com/en/) &#93;
 
 ## Device
 
@@ -247,6 +247,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | [fa](https://fontawesome.com/icons?d=gallery&q=Redo&c=arrows) |
 | ➥ | `&#10149;` | 27a5 | Heavy black curved down right arrow. Sub list | Grosse flèche grasse arrondie pointant en bas à droite. Sous liste ||
 | ➦ | `&#10150;` | 27a6 | Heavy black curved up right arrow | Grosse flèche grasse arrondie pointant en haut à droite ||
+| ˃ | `&#707;` | 02C3 | Redirecting to an external link / _Modifier Letter Right Arrowhead_ | Redirection vers un lien texterne ||
 | ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur ||
 | ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur ||
 | ↥ | `&#8613;` | 21a5 | Arrow from Bottom bar to Top | Flèche de la bar du bas vers le haut ||
@@ -324,7 +325,7 @@ Lettres accentuées couramment utilisées en français
 
 ### Find more unicode characters
 
-1. https://unicode-table.com/en/
+1. https://old.unicode-table.com/en/
 1. Wikipedia's [Box drawing characters](https://en.wikipedia.org/wiki/Box-drawing_character).
 1. Wikipedia's [List of XML and HTML character entity references](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references).
 1. [**fileformat.info** ➥ Search Unicode](https://www.fileformat.info/info/unicode/char/search.htm) or this [list of symbols](https://www.fileformat.info/info/unicode/category/So/list.htm).
