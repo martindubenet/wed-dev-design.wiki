@@ -29,7 +29,6 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | [◳](https://www.fileformat.info/info/unicode/char/25f3/index.htm) | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, `target="_blank"` | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons?d=gallery&q=external&s=solid)
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid)
 | 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular)
-| 🎧 | `&#127911;` | 1f3a7 | Headphone | Écouteurs, Casque d'écoute | [fa](https://fontawesome.com/icons/headphones?style=solid)
 |  | `&#63743;` | f8ff | Apple or **macOS** logo | Logo du système d’exploitation de Apple | [fa](https://fontawesome.com/v5.15/icons/apple?style=brands)
 | ❖ | `&#63743;` | 1fa9f | Crossed diamond / _An icon that kind of looking like the **Windows OS** brand from Microsoft_ | Losange croisé / _Un icône qui rappel légèrement le logo du système d’exploitation de Microsoft_ | [fa](https://fontawesome.com/v5.15/icons/windows?style=brands)
 | 🐧 | `&#128039;` | 1F427 | Penguin / _An Emoji that kind of reminds us the **Linux** open sourced Operating System_ | Pingouin / _Un Emoji qui rappel légèrement le logo du système d’exploitation de Microsoft_ | [fa](https://fontawesome.com/v5.15/icons/linux?style=brands)
@@ -128,6 +127,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ♫ | `&#9835;` | 266b | Music note | Note de musique | [fa](https://fontawesome.com/icons/music?style=regular) |
 | 🎵 | `&#127925;` | 1f3b5 | Music note | Note de musique | [fa](https://fontawesome.com/icons/music?style=regular) |
 | 🔈 | `&#128264;` | 1f508 | Speaker, Volume off, Sound | Haut-parleur, Volume éteint, Son | [fa](https://fontawesome.com/icons/volume-off?style=solid) |
+| 🎧 | `&#127911;` | 1f3a7 | Headphone | Écouteurs, Casque d'écoute | [fa](https://fontawesome.com/icons/headphones?style=solid)
 
 
 ## Punctuations
