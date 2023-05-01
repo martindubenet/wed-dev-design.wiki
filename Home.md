@@ -4,7 +4,7 @@
 
 &nbsp;
 
-Common quote characters ➥ <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kbd title="Latin « apostrophe » character">’</kbd> &nbsp;<span title="&amp;mdash;">—</span>&nbsp; <kbd title="Mathematical double quotes for coding">"…"</kbd> _vs_ <kbd title="English double quotes">“…”</kbd> _vs_ <kbd title="French double quotes">« … »</kbd> or <kbd title="External link">⌝</kbd>.&nbsp; View my complete «&nbsp;[Encoded Characters Cheatsheet](/martindubenet/wed-dev/wiki/Characters-code-cheatsheet-—-En-Fr-Lexicon)&nbsp;» for more.
+Common quote characters ➥ <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kbd title="Latin « apostrophe » character">’</kbd> &nbsp;<span title="&amp;mdash;">—</span>&nbsp; <kbd title="Mathematical double quotes for coding">"…"</kbd> _vs_ <kbd title="English double quotes">“…”</kbd> _vs_ <kbd title="French double quotes">« … »</kbd> or <kbd title="External link">⌝</kbd>.&nbsp; View more on my complete «&nbsp;[Encoded Characters Cheatsheet](/martindubenet/wed-dev/wiki/Characters-code-cheatsheet-—-En-Fr-Lexicon)&nbsp;» or get [_Lorem ipsum_ strings](/martindubenet/contents/wiki/LOREM-IPSUM-%E2%80%A2-Byte-counted-strings).
 
 ## Lexicon
 &#91;&nbsp; _Design wording_  &nbsp;&#93;&#91;&nbsp; [Front-end development](#front-end-development-lexicon)  &nbsp;&#93;&#91;&nbsp; [Roles wording](#roles-wording)  &nbsp;&#93;&#91;&nbsp; [Agile](#agile) &nbsp;&#93;
