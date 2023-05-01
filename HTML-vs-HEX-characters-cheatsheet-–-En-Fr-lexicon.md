@@ -165,10 +165,6 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | — | `&mdash;` | 2014 | EM Dash (large hyphen) | Trait d’union large | [fa](https://fontawesome.com/icons?d=gallery&q=Minus) |
 | ⯁ | `&#11201;` | 2bc1 | Diamond, Lozenge, Rotated square, ~_macOS_~ | Losange, Carré retournée à 45° | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
 | ◊ | `&loz;`| 25ca | Diamond, Lozenge | Losange | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
-| ♦ | `&diams;` | 2662 | Black Diamond Suit | Carreaux _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
-| ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Heart&c=shapes) |
-| ♠ | `&spades;` | 2664 | Black Spade Suit | Piques _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Spade&c=shapes) |
-| ♣ | `&clubs;` | 2667 | Black Club Suit | Trèfles (jeux de cartes) |[fa](https://fontawesome.com/icons?d=gallery&q=Club&c=shapes) |
 | © | `&copy;` | 00a9 | Copyrights | Droits | [fa](https://fontawesome.com/icons?d=gallery&q=Copy&c=business) |
 | ® | `&reg;` | | Registered | _Enregistré_ | [fa](https://fontawesome.com/icons?d=gallery&q=Registered&c=business) |
 
@@ -300,11 +296,15 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ² | `&sup2;` | 00b2 | | Exposant 2 | |
 | ³ | `&sup3;` | 00b3 | | Exposant 3 | |
 
-## Engeniring characters
+## Random characters or icons
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| ℄ | `&#8452;` | 2104 | Center line, the central axis of a shape in technical drawings. | Le centre médiant d'une forme dessinées dans les plans techniques. | |
+| ℄ | `&#8452;` | 2104 | Center line, the central axis of a shape in technical engineering drawings. | Le centre médiant d’une forme dessinées dans les plans techniques et dessins d’ingénierie. | |
+| ♦ | `&diams;` | 2662 | Black Diamond Suit | Carreaux _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
+| ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Heart&c=shapes) |
+| ♠ | `&spades;` | 2664 | Black Spade Suit | Piques _(jeux de cartes)_ | [fa](https://fontawesome.com/icons?d=gallery&q=Spade&c=shapes) |
+| ♣ | `&clubs;` | 2667 | Black Club Suit | Trèfles (jeux de cartes) |[fa](https://fontawesome.com/icons?d=gallery&q=Club&c=shapes) |
 
 
 
