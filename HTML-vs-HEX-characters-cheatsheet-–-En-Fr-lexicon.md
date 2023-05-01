@@ -1,51 +1,8 @@
-> **EN:** Bilingual lexicon of commonly used encoded characters, including the accents and punctuations of the Latin alphabet of French.<br/>
+Bilingual lexicon of commonly used encoded characters, including the accents and punctuations of the Latin alphabet of French.
+
 > **FR:** _Lexique bilingue des caractères encodée communément utilisés, incluant les accents et ponctuations de l’alphabet latin du français._
 
-## Curly apostrophe «`’`» VS strait «`'`» single quote character
 
-The curly apostrophe typography **IS** the proper character used in written languages. If you open a book printed with a serif font type you usually see curved apostrophe not strait ones.
-
-The practice is time consuming but writers, editor and programmers are encourage to **use the (_real_) curly apostrophe** in human reading text content instead of the strait single quote from your computer keyboard device.
-
-By doing so you get two benefits at once when you make the effort of copy and pasting the real curved apostrophe quotation mark in your document:
-1. **SEO**: Curly apostrophe character will NOT be replaced by unreadable chains of alphanumeric characters when
-1. **Code**: Curly apostrophe does NOT break a script when used within a string of JavaScript, PHP or any other programming language. So programmers, no need to pollute your code with all those not human readable escaping backslash in your strings.
-
-
-&nbsp;
-
-## Tips and Tricks
-
-### Common sets of characters
-
-* Single cote (_apostrophe français_): `’`
-* EM dash (_trait d’union large_): `—`
-* Navigating throughout menus : `‥/➥`
-* Illustrating repositories : `📁↳📂↴📄`
-
-##### Common coding brackets as HTML characters
-
-| ( ) | < > | { } | [ ] | `<`div class`=`""`> <`/div`>` |
-| :---: | :---: | :---: | :---: | :---: |
-| `&lpar; &rpar;` | `&lt; &gt;` | `&lbrace; &rbrace;` | `&lbrack; &rbrack;` | `&lt;div class&equals;""&gt; &lt;/div&gt;` |
-
-##### Quotation marks (_différents guillemets_)
-
-| WYSIWYG string | Coding quotes | English quotes | French quotes |
-| :---: | :---: | :---: | :---: |
-|  `<q>&hellip;</q>` | `'…'` `"…"`<br>`&#39; … &#39;` `&quot; … &quot;` | “…” | « … » |
-
-Read more regarding [styling `<q>` quotation marks for multi-languages websites](http://www.martindube.net/web-user-interface/styling-quote-from-quotation-marks-to-guillemets-comillas/) on my blog.
-
-### How to use HEX characters within CSS
-
-Simple use the CSS `content` property and precede the HEX character string by a backslash.
-
-The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at the end of a paragraph:
-
-1. DOM: `<p class="example">`_Lorem ipsum_`</p>`
-2. CSS: `.example:after { content: "\2026"; }`
-3. « _Lorem ipsum…_ »
 
 
 &nbsp;
@@ -397,6 +354,54 @@ These are the more stable options available sorted by popularity:
 
 &nbsp;
 
-# Markdown editing
+&nbsp;
+
+## Curly apostrophe «`’`» VS strait «`'`» single quote character
+
+The curly apostrophe typography **IS** the proper character used in written languages. If you open a book printed with a serif font type you usually see curved apostrophe not strait ones.
+
+The practice is time consuming but writers, editor and programmers are encourage to **use the (_real_) curly apostrophe** in human reading text content instead of the strait single quote from your computer keyboard device.
+
+By doing so you get two benefits at once when you make the effort of copy and pasting the real curved apostrophe quotation mark in your document:
+1. **SEO**: Curly apostrophe character will NOT be replaced by unreadable chains of alphanumeric characters when
+1. **Code**: Curly apostrophe does NOT break a script when used within a string of JavaScript, PHP or any other programming language. So programmers, no need to pollute your code with all those not human readable escaping backslash in your strings.
+
+
+&nbsp;
+
+## Tips and Tricks
+
+### Common sets of characters
+
+* Single cote (_apostrophe français_): `’`
+* EM dash (_trait d’union large_): `—`
+* Navigating throughout menus : `‥/➥`
+* Illustrating repositories : `📁↳📂↴📄`
+
+##### Common coding brackets as HTML characters
+
+| ( ) | < > | { } | [ ] | `<`div class`=`""`> <`/div`>` |
+| :---: | :---: | :---: | :---: | :---: |
+| `&lpar; &rpar;` | `&lt; &gt;` | `&lbrace; &rbrace;` | `&lbrack; &rbrack;` | `&lt;div class&equals;""&gt; &lt;/div&gt;` |
+
+##### Quotation marks (_différents guillemets_)
+
+| WYSIWYG string | Coding quotes | English quotes | French quotes |
+| :---: | :---: | :---: | :---: |
+|  `<q>&hellip;</q>` | `'…'` `"…"`<br>`&#39; … &#39;` `&quot; … &quot;` | “…” | « … » |
+
+Read more regarding [styling `<q>` quotation marks for multi-languages websites](http://www.martindube.net/web-user-interface/styling-quote-from-quotation-marks-to-guillemets-comillas/) on my blog.
+
+### How to use HEX characters within CSS
+
+Simple use the CSS `content` property and precede the HEX character string by a backslash.
+
+The following example will add the <kbd>ellipse</kbd> (_3 dots_) character at the end of a paragraph:
+
+1. DOM: `<p class="example">`_Lorem ipsum_`</p>`
+2. CSS: `.example:after { content: "\2026"; }`
+3. « _Lorem ipsum…_ »
+
+### Markdown editing
 
 * _How to render [HTML table in Markdown](https://help.github.com/articles/organizing-information-with-tables/)_
