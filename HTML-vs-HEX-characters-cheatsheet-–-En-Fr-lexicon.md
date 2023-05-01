@@ -1,5 +1,5 @@
-* **EN:** Lexicon of HTML characters, including some latin characters commonly used in French.
-* **FR:** _Lexique des caractères HTML incluant les caractères latins communément utilisés en français._
+> **EN:** Bilingual lexicon of commonly used encoded characters, including the accents and punctuations of the Latin alphabet of French.<br/>
+> **FR:** _Lexique bilingue des caractères encodée communément utilisés, incluant les accents et ponctuations de l’alphabet latin du français._
 
 ## Curly apostrophe «`’`» VS strait «`'`» single quote character
 
