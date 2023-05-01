@@ -9,7 +9,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 # LEXICON
 
-[🔗](https://tinyurl.com/hex-characters-lexicon) &#91; [Device](#device) &#93;&#91; [Computer keyboard keys](#computer-keyboard-keys) &#93;&#91; [Ui](#ui) &#93;&#91; [Ui Rating](#ui-rating) &#93;&#91; [Ui Medias](#ui-medias) &#93;&#91; [Punctuation](#punctuation) &#93;&#91; [Units](#units) &#93;&#91; [Coding utilities](#Coding-utilities) &#93;&#91; [Validation states &amp; form actions](#validation-states--form-actions) [Arrows](#arrows) &#93;&#91; [Mathematical characters](#mathematical-characters) &#93;&#91; [Latin characters with accent](#latin-characters-with-accent) &#93;
+[🔗](https://tinyurl.com/hex-characters-lexicon) &#91; [Device](#device) &#93;&#91; [Computer keyboard keys](#computer-keyboard-keys) &#93;&#91; [Ui](#ui) &#93;&#91; [Ui Rating](#ui-rating) &#93;&#91; [Ui Medias](#ui-medias) &#93;&#91; [Punctuation](#punctuation) &#93;&#91; [Units](#units) &#93;&#91; [Coding utilities](#Coding-utilities) &#93;&#91; [Validation states &amp; form actions](#validation-states--form-actions) &#93;&#91; [Arrows](#arrows) &#93;&#91; [Mathematical characters](#mathematical-characters) &#93;&#91; [Latin characters with accent](#latin-characters-with-accent) &#93;&#91; [_More_](https://unicode-table.com/en/) &#93;
 
 ## Device
 
@@ -322,7 +322,7 @@ Lettres accentuées couramment utilisées en français
 | C |||| `&#199;` = Ç<br>`&#231;` = ç
 | other | `&œ;` = œ
 
-## Find more unicode characters
+### Find more unicode characters
 
 1. https://unicode-table.com/en/
 1. Wikipedia's [Box drawing characters](https://en.wikipedia.org/wiki/Box-drawing_character).
@@ -334,20 +334,6 @@ Lettres accentuées couramment utilisées en français
 1. https://glyphsearch.com/
 1. https://en.wikipedia.org/wiki/List_of_Unicode_characters
 
-# What is a Glyphicons!?
-
-Characters used as icons. There are a lot of icon libraries out there that allow the integrations of graphic icons using CSS's `@font-face` property. 
-
-> **Bootstrap** used to embed Glyphicons (in version 3) but since more mature libraries are now available, starting from version 4, they removed any dependencies to icons so we don't load unused libraries. In the mean time Font Awesome version 5 came out in 2017 with the [option of extending it's SASS variables](https://fontawesome.com/how-to-use/on-the-web/using-with/sass) within Bootstrap 4. There for becoming _de facto_ my preferred icon library when starting a new Bootstrap project.
-
-## Glyphicon libraries
-
-These are the more stable options available sorted by popularity:
-
-1. [Bootstrap icons](https://icons.getbootstrap.com/#icons)
-1. [Font Awesome](http://fontawesome.io/icons/)
-1. [Google Material Icons](https://material.io/icons/)
-1. [Glyphicons](http://glyphicons.com/)
 
 
 &nbsp;
@@ -365,6 +351,25 @@ The practice is time consuming but writers, editor and programmers are encourage
 By doing so you get two benefits at once when you make the effort of copy and pasting the real curved apostrophe quotation mark in your document:
 1. **SEO**: Curly apostrophe character will NOT be replaced by unreadable chains of alphanumeric characters when
 1. **Code**: Curly apostrophe does NOT break a script when used within a string of JavaScript, PHP or any other programming language. So programmers, no need to pollute your code with all those not human readable escaping backslash in your strings.
+
+
+&nbsp;
+
+
+## What is a Glyphicons!?
+
+Characters used as icons. There are a lot of icon libraries out there that allow the integrations of graphic icons using CSS's `@font-face` property. 
+
+> **Bootstrap** used to embed Glyphicons (in version 3) but since more mature libraries are now available, starting from version 4, they removed any dependencies to icons so we don't load unused libraries. In the mean time Font Awesome version 5 came out in 2017 with the [option of extending it's SASS variables](https://fontawesome.com/how-to-use/on-the-web/using-with/sass) within Bootstrap 4. There for becoming _de facto_ my preferred icon library when starting a new Bootstrap project.
+
+### Glyphicon libraries
+
+These are the more stable options available sorted by popularity:
+
+1. [Bootstrap icons](https://icons.getbootstrap.com/#icons)
+1. [Font Awesome](http://fontawesome.io/icons/)
+1. [Google Material Icons](https://material.io/icons/)
+1. [Glyphicons](http://glyphicons.com/)
 
 
 &nbsp;
