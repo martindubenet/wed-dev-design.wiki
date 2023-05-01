@@ -9,7 +9,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 # LEXICON
 
-[🔗](https://tinyurl.com/hex-characters-lexicon) &#91; [Device](#device) &#93;&#91; [Computer keyboard keys](#computer-keyboard-keys) &#93;&#91; [Ui](#ui) &#93;&#91; [Ui Rating](#ui-rating) &#93;&#91; [Ui Medias](#ui-medias) &#93;&#91; [Punctuation](#punctuation) &#93;&#91; [Units](#units) &#93;&#91; [Coding utilities](#Coding-utilities) &#93;&#91; [Validation states &amp; form actions](#validation-states--form-actions) &#93;&#91; [Arrows](#arrows) &#93;&#91; [Mathematical characters](#mathematical-characters) &#93;&#91; [Latin characters with accent](#latin-characters-with-accent) &#93;<br/>
+[🔗](https://tinyurl.com/hex-characters-lexicon) &#91; [Device](#device) &#93;&#91; [Computer keyboard keys](#computer-keyboard-keys) &#93;&#91; [Ui](#ui) &#93;&#91; [Ui Rating](#ui-rating) &#93;&#91; [Medias](#medias) &#93;&#91; [Punctuation](#punctuation) &#93;&#91; [Units](#units) &#93;&#91; [Coding utilities](#Coding-utilities) &#93;&#91; [Validation states &amp; form actions](#validation-states--form-actions) &#93;&#91; [Arrows](#arrows) &#93;&#91; [Mathematical characters](#mathematical-characters) &#93;&#91; [Latin characters with accent](#latin-characters-with-accent) &#93;<br/>
 
 > _Find more at [unicode-table.com ˃](https://old.unicode-table.com/en/)_
 
@@ -109,7 +109,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 🙂 | `&#128578;` | 1f642 | Smiling face | Visage sourrire, Appréciation positive | [fa](https://fontawesome.com/icons/smile?style=solid) |
 | 🙁 | `&#128577;` | 1f641 | Sad face, Frowning  face, Deception | Visage triste, Fronçant les sourcis, Appréciation négative, Déception | [fa](https://fontawesome.com/icons/frown?style=solid) |
 
-## Ui Medias
+## Medias
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
