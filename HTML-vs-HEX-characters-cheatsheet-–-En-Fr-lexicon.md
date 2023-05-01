@@ -9,7 +9,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 # LEXICON
 
-[🔗](https://tinyurl.com/hex-characters-lexicon)
+[🔗](https://tinyurl.com/hex-characters-lexicon) | &#91; [Device](#device) &#93;&#91; [Computer keyboard keys](#computer-keyboard-keys) &#93;&#91; [Ui](#ui) &#93;&#91; [Ui Rating](#ui-rating) &#93;&#91; [Ui Medias](#ui-medias) &#93;&#91; [Punctuation](#punctuation) &#93;&#91; [Units](#units) &#93;&#91; [Coding utilities](#Coding-utilities) &#93;&#91; [Validation states &amp; form actions](#validation-states--form-actions) [Arrows](#arrows) &#93;&#91; [Mathematical characters](#mathematical-characters) &#93;&#91; [Latin characters with accent](#latin-characters-with-accent) &#93;
 
 ## Device
 
