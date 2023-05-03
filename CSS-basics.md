@@ -125,7 +125,9 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 
 ## Clip-path
 
-* [**Clippy** webapp](https://bennettfeely.com/clippy/)
+The clip-path CSS property creates a clipping region that sets what part of an element should be shown. Parts that are inside the region are shown, while those outside are hidden.
+
+> [**Clippy**⌝](https://bennettfeely.com/clippy/) is an online `clip-path` CSS generator webapp by [Bennett Feely⌝](https://github.com/bennettfeely).
 
 
 &nbsp;
