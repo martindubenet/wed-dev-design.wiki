@@ -106,21 +106,6 @@ background-image: url(image.jpg);
 background-attachment: fixed;
 ```
 
-
-&nbsp;
-
-## Click event disabled
-
-The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to a clicking events. It is a pure CSS solution to disables links on CTA and more without requiring JavaScript.
-
-```css
-.disabled,
-*[disabled] {
-    pointer-events: none;
-    cursor: auto;
-}
-```
-
 &nbsp;
 
 ## Clip-path
@@ -253,6 +238,7 @@ A utility-first CSS framework packed with classes like `flex`, `pt-4`, `text-cen
 * [tailwindcss.com](https://tailwindcss.com/)
 
 
+&nbsp;
 
 &nbsp;
 
@@ -342,11 +328,23 @@ dl.data-inline-grid {
 }
 ```
 
-### Line breaks
+### Click event disabled
+
+The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to a clicking events. It is a pure CSS solution to disables links on CTA and more without requiring JavaScript.
+
+```css
+.disabled,
+*[disabled] {
+    pointer-events: none;
+    cursor: auto;
+}
+```
+
+### Break lines
 
 In HTML we rely on either the _white space character_ (`&nbsp;`) or `<br>` and/or `<pre>…</pre>` tags to control rendering of text requiring controled line breaks. But since _responsive design_ is a thing it is safer to rely on CSS to manage those special rendering requests within `@media{}` queries.
 
-### No wrap
+#### No wrap
 
 ```css
 white-space: nowrap;   /* brutal one liner */
@@ -355,6 +353,18 @@ white-space: normal;   /* revert */
 ```
 > _In depricated HTML formats we use to rely on the HTML tag `<nobr>…</nobr>` to force the rendering of text as a one liner like (at the risk of breaking the layout) `nowrap` does in CSS. So it makes sense to use this nomenclature as a **utility class** in your stylesheets :_ `.nobr{ white-space: nowrap; }`.
 
+
+### Click event disabled
+
+The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to a clicking events. It is a pure CSS solution to disables links on CTA and more without requiring JavaScript.
+
+```css
+.disabled,
+*[disabled] {
+    pointer-events: none;
+    cursor: auto;
+}
+```
 
 ### Parallax full page unscrollable background
 
