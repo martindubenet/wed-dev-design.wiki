@@ -94,23 +94,16 @@ background-clip: text;
 color: transparent;
 ```
 
-### Fixed background attachment
+### Attached background
 
-The [background attachment⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/background-attachment), if `fixed`, is **relative to the viewport**. Even if an element has a scrolling mechanism, the background doesn't move with the element.
+The [background attachment⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/background-attachment), if `fixed`, is 
+
+#### Fixed background attachment
+
+This sets the **relative to the viewport**. Even if an element has a scrolling mechanism, the background doesn't move with the element.
 ```css
+background-image: url(image.jpg);
 background-attachment: fixed;
-```
-
-### Full page background
-
-This is a pure CSS recepy to get a parallax effect, where you scroll content over a fixed image.
-```css
-* {
-  position: fixed;
-  z-index: -1 /* optional */
-  top: 0; right: 0; bottom: 0; left: 0;
-  background-attachment: scroll;
-}
 ```
 
 
@@ -359,6 +352,21 @@ white-space: pre;      /* keeps tabing and/or white space. Same as HTML <pre> ta
 white-space: normal;   /* revert */
 ```
 > _In depricated HTML formats we use to rely on the HTML tag `<nobr>…</nobr>` to force the rendering of text as a one liner like (at the risk of breaking the layout) `nowrap` does in CSS. So it makes sense to use this nomenclature as a **utility class** in your stylesheets :_ `.nobr{ white-space: nowrap; }`.
+
+
+### Parallax full page unscrollable background
+
+This is a pure CSS recipe to get a **parallax effect**, where you scroll down your page to access the content over a fixed image.
+```css
+.full-page-background {
+  position: fixed;
+  z-index: -1 /* optional */
+  top: 0; right: 0; bottom: 0; left: 0;
+  background: url(image.jpg) no-repeat;
+  background-size: cover;
+  background-attachment: scroll;
+}
+```
 
 
 ### Responsive aspect ratio
