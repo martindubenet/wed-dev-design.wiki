@@ -256,7 +256,7 @@ A utility-first CSS framework packed with classes like `flex`, `pt-4`, `text-cen
 
 &nbsp;
 
-## Tips &amp; Tricks
+## Tips &amp; Tricks 🤓🧠
 
 ### Accesskey attribute layout
 
