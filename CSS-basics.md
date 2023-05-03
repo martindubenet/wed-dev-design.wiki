@@ -77,9 +77,26 @@ References:
 
 ## Backgrounds
 
+### Clipped background
+
+The [`background-clip` is⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/background-clip) a property that allow us to dictate where starts the `background-image` on the « _X &amps; Y axis » of the container's content.
+
+This will set it on the external edge, under any `dotted` or `dashed` styled border.
+```css
+background-clip: border-box;
+```
+
+This tricky one will display the background-image as a texture (see through) on **`text` content**.
+```css
+background-image: url(background-texture-image-example.jpg);
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+```
+
 ### Fixed background attachment
 
-The background is fixed **relative to the viewport**. Even if an element has a scrolling mechanism, the background doesn't move with the element.
+The [background attachment⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/background-attachment), if `fixed`, is **relative to the viewport**. Even if an element has a scrolling mechanism, the background doesn't move with the element.
 ```css
 background-attachment: fixed;
 ```
@@ -96,30 +113,6 @@ This is a pure CSS recepy to get a parallax effect, where you scroll content ove
 }
 ```
 
-### Background gradient _barberpole_ style
-
-> Based on «[_A Striped Barberpole Animation_](https://css-tricks.com/books/fundamental-css-tactics/striped-barberpole-animation/)» post on CSS-tricks.com
-
-```css
-.rectangle {
-  background-image: repeating-linear-gradient(
-    45deg,
-    Blue 0,
-    Blue 10px,
-    rgba(30,30,30, 0.5) 10px,
-    rgba(30,30,30, 0.5) 20px,
-    Red 20px,
-    Red 30px,
-  );
-  background-size: 200% 200%;
-  animation: rotatingBarberPole 10s linear infinite;
-}
-@keyframes rotatingBarberPole {
-  100% {
-    background-position: 100% 100%;
-  }
-}
-```
 
 &nbsp;
 
@@ -294,6 +287,32 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
     border-radius: .125rem;
 }
 ```
+
+### 💈 Barberpole style gradient background
+
+This is duplicated from «[_A Striped Barberpole Animation_](https://css-tricks.com/books/fundamental-css-tactics/striped-barberpole-animation/)» post on CSS-tricks.com
+
+```css
+.barberpole-style {
+  background-image: repeating-linear-gradient(
+    45deg,
+    Blue 0,
+    Blue 10px,
+    hsla(0,0%,12%, 0.5) 10px,
+    hsla(0,0%,12%, 0.5) 20px,
+    Red 20px,
+    Red 30px,
+  );
+  background-size: 200% 200%;
+  animation: rotatingBarberPole 10s linear infinite;
+}
+@keyframes rotatingBarberPole {
+  100% {
+    background-position: 100% 100%;
+  }
+}
+```
+
 
 ### Break line within CSS content
 
