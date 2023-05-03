@@ -333,9 +333,9 @@ Lettres accentuées couramment utilisées en français
 
 1. [unicode-table.com⌝](https://old.unicode-table.com/en/)
 1. Wikipedia’s
-   1. [_Box drawing characters_⌝](https://en.wikipedia.org/wiki/Box-drawing_character),
-   1. [_List of XML and HTML character entity references_⌝](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references),
-   1. [_Miscellaneous Symbols and Pictographs_⌝](https://en.wikipedia.org/wiki/Miscellaneous_Symbols_and_Pictographs).
+   1. [_Box drawing characters_ ⌝](https://en.wikipedia.org/wiki/Box-drawing_character),
+   1. [_List of XML and HTML character entity references_ ⌝](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references),
+   1. [_Miscellaneous Symbols and Pictographs_ ⌝](https://en.wikipedia.org/wiki/Miscellaneous_Symbols_and_Pictographs).
 1. [**fileformat.info** ➥ Search Unicode⌝](https://www.fileformat.info/info/unicode/char/search.htm) or this [list of symbols](https://www.fileformat.info/info/unicode/category/So/list.htm).
 1. [**w3schools.com** ➥ W3UTF-8 General Punctuation⌝](https://www.w3schools.com/charsets/ref_utf_punctuation.asp).
 1. https://www.toptal.com/designers/htmlarrows/punctuation/
