@@ -174,6 +174,7 @@ text-transform: capitalize;
 text-transform: none;
 ```
 
+
 &nbsp;
 
 ## Flex display
@@ -195,47 +196,52 @@ See flex [utility classes](#utility-classes) at the end
 
 &nbsp;
 
-## Grids
+## Grid layout
 
-> CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/complete-guide-grid/) is an other must read for this subject. Also they have an [introduction to `fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) that is pretty useful for creating grids via _grid_ property.
+A [grid is⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout#what_is_a_grid) a set of intersecting horizontal and vertical lines defining columns and rows. Elements can be placed onto the grid within these column and row lines. It introduced the [`fr` (_fraction_)⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout#the_fr_unit) as an abstract **measurement unit** for quantity of columns and/or rows in a grid.
 
-### Display an inline data-grid
-```css
-.display-grid {
-    display: grid;
-    grid-row-gap: 1rem;
-    grid-column-gap: 1rem;
-    grid-template-columns: [title] 50% [definition] 50%;
-    /* Responsive for above phone size (optional) */
-    @media (min-width: 480px) {
-        grid-template-columns: [title] 30rem [definition] auto;
-    }
-}
-/* reset margins of dt and dd */
-dl.display-grig dt+dd, dl.display-grig dd+dt { margin-top:0; }
-dl.display-grig dd { margin-bottom:0; margin-left:0; }
-```
-```html
-<dl class="display-grid">
-    <dt>Label</dt>
-    <dd>Value</dd>
-</dl>
-```
+CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/complete-guide-grid/) is an other must read for this subject. Also they have an [introduction to `fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) that is pretty useful for creating grids via _grid_ property.
+
+> ### Display an inline data-grid
+> ```css
+> .display-grid {
+>     display: grid;
+>     grid-row-gap: 1rem;
+>     grid-column-gap: 1rem;
+>     grid-template-columns: [title] 50% [definition] 50%;
+>     /* Responsive for above phone size (optional) */
+>     @media (min-width: 480px) {
+>         grid-template-columns: [title] 30rem [definition] auto;
+>     }
+> }
+> /* reset margins of dt and dd */
+> dl.display-grig dt+dd, dl.display-grig dd+dt { margin-top:0; }
+> dl.display-grig dd { margin-bottom:0; margin-left:0; }
+> ```
+> ```html
+> <dl class="display-grid">
+>     <dt>Label</dt>
+>     <dd>Value</dd>
+> </dl>
+> ```
 
 &nbsp;
 
 ## Links
-> `<a>` stands for HTML _Anchor_ tag.
-**Never** use `href="javascript:void(0)"` just to get the UX benefit of a **hand pointer** `👆` on an anchor. Instead just don't set `href` at all and rely on CSS to fix the UX.
-```html
-a:not([class]),
-a:not([href]) {
-  text-decoration: none;
-}
-a:not([href]) {
-  cursor: pointer;
-}
-```
+
+`<a>` stands for HTML _Anchor_ tag.
+
+> _**Never** use `href="javascript:void(0)"` just to get the UX benefit of a **hand pointer** `👆` on an anchor. Instead just don't set `href` at all and rely on CSS to fix the UX._
+> 
+> ```css
+> a:not([class]),
+> a:not([href]) {
+>   text-decoration: none;
+> }
+> a:not([href]) {
+>   cursor: pointer;
+> }
+> ```
 
 &nbsp;
 
@@ -254,9 +260,10 @@ Utility classes (sometimes referred to as «_helper classes_») help you work wi
 
 ### Tail Wind library
 
-> _A utility-first CSS framework packed with classes like `flex`, `pt-4`, `text-center` and `rotate-90` that can be composed to build any design, directly in your markup._
+A utility-first CSS framework packed with classes like `flex`, `pt-4`, `text-center` and `rotate-90` that can be composed to build any design, directly in your markup.
 
 * [tailwindcss.com](https://tailwindcss.com/)
+
 
 
 &nbsp;
