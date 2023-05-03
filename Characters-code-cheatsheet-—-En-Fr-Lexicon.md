@@ -11,7 +11,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 [🔗](https://tinyurl.com/hex-characters-lexicon) &#91; [Device](#device) &#93;&#91; [Computer keyboard keys](#computer-keyboard-keys) &#93;&#91; [Ui](#ui) &#93;&#91; [Ui Rating](#ui-rating) &#93;&#91; [Medias](#medias) &#93;&#91; [Punctuations](#punctuations) &#93;&#91; [Units](#units) &#93;&#91; [Coding utilities](#Coding-utilities) &#93;&#91; [Validation states &amp; form actions](#validation-states--form-actions) &#93;&#91; [Arrows](#arrows) &#93;&#91; [Mathematical characters](#mathematical-characters) &#93;&#91; [Random characters or icons](#random-characters-or-icons) &#93;&#91; [Latin characters with accent](#latin-characters-with-accent) &#93;<br/>
 
-> _Find more at [unicode-table.com⌝](https://old.unicode-table.com/en/)_
+> _Find more at [unicode-table.com⌝](https://old.unicode-table.com/en/) or [Wikipedia⌝](https://en.wikipedia.org/wiki/Miscellaneous_Symbols_and_Pictographs)._
 
 ## Device
 
@@ -110,7 +110,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 🙂 | `&#128578;` | 1f642 | Smiling face | Visage sourrire, Appréciation positive | [fa](https://fontawesome.com/icons/smile?style=solid) |
 | 🙁 | `&#128577;` | 1f641 | Sad face, Frowning  face, Deception | Visage triste, Fronçant les sourcis, Appréciation négative, Déception | [fa](https://fontawesome.com/icons/frown?style=solid) |
 
-> _More [_stars symbols_ here⌝](https://old.unicode-table.com/en/sets/star-symbols/)_
+> _More [_stars symbols_ here⌝](https://old.unicode-table.com/en/sets/star-symbols/) or [Wikipedia⌝](https://en.wikipedia.org/wiki/Miscellaneous_Symbols_and_Pictographs)._
 
 ## Medias
 
@@ -332,8 +332,10 @@ Lettres accentuées couramment utilisées en français
 ### Find more unicode characters
 
 1. [unicode-table.com⌝](https://old.unicode-table.com/en/)
-1. Wikipedia’s [Box drawing characters⌝](https://en.wikipedia.org/wiki/Box-drawing_character).
-1. Wikipedia’s [List of XML and HTML character entity references⌝](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references).
+1. Wikipedia’s
+   1. [_Box drawing characters_⌝](https://en.wikipedia.org/wiki/Box-drawing_character),
+   1. [_List of XML and HTML character entity references_⌝](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references),
+   1. [_Miscellaneous Symbols and Pictographs_⌝](https://en.wikipedia.org/wiki/Miscellaneous_Symbols_and_Pictographs).
 1. [**fileformat.info** ➥ Search Unicode⌝](https://www.fileformat.info/info/unicode/char/search.htm) or this [list of symbols](https://www.fileformat.info/info/unicode/category/So/list.htm).
 1. [**w3schools.com** ➥ W3UTF-8 General Punctuation⌝](https://www.w3schools.com/charsets/ref_utf_punctuation.asp).
 1. https://www.toptal.com/designers/htmlarrows/punctuation/
