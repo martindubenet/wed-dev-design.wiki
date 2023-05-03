@@ -44,6 +44,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ¶ | `&para;` | 00b6 | `</p>`, Reversed pilcrow sign, Hard paragraph _Return_ symbol | Symbole de « _Retour de ligne dûre_ » sur les claviers | [fa](https://fontawesome.com/icons?d=gallery&q=Paragraph&c=writing) |
 | ⏎ | `&#9166;` | 23CE | <kbd>Shift</kbd>+<kbd>Return</kbd> keys, `<br>`, Soft paragraph _Return_ symbol | Touches <kbd>Maj</kbd>+<kbd>Entrée</kbd>, Symbole de « _Retour de ligne mou_ » sur les claviers ||
 | ⎆ | `&#9094;` | 2386 | Enter symbol, Signin and/or Login icon, <kbd>Return</kbd> Official « _Enter_ key » / « _Computer Return_ » key symbol on keyboard | Touche <kbd>Entrée</kbd> « _Retour_ » sur un clavier informatique, Icone de connexion  | [fa](https://fontawesome.com/icons/sign-in?style=solid)
+| ␡ | `&#127;` | 007F | Official « _Delete_ » unicode character | Caractère « _Supprimer_ » officiel du language unicode ||
 | ⌦ | `&#8998;` | 2326 | « _Delete_ key » Erase to the Right | Touche « _Supprimer_ » vers la droite ||
 | ⌫ | `&#9003;` | 232b | « _Backspace_ key », Erase to the Left | Touche « _Supprimer_ vers la gauche » ou « _Retour arrière_ » sur un clavier informatique, Effacer vers la gauche ||
 | ⌧ | `&#8999;` | 2327 | Erase action, Delete rectangular button | Action de supprimer, Bouton supprimer de forme rectangulaire, Effacer ||
