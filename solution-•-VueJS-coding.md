@@ -286,8 +286,13 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
    ```html
    {{ key ? true : false }}
    {{ key ? 'Yes' : 'No' }}
-   <div v-bind:id="'list-' + id"></div>
+   <div v-bind:id="'list-' + id" />
    ```
+Interpolation examples within <template>
+```html
+<li class="state-related-item" ':class="{ 'state--true': isTrue }" />
+<li class="state-related-item" :class="$this.data ? 'state--true' : 'state--false'" />
+```
 
 #### If, else and show
 [`v-if`](https://vuejs.org/v2/guide/conditional.html#v-if), [`v-else`](https://vuejs.org/v2/guide/conditional.html#v-else) and [`v-else-if`](https://vuejs.org/v2/guide/conditional.html#v-else-if) are available on elements as we could expect it.
