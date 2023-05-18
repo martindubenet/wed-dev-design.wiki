@@ -288,10 +288,11 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
    {{ key ? 'Yes' : 'No' }}
    <div v-bind:id="'list-' + id" />
    ```
-Interpolation examples within <template>
+
+Real life interpolation examples of conditional `class` declarations within the DOM :
 ```html
-<li class="state-related-item" ':class="{ 'state--true': isTrue }" />
-<li class="state-related-item" :class="$this.data ? 'state--true' : 'state--false'" />
+  <li class="state-related-item" :class="{ 'state--true': isTrue }" />
+  <li class="state-related-item" :class="$this.data ? 'state--true' : 'state--false'" />
 ```
 
 #### If, else and show
