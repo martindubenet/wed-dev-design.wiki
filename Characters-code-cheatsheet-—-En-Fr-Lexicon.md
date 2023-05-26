@@ -217,9 +217,9 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | [fa](https://fontawesome.com/icons?d=gallery&q=Times-square) |
 | ☑ | `&#9745;` | 2611 | Checked square, Check marked, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
 | ✓ | `&#10003;` | 2713 | Regular check mark, `state=True`, Approved, Successful status, Done | Crochet (_régulier_), Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check) |
-| ✔ | `&#10004;` | 2714 | Heavy check mark, `state=True`, Approved, Successful status, Done | Crochet bold, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check) |
+| ✔ | `&#10004;` | 2714 | Heavy check mark, `state=True`, Approved, Successful status, Done | Crochet bold, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check)
+| ✗ | `&cross;` | 2717 | Sign here, Strike out, Cross out | Signez ici, Biffer, Raturer | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
 | ❌ | `&#10060;` | 274c | `state=False`, Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
-| ✘ | `&#10008;` | 2718 | Sign here, Strike out, Cross out | Signez ici, Biffer, Raturer | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
 | ☐ | `&#9744;` | 2610 | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
 | ☒ | `&#9746;` | 2612 | X marked square, Selected | Case côchée, Option cochée sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Times-square) |
 | × | `&times;` | 00d7 | Times, close X sign | _X_, Signe de fermeture, Option refusée
