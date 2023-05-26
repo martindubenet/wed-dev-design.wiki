@@ -219,7 +219,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ✓ | `&#10003;` | 2713 | Regular check mark, `state=True`, Approved, Successful state sign | Crochet (_régulier_), Approuvé, Symbole d’approbation à la validation, Statut positif | [fa](https://fontawesome.com/icons?d=gallery&q=Check) |
 | ✔ | `&#10004;` | 2714 | Heavy check mark, Approved, Successful status, Done | Crochet bold, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check)
 | ✗ | `&cross;` | 2717 | Sign here, Strike out, Cross out | Signez ici, Biffer, Raturer | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
-| ❌ | `&#10060;` | 274c | `state=False`, Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
+| ❌ | `&#10060;` | 274c | Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
 | ☐ | `&#9744;` | 2610 | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
 | ☒ | `&#9746;` | 2612 | X marked square, Selected | Case côchée, Option cochée sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Times-square) |
 | × | `&times;` | 00d7 | Times, `state=False`, Error state sign | _X_, Symbole d’erreur à la validation
