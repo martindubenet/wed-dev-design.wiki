@@ -216,20 +216,20 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
 | ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | [fa](https://fontawesome.com/icons?d=gallery&q=Times-square) |
 | ☑ | `&#9745;` | 2611 | Checked square, Check marked, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons?d=gallery&q=Check-square) |
-| ✓ | `&#10003;` | 2713 | Regular check mark, `state=True`, Approved, Successful status, Done | Crochet (_régulier_), Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check) |
-| ✔ | `&#10004;` | 2714 | Heavy check mark, `state=True`, Approved, Successful status, Done | Crochet bold, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check)
+| ✓ | `&#10003;` | 2713 | Regular check mark, `state=True`, Approved, Successful state sign | Crochet (_régulier_), Approuvé, Symbole d’approbation à la validation, Statut positif | [fa](https://fontawesome.com/icons?d=gallery&q=Check) |
+| ✔ | `&#10004;` | 2714 | Heavy check mark, Approved, Successful status, Done | Crochet bold, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons?d=gallery&q=Check)
 | ✗ | `&cross;` | 2717 | Sign here, Strike out, Cross out | Signez ici, Biffer, Raturer | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
 | ❌ | `&#10060;` | 274c | `state=False`, Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs | [fa](https://fontawesome.com/icons?d=gallery&q=Times) |
 | ☐ | `&#9744;` | 2610 | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
 | ☒ | `&#9746;` | 2612 | X marked square, Selected | Case côchée, Option cochée sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Times-square) |
-| × | `&times;` | 00d7 | Times, close X sign | _X_, Signe de fermeture, Option refusée
+| × | `&times;` | 00d7 | Times, `state=False`, Error state sign | _X_, Symbole d’erreur à la validation
 | ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée | [fa](https://fontawesome.com/icons?d=gallery&q=Times-circle) |
 | ⊙ | `&#8857;` | 2299 | Circled dot | Point encerclé, Option non sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Circle&c=audio-video&s=regular) |
 | ⦿ | `&#10687;` | 29bf | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée | [fa](https://fontawesome.com/icons?d=gallery&q=Dot-circle) |
 | ⌾ | `&#9022;` | 233e | Circle JOT, Unselected radio button, functional symbol | Boulet vide encerclé, Option non-sélectionnée ||
 | ⌽ | `&#9021;` | 233d | Circled vertical bar, Reverse functional symbol |  
 |  ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
-| 🚫 | `&#128683;` | 1f6ab | No entry sign | Interdiction d'entrée | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
+| 🚫 | `&#128683;` | 1f6ab | No entry sign | Interdiction d’entrée | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
 | ⛔ | `&#9940;` | 26d4 | No entry, Do not enter, No trespassing | Interdiction d'entrée, Ne pas entrer, Passage interdit ||
 ||| Slash sign as a strike | Barre oblique dans le sens de biffé | [fa](https://fontawesome.com/icons/slash?s=solid)
 
