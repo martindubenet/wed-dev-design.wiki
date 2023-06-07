@@ -289,9 +289,15 @@ Binding the rendered DOM to the underlying Vue instance’s data using these boo
    <div v-bind:id="'list-' + id" />
    ```
 
-Real life interpolation examples of conditional `class` declarations within the DOM where the keys are either `data` or **prop** :
+Real life interpolation examples of conditional `class` declarations within the DOM with keys of different natures :
+
+`data`
 ```html
-  <li class="state-related-item" :class="data ? 'classname--true' : 'classname--false'" />
+  <li class="state-related-item" :class="hardCodedData" />
+  <li class="state-related-item" :class="hardCodedData ? 'classname--true' : 'classname--false'" />
+```
+`prop`
+```html
   <li class="state-related-item" :class="editableStringProp" />
   <li class="state-related-item" :class="{ 'boolean-prop-classname': booleanProp }" />
   <li class="state-related-item" :class="[editableStringProp, { 'first-boolean-prop-classname': firstBooleanProp }, { 'second-boolean-prop-classname': secondBooleanProp}]" />
