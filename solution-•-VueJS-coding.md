@@ -276,7 +276,7 @@ Fragments are basically a root-less components, invisible wrapper tags that do n
 
 #### Interpolation
 
-Binding the rendered DOM to the underlying Vue instance’s data using these interpolation options:
+Binding the rendered DOM to the underlying Vue instance’s data using these boolean options:
 
 1. `{{ rawHtml }}` Double curly brackets, or  as I call them, are the default syntaxe to render as **raw text** within DOM.
 1. `v-html="rawHtml"` on any HTML tags renders the same as double curly brackets (_mustache_) `{{ }}`
@@ -291,9 +291,9 @@ Binding the rendered DOM to the underlying Vue instance’s data using these int
 
 Real life interpolation examples of conditional `class` declarations within the DOM where the keys are either `data` or **prop** :
 ```html
-  <li class="state-related-item" :class="data ? 'value--true' : 'value--false'" />
-  <li class="state-related-item" :class="{ 'boolean--true': booleanProp }" />
-  <li class="state-related-item" :class="[stringProp, { 'first-boolean-prop--true': firstBooleanProp }, { 'second-boolean-prop--true': secondBooleanProp}]" />
+  <li class="state-related-item" :class="data ? 'classname--true' : 'classname--false'" />
+  <li class="state-related-item" :class="{ 'boolean-prop-classname': booleanProp }" />
+  <li class="state-related-item" :class="[stringProp, { 'first-boolean-prop-classname': firstBooleanProp }, { 'second-boolean-prop-classname': secondBooleanProp}]" />
 ```
 
 #### If, else and show
