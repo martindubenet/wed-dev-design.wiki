@@ -291,17 +291,17 @@ Binding the rendered DOM to the underlying Vue instance’s data using these boo
 
 Real life interpolation examples of conditional `class` declarations within the DOM with keys of different natures :
 
-`data`
-```html
-  <li class="state-related-item" :class="hardCodedData" />
-  <li class="state-related-item" :class="hardCodedData ? 'classname--true' : 'classname--false'" />
-```
-`prop`
-```html
-  <li class="state-related-item" :class="editableStringProp" />
-  <li class="state-related-item" :class="{ 'boolean-prop-classname': booleanProp }" />
-  <li class="state-related-item" :class="[editableStringProp, { 'first-boolean-prop-classname': firstBooleanProp }, { 'second-boolean-prop-classname': secondBooleanProp}]" />
-```
+> `data`
+> ```html
+> <li class="state-related-item" :class="hardCodedData" />
+> <li class="state-related-item" :class="hardCodedData ? 'classname--true' : 'classname--false'" />
+> ```
+> `prop`
+> ```html
+> <li class="state-related-item" :class="editableStringProp" />
+> <li class="state-related-item" :class="{ 'boolean-prop-classname': booleanProp }" />
+> <li class="state-related-item" :class="[editableStringProp, { 'first-boolean-prop-classname': firstBooleanProp }, { 'second-boolean-prop-classname': secondBooleanProp}]" />
+> ```
 
 #### If, else and show
 [`v-if`](https://vuejs.org/v2/guide/conditional.html#v-if), [`v-else`](https://vuejs.org/v2/guide/conditional.html#v-else) and [`v-else-if`](https://vuejs.org/v2/guide/conditional.html#v-else-if) are available on elements as we could expect it.
