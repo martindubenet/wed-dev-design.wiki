@@ -11,7 +11,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 [🔗](https://tinyurl.com/hex-characters-lexicon) &#91; [Device](#device) &#93;&#91; [Computer keyboard keys](#computer-keyboard-keys) &#93;&#91; [Ui](#ui) &#93;&#91; [Ui Rating](#ui-rating) &#93;&#91; [Medias](#medias) &#93;&#91; [Punctuations](#punctuations) &#93;&#91; [Units](#units) &#93;&#91; [Coding utilities](#Coding-utilities) &#93;&#91; [Validation states &amp; form actions](#validation-states--form-actions) &#93;&#91; [Arrows](#arrows) &#93;&#91; [Mathematical characters](#mathematical-characters) &#93;&#91; [Random characters or icons](#random-characters-or-icons) &#93;&#91; [Latin characters with accent](#latin-characters-with-accent) &#93;<br/>
 
-> _Find more at [unicode-table.com⌝](https://old.unicode-table.com/en/) or [Wikipedia⌝](https://en.wikipedia.org/wiki/Miscellaneous_Symbols_and_Pictographs)._
+> _Find more characters at [unicode-table.com⌝](https://old.unicode-table.com/en/) or [Wikipedia⌝](https://en.wikipedia.org/wiki/Miscellaneous_Symbols_and_Pictographs) or [Emojis on compart.com](https://www.compart.com/en/unicode/block/U+1F300)._
 
 ## Device
 
@@ -19,6 +19,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | :---: | :---: | :---: | --- | --- | :---: |
 | ⌨ | `&#9000;` | 2328 | Computer Keyboard device | Symbol du périphérique clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid)
 | 🖱 | `&#128433;` | 1f5b1 | Computer mouse device | Symbol du périphérique de souris informatique | [fa](https://fontawesome.com/v5.15/icons/mouse?style=solid)
+| 🕹 | `&#x1F579;` | 1f579 | Joystick, Video game | Manette de jeux vidéo, Télécommande
 | 👆 | `&#128070;` | 1f446 | Up pointing index finger, Touch screen device, `{cursor : pointer}` | Index de la main pointant vers le haut, Appareil tactile | [fa](https://fontawesome.com/icons/hand-pointer?style=solid)
 | 📱 | `&#128241;` | 1f4f1 | Phone device, Screen size `@media XS` | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid)
 | 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad, Screen size `@media MD` | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid)
@@ -63,6 +64,9 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 🏠 | `&#127968;` | 1f3e0 | House building, Home, Homepage | Maison, Accueil | [fa](https://fontawesome.com/v5.15/icons/home?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-alt?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-lg-alt?style=solid)
 | ☰ | `&#9776;` | 2630 | Three lines menu, Hamburger, Burger menu, Navigation bars, Navicon | Icon de navigation principale | [fa](https://fontawesome.com/v5.15/icons/bars?style=solid)
 | ⚙ | `&#9881;` | 2699 | Geared wheel, Cog, Settings | Roue dentelée, Engrenage, Réglages | [fa](https://fontawesome.com/icons/cog?style=light) |
+| 🔑 | `&#x1F511;` | 1f511 | Key, Token, Lock | Clé, Jeton, Serrure
+| 🔐 | `&#x1F510;` | 1f510 | Closed Lock with Key | Cadenas barré avec sa clé
+
 | ℹ | `&#8505;` | 2139 | Information source, Info CTA usually designed as a `i` within a small circle | Source d’information, Insigne habituellement circulaire affichant la lettre «i» en son centre | [fa](https://fontawesome.com/v5.15/icons/info-circle?style=solid)
 | 🖊 | `&#128394;` | 1f58a | Ink pencil, Handwriting, Signature input, Edit | Crayon stylo, Écriture à main levée, Signature personnelle, Éditer | [fa](https://fontawesome.com/icons/signature?style=solid) |
 | 📁 | `&#128193;` | 1f4c1 | File folder, Repository | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
