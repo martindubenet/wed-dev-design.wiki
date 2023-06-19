@@ -38,6 +38,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
+| ` | `&grave;` | 0060 | [Backticks](https://en.wikipedia.org/wiki/Backtick) also known as « _Backquote_ » used as code character in wiki syntaxe. | Accent grâve français utilisé en tant que caractère en programmation
 | @ | `&#64;` | 0040 | Commercial at | Arobase | [fa](https://fontawesome.com/icons?d=gallery&q=At&c=communication) |
 | # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon | [fa](https://fontawesome.com/icons?d=gallery&q=Hashtag) |
 | ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation | [fa](https://fontawesome.com/icons?d=gallery&q=Exclamation) |
@@ -52,7 +53,6 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ⌘ | `&#8984;` | 2318 | « _Command_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboards | Touche « Commande » sur un clavier informatique de Apple ||
 | ⌥ | `&#8997;` | 2325 | Official « _Option_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboard | Touche « _Option_ » sur un clavier informatique de Apple ||
 | ⌃ | `&#8963;` | 2303 | Official « _Control_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboard
-| ` | `&grave;` | 0060 | [Backticks](https://en.wikipedia.org/wiki/Backtick) also known as « _Backquote_ » used as code character in wiki syntaxe.
 
 
 ## Ui
