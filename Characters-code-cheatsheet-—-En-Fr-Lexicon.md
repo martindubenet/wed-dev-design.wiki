@@ -52,7 +52,6 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ⌘ | `&#8984;` | 2318 | « _Command_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboards | Touche « Commande » sur un clavier informatique de Apple ||
 | ⌥ | `&#8997;` | 2325 | Official « _Option_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboard | Touche « _Option_ » sur un clavier informatique de Apple ||
 | ⌃ | `&#8963;` | 2303 | Official « _Control_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboard
-| ℋ | `&hamilt;` | 210b | Heading, HTML hash tags (h1, h2, h3, h4, h5, h6) | Balises HTML de d’entête
 | ` | `&grave;` | 0060 | [Backticks](https://en.wikipedia.org/wiki/Backtick) also known as « _Backquote_ » used as code character in wiki syntaxe.
 
 
@@ -175,6 +174,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ◊ | `&loz;`| 25ca | Diamond, Lozenge | Losange | [fa](https://fontawesome.com/icons?d=gallery&q=Diamond&c=shapes) |
 | © | `&copy;` | 00a9 | Copyrights | Droits | [fa](https://fontawesome.com/icons?d=gallery&q=Copy&c=business) |
 | ® | `&reg;` | | Registered | _Enregistré_ | [fa](https://fontawesome.com/icons?d=gallery&q=Registered&c=business) |
+| ℋ | `&hamilt;` | 210b | Heading, HTML hash tags (h1, h2, h3, h4, h5, h6) | Balises HTML de d’entête
 
 ## Units
 
