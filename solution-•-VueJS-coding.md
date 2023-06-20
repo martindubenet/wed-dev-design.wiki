@@ -10,7 +10,7 @@ Although Vue.JS is a complete JavaScript [middleware framework](https://www.scie
 
 | HTML (DOM) | JavaScript | CSS
 | :--- | :--- | :---
-| `<template>`<br>`</template>` | `<script>`<br>`</script>` | `<style>`<br>`</style>`
+| `<template>`<br>`</template>` | `<script>`<br>`</script>` | `<style lang="scss" scoped>`<br>`</style>`
 
 <details>
   <summary><mark><b>Click</b> to toggle <code>FileExample.vue</code> code</mark></summary>
