@@ -14,7 +14,7 @@
 | :--- | :---
 | `git clone --filter=blob:none`&nbsp;_url..._ | [...](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/)_the initial git clone will download all reachable commits and trees, and only download the blobs for commits when you do a git checkout. This includes the first checkout inside the git clone operation._ [...](https://github.blog/2020-12-21-get-up-to-speed-with-partial-clone-and-shallow-clone/)
 | `git stash` | Discard all local changes, but save them for possible re-use later by running `git stash pop` command line.
-| `git checkout -- <file>` | Discarding local changes (**_permanently_**) to a specific file by replacing it with the latest version from the `origin` (sources server).
+| `git checkout -- {{FILE.EXT}}` | Discarding local changes (**_permanently_**) to a specific file by replacing it with the latest version from the `origin` (sources server).
 | `git reset --hard` | Discard ALL local changes to ALL files permanently.
 
 > _Many **UNDO** possibilities are available for local changes. [_Read this doc from GitLab to learn them_](https://docs.gitlab.com/ee/topics/git/numerous_undo_possibilities_in_git/#undo-local-changes) in Git._
@@ -119,6 +119,16 @@ The above message is **NOT a Git error** message, it’s the editor as git uses 
 
 ### Renamed an existing branch
 
+#### Local branch
+
+Rename a local branch that does not exist yet on the remote (`origin`) server.
+```
+git branch -m {{OLD_BRANCH_NAME}} {{NEW_BRANCH_NAME}}
+```
+> « `-m` » _is the abbreviation of « **M**anagement »_
+
+#### Remote branch
+
 If you get the following error message when trying to `git pull` a renamed branch.
 > ```
 > Your configuration specifies to merge with the ref '{{OBSOLETE_BRANCH_NAME}}'
@@ -126,6 +136,8 @@ If you get the following error message when trying to `git pull` a renamed branc
 > ```
 > — reference on [stackoverflow](https://stackoverflow.com/questions/36984371/your-configuration-specifies-to-merge-with-the-branch-name-from-the-remote-bu#answer-48100062)
 
+1. `git checkout {{OLD_BRANCH_NAME}}`
+1. `git branch -m {{OLD_BRANCH_NAME}} {{NEW_BRANCH_NAME}}`
 1. `git checkout {{NEW_BRANCH_NAME}}`
 1. `git branch --unset-upstream`
 1. `git branch --set-upstream-to=origin/{{NEW_BRANCH_NAME}}`
