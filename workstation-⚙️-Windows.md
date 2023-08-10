@@ -65,8 +65,8 @@ _Drag&Drop_ it in your opened **Startup** repository.
 > _https://www.maketecheasier.com/activate-super-administrator-account-windows/_
 
 1. From the Start Menu enter `CMD` so you see the **Comand Prompt**, Right-Clic and choose « Run as administrator ».
-1. Once the command prompt has been opened, enter the following command `Net user administrator /active:yes` then press the Enter.
-1. Once you are done playing with the super administrator account, it is always a good idea to disable it: `Net user administrator /active:no`.
+1. Once the command prompt has been opened, enter the following command `Net user "Administrator" /active:yes` then press the Enter.
+1. Once you are done playing with the super administrator account, it is always a good idea to disable it: `Net user "Administrator" /active:no`.
 
 ### Change _Input Language_ or _Keyboard Layout_ using keyboard shortcut in Windows 10
 
