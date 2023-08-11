@@ -34,6 +34,7 @@
 1. [**Material Theme Builder**](https://www.figma.com/community/plugin/1034969338659738588), by [Material Design](https://www.figma.com/@materialdesign), built to assist in exploring the possibilities of dynamic color, harmonizing brand colors, and providing a type scale
    1. [**Material Theme Switcher**](https://www.figma.com/community/plugin/1197529767444553259), by ThingOS, helps you to switch seamlessly between _Light_ and _Dark_ mode themes of your design library.
 1. [**Streamline Icons, Illustrations, Elements, Emoji**](https://www.figma.com/community/plugin/852192486284901337), by Streamline.
+1. [**Table Creator**](https://www.figma.com/community/plugin/885838970710285271/Table-Creator) helps with creating HTML data-table templates.
 
 ### Free Widgets
 
