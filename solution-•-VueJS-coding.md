@@ -642,6 +642,9 @@ This function is imbedded within [Vuetify](/martindubenet/wed-dev-design/wiki/so
    * [Cookbook](https://vuejs.org/v2/cookbook/)
    * Examples : [Mardown editor](https://vuejs.org/v2/examples/index.html) / [Grid component](https://vuejs.org/v2/examples/grid-component.html) / [Tree view](https://vuejs.org/v2/examples/tree-view.html), [SVG graph](https://vuejs.org/v2/examples/svg.html)
 
+### Tutorials
+
+* [_How to create a dynamic QR code generator in Vue_](https://blog.logrocket.com/creating-dynamic-qr-code-generator-vue/) — blog.logrocket.com
 
 
 
