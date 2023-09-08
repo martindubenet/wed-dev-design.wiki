@@ -38,7 +38,6 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 |  ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
 | 🚫 | `&#128683;` | 1f6ab | No entry sign | Interdiction d’entrée | [fa](https://fontawesome.com/icons?d=gallery&q=Empty-set) |
 | ⛔ | `&#9940;` | 26d4 | No entry, Do not enter, No trespassing | Interdiction d'entrée, Ne pas entrer, Passage interdit ||
-||| Slash sign as a strike | Barre oblique dans le sens de biffé | [fa](https://fontawesome.com/icons/slash?s=solid)
 
 
 ## Arrows
