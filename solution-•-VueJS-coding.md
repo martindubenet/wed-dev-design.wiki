@@ -532,7 +532,7 @@ Locale culture lang strings are stored within jSon files
 | vue | context
 | :--- | :---
 | `{{ string }}` | Mustache templating syntaxe (default in Vue)
-| `{{ $t("string") }}`
+| `<b>{{ $t("string") }}</b>` | Vue template
 | `${ string }`
 | &grave;`backtick-concatenated-${ string }`&grave; | Wrapping within [backticks](https://en.wikipedia.org/wiki/Backtick) (instead of single quotes) allow concatenating static code with a dynamic string.
 | `{{ this.computedString }}`
