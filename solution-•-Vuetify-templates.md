@@ -32,6 +32,8 @@ When having two interactions set on a single button declare them as an array wit
 >       <p>Tooltip text lorem ipsum</p>
 >     </v-tooltip>
 >   </template>
+>   …
+> </v-dialog>
 > ```
 
 ### Share Variables
