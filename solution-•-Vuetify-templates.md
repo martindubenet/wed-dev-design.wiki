@@ -10,8 +10,38 @@
 * Components
    * [Application](https://vuetifyjs.com/en/components/application/) to help create the main [`<v-app.vue`](https://vuetifyjs.com/en/api/v-app/) file that will contain the [`<v-main>`](https://vuetifyjs.com/en/api/v-main/) and probably the [`<navigation-drawer>`](https://vuetifyjs.com/en/components/navigation-drawers/).
 
+&nbsp;
+
+## Tips and Tricks
+
+### Nested activator button
+When having two interactions set on a single button declare them as an array within the `v-on` parameter.
+> In this example, a mouse-hover activates a `V-Tooltip` while the click activates the `V-Dialog`.
+> ```
+> <v-dialog v-model="modalDialog">
+>   <template #activator="{ on: dialog, attrs }">
+>     <v-tooltip top>
+>       <template v-slot:activator="{ on: tooltip }">
+>         <v-btn
+>           v-bind="attrs"
+>           v-on="{ ...tooltip, ...dialog }"
+>           @click="redirecToPage2"
+>           …
+>         />
+>       </template>
+>       <p>Tooltip text lorem ipsum</p>
+>     </v-tooltip>
+>   </template>
+> ```
+
+### Share Variables
+* [How to Share Variables Between Javascript and Sass](https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass)
+* [Share SCSS Variables with Javascript](https://til.hashrocket.com/posts/sxbrscjuqu-share-scss-variables-with-javascript)
+
 
 &nbsp;
+
+# Style Sheets
 
 ## [Scoped CSS selector](https://vue-loader.vuejs.org/guide/scoped-css.html)
 
@@ -252,15 +282,6 @@ export default new Vuetify({
   },
 });
 ```
-
-
-&nbsp;
-
-## Tricks
-
-### Share Variables
-* [How to Share Variables Between Javascript and Sass](https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass)
-* [Share SCSS Variables with Javascript](https://til.hashrocket.com/posts/sxbrscjuqu-share-scss-variables-with-javascript)
 
 
 
