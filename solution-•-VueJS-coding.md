@@ -230,7 +230,9 @@ Any HTML attributes expected to be interpreted by _Vue.js_ requires the binding 
 
 #### Template containers : `<template>`
 
-Template tags are DOM containers. The first level **root** `<template>` is required to interfere within the DOM of an HTML file. Where child `<template>` tags are usually **slot** containers.
+At the first level, template tags are DOM containers. The first level **root** `<template>` is required to interfere within the DOM of an HTML file. Where child `<template>` tags are usually **slot** containers.
+
+But sub `<template>` tags are also used to inject content within slots `<template v-slot:>`.
 
 
 ##### Load on DOM ready
