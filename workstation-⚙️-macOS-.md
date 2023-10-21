@@ -45,9 +45,9 @@ Native screen recordings (or _**screencasts**_) are saved within the (hidden by 
 #### iMovie default projects repository
 * `~/Movies/iMovie Library.imovielibrary/*`
 
-### Create a _Symlinks_ 
+### Create _Symlinks_ for your Apps
 
-**_SymLinks_** are redirections from your Mac's HD to a repository on a remote drive. This is useful for setting-up apps on your remote SSD drive.
+**_SymLinks_** are redirections from your Mac's HD to a repository on a remote drive. This is useful for storing your apps files on your remote SSD drive without changing the default setup of those (_Hello Adobe!_) apps.
 
 1. Launch _Terminal_ app,
 1. Enter the following command line format where you have « `Original Folder` » and « `Remote Folder` ».
