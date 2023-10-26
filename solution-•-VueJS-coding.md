@@ -92,7 +92,7 @@ To use a `ref` in a component, you add a ref attribute to the element that you w
 
 ## JavaScript Properties
 
-### name:
+#### name:
 
 Name is a basic single declaration property. As best practices it is expected to match the name of your `.vue` component file.
 
