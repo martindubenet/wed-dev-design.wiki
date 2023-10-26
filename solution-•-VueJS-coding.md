@@ -103,7 +103,7 @@ export default {
 </script>
 ```
 
-> _The [`$options` object](https://vuejs.org/api/component-instance.html#options) is the resolved component options used for instantiating the current component instance. It has various metadata, namely the property « `$options.name` » which returns the `name` property value, that can be useful within the `<template>`._
+> _The [`$options` object](https://vuejs.org/api/component-instance.html#options) is the resolved component options used for instantiating the current component instance. It has various metadata, namely the property « `$options.name` » which returns the `name` value, that can be useful within the `<template>`._
 
 
 ### Vue Life Cycle Hooks
