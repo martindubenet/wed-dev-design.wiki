@@ -145,24 +145,31 @@ Props are custom parameters that we can register on a **customized component** w
 
 > ```html
 > <template>
->   <p v-if="aDynamicString" :class="{ "dynamic-class-example": isDynamicClass }" class="static-class">
->     {{ aDynamicString }}
+>   <p v-if="aDynamicHello" :class="{ "dynamic-class-example": isDynamicCssClass }" class="static-class">
+>     {{ aDynamicHello }}
 >   </p>
->   <p v-else>Well goodby then.</p>
+>   <p v-else-if="!aDynamicHello && aDynamicDoI" class="static-class">
+>     {{ aDynamicDoI }}
+>   </p>
+>   <p v-else class="static-class">Well goodby then.</p>
 > <template>
 > <script>
 > export default {
 >   props: {
->     isDynamicClass: { 
+>     isDynamicCssClass: { 
 >       type: Boolean,
 >       default: false,
 >     },
->     aDynamicString: { 
+>     aDynamicHello: { 
 >       type: String,
->       required: false,
+>       required: true,
 >       default: "Hello world!",
 >     },
->   },
+>     aDynamicDoI: { 
+>       type: String,
+>       required: false,
+>       default: "Do I know you?",
+>     },
 > },
 > </script>
 > ```
