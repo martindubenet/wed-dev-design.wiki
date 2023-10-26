@@ -117,6 +117,53 @@ export default {
   },
 ```
 
+#### `props:`
+
+Props are custom parameters that we can register on a **customized component** which allow us to pass different types of settings and HTML attributes to the DOM of the rendered components.
+
+##### Types of Props
+
+1. **_Array_**
+1. **_Boolean_**
+1. _Date_
+1. _Function_
+1. _Number_
+1. **_Object_**
+1. **_String_**
+1. _Symbol_.
+
+##### Add a new [dynamic prop](https://v2.vuejs.org/v2/guide/components-props.html#Passing-Static-or-Dynamic-Props)
+
+1. Make sure that you can NOT match the required result using existing Vue or Vuetify Props
+1. Within `<script>`, under the `name: "",` if not already existing, declare `props: {},`
+1. Within `props: {}`, add an array named according to the **_chamelCase_** nomenclature of your `myNewProp: {},`.
+1. Declare the `type` (_pick one from the list above_),
+1. For validation set your prop `required: true,` or `required: false,`
+1. Set either a `default:` value (or `false` for an _opt-in_), or declare your prop `required: true` to **set validation**.
+1. Apply it within `<template>`. 
+
+> ```html
+> <template>
+>   <p class="static-class" :class="{ "dynamic-class-example": isDynamicClass }">{{ aDynamicString }}</p>
+> <template>
+> <script>
+> export default {
+>   props: {
+>     isDynamicClass: { 
+>       type: Boolean,
+>       default: false,
+>     },
+>     aDynamicString: { 
+>       type: String,
+>       required: false,
+>       default: "Hello world!",
+>     },
+>   },
+> },
+> </script>
+> ```
+
+
 ### Vue Life Cycle Hooks
 
 1. **Creation**
@@ -181,52 +228,6 @@ With _Options API_, replaced by [Composition API](https://www.educative.io/answe
 > _**HTML** attribute names are **NOT case-sensitive**, so browsers will interpret any uppercase characters as lowercase. That means when you’re coding within `<template>` (and `<style>`), `camelCased` nomenclature for prop names need to use their `kebab-cased` (hyphen-delimited) equivalents._
 >
 > _[`calmelCase` -VS- `PascalCase` typographie](https://github.com/martindubenet/wed-dev-design/wiki#typographical-convention-for-coding) : The later starts with a capital letter._
-
-### Props
-
-Props are custom parameters that we can register on a **customized component** which allow us to pass different types of settings and HTML attributes to the DOM of the rendered components.
-
-#### Types of Props
-
-1. **_Array_**
-1. **_Boolean_**
-1. _Date_
-1. _Function_
-1. _Number_
-1. **_Object_**
-1. **_String_**
-1. _Symbol_.
-
-#### Add a new [dynamic prop](https://v2.vuejs.org/v2/guide/components-props.html#Passing-Static-or-Dynamic-Props)
-
-1. Make sure that you can NOT match the required result using existing Vue or Vuetify Props
-1. Within `<script>`, under the `name: "",` if not already existing, declare `props: {},`
-1. Within `props: {}`, add an array named according to the **_chamelCase_** nomenclature of your `myNewProp: {},`.
-1. Declare the `type` (_pick one from the list above_),
-1. For validation set your prop `required: true,` or `required: false,`
-1. Set either a `default:` value (or `false` for an _opt-in_), or declare your prop `required: true` to **set validation**.
-1. Apply it within `<template>`. 
-
-> ```html
-> <template>
->   <p class="static-class" :class="{ myDynamicClass: myDynamicClass }">{{ myDynamicString }}</p>
-> <template>
-> <script>
-> export default {
->   props: {
->     myDynamicClass: { 
->       type: String,
->       required: false,
->       default: null,
->     },
->     myDynamicString: { 
->       type: String,
->       default: "Hello world!",
->     },
->   },
-> },
-> </script>
-> ```
 
 
 
