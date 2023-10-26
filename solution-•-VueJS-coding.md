@@ -131,17 +131,17 @@ export default {
 When advanced conditions requires more then a simple inline [ternary operator](/martindubenet/wed-dev-design/wiki/JavaScript-Basics#conditional-ternary-operator) we create a function within either the `computed: {}` or `methods: {}` properties or other life cycle hooks.
 
 
-### computed:
+#### computed:
 
 For complex logic that includes reactive data, it is recommended to use a `computed: {}` property. Those properties are cached based on their reactive dependencies. This means a `computed` property will **only re-evaluate when some of its reactive dependencies have changed**.
 
 Computed properties are by default getter-only. If you attempt to assign a new value to a computed property, you will receive a runtime warning. In the rare cases where you need a "_writable_" computed property, you can create one by providing both a getter (`get()`) and a setter (`set()`) within your `computed` function.
 
-### methods:
+#### methods:
 
 A Vue _method_ is an object associated with the Vue instance. Functions are defined inside the methods object. _Methods_ are useful when you need to perform some action with `v-on` directive on an element to **handle events**. Functions defined inside the `methods` object can be further called for performing actions.
 
-### watch:
+#### watch:
 
 With _Options API_, replaced by [Composition API](https://www.educative.io/answers/how-to-implement-the-composition-api-in-vue3) since Vue v.3, we can use the watch option to trigger a function whenever a reactive property changes.
 
