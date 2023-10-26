@@ -148,6 +148,7 @@ Props are custom parameters that we can register on a **customized component** w
 >   <p v-if="aDynamicString" :class="{ "dynamic-class-example": isDynamicClass }" class="static-class">
 >     {{ aDynamicString }}
 >   </p>
+>   <p v-else>Well goodby then.</p>
 > <template>
 > <script>
 > export default {
