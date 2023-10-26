@@ -151,7 +151,9 @@ Props are custom parameters that we can register on a **customized component** w
 >   <p v-else-if="!aDynamicHello && aDynamicDoI" class="static-class">
 >     {{ aDynamicDoI }}
 >   </p>
->   <p v-else class="static-class">Well goodby then.</p>
+>   <p v-else class="static-class">
+>     {{ defaultText ? defaultText : "Well goodby then." }}
+>   </p>
 > <template>
 > <script>
 > export default {
