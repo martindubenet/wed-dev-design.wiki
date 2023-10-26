@@ -100,11 +100,22 @@ Name is a basic single declaration property. As best practices it is expected to
 <script>
 export default {
   name: "ExampleFile",
+}
 </script>
 ```
 
 > _The [`$options` object](https://vuejs.org/api/component-instance.html#options) is the resolved component options used for instantiating the current component instance. It has various metadata, namely the property « `$options.name` » which returns the `name` value, that can be useful within the `<template>`._
 
+#### data()
+
+```
+  data() {
+    return {
+      stringExample: "Lorem ipsum",
+      arrayExample: ["primary", "secondary", "neutral"],
+    },
+  },
+```
 
 ### Vue Life Cycle Hooks
 
