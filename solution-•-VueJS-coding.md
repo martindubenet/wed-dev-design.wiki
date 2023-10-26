@@ -92,25 +92,19 @@ To use a `ref` in a component, you add a ref attribute to the element that you w
 
 ## JavaScript Properties
 
-When advanced conditions requires more then a simple inline [ternary operator](/martindubenet/wed-dev-design/wiki/JavaScript-Basics#conditional-ternary-operator) we create a function within either the `computed: {}` or `methods: {}` properties or other life cycle hooks.
+### name:
 
-> _See basic examples of [`computed:`](https://vuejs.org/v2/guide/computed.html#Basic-Example) and [`watch:`](https://vuejs.org/v2/guide/computed.html#Computed-vs-Watched-Property) **properties**_.
+Name is a basic single declaration property. As best practices it is expected to match the name of your `.vue` component file.
 
-### computed:
+```
+<script>
+export default {
+  name: "ExampleFile",
+</script>
+```
 
-For complex logic that includes reactive data, it is recommended to use a `computed: {}` property. Those properties are cached based on their reactive dependencies. This means a `computed` property will **only re-evaluate when some of its reactive dependencies have changed**.
+> _The [`$options` object](https://vuejs.org/api/component-instance.html#options) is the resolved component options used for instantiating the current component instance. It has various metadata, namely the property « `$options.name` » which returns the `name` property value, that can be useful within the `<template>`._
 
-Computed properties are by default getter-only. If you attempt to assign a new value to a computed property, you will receive a runtime warning. In the rare cases where you need a "_writable_" computed property, you can create one by providing both a getter (`get()`) and a setter (`set()`) within your `computed` function.
-
-### methods:
-
-A Vue _method_ is an object associated with the Vue instance. Functions are defined inside the methods object. _Methods_ are useful when you need to perform some action with `v-on` directive on an element to **handle events**. Functions defined inside the `methods` object can be further called for performing actions.
-
-### watch:
-
-With _Options API_, replaced by [Composition API](https://www.educative.io/answers/how-to-implement-the-composition-api-in-vue3) since Vue v.3, we can use the watch option to trigger a function whenever a reactive property changes.
-
-> «[_Watchers, a generic way to react to **data changes**_](https://vuejs.org/v2/guide/computed.html#Watchers)»
 
 ### Vue Life Cycle Hooks
 
@@ -133,6 +127,28 @@ With _Options API_, replaced by [Composition API](https://www.educative.io/answe
    1. [`errorCaptured()`](https://vuejs.org/api/options-lifecycle.html#errorcaptured) : _Called when an error propagating **from a descendent component** has been captured._
    1. [`renderTracked()`](https://vuejs.org/api/options-lifecycle.html#rendertracked) : _Called when a reactive dependency **has been tracked** by the component's render effect._
    1. [`renderTriggered()`](https://vuejs.org/api/options-lifecycle.html#rendertriggered) : _Called when a reactive **dependency triggers the component**'s render effect to be re-run._
+
+When advanced conditions requires more then a simple inline [ternary operator](/martindubenet/wed-dev-design/wiki/JavaScript-Basics#conditional-ternary-operator) we create a function within either the `computed: {}` or `methods: {}` properties or other life cycle hooks.
+
+
+### computed:
+
+For complex logic that includes reactive data, it is recommended to use a `computed: {}` property. Those properties are cached based on their reactive dependencies. This means a `computed` property will **only re-evaluate when some of its reactive dependencies have changed**.
+
+Computed properties are by default getter-only. If you attempt to assign a new value to a computed property, you will receive a runtime warning. In the rare cases where you need a "_writable_" computed property, you can create one by providing both a getter (`get()`) and a setter (`set()`) within your `computed` function.
+
+### methods:
+
+A Vue _method_ is an object associated with the Vue instance. Functions are defined inside the methods object. _Methods_ are useful when you need to perform some action with `v-on` directive on an element to **handle events**. Functions defined inside the `methods` object can be further called for performing actions.
+
+### watch:
+
+With _Options API_, replaced by [Composition API](https://www.educative.io/answers/how-to-implement-the-composition-api-in-vue3) since Vue v.3, we can use the watch option to trigger a function whenever a reactive property changes.
+
+> «[_Watchers, a generic way to react to **data changes**_](https://vuejs.org/v2/guide/computed.html#Watchers)»
+
+> _See basic examples of [`computed:`](https://vuejs.org/v2/guide/computed.html#Basic-Example) and [`watch:`](https://vuejs.org/v2/guide/computed.html#Computed-vs-Watched-Property) **properties**_.
+
 
 
 
