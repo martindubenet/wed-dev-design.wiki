@@ -38,6 +38,8 @@
 
 ### Screenshuts and Screenrecordings
 
+> _Try [Shottr](https://shottr.cc/) free app with incorporated features like ruler, pixelate area, remote saves, etc._
+
 By default the screenshuts are saved within `~/Documents/Screenshots/` _as_ `Screen Shot YYYY-MM-DD at HH.MM.SEC.png`. [How to change where screenshots are saved on macOS](https://www.macrumors.com/how-to/change-screenshots-folder/)
 
 Native screen recordings (or _**screencasts**_) are saved within the (hidden by default) «_User's Library_» under `~/Library/ScreenRecordings/`. **Keep an eye on this folder size** because it gets huge very fast.
