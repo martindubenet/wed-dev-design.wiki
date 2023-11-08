@@ -169,6 +169,35 @@ With the «`isMobile`» we are missing a granular statement to differentiate _**
 >   },
 > ```
 
+#### Manage responsive column using boolean props
+
+In this example, depending on the dynamic content, we may or not display multiple collumns.
+```
+<template>
+  …
+    <v-col cols="12" :md="{ 6: setDisplayOptionalColumn }" :lg="setDisplayOptionalColumn ? 7 : null">…</v-col>
+  …
+    <v-col v-if="setDisplayOptionalColumn()" :class="optionalColClass" class="optional-column-container">
+      <slot name="optional-column-container"></slot>
+    </v-col>
+  …
+</template>
+<script>
+  …
+  props: {
+    isDisplayOptionalColumn: {
+      type: Boolean,
+      default: () => false,
+    },
+  },
+  methods: {
+    setDisplayOptionalColumn() {
+      return this.isDisplayOptionalColumn;
+    },
+  },
+```
+
+
 ### Responsive cascading logic
 
 1. `styles/_values.scss`
