@@ -171,14 +171,18 @@ With the «`isMobile`» we are missing a granular statement to differentiate _**
 
 #### Manage responsive column using boolean props
 
-In this example, depending on the dynamic content, we may or not display multiple collumns.
-```
+In this example, depending on the dynamic content, we may or not display multiple columns. The `:lg` declaration below is a classic interpolation condition.
+```html
 <template>
   …
-    <v-col cols="12" :md="{ 6: setDisplayOptionalColumn }" :lg="setDisplayOptionalColumn ? 7 : null">…</v-col>
+    <v-col 
+      cols="12"
+      :md="{ 6: setDisplayOptionalColumn }"
+      :lg="setDisplayOptionalColumn ? 7 : null"
+      >…</v-col>
   …
-    <v-col v-if="setDisplayOptionalColumn()" :class="optionalColClass" class="optional-column-container">
-      <slot name="optional-column-container"></slot>
+    <v-col v-if="setDisplayOptionalColumn()">
+      <slot name="optional-column-container" />
     </v-col>
   …
 </template>
