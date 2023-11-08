@@ -171,7 +171,7 @@ With the «`isMobile`» we are missing a granular statement to differentiate _**
 
 #### Manage responsive column using boolean props
 
-In this example, depending on the dynamic content, we may or not display multiple columns. The `:lg` declaration below is a classic interpolation condition.
+In this example, depending on the contexts where this component is imported, we may or not display multiple columns. Not that the `:lg` declaration below is a classic interpolation condition.
 ```html
 <template>
   …
