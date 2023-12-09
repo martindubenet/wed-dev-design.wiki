@@ -63,6 +63,7 @@ PROMPT="%F{cyan}%n %c %# %f"
 ```
 
 
+
 &nbsp;
 
 ## [Terminal text editors on macOS](https://support.apple.com/en-ca/guide/terminal/apdb02f1133-25af-4c65-8976-159609f99817/mac)
