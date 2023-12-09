@@ -14,7 +14,9 @@
 &nbsp;
 
 ##  macOS users
-> _First you need to install Appel's **Xcode** command lines on your station. It's weird since you will probably not use Xcode app but by installing this app you enable some kind of obscure modification that will allow Git to work properly:_ <https://developer.apple.com/xcode/>
+> _First you need to install Appel’s **Xcode command lines** on your station. It’s weird since you will probably not use Xcode app but by installing this app you enable some kind of obscure modification that will allow Git to work properly:_ <https://developer.apple.com/xcode/>
+
+Command line to install **Xcode command lines** on your station
 > ```
 > xcode-select --install
 > ```
@@ -274,7 +276,7 @@ If the directory already exist on the server, [clone the GitHub repository using
 
 If you already created the (_new_) directory on your station, [add your existing project (_directory_) to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/).
 
-1. Open Terminal from within your project's repository.
+1. Open Terminal from within your project’s repository.
 1. `git init`
 1. Create a new `.gitignore` file at the root of the project.
 1. `git commit -am 'start'`
