@@ -290,18 +290,14 @@ chsh -s /bin/zsh
 
 To install Rosetta 2 copy/paste the following command within the **Terminal**:
 
-```bash
+```zsh
 softwareupdate --install-rosetta
 ```
 
 
 ### #2 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
 
-To [upgrade/install your XCode command-line tools](https://andreaolivato.medium.com/how-to-solve-the-invalid-active-developer-path-brew-error-after-updating-to-mac-os-catalina-10-15-e351e743dd23) copy/paste this command line in Terminal:
-
-```bash
-xcode-select --install
-```
+To install/upgrade the **Command Line Tools for Xcode** go to [my « **_Xcode IDE setup guide for Git_** » documentation](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git#xcode-ide).
 
 
 ### #3 [**Homebrew**](https://brew.sh)
