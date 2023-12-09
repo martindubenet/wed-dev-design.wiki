@@ -40,27 +40,3 @@ Move to WAMP document root repository on Windows PC
 cd c: && cd /c/wamp64/www/
 ```
 
-##  macOS
-
-> _Newer versions of macOS default to using **zsh** instead of **bash**. To switch back to bash, simply open a Terminal, type the command_ `chsh -s /bin/bash` _then close and re-open the Terminal. Read more [about it here](https://support.apple.com/kb/HT208050)._
-
-Move to my MAMP document root repository on my remote disk
-```
-cd /Volumes/usbT7r/Projects/www/
-```
-
-### Change the displayed command line prefix
-
-By default Linux terminals display «`$USERNAME@hostname ~ % `» (<kbd>%n@%m %c %# </kbd>) which can get quite long. As explained in this [unix.stackexchange comment](https://unix.stackexchange.com/questions/645156/how-to-change-the-terminal-user-name-on-macos#answer-645174) we can edit the « `~/.zshrc` » file to add a customized **prompt** line by choosing from these available Prompt [login info](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Login-information) followed by different [shell states](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Shell-state).
-
-The following prompt example will print a shorter «`HostName ~ % `» whithout your your macOs’s ~~`$USERNAME`~~.
-```
-PROMPT="%m %c %# "
-```
-
-### [Terminal text editors on macOS](https://support.apple.com/en-ca/guide/terminal/apdb02f1133-25af-4c65-8976-159609f99817/mac)
-
-1. **Nano**, now replaced by **Pico**, a simple command-line editor. It’s a good introduction to using a command-line editor because it includes easy-to-follow on-screen help.<br/>Paste this line in your browser to launch `pico` (or `nino` on older version) _General Commands Manual_ in your Terminal app:
-   * [`x-man-page://nano`](x-man-page://nano)
-1. **Vim** is a vi-compatible text editor. It has many powerful enhancements for moving around, searching, and editing documents. Basic editing is simple to learn, and there’s additional functionality to explore. You can access most of the functionality by using keystroke combinations that trigger certain behavior. vim, or the editor it’s modeled after, vi, is found in most UNIX-based operating systems.<br/>Paste this line in your browser to launch `vim` _General Commands Manual_ in your Terminal app:
-   * [`x-man-page://vim`](x-man-page://vim)
