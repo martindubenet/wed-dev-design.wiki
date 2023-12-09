@@ -28,7 +28,6 @@ chsh -s /bin/zsh
 | `cd /Volumes/Your_External_Drive` | The « _Volumes_ » is required to change directory to other then the « _Macintosh HD_ » root drive.
 | `pwd` | Show the full path from root
 | `which zsh` | Validate that you have **Zsh** intalled
-| `code ~/.zshrc` | Open your **Zsh** config file to edit it in _VS Code_
 
 &nbsp;
 
@@ -36,27 +35,29 @@ chsh -s /bin/zsh
 
 By default Terminal displays «`$USERNAME@hostname ~ % `» (<kbd>%n@%m %c %# </kbd>) as a prefix to every command line. This repetitive string can get quite long and create noise when reading the Terminal.
 
-As explained in this [unix.stackexchange comment](https://unix.stackexchange.com/questions/645156/how-to-change-the-terminal-user-name-on-macos#answer-645174) we can edit the « `~/.zshrc` » file to add a customized **prompt** line by choosing from these available Prompt [login info](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Login-information) followed by different [shell states](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Shell-state).
+As explained in this [unix.stackexchange comment](https://unix.stackexchange.com/questions/645156/how-to-change-the-terminal-user-name-on-macos#answer-645174) we can edit the « `~/.zshrc` » file to add a customized **prompt** line by choosing from available [Prompt expansions](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html).
 
 ### Set your **Zsh** config file
 
-These 3 command lines will (1) redirects to your Username's root directory, (2) creates the config file and (3) Open that config file in your _VS Code_ editor.
+These 3 command lines will redirects to your Username's root directory and creates the config file.
 ```zsh
-cd ~/
-touch .zshrc
-code .zshrc
-``` 
+cd ~/ && touch .zshrc
+```
+Open that config file in your _VS Code_ editor.
+```zsh
+code ~/.zshrc
+```  
 
 ### Change the displayed command line prefix
 
-The following prompt example will print a shorter «`$USERNAME ~ % `» whithout your your macOs’s ~~`HostName`~~.
+The following prompt [login info](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Login-information) followed by 2 different [shell states](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Shell-state) will print a shorter «`$USERNAME ~ % `» whithout your your macOs’s ~~`HostName`~~.
 ```zsh
 PROMPT="%n %c %# "
 ```
 
 ### Add color to the command line prefix
 
-Edit the the above prompt expansions by wrapping it within (1) uppercase `%F` to _Start_ a foreground color declaration, (2) apply the `{cyan}` color then (3) lowercase `%f` to _Close_ the color declaration.
+Edit the the above prompt expansions by wrapping it within a [visual effect](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Visual-effects): (1) uppercase `%F` to **_Start_** a foreground (text) color declaration, (2) **_Apply_** the `{cyan}` color then (3) lowercase `%f` to **_Close_** the color declaration.
 ```zsh
 PROMPT="%F{cyan}%n %c %# %f"
 ```
