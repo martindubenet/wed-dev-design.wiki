@@ -25,22 +25,48 @@ chsh -s /bin/zsh
 
 | Command | Description |
 | :--- | :--- |
-| `cd /Volumes/Your_External_Drive` | The « _Volumes_ » is required to change directory to other then the « _Macintosh HD_ » root drive. |
-| `pwd` | Show the full path from root |
-| `which zsh` | Validate that you have **Zsh*** intalled |
+| `cd /Volumes/Your_External_Drive` | The « _Volumes_ » is required to change directory to other then the « _Macintosh HD_ » root drive.
+| `pwd` | Show the full path from root
+| `which zsh` | Validate that you have **Zsh** intalled
+| `code ~/.zshrc` | Open your **Zsh** config file to edit it in _VS Code_
 
 &nbsp;
 
 ## [Customize your Terminal](https://www.maketecheasier.com/customize-mac-terminal/)
 
-### Add color
+By default Terminal displays «`$USERNAME@hostname ~ % `» (<kbd>%n@%m %c %# </kbd>) as a prefix to every command line. This repetitive string can get quite long and create noise when reading the Terminal.
 
-1. Go to the Zsh setting file
-   ```bash
-   ~/.zshrc
-   ```
-1. Edit the file by adding this line at the end. Doing so will make the default command color `{cyan}`.
-   ```bash
-   ## Coloring my prompt `maketecheasier.com/customize-mac-terminal/`
-   PROMPT="%F{cyan}%n %1~ %# %f"
-   ```
+As explained in this [unix.stackexchange comment](https://unix.stackexchange.com/questions/645156/how-to-change-the-terminal-user-name-on-macos#answer-645174) we can edit the « `~/.zshrc` » file to add a customized **prompt** line by choosing from these available Prompt [login info](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Login-information) followed by different [shell states](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Shell-state).
+
+### Set your **Zsh** config file
+
+These 3 command lines will (1) redirects to your Username's root directory, (2) creates the config file and (3) Open that config file in your _VS Code_ editor.
+```zsh
+cd ~/
+touch .zshrc
+code .zshrc
+``` 
+
+### Change the displayed command line prefix
+
+The following prompt example will print a shorter «`$USERNAME ~ % `» whithout your your macOs’s ~~`HostName`~~.
+```zsh
+PROMPT="%n %c %# "
+```
+
+### Add color to the command line prefix
+
+Edit the the above prompt expansions by wrapping it within (1) uppercase `%F` to _Start_ a foreground color declaration, (2) apply the `{cyan}` color then (3) lowercase `%f` to _Close_ the color declaration.
+```zsh
+PROMPT="%F{cyan}%n %c %# %f"
+```
+
+
+&nbsp;
+
+## [Terminal text editors on macOS](https://support.apple.com/en-ca/guide/terminal/apdb02f1133-25af-4c65-8976-159609f99817/mac)
+
+1. **Nano**, now replaced by **Pico**, a simple command-line editor. It’s a good introduction to using a command-line editor because it includes easy-to-follow on-screen help.<br/>Paste this line in your browser to launch `pico` (or `nino` on older version) _General Commands Manual_ in your Terminal app:
+   * [`x-man-page://nano`](x-man-page://nano)
+1. **Vim** is a vi-compatible text editor. It has many powerful enhancements for moving around, searching, and editing documents. Basic editing is simple to learn, and there’s additional functionality to explore. You can access most of the functionality by using keystroke combinations that trigger certain behavior. vim, or the editor it’s modeled after, vi, is found in most UNIX-based operating systems.<br/>Paste this line in your browser to launch `vim` _General Commands Manual_ in your Terminal app:
+   * [`x-man-page://vim`](x-man-page://vim)
