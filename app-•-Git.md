@@ -14,22 +14,23 @@
 &nbsp;
 
 ##  macOS users
-First you need to install either Appel’s **_Xcode Command Line Tools_** -OR- the full **Xcode App** on your station.
+First you need to install either Appel’s **_Command Line Tools for Xcode_** -OR- the full **Xcode App** on your station.
 
 > _It’s weird since you will probably not use Xcode application but by installing it you enable all the features that will allow Git to work properly via Terminal’s command lines (CLI) and more. But to save space on your driver you can install only the **Command Line Tools**._
 
-* **Xcode** (full application) : <https://developer.apple.com/xcode/>
+* **Xcode** (full application) : [developer.apple.com/xcode](https://developer.apple.com/xcode/)
 
-* **Xcode Command Line Tools** via this command line in your Terminal :
-   ```zsh
-   xcode-select --install
-   ```
-   > _To [update to lastest version of **Xcode Command Line Tools**](https://stackoverflow.com/questions/34617452/how-to-update-xcode-from-command-line#answer-34617930) the easiest way is by first removing the old version of the tools then runing the install command line._
-   > ```zsh
-   > sudo rm -rf /Library/Developer/CommandLineTools
-   > xcode-select --install
-   > ```
-   > Or if unsuccesful, download the `.dmg` of the latest version on [developer.apple.com/download](https://developer.apple.com/download/all/?q=Command%20Line%20Tools%20for%20Xcode)
+* **Xcode IDE** :
+   1. [developer.apple.com/download : _Command Line Tools for Xcode_](https://developer.apple.com/download/all/?q=Command%20Line%20Tools%20for%20Xcode)
+   2. Via this command line in your Terminal :
+      ```zsh
+      xcode-select --install
+      ```
+      > _To [update to lastest version of **Xcode Command Line Tools**](https://stackoverflow.com/questions/34617452/how-to-update-xcode-from-command-line#answer-34617930) the easiest way is by first removing the old version of the tools then runing the install command line._
+      > ```zsh
+      > sudo rm -rf /Library/Developer/CommandLineTools
+      > ```
+      > If unsuccessful, get the `.dmg` file from the above download link.
 
 
 
