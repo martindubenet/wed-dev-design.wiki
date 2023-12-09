@@ -40,7 +40,7 @@ Move to WAMP document root repository on Windows PC
 cd c: && cd /c/wamp64/www/
 ```
 
-## macOS
+##  macOS
 
 > _Newer versions of macOS default to using **zsh** instead of **bash**. To switch back to bash, simply open a Terminal, type the command_ `chsh -s /bin/bash` _then close and re-open the Terminal. Read more [about it here](https://support.apple.com/kb/HT208050)._
 
