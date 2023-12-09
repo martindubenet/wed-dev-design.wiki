@@ -24,12 +24,11 @@ First you need to install either Appel’s **_Xcode Command Line Tools_** -OR- t
    ```zsh
    xcode-select --install
    ```
-
-> _To [update to lastest version of **Xcode Command Line Tools**](https://stackoverflow.com/questions/34617452/how-to-update-xcode-from-command-line#answer-34617930) the easiest way is by first removing the old version of the tools then runing the install command line._
-> ```zsh
-> sudo rm -rf /Library/Developer/CommandLineTools
-> xcode-select --install
-> ```
+   > _To [update to lastest version of **Xcode Command Line Tools**](https://stackoverflow.com/questions/34617452/how-to-update-xcode-from-command-line#answer-34617930) the easiest way is by first removing the old version of the tools then runing the install command line._
+   > ```zsh
+   > sudo rm -rf /Library/Developer/CommandLineTools
+   > xcode-select --install
+   > ```
 
 
 
