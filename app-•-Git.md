@@ -29,6 +29,7 @@ First you need to install either Appel’s **_Xcode Command Line Tools_** -OR- t
    > sudo rm -rf /Library/Developer/CommandLineTools
    > xcode-select --install
    > ```
+   > Or if unsuccesful, download the `.dmg` of the latest version on [developer.apple.com/download](https://developer.apple.com/download/all/?q=Command%20Line%20Tools%20for%20Xcode)
 
 
 
