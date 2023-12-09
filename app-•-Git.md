@@ -14,12 +14,23 @@
 &nbsp;
 
 ##  macOS users
-> _First you need to install Appel’s **Xcode command lines** on your station. It’s weird since you will probably not use Xcode app but by installing this app you enable some kind of obscure modification that will allow Git to work properly:_ <https://developer.apple.com/xcode/>
+First you need to install either Appel’s **_Xcode Command Line Tools_** -OR- the full **Xcode App** on your station.
 
-Command line to install **Xcode command lines** on your station
-> ```
+> _It’s weird since you will probably not use Xcode application but by installing it you enable all the features that will allow Git to work properly via Terminal’s command lines (CLI) and more. But to save space on your driver you can install only the **Command Line Tools**._
+
+* **Xcode** (full application) : <https://developer.apple.com/xcode/>
+
+* **Xcode Command Line Tools** via this command line in your Terminal :
+   ```zsh
+   xcode-select --install
+   ```
+
+> _To [update to lastest version of **Xcode Command Line Tools**](https://stackoverflow.com/questions/34617452/how-to-update-xcode-from-command-line#answer-34617930) the easiest way is by first removing the old version of the tools then runing the install command line._
+> ```zsh
+> sudo rm -rf /Library/Developer/CommandLineTools
 > xcode-select --install
 > ```
+
 
 
 &nbsp;
