@@ -49,6 +49,15 @@ Move to my MAMP document root repository on my remote disk
 cd /Volumes/usbT7r/Projects/www/
 ```
 
+### Change the displayed command line prefix
+
+By default Linux terminals display «`%n@%m %c %# `» which results in «<kbd>$USERNAME@hostname ~ % </kbd>» which can get quite long. As explained in this [unix.stackexchange comment](https://unix.stackexchange.com/questions/645156/how-to-change-the-terminal-user-name-on-macos#answer-645174) we can edit the « `~/.zshrc` » file to add a customized **prompt** line by choosing from these available Prompt [login info](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Login-information) followed by different [shell states](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Shell-state).
+
+The following prompt example will print a shorter «<kbd>HostName ~ % </kbd>» whitout your your macOs’s <kbd>$USERNAME</kbd>
+```
+PROMPT="%m %c %# "
+```
+
 ### [Terminal text editors on macOS](https://support.apple.com/en-ca/guide/terminal/apdb02f1133-25af-4c65-8976-159609f99817/mac)
 
 1. **Nano**, now replaced by **Pico**, a simple command-line editor. It’s a good introduction to using a command-line editor because it includes easy-to-follow on-screen help.<br/>Paste this line in your browser to launch `pico` (or `nino` on older version) _General Commands Manual_ in your Terminal app:
