@@ -18,11 +18,11 @@ First you need to install either Appel’s **_Command Line Tools for Xcode_** -O
 
 > _It’s weird since you will probably not use Xcode application but by installing it you enable all the features that will allow Git to work properly via Terminal’s command lines (CLI) and more. But to save space on your driver you can install only the **Command Line Tools**._
 
-* **Xcode** (full application) : [developer.apple.com/xcode](https://developer.apple.com/xcode/)
+### Xcode full application
+* [developer.apple.com/xcode](https://developer.apple.com/xcode/)
 
-* **Xcode IDE** :
-   1. [developer.apple.com/download : _Command Line Tools for Xcode_](https://developer.apple.com/download/all/?q=Command%20Line%20Tools%20for%20Xcode)
-   2. Via this command line in your Terminal :
+### Xcode IDE
+   1. Via this command line in your Terminal :
       ```zsh
       xcode-select --install
       ```
@@ -30,7 +30,8 @@ First you need to install either Appel’s **_Command Line Tools for Xcode_** -O
       > ```zsh
       > sudo rm -rf /Library/Developer/CommandLineTools
       > ```
-      > If unsuccessful, get the `.dmg` file from the above download link.
+      > If unsuccessful, get the `.dmg` file from the download link below.
+   1. [developer.apple.com/download : _Command Line Tools for Xcode_](https://developer.apple.com/download/all/?q=Command%20Line%20Tools%20for%20Xcode)
 
 
 
