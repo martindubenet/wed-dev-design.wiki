@@ -102,6 +102,8 @@ To know where your `git.exe` is located on your workstation type this in your **
 * Edit it in VS Code from command line:
    * `cd ~/ && code .gitconfig`
 
+> **If you get `command not found: code`**<br />_[From VS Code](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line), open the Command Palette (<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>) and find and select «`Shell Command: Install 'code' command in PATH command`»._
+
 #### 👤 User name and email
 
 Get the git config info:
