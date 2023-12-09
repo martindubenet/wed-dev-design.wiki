@@ -1,3 +1,7 @@
+&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp;  [Git Bash with CLI](/martindubenet/wed-dev-design/wiki/code-•-Git-Bash-with-CLI) &nbsp;&#93;&#91;&nbsp; [Terminal command lines (CLI)](/martindubenet/wed-dev-design/wiki/code-•-Terminal-command-lines-(CLI))  &nbsp;&#93;&#91;&nbsp; _Setup Zsh Terminal_  &nbsp;&#93;
+
+# Setup Zsh Terminal
+
 > _Since macOS Catalina, Apple is now using **Zsh** as the default shell. Zsh is only the default shell on newly created user accounts, so any existing accounts you have on an upgraded Mac will still use Bash by default unless you change it. Each user account has its own default shell preference._
 >
 > _Read about [Bash VS Zsh shell](https://sunlightmedia.org/bash-vs-zsh/)_
