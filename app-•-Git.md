@@ -186,12 +186,7 @@ git config --global core.autocrlf false
 
 ### Custom macOS terminal aliases
 
-In order to speed-up changing directory to the root of my git repositories:
 
-1. Edit the  Terminal in _VS Code_ from command line:
-   > `cd ~/ && code .zshrc`
-1. Set the alias «**cdgit**»
-   > `alias cdgit="cd ~/Projects"`
 
 ### Custom Git `global alias`
 
