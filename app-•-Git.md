@@ -204,13 +204,15 @@ Very useful for repetitive Git command lines.
    > _Display logs as graph for a visual and faster comprehension._<br/>
    > `git config --global alias.logg "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"`
 1. git **swb**
-   > `git config --global alias.swb switch`
+   > `git config --global alias.sw switch`
 
 
 Check if everything is properly saved
 ```
 cd ~/ && code .gitconfig
 ```
+
+> _See how to [customize Zsh Terminal prompt](/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Zsh-Terminal#customize-your-terminal)_
 
 
 &nbsp;
