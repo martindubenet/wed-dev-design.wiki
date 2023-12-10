@@ -37,7 +37,7 @@ By default Terminal displays «`$USERNAME@hostname ~ % `» (<kbd>%n@%m %c %# </k
 
 As explained in this [unix.stackexchange comment](https://unix.stackexchange.com/questions/645156/how-to-change-the-terminal-user-name-on-macos#answer-645174) we can edit the « `~/.zshrc` » file to add a customized **prompt** line by choosing from available [Prompt expansions](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html).
 
-### Set your **Zsh** config file
+### Customize your **Zsh** config file
 
 These 3 command lines will redirects to your Username's root directory and creates the config file.
 ```zsh
