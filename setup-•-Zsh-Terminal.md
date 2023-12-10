@@ -62,6 +62,8 @@ Edit the the above prompt expansions by wrapping it within a [visual effect](htt
 PROMPT="%F{cyan}%n %c %# %f"
 ```
 
+> _See how to [configurate Git shortcuts with alias](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git#custom-git-global-alias)_
+
 
 
 &nbsp;
