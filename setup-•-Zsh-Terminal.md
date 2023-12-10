@@ -38,32 +38,41 @@ By default Terminal displays «`$USERNAME@hostname ~ % `» (<kbd>%n@%m %c %# </k
 As explained in this [unix.stackexchange comment](https://unix.stackexchange.com/questions/645156/how-to-change-the-terminal-user-name-on-macos#answer-645174) we can edit the « `~/.zshrc` » file to add a customized **prompt** line by choosing from available [Prompt expansions](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html).
 
 ### Customize your **Zsh** config file
-
 These 3 command lines will redirects to your Username's root directory and creates the config file.
-```zsh
-cd ~/ && touch .zshrc
-```
+> ```zsh
+> cd ~/ && touch .zshrc
+> ```
 Open that config file in your _VS Code_ editor.
-```zsh
-code ~/.zshrc
-```  
+> ```zsh
+> code ~/.zshrc
+> ```  
 
 ### Change the displayed command line prefix
-
 The following prompt [login info](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Login-information) followed by 2 different [shell states](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Shell-state) will print a shorter «`$USERNAME ~ % `» whithout your your macOs’s ~~`HostName`~~.
-```zsh
-PROMPT="%n %c %# "
-```
+> ```zsh
+> PROMPT="%n %c %# "
+> ```
 
 ### Add color to the command line prefix
-
 Edit the the above prompt expansions by wrapping it within a [visual effect](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Visual-effects): (1) uppercase `%F` to **_Start_** a foreground (text) color declaration, (2) **_Apply_** the `{cyan}` color then (3) lowercase `%f` to **_Close_** the color declaration.
-```zsh
-PROMPT="%F{cyan}%n %c %# %f"
-```
+> ```zsh
+> PROMPT="%F{cyan}%n %c %# %f"
+> ```
 
 > _See how to [configurate Git shortcuts with alias](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git#custom-git-global-alias)_
 
+
+### Custom shortcuts via Terminal alias
+In order to speed-up changing directory to the root of my git repositories:
+> ```zsh
+> alias cdwww="cd ~/Projects/www"
+> ```
+
+### Reload Zsh Terminal
+Reload the shell profile with your saved configuration [[+]](https://osxdaily.com/2016/06/07/reload-bash_profile-zsh-profiles-command-line/)
+> ```zsh
+> source ~/.zshrc
+> ```
 
 
 &nbsp;
