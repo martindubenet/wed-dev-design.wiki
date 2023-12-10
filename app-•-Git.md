@@ -30,7 +30,8 @@ First you need to install either Appel’s **_Command Line Tools for Xcode_** -O
       1. > ```zsh
          > sudo rm -rf /Library/Developer/CommandLineTools
          > ```
-      1. Go to <kbd>System Settings</kbd> > <kbd>Software Update</kbd>. Under the <kbd>Updates Available</kbd> section you should see« _Command Line Tools for Xcode_ » : Click the button « **Update Now** ».
+      1. Go to <kbd>System Settings</kbd> > <kbd>Software Update</kbd>. Under the <kbd>Updates Available</kbd> section you should see« _Command Line Tools for Xcode_ »
+         > Click the button « **Update Now** ».
       1. Return to the Terminal and type this command
          > ```zsh
          > xcode-select -p
