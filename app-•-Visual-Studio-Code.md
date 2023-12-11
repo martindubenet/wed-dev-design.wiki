@@ -59,18 +59,21 @@ Linux terminal ( macOS) users can run _VS Code_ from the terminal. This is ve
 
 ## Settings.json
 
-From app Search bar: `>preferences: Open User Settings (JSON)`
-From app menu: File > Preferences > Settings
+* Keyboard shortcut: <kbd>⌘Command</kbd>+<kbd>,</kbd>
+* From app menu, navigate to: <kbd>File</kbd> > <kbd>Preferences</kbd> > <kbd>Settings</kbd>
+* From top Search bar, type: `>preferences: Open Settings (UI)`
 
 > _Also available is `defaultSettings.json` via Search bar :_ `>preferences: Open Default Settings (JSON)`
 
 ### Workspace Settings
 
-* `projectRoot` > `.vscode` > `settings.json`
+* From Explorer window, open: `projectRoot` > `.vscode` > `settings.json`
 
 We customize settings to [identifying VS Code window](https://gparlakov.medium.com/identifying-vs-code-window-c7bed57100fc) and even differentiate it with this [Window Colors](https://marketplace.visualstudio.com/items?itemName=stuart.unique-window-colors) plugin.
 
 ### User Settings
+
+* From top Search bar, type: `>preferences: Open User Settings (JSON)`
 
 It is useful to refer to the [**VS Code default `settings.json`**](https://code.visualstudio.com/docs/getstarted/settings#_default-settings) to better understand the following parameters.
 
