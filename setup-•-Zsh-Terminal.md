@@ -96,7 +96,7 @@ Reload the shell profile with your saved configuration [[+]](https://osxdaily.co
    >```zsh
    > source ShellGpt/bin/activate
    > ```
-1. Ounce started, enter your query within the double quotes using this syntax
+1. Ounce started, enter your query within the double quotes using this syntax ([Read more on GitHub](https://github.com/TheR1D/shell_gpt#usage))
    >```zsh
    > sgpt ""
    > ```
