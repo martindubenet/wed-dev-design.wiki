@@ -257,17 +257,9 @@ chsh -s /bin/zsh
 
 [Code Zsh Terminal](https://github.com/martindubenet/wed-dev/wiki/code-%E2%80%A2-Zsh-Terminal) | [Upgrading Bash on macOS](https://itnext.io/upgrading-bash-on-macos-7138bd1066ba)
 
-#### Add custom aliases in (Linux) Terminal
+#### Add custom aliases in Terminal
 
-1. Edit the terminal in _VS Code_ from command line:
-   > `cd ~/ && code .zshrc`
-1. Set your aliases
-   1. **cd0**
-      > _Root of my user account_<br/>
-      > `alias cd0="cd ~/"`
-   1. **cdgit**
-      > _Change directory to the root of my git repositories_<br/>
-      > `alias cdgit="cd ~/Projects"`
+See this documentation on [how to customize your Zsh Terminal](https://github.com/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Zsh-Terminal#customize-your-terminal)
 
 
 ### Audio set-up for multiple external microphones
