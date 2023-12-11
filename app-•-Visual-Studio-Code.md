@@ -273,7 +273,7 @@ If you are in a **PHP project** (this MAMP path is personnal):
 1. [Remote - WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl) by Microsoft (_Windows Subsystem for Linux_)
 1. [SVG Preview](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.svg-preview)
 1. [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
-1. [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur) Vue tooling for VS Code.
+1. [Volar - Vue Language Features](https://marketplace.visualstudio.com/items?itemName=Vue.volar) language support extension built for <kbd>Vue</kbd>, <kbd>Vitepress</kbd> and <kbd>petite-vue</kbd>.
 1. [Vue VSCode Snippets](https://marketplace.visualstudio.com/items?itemName=sdras.vue-vscode-snippets#snippets) ads common Vue tags as shortcuts.
 1. [Wordpress Snippets](https://marketplace.visualstudio.com/items?itemName=wordpresstoolbox.wordpress-toolbox)
 1. [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
