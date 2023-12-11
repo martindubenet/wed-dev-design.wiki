@@ -136,19 +136,6 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
 }
 ```
 
-#### [Beautify]((https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify))
-
-If you install _Beautify_ extension (instead of [_Prettier_](#Prettier))
-```bash
-    // If `Beautify` extension
-    "beautify.language": {
-        "css": [
-            "css",
-            "scss"
-        ]
-    },
-```
-
 
 #### [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md)
 
@@ -194,8 +181,7 @@ The following setup, recommanded for WORKSPACE SETTINGS of a Wordpress Theme dev
 
 #### [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
-If you install _Prettier_ extension (instead of [_Beautify_](#Beautify))
-```bash
+```zsh
     "editor.formatOnSave": true,
     "editor.defaultFormatter": "SimonSiefke.prettier-vscode",
 ```
