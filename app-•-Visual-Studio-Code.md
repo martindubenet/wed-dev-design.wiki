@@ -59,7 +59,10 @@ Linux terminal ( macOS) users can run _VS Code_ from the terminal. This is ve
 
 ## Settings.json
 
+From app Search bar: `>preferences: Open User Settings (JSON)`
 From app menu: File > Preferences > Settings
+
+> _Also available is `defaultSettings.json` via Search bar :_ `>preferences: Open Default Settings (JSON)`
 
 ### Workspace Settings
 
