@@ -83,3 +83,16 @@ Reload the shell profile with your saved configuration [[+]](https://osxdaily.co
    * [`x-man-page://nano`](x-man-page://nano)
 1. **Vim** is a vi-compatible text editor. It has many powerful enhancements for moving around, searching, and editing documents. Basic editing is simple to learn, and there’s additional functionality to explore. You can access most of the functionality by using keystroke combinations that trigger certain behavior. vim, or the editor it’s modeled after, vi, is found in most UNIX-based operating systems.<br/>Paste this line in your browser to launch `vim` _General Commands Manual_ in your Terminal app:
    * [`x-man-page://vim`](x-man-page://vim)
+
+
+&nbsp;
+
+## Use ChatGTP within your Terminal
+
+1. First get your (free) ChatGPT API key from your OpenAi account,
+1. [Install **ShellGpt** on your workstation](https://medium.com/@tech_18484/how-to-run-chatgpt-using-shellgpt-from-the-terminal-51e686a9a111)
+   > Note that in the linked tutorial the author named the app in _lowercases_ « shellgpt » VS me in _PascalCases_.
+1. Execute **ShellGpt**
+   >```zsh
+   > source ShellGpt/bin/activate
+   > ```
