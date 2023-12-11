@@ -92,7 +92,11 @@ Reload the shell profile with your saved configuration [[+]](https://osxdaily.co
 1. First get your (free) ChatGPT API key from your OpenAi account,
 1. [Install **ShellGpt** on your workstation](https://medium.com/@tech_18484/how-to-run-chatgpt-using-shellgpt-from-the-terminal-51e686a9a111)
    > Note that in the linked tutorial the author named the app in _lowercases_ « shellgpt » VS me in _PascalCases_.
-1. Execute **ShellGpt**
+1. Run **ShellGpt**
    >```zsh
    > source ShellGpt/bin/activate
+   > ```
+1. Ounce started, enter your query within the double quotes using this syntax
+   >```zsh
+   > sgpt ""
    > ```
