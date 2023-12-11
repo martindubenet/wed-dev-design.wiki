@@ -100,3 +100,11 @@ Reload the shell profile with your saved configuration [[+]](https://osxdaily.co
    >```zsh
    > sgpt ""
    > ```
+   For [shell commands](https://github.com/TheR1D/shell_gpt#shell-commands)
+   >```zsh
+   > sgpt -s ""
+   > ```
+   For [generating code](https://github.com/TheR1D/shell_gpt#generating-code)
+   >```zsh
+   > sgpt --code ""
+   > ```
