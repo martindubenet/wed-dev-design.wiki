@@ -160,6 +160,17 @@ In the Mac/Linux operating systems we refer to _**Volumes**_ instead of _**Drive
 
 > _How to move files or folders using the_ [Linux `mv` command](https://www.computerhope.com/unix/umv.htm).
 
+#### Symlinks
+> _A « **symbolic link** », aka soft link or symlink, is a special kind of file that points to another file. A shell alias allows a string to be substituted for a word when it is used as the first word of a simple command._
+
+```zsh
+ln -s /Original location /Destination location
+```
+Example (_note that white spaces are supported as is_)
+```zsh
+ln -s /Volumes/usbSSDrive/Projects ~/Projects
+```
+
 
 
 &nbsp;
