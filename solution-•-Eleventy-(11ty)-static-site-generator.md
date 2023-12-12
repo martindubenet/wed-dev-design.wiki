@@ -8,7 +8,7 @@ Eleventy is a simpler static site generator that allow you to create a static CM
 ## 11ty workflow logic according to Kevin Powel's tutorial « _Turn static HTML/CSS into a blog with CMS using the JAMStack_ »
 
 1. Install and run 11ty in your project,
-1. Organise your template's logic,
+1. Organise your template's logic using a templating language (`njk` or else),
 1. Create contents as Markdown file,
 1. Compile your site locally,
 1. Upload your project files on GitHub (or other git sources manager),
