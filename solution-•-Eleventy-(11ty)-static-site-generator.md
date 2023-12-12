@@ -12,7 +12,7 @@ Eleventy is a simpler static site generator that allow you to create a static CM
 1. Create contents as Markdown file,
 1. Compile your site locally,
 1. Upload your project files on GitHub (or other git sources manager),
-1. Host your project on Netlify,
+1. Host your project on [Netlify](https://app.netlify.com/),
 1. Setup Netlify to (re)build your site everytime your push a change on your `main` branch,
 1. Setup a dynamic Markdown content generator on [DecapCMS](https://decapcms.org/docs/add-to-your-site/) to transform your project as a CMS,
 1. Setup your domain name's DNS to redirect to your Netlify project.
