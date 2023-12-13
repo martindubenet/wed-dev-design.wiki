@@ -245,7 +245,7 @@ If you are in a **PHP project** (this MAMP path is personnal):
 1. [Emmet Live](https://marketplace.visualstudio.com/items?itemName=ysemeniuk.emmet-live) : Expand your [_Emmet abbreviation_](https://docs.emmet.io/abbreviations/) dynamically while typing. Trigger it using `[F1]` > `Emmet Live`.
 1. [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) uses the [ESLint](https://eslint.org/) library installed in the opened workspace folder to find and fix JavaScript problems.
 1. [Formatting Toggle](https://marketplace.visualstudio.com/items?itemName=tombonnike.vscode-status-bar-format-toggle)
-1. [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple) : Directly _Open_, _Edit_ and _Save_ files live on the server.
+1. [FTP Simple](https://marketplace.visualstudio.com/items?itemName=humy2833.ftp-simple) : Directly _Open_, _Edit_ and _Save_ files live on the server. See this [YouTube tutorial](https://www.youtube.com/watch?v=3jB2vdZb-_s).
 1. [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) : Launch a development local Server with live reload feature for static & dynamic pages.
 1. [Live Share Extension Pack](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-pack) plugin for pair programming. Read instructions on [_how to install and sign in_](https://docs.microsoft.com/en-ca/visualstudio/liveshare/use/install-live-share-visual-studio-code).
 1. [Remote SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) by Microsoft : Open any folder on a remote machine using SSH and take advantage of VS Code's full feature set.
