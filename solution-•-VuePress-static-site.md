@@ -25,3 +25,26 @@ Here's a list of lest popular npm packages that may suit my needs:
 
 Netlify offers free hosting and compiling of Vue Markdown (static) contents (VuePress) solution GutHub sourced project.
 
+Follow step-by-step instructions « [_Deploying a VuePress site to Netlify_](https://vuepressbook.com/netlify.html#download-and-install-git) » on vuepressbook.com.
+
+> 1. Login your Github account and create your new repository for this project (_named `vpdemo1` in this tutorial_),
+> 1. On your workstation, `git clone` the GitHub directory your just created online.
+> 1. Make sure your local `~/.gitconfig` file contains your `user.name` and `user.email`. If not [follow these instructions](/martindubenet/wed-dev-design/wiki/app-•-Git#-user-name-and-email).
+> 1. At the root, create a first content file (required to be named) `README.md` :
+>      ```md
+>      # First VuePress site
+>   
+>      hello, world.
+>      ```
+> 1. Next commit this new file and push it to GitHub
+>      ```zsh
+>      git remote add origin git@github.com:yourUserId/vpdemo1
+>      ```
+> 1. Initialize [nodeJS in your project](https://vuepressbook.com/netlify.html#make-your-project-a-node-module) and update your `./package.json` file details.
+>      ```zsh
+>      npm init --force
+>      ```
+> 1. Findout what version of VuePress you have:
+>      ```zsh
+>      vuepress -V
+>      ```
