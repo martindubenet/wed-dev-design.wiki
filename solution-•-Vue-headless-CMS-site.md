@@ -11,8 +11,8 @@ Minimal setup with markdown files compiled as a static website. The simplicity o
 | Feature | VuePress (v1) | VuePress v2 | VitePress (v1)
 | :--- | :-- | :--- | :---
 | GitHub | [vuepress](https://github.com/vuejs/vuepress) | [vuepress/vuepress-next](https://github.com/vuepress/vuepress-next) | [vitepress](https://github.com/vuejs/vitepress/)
-| Guide | [Starter](https://vuepress.vuejs.org/guide/getting-started.html) | [v2 Starter](https://v2.vuepress.vuejs.org/guide/getting-started.html) | [Vite Starter](https://vitepress.dev/guide/getting-started)
 | Versions | [vuepress](https://github.com/vuejs/vuepress/releases/) | [vuepress-next](https://github.com/vuepress/vuepress-next/releases/) | [vitepress](https://github.com/vuejs/vitepress/releases/)
+| Guide | [Starter](https://vuepress.vuejs.org/guide/getting-started.html) | [v2 Starter](https://v2.vuepress.vuejs.org/guide/getting-started.html) | [Vite Starter](https://vitepress.dev/guide/getting-started)
 | Multi languages (i18n) | [Config](https://vuepress.vuejs.org/guide/i18n.html) | [Config](https://v2.vuepress.vuejs.org/guide/i18n.html) | [Config](https://vitepress.dev/guide/i18n)
 | Vue version | v2 | v3 | v3
 | Vuetify support | v2 |?|?
