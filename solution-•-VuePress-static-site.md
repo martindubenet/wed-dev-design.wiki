@@ -2,16 +2,33 @@
 
 Minimal setup with markdown-centered project structure helps you focus on writing.
 
-## [vuepress.github.io](https://vuepress.github.io)
+### VuePress and VitePress variants
 
-* [Versions ChangeLog](https://github.com/vuepress/vuepress-next/blob/main/CHANGELOG.md)
+VuePress v2 (refered as _next_) 
 
-### Plugins
+| Feature | VuePress (v1) | VuePress v2 | VitePress (v1)
+| :--- | :-- | :--- | :---
+| GitHub | [vuepress](https://github.com/vuejs/vuepress) | [vuepress/vuepress-next](https://github.com/vuepress/vuepress-next) | [vitepress](https://github.com/vuejs/vitepress/)
+| Guide | [Starter](https://vuepress.vuejs.org/guide/getting-started.html) | [v2 Starter](https://v2.vuepress.vuejs.org/guide/getting-started.html) | [Vite Starter](https://vitepress.dev/guide/getting-started)
+| Versions | [vuepress](https://github.com/vuejs/vuepress/releases/) | [vuepress-next](https://github.com/vuepress/vuepress-next/releases/) | [vitepress](https://github.com/vuejs/vitepress/releases/)
+| Multi languages (i18n) | [Config](https://vuepress.vuejs.org/guide/i18n.html) | [Config](https://v2.vuepress.vuejs.org/guide/i18n.html) | [Config](https://vitepress.dev/guide/i18n)
+| Vue version | v2 | v3 | v3
+| Vuetify support | v2 |?|?
+
+
+
+&nbsp;
+
+## Plugins
 
 Basic plugins are proposed in the nav of the official VuePress website.
 
 Here's a list of lest popular npm packages that may suit my needs:
 1. [vuepress-markdown-it-wikilink](https://www.npmjs.com/package/vuepress-markdown-it-wikilink)
+
+
+
+&nbsp;
 
 ## Tutorials
 
@@ -20,6 +37,10 @@ Here's a list of lest popular npm packages that may suit my needs:
 
 ### Videos
 1. [Building the Code Monkeys Blog with VuePress](https://www.youtube.com/watch?v=RvIb2BJAbz8&list=PLGR7Axzvu1uyrMhld39BK1BqP7ncPkTaV)
+
+
+
+&nbsp;
 
 ## VuePress on Netlify
 
