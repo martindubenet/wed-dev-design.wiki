@@ -1,10 +1,10 @@
-# VuePress
+# Vue headless CMS site
 
-Minimal setup with markdown-centered project structure helps you focus on writing.
+Minimal setup with markdown files compiled as a static website. The simplicity of Markdown contents helps author focussing on writing while the Vue system streamline the contents navigation as a single page application (SAP) without depending on a database maintenance.
 
-### VuePress and VitePress variants
+## VuePress and VitePress variants
 
-VuePress v2 (refered as _next_) 
+**VuePress v2** (refered as _next_) is the latest iteration of Vue's headless CMS maintained by its community. **VitePress** is gonna stay focus on performance and maintained by Vue developers.
 
 | Feature | VuePress (v1) | VuePress v2 | VitePress (v1)
 | :--- | :-- | :--- | :---
