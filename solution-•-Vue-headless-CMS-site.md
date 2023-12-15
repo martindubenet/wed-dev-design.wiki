@@ -46,7 +46,7 @@ Here's a list of lest popular npm packages that may suit my needs:
 
 ## VuePress on Netlify
 
-Netlify offers **FREE hosting and compiling** of Vue Markdown (static) contents (VuePress) solution GutHub sourced project.
+Netlify offers **FREE hosting and compiling** of Vue headless CMS (_VuePress Markdown contents_) solution from GutHub sourced project.
 
 Follow step-by-step instructions « [_Deploying a VuePress site to Netlify_](https://vuepressbook.com/netlify.html#download-and-install-git) » on vuepressbook.com.
 
