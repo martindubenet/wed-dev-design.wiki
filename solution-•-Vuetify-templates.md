@@ -1,4 +1,4 @@
-&#91;&nbsp; [Vue.js coding](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-coding)  &nbsp;&#93;&#91;&nbsp; _Vuetify templates_  &nbsp;&#93;&#91;&nbsp; [Vue.js setup for Vuetify](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-setup-for-Vuetify)  &nbsp;&#93;
+&#91;&nbsp; [Vue.js coding](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-coding)  &nbsp;&#93;&#91;&nbsp; _Vuetify templates_  &nbsp;&#93;&#91;&nbsp; [Vue.js setup for Vuetify](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-setup-for-Vuetify)  &nbsp;&#93;&#91;&nbsp; [Vue headless CMS site](/martindubenet/wed-dev-design/wiki/solution-•-Vue-headless-CMS-site)  &nbsp;&#93;
 
 # Vuetify
 
