@@ -20,3 +20,8 @@ Here's a list of lest popular npm packages that may suit my needs:
 
 ### Videos
 1. [Building the Code Monkeys Blog with VuePress](https://www.youtube.com/watch?v=RvIb2BJAbz8&list=PLGR7Axzvu1uyrMhld39BK1BqP7ncPkTaV)
+
+## VuePress on Netlify
+
+Netlify offers free hosting and compiling of Vue Markdown (static) contents (VuePress) solution GutHub sourced project.
+
