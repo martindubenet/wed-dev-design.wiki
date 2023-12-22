@@ -399,6 +399,7 @@ Here is my [list of « **_Useful workstation tools_** »](/martindubenet/wed-dev
 ### Recommended apps
 
 1. [Alfred](https://www.alfredapp.com/)
+1. [Audacity](https://www.audacityteam.org/) with the [_FFmpeg_ plugin](https://support.audacityteam.org/basics/installing-ffmpeg) (install via Terminal: `brew install ffmpeg`)
 1. [Magnet](https://magnet.crowdcafe.com/)
 1. [Paste Plain Text](https://apps.apple.com/ca/app/paste-plain-text/id1407015686?mt=12) : Pasting clipboard copied text as plain text, available right from the top menu bar.
 1. [PDFpen](https://pdfpen.com/pdfpen/) **$** : _(available within [SetApp](https://setapp.com/) package)_.
