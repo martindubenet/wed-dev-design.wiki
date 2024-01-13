@@ -126,10 +126,10 @@ Common work flow examples
 
 > _See every arrows_ (➥) _below as nodes of communication where ideas and comments are exchange. The more you have, the better the end product gets._
 
-1. **Full design and development cycle** : Owner ➥ IA ➥ Analyst programmer ➥ UX ➥ Back-end dev ➥ Copywriter ➥ UI design ➥ Front-end dev ➥ Webmaster ➥ 📦
-1. **Development cycle** (_excluding design_) : Owner ➥ IA ➥ Analyst programmer ➥ UX ➥ Back-end dev ➥ Front-end dev ➥ Webmaster ➥ 📦
-1. **Design cycle** (_simplified development_) : Owner ➥ IA ➥ Copywriter ➥ UX ➥ Copywriter ➥ UI design ➥ Integrator ➥ Webmaster ➥ 📦
-1. **Small Wordpress** (_for comparaison purpose_) : Owner ➥ Theme designer ➥ Webmaster ➥ 📦
+1. **Full design and development cycle**<br />Owner ➥ IA ➥ Analyst programmer ➥ UX ➥ Back-end dev ➥ Copywriter ➥ UI design ➥ Front-end dev ➥ Webmaster ➥ 📦
+1. **Development cycle** (_excluding design_)<br />Owner ➥ IA ➥ Analyst programmer ➥ UX ➥ Back-end dev ➥ Front-end dev ➥ Webmaster ➥ 📦
+1. **Design cycle** (_simplified development_)<br />Owner ➥ IA ➥ Copywriter ➥ UX ➥ Copywriter ➥ UI design ➥ Integrator ➥ Webmaster ➥ 📦
+1. **Small Wordpress** (_for comparaison purpose_)<br />Owner ➥ Theme designer ➥ Webmaster ➥ 📦
 
 #### Designer
 A creative role mastering visual communications to better render contents to users. With the ability to capture and digest people’s desires and style trends, they tends to be sociable individuals.
