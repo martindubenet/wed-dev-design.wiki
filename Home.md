@@ -107,6 +107,9 @@ A JavaScript framework developed Evan You in 2013 after he experienced coding wi
 #### Vuetify
 Vuetify is a _Vue.js_ open-source framework, supported by the Vue community, that helps to create beautiful and responsive user interfaces. It includes a wide variety of customizable and reusable components based on (Google) Material Design System for building modern web and mobile applications.
 
+#### SaaS
+«_Software As A Service_» is a software licensing and delivery model in which software is licensed on a subscription basis and is centrally hosted. _SaaS_ is also known as _on-demand software_, _web-based software_, _web-hosted software_ or simply **_Webapp_**.
+
 #### Sass
 A preprocessor scripting language for style sheets that requires to be compiled into CSS files to be interpreted by the web browsers.
 
