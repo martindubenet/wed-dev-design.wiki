@@ -92,6 +92,9 @@ An application designed to build JavaScript based scalable network applications.
 #### React
 A free open-sourced JavaScript framework for building **user interfaces (UI)** components. It is maintained by Facebook and a community of individual developers and companies. React is only concerned with state management and rendering that state to the DOM, so creating React applications usually requires the use of additional libraries for routing, as well as certain client-side functionality.
 
+#### TailWind CSS†
+[Tailwind CSS](https://tailwindcss.com/) is an open source CSS framework. The main feature of this library is that, unlike other CSS frameworks like Bootstrap, it does not provide a series of predefined classes for elements such as buttons or tables.
+
 #### TypeScript
 Developed by Google, TypeScript a typed programming language that relies on NodeJS to run a build process that translate it to JavaScript.
 
