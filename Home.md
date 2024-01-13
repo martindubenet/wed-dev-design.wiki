@@ -72,6 +72,10 @@ Officially known as «_ECMAScript 2015_», ECMAScript 6 (ES6) was the second maj
 
 Since 2015, every month of June a [major ECMAScript version](https://en.wikipedia.org/wiki/ECMAScript_version_history) is published.
 
+#### Headless CMS
+
+Traditional « CMS » (_Content Management System_) platforms hold content in predefined web templates that blend content presentation with back-end structure. On the other hand, « **headless CMS** » separates the front-end from the back-end and stores content separately. The latter makes it easier to deliver content on various channels.
+
 #### JavaScript
 The only scripted language that can be executed on a user’s device. It is universally supported by all browsers on any devices, from computers to mobile phones. JavaScript evolved as frameworks (NodeJS/npm, Angular, React, VueJS, etc…) on which the modern (mobile and web) applications are executed. Alongside HTML and CSS, JavaScript is one of the core technologies of the World Wide Web. (_TypeScript_ is a superset of the JavaScript language)
 
