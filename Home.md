@@ -67,8 +67,10 @@ A popular naming convention (_nomenclature_) for CSS class names.
 #### CSS (_Cascading Style Sheets_)
 A style sheet language used for describing the user interface (UI) of a document written in a markup language such as HTML. The CSS specifications are maintained by the World Wide Web Consortium (W3C).
 
-#### ES6 (_ECMAScript 6_)
-Officially known as «_ECMAScript 2015_», is the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented (OOJS)_ ⌝](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
+#### ECMAScript
+Officially known as «_ECMAScript 2015_», ECMAScript 6 (ES6) was the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented (OOJS)_ ⌝](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
+
+Since 2015, every month of June a [major ECMAScript version](https://en.wikipedia.org/wiki/ECMAScript_version_history) is published.
 
 #### JavaScript
 The only scripted language that can be executed on a user’s device. It is universally supported by all browsers on any devices, from computers to mobile phones. JavaScript evolved as frameworks (NodeJS/npm, Angular, React, VueJS, etc…) on which the modern (mobile and web) applications are executed. Alongside HTML and CSS, JavaScript is one of the core technologies of the World Wide Web. (_TypeScript_ is a superset of the JavaScript language)
