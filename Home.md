@@ -70,11 +70,10 @@ A style sheet language used for describing the user interface (UI) of a document
 #### ECMAScript
 Officially known as «_ECMAScript 2015_», ECMAScript 6 (ES6) was the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented (OOJS)_ ⌝](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
 
-Since 2015, every month of June a [major ECMAScript version](https://en.wikipedia.org/wiki/ECMAScript_version_history) is published.
+Since 2015, every month of June a [major ECMAScript version†](https://en.wikipedia.org/wiki/ECMAScript_version_history) is published.
 
 #### Headless CMS
-
-Traditional « CMS » (_Content Management System_) platforms hold content in predefined web templates that blend content presentation with back-end structure. On the other hand, « **headless CMS** » separates the front-end from the back-end and stores content separately. The latter makes it easier to deliver content on various channels.
+Traditional « CMS » (_Content Management System_) platforms hold content in predefined web templates that blend content presentation with back-end structure. On the other hand, «**headless CMS**» separates the front-end from the back-end and stores content separately. The latter makes it easier to deliver content on various channels.
 
 #### JavaScript
 The only scripted language that can be executed on a user’s device. It is universally supported by all browsers on any devices, from computers to mobile phones. JavaScript evolved as frameworks (NodeJS/npm, Angular, React, VueJS, etc…) on which the modern (mobile and web) applications are executed. Alongside HTML and CSS, JavaScript is one of the core technologies of the World Wide Web. (_TypeScript_ is a superset of the JavaScript language)
@@ -93,7 +92,7 @@ An application designed to build JavaScript based scalable network applications.
 A free open-sourced JavaScript framework for building **user interfaces (UI)** components. It is maintained by Facebook and a community of individual developers and companies. React is only concerned with state management and rendering that state to the DOM, so creating React applications usually requires the use of additional libraries for routing, as well as certain client-side functionality.
 
 #### TailWind CSS†
-[Tailwind CSS](https://tailwindcss.com/) is an open source CSS framework. The main feature of this library is that, unlike other CSS frameworks like Bootstrap, it does not provide a series of predefined classes for elements such as buttons or tables.
+[Tailwind CSS⌝](https://tailwindcss.com/) is an open source CSS framework. The main feature of this library is that, unlike other CSS frameworks like Bootstrap, it does not provide a series of predefined classes for elements such as buttons or tables.
 
 #### TypeScript
 Developed by Google, TypeScript a typed programming language that relies on NodeJS to run a build process that translate it to JavaScript.
