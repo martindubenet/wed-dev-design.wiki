@@ -68,7 +68,7 @@ A popular naming convention (_nomenclature_) for CSS class names.
 A style sheet language used for describing the user interface (UI) of a document written in a markup language such as HTML. The CSS specifications are maintained by the World Wide Web Consortium (W3C).
 
 #### ECMAScript
-Officially known as «_ECMAScript 2015_», ECMAScript 6 (ES6) was the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented (OOJS)_ ⌝](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
+Officially known as «_ECMAScript 2015_», ECMAScript 6 (ES6) was the second major revision to JavaScript language, much more efficient than its 2009 (_ES5_) predecessor. Relying on an [_object-oriented_ (OOJS)⌝](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS) approach it results in faster execution of the scripts, therefor a better user experience (UX).
 
 Since 2015, every month of June a [major ECMAScript version†](https://en.wikipedia.org/wiki/ECMAScript_version_history) is published.
 
