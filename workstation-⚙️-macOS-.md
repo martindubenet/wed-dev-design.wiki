@@ -23,7 +23,9 @@
    * <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Focus on the Search field within **Finder** window.
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
-   * <kbd>⌘Command</kbd>+<kbd>J</kbd> : Show View Options ➥ <kbd>Check</kbd>`✅ Calculate all sizes` : Display _FOLDER SIZE_ in Finder’s **Sizes** columns
+   * <kbd>⌘Command</kbd>+<kbd>J</kbd> : Show View Options
+      * <kbd>Check</kbd>`✅ Calculate all sizes` : Displays _FOLDER SIZE_ in Finder’s **Sizes** columns
+      * <kbd>Check</kbd>`✅ Show Library folder` : Turns _Library_ visible in the list.
 1. **Notifications**
    * Click on the date and time to toggle the _Notifications_ window.
    * Scroll down the _Notifications_ window and click on Edit Widgets to customize the view to your needs.
