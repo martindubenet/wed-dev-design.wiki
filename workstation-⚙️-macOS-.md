@@ -200,10 +200,10 @@ In macOS the naming convention cascade:
 
 ### System preferences
 
-* System Preferences ➥ **Sharing** ➥ Computer name : `{{💻Computer name}}` (_used in Finder’s sidebar_).
-* System Preferences ➥ **Sharing** ➥ Computer name ➥ Click **<kbd>[Edit]</kbd>** : `{{⎆Local network name}}`.
+* System Preferences ➥ General ➥ **Sharing** ➥ Computer name : `{{💻Computer name}}` (_used in Finder’s sidebar_).
+* System Preferences ➥ General ➥ **Sharing** ➥ Local hostname ➥ Click **<kbd>[Edit]</kbd>** : `{{⎆Local hostname}}`.
+* System Preferences ➥ General ➥ **Language & Region** ➥ Preferred languages : (1st) **English (Canada) _Primary_** then (2nd) **French (Canada) CSA**.
 * System Preferences ➥ **Users & Groups** ➥ <kbd>Unlock</kbd>`👆🔓` ➥ Guest User : <kbd>Check</kbd>`✅ Allow guests to log in to this computer`.
-* System Preferences ➥ **Language & Region** ➥ Preferred languages : (1st) **English (Canada) _Primary_** then (2nd) **French (Canada) CSA**.
 * System Preferences ➥ **Internet Accounts** ➥ _Set your iCloud, Apple Game Center, Microsoft Exchange and/or Gmail accounts_.
 
 
