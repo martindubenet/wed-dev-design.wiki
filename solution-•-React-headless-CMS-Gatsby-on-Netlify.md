@@ -4,11 +4,16 @@
 
 > **Gatsby** is a React-based, open source static site generator that pulls in data using a GraphQL API layer that can connect to a wide array of content sources. It provides several key features that are beneficial for sites and apps, especially those built and deployed with Netlify. Here are some of the key features:
 > 
-> Content aggregation: Gatsby provides a diverse ecosystem of data plugins that allow developers to use a centralized GraphQL API to pull in content from files, APIs, and SaaS platforms. This makes development feel familiar, even if content sources are completely different.
-Performance optimizations: By default, Gatsby optimizes JavaScript bundles, adds preloading and browser optimizations, and includes other performance enhancements. In general, Gatsby sites are performant and fast.
-> Image optimization: Gatsby ships an image component that works with the GraphQL data layer to generate highly optimized images. The images are lazy-loaded and configured for different viewport sizes. This cuts down on page load times and bandwidth usage. You can also use the [Gatsby Image CDN on Netlify](https://docs.netlify.com/integrations/frameworks/gatsby?utm_content=ask-netlify#gatsby-image-cdn-on-netlify).
-> Serverless functions: Gatsby includes an integrated [Functions](https://www.gatsbyjs.com/docs/reference/functions/?utm_content=ask-netlify) feature to help create an API for a site or application.
-> Server-side rendering (SSR) and deferred static generation (DSG): You can choose between several rendering modes, including SSR and DSG. This means you can pick the rendering mode that makes sense for your site.
+> #### Content aggregation
+> Gatsby provides a diverse ecosystem of data plugins that allow developers to use a centralized GraphQL API to pull in content from files, APIs, and SaaS platforms. This makes development feel familiar, even if content sources are completely different.
+> #### Performance optimizations
+> By default, Gatsby optimizes JavaScript bundles, adds preloading and browser optimizations, and includes other performance enhancements. In general, Gatsby sites are performant and fast.
+> #### Image optimization
+> Gatsby ships an image component that works with the GraphQL data layer to generate highly optimized images. The images are lazy-loaded and configured for different viewport sizes. This cuts down on page load times and bandwidth usage. You can also use the [Gatsby Image CDN on Netlify](https://docs.netlify.com/integrations/frameworks/gatsby?utm_content=ask-netlify#gatsby-image-cdn-on-netlify).
+> #### Serverless functions
+> Gatsby includes an integrated [Functions](https://www.gatsbyjs.com/docs/reference/functions/?utm_content=ask-netlify) feature to help create an API for a site or application.
+> #### _Server-side rendering_ (SSR)** and deferred static generation (DSG)
+> You can choose between several rendering modes, including SSR and DSG. This means you can pick the rendering mode that makes sense for your site.
 > To enable SSR rendering, Gatsby redirects, and asset caching rules, you must also install the Gatsby plugin [gatsby-plugin-netlify](https://www.gatsbyjs.org/plugins/gatsby-plugin-netlify/?utm_content=ask-netlify). Here's how to install it:
 > 
 > 1. Add the package as a dependency.
@@ -25,7 +30,7 @@ Performance optimizations: By default, Gatsby optimizes JavaScript bundles, adds
 > 
 > For more information, including optional plugin configuration, check out the [gatsby-plugin-netlify docs](https://github.com/netlify/gatsby-plugin-netlify/?utm_content=ask-netlify#readme).
 > 
-> When you link a repository for a Gatsby project, Netlify provides a suggested build command and publish directory: gatsby build and public. If you’re using the CLI to run [Netlify Dev](https://docs.netlify.com/cli/local-development/?utm_content=ask-netlify) for a local development environment, Netlify suggests a dev command and port: gatsby develop and 8000. You can override suggested values or set them in a configuration file instead, but suggested values from automatic framework detection may help simplify the process of setting up a Gatsby site on Netlify.
+> When you link a repository for a Gatsby project, Netlify provides a suggested build command and publish directory: gatsby build and public. If you’re using the CLI to run [Netlify Dev](https://docs.netlify.com/cli/local-development/?utm_content=ask-netlify) for a local development environment, Netlify suggests a dev command and port: `gatsby develop and 8000`. You can override suggested values or set them in a configuration file instead, but suggested values from automatic framework detection may help simplify the process of setting up a Gatsby site on Netlify.
 > 
 > For manual configuration, check out the [typical build settings](https://docs.netlify.com/integrations/frameworks/?utm_content=ask-netlify#gatsby) for Gatsby.
 > 
