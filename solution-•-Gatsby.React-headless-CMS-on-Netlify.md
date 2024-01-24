@@ -33,14 +33,43 @@
 > When you link a repository for a Gatsby project, Netlify provides a suggested build command and publish directory: gatsby build and public. If you’re using the CLI to run [Netlify Dev](https://docs.netlify.com/cli/local-development/?utm_content=ask-netlify) for a local development environment, Netlify suggests a dev command and port: `gatsby develop and 8000`. You can override suggested values or set them in a configuration file instead, but suggested values from automatic framework detection may help simplify the process of setting up a Gatsby site on Netlify.
 > 
 > For manual configuration, check out the [typical build settings](https://docs.netlify.com/integrations/frameworks/?utm_content=ask-netlify#gatsby) for Gatsby.
+>
+> ### Sources
+> * [Gatsby on Netlify](https://docs.netlify.com/integrations/frameworks/gatsby?utm_content=ask-netlify)
+> * [Install the Gatsby plugin for Netlify](https://docs.netlify.com/integrations/frameworks/gatsby?utm_content=ask-netlify#install-the-gatsby-plugin-for-netlify)
+> * [Suggested configuration values](https://docs.netlify.com/integrations/frameworks/gatsby?utm_content=ask-netlify#suggested-configuration-values)
 > 
-> — **Netlify's chatbot**
+> _— **Netlify's chatbot**_
 
 
 &nbsp;
 
-Sources:
+## Set-up multilingual (i18n) contents
 
-* [Gatsby on Netlify](https://docs.netlify.com/integrations/frameworks/gatsby?utm_content=ask-netlify)
-* [Install the Gatsby plugin for Netlify](https://docs.netlify.com/integrations/frameworks/gatsby?utm_content=ask-netlify#install-the-gatsby-plugin-for-netlify)
-* [Suggested configuration values](https://docs.netlify.com/integrations/frameworks/gatsby?utm_content=ask-netlify#suggested-configuration-values)
+At this moment it Gatsby does not offer a clean solution to support more then one language in a (Markdown) type of headless CMS website. 
+
+### Dead simple internationalization with Gatsby + Netlify CMS
+
+```html
+example.com/article
+example.com/de/article
+```
+
+[This answer on StackOverflow from Anastasiia Norenko](https://stackoverflow.com/questions/50914448/how-to-provide-internationalization-properly-using-gatsby-netlify-cms#answer-60132122) seems like a great workaround. The author offers an [example repo](https://github.com/ponchique/gatsby-netlify-cms-multilanguage/tree/master), a [demo](https://gatsby-netlify-csm-multilanguage.netlify.app/) and an [article on Medium](https://medium.com/@ponchique/dead-simple-internationalization-with-gatsby-netlify-cms-d66dc4ecdac4)
+
+### Gatsby Netlify i18n workaround
+
+```html
+example.com/en/article
+example.com/de/article
+```
+
+This GitHub repo [gatsby-netlify-i18n-workaround](https://github.com/P233/gatsby-netlify-i18n-workaround) seems like a clean approach my only **concerns** is that this GitHub repository have NOT been updated since 2019 and that the [gatsby-plugin-i18n](https://github.com/angeloocana/gatsby-plugin-i18n/issues) it depends on last update dates back to 2021.
+
+
+
+
+
+&nbsp;
+
+&nbsp;
