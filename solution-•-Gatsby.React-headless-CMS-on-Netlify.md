@@ -64,7 +64,7 @@ example.com/en/article
 example.com/de/article
 ```
 
-#### ⚠ Warning
+#### ⚠ _i18n workaround_ warning
 This GitHub repo [gatsby-netlify-i18n-workaround](https://github.com/P233/gatsby-netlify-i18n-workaround) seems like a clean approach my only **concerns** is that this GitHub repository have NOT been updated since 2019 and that the [gatsby-plugin-i18n](https://github.com/angeloocana/gatsby-plugin-i18n/issues) it depends on last update dates back to 2021.
 
 
