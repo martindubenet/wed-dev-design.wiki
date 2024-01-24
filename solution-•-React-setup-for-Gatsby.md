@@ -1,7 +1,8 @@
+&#91;&nbsp; [_ReactJS TypeScript coding_](/martindubenet/wed-dev-design/wiki/solution-•-ReactJS-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; [_React JSX templates_](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates)  &nbsp;&#93;&#91;&nbsp; React setup for Gatsby  &nbsp;&#93;&#91;&nbsp; [_React headless CMS Gatsby on Netlify_](/martindubenet/wed-dev-design/wiki/solution-•-React-headless-CMS-Gatsby-on-Netlify)  &nbsp;&#93;
 
-# React set-up for Gatsby
+# React setup for Gatsby
 
-## i18n Multilingual contents
+## Set-up multilingual (i18n) contents
 
 At this moment it Gatsby does not offer a clean solution to support more then one language in a (Markdown) type of headless CMS website. 
 
