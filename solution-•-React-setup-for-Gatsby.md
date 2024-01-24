@@ -1,7 +1,7 @@
 
 # React set-up for Gatsby
 
-## Multilingual solution
+## Multilingual internationalization  solution
 
 At this moment it Gatsby does not offer a clean solution to support more then one language in a (Markdown) type of headless CMS website. 
 
