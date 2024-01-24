@@ -1,4 +1,4 @@
-&#91;&nbsp; [_React TypeScript coding_](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; [_React JSX templates_](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates)  &nbsp;&#93;&#91;&nbsp; [_React setup for Gatsby_](/martindubenet/wed-dev-design/wiki/solution-•-React-setup-for-Gatsby)  &nbsp;&#93;&#91;&nbsp; React headless CMS Gatsby on Netlify  &nbsp;&#93;
+&#91;&nbsp; [_React TypeScript coding_](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; [_React JSX templates_](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates)  &nbsp;&#93;&#91;&nbsp; [_Gatsby.React setup for Netlify_](/martindubenet/wed-dev-design/wiki/solution-•-Gatsby.React-setup-for-Netlify)  &nbsp;&#93;&#91;&nbsp; Gatsby.React headless CMS on Netlify  &nbsp;&#93;
 
 # React headless CMS Gatsby on Netlify
 
