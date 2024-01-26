@@ -2,7 +2,13 @@
 
 # React JSX templates
 
-to do
+https://react.school
+
+## Ui Libraries
+
+### Redux
+
+https://react-redux.js.org
 
 
 
