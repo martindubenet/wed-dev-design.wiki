@@ -2,7 +2,7 @@
 
 # Git apps
 
-## [![Git logo](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/320px-Git-logo.svg.png)](https://git-scm.com/downloads) 
+## [![Git logo](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/120px-Git-logo.svg.png)](https://git-scm.com/downloads) 
 
 ### Download and install Git globally
 
@@ -49,7 +49,7 @@ First you need to install either Appel’s **_Command Line Tools for Xcode_** -O
 
 ## 🪟 Windows OS users
 
-### [![Git For Windows logo](https://i.imgur.com/uInamlF.png)<br>Git For Windows (MinGW-w64)](https://gitforwindows.org/)
+### [Git For Windows (MinGW-w64)](https://gitforwindows.org/)
 
 [**MinGW64** app](https://mingw-w64.org/) is an open source Linux Terminal emulator for Windows PC. It allows you to run Git with Bash command lines (CLI) just like the Terminal from macOS.
 
@@ -60,7 +60,7 @@ First you need to install either Appel’s **_Command Line Tools for Xcode_** -O
 4. Follow this tutorial « [_How To Customize The Git For Windows Bash Shell Prompt_ by Alan Barber](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) »
 
 
-### [![ConEmu](https://conemu.github.io/img/logo.png)<br>ConEmu](https://conemu.github.io/) _for Windows OS_
+### [ConEmu](https://conemu.github.io/) _for Windows OS_
 
 Group multiple Bash terminal windows as TABs within a single app
 
