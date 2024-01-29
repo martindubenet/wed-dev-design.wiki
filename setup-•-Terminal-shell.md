@@ -2,6 +2,7 @@
 
 # Setup Terminal Shell
 
+> #### _Zsh VS Bash_
 > _Since macOS Catalina, Apple is now using **Zsh** as the default shell. Zsh is only the default shell on newly created user accounts, so any existing accounts you have on an upgraded Mac will still use Bash by default unless you change it. Each user account has its own default shell preference._
 >
 > _Read about [Bash VS Zsh shell](https://sunlightmedia.org/bash-vs-zsh/) or here from [Apple Support](https://support.apple.com/kb/HT208050)_
