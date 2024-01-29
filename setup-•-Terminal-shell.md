@@ -1,33 +1,21 @@
-&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp;  [Git Bash with CLI](/martindubenet/wed-dev-design/wiki/code-•-Git-Bash-with-CLI) &nbsp;&#93;&#91;&nbsp; [Terminal command lines (CLI)](/martindubenet/wed-dev-design/wiki/code-•-Terminal-command-lines-(CLI))  &nbsp;&#93;&#91;&nbsp; _Setup Zsh Terminal_  &nbsp;&#93;
+&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp;  [Git Bash with CLI](/martindubenet/wed-dev-design/wiki/code-•-Git-Bash-with-CLI) &nbsp;&#93;&#91;&nbsp; [Terminal command lines (CLI)](/martindubenet/wed-dev-design/wiki/code-•-Terminal-command-lines-(CLI))  &nbsp;&#93;&#91;&nbsp; _Setup Terminal shell_  &nbsp;&#93;
 
-# Setup Zsh Terminal
+# Setup Terminal Shell
 
 > _Since macOS Catalina, Apple is now using **Zsh** as the default shell. Zsh is only the default shell on newly created user accounts, so any existing accounts you have on an upgraded Mac will still use Bash by default unless you change it. Each user account has its own default shell preference._
 >
 > _Read about [Bash VS Zsh shell](https://sunlightmedia.org/bash-vs-zsh/) or here from [Apple Support](https://support.apple.com/kb/HT208050)_
 
-
-Know what shell is active :
-```bash
-echo $SHELL
-```
-
-Toggle Terminal shell from Terminal :
-```bash
-# Switch to Bash
-chsh -s /bin/bash
-
-# Switch to Zsh
-chsh -s /bin/zsh
-```
-
-----
+#### Shell command lines
 
 | Command | Description |
 | :--- | :--- |
-| `cd /Volumes/Your_External_Drive` | The « _Volumes_ » is required to change directory to other then the « _Macintosh HD_ » root drive.
-| `pwd` | Show the full path from root
+| `echo $SHELL` | Know what shell is active
+| `chsh -s /bin/bash` | Switch **to Bash** terminal shell
+| `chsh -s /bin/zsh` | Switch **to Zsh** terminal shell
 | `which zsh` | Validate that you have **Zsh** intalled
+
+Follow this link to know [more Terminal common command lines]().
 
 &nbsp;
 
@@ -38,6 +26,7 @@ By default Terminal displays «`$USERNAME@hostname ~ % `» (<kbd>%n@%m %c %# </k
 As explained in this [unix.stackexchange comment](https://unix.stackexchange.com/questions/645156/how-to-change-the-terminal-user-name-on-macos#answer-645174) we can edit the « `~/.zshrc` » file to add a customized **prompt** line by choosing from available [Prompt expansions](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html).
 
 ### Customize your **Zsh** config file
+
 These 3 command lines will redirects to your Username's root directory and creates the config file.
 > ```zsh
 > cd ~/ && touch .zshrc
