@@ -1,4 +1,4 @@
-&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp;  [Git Bash with CLI](/martindubenet/wed-dev-design/wiki/code-•-Git-Bash-with-CLI) &nbsp;&#93;&#91;&nbsp; _Terminal command lines (CLI)_  &nbsp;&#93;&#91;&nbsp; [Setup Terminal shell](/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Terminal-shell)  &nbsp;&#93;
+&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp;  [Git via Terminal (CLI)](/martindubenet/wed-dev-design/wiki/code-•-Git-via-Terminal-CLI) &nbsp;&#93;&#91;&nbsp; _Terminal command lines (CLI)_  &nbsp;&#93;&#91;&nbsp; [Setup Terminal shell](/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Terminal-shell)  &nbsp;&#93;
 
 # Terminal command lines
 
