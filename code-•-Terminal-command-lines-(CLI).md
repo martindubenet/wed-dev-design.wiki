@@ -4,7 +4,6 @@
 
 | Command | Description | CLI example
 | :---: | --- | ---
-| `chsh -s /bin/zsh` | Switch to [Zsh Terminal Shell]()
 | `pwd` | The full path to your home directory
 | `ls -la` | List all files from the repository (including hidden files) sorted by name
 | `ls -d */` | List all (sub)directories within the current path
@@ -24,11 +23,22 @@
 
 | OS | Description | CLI example |
 | --- | --- | -- |
-| macOS | _On Linux OS the term «_ [Volumes](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS#volumes) _» refers to «_ Drives _» for Windows, as a disk on the computer._ | `cd /Volumes/usbT7r/Projects/www/` |
-| Windows | _Windows requires to do it in two steps; First declare on what Drive, then where on that Drive._ | `cd c: && cd /c/wamp64/www/` |
+| macOS | _On Linux OS the term «_ [Volumes](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS#volumes) _» refers to «_ Drives _» for Windows, as a disk on the computer._ | `cd /Volumes/usbT7r/Projects/www/`
+| Windows | _Windows requires to do it in two steps; First declare on what Drive, then where on that Drive._ | `cd c: && cd /c/wamp64/www/`
+
+### Shell command lines
+
+| Command | Description |
+| :--- | :--- |
+| `echo $SHELL` | Know what shell is active
+| `chsh -s /bin/bash` | Switch **to Bash** terminal shell
+| `chsh -s /bin/zsh` | Switch **to Zsh** terminal shell
+| `which zsh` | Validate that you have **Zsh** intalled
 
 
-### Useful sequence of commands
+&nbsp;
+
+## Useful sequence of commands
 
 (1) Make a new folder, (2) move to that new folder, (3) create a new file in it.
 
@@ -40,4 +50,3 @@ Move to WAMP document root repository on Windows PC
 ```
 cd c: && cd /c/wamp64/www/
 ```
-
