@@ -1,14 +1,9 @@
 &#91;&nbsp; _Git apps_  &nbsp;&#93;&#91;&nbsp; [Git Bash with CLI](/martindubenet/wed-dev-design/wiki/code-•-Git-Bash-with-CLI)  &nbsp;&#93;&#91;&nbsp; [Terminal command lines (CLI)](/martindubenet/wed-dev-design/wiki/code-•-Terminal-command-lines-(CLI))  &nbsp;&#93;&#91;&nbsp; [Setup Terminal shell](/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Terminal-shell)  &nbsp;&#93;
 
-# Git apps
+# [![Git logo](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/120px-Git-logo.svg.png)<br />git-scm.com](https://git-scm.com/)
 
-## [![Git logo](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/120px-Git-logo.svg.png)](https://git-scm.com/downloads) 
-
-### Download and install Git globally
-
-* **https://git-scm.com/downloads**
-
-> _This official app installer includes the **Git Bash** app._
+> #### « Bash »
+> Depending on the OS the **_Git Bash_** term refers to one of the applications included by default with the [_**GitForWindows**_ installer](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git#git-for-windows-mingw-w64), or the optional **Bash shell** for Linux Terminal used on macOS that was **privously** the default shell. Since macOS Catalina the [default shell is now **Zsh**](/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Terminal-shell#zsh-vs-bash).
 
 
 &nbsp;
@@ -18,10 +13,23 @@ First you need to install either Appel’s **_Command Line Tools for Xcode_** -O
 
 > _It’s weird since you will probably not use Xcode application but by installing it you enable all the features that will allow Git to work properly via Terminal’s command lines (CLI) and more. But to save space on your driver you can install only the **Command Line Tools**._
 
-### Xcode full application
+### Brew option
+
+1. Make sure you have Brew installed
+   > ```zsh
+   > brew -v
+   > ```
+1. Install git via Brew
+   > ```zsh
+   > brew install git
+   > ```
+
+### Xcode option
+
+#### Xcode full application
 * [developer.apple.com/xcode](https://developer.apple.com/xcode/)
 
-### Xcode IDE
+#### Xcode IDE
    1. Via this command line in your Terminal :
       ```zsh
       xcode-select --install
