@@ -1,9 +1,11 @@
-&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp;  _Git via Terminal CLI_  &nbsp;&#93;&#91;&nbsp; [Terminal command lines (CLI)](/martindubenet/wed-dev-design/wiki/code-•-Terminal-command-lines-(CLI))  &nbsp;&#93;&#91;&nbsp; [Setup Terminal shell](/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Terminal-shell)  &nbsp;&#93;
+&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp;  _Git via Terminal (CLI)_  &nbsp;&#93;&#91;&nbsp; [Terminal command lines (CLI)](/martindubenet/wed-dev-design/wiki/code-•-Terminal-command-lines-(CLI))  &nbsp;&#93;&#91;&nbsp; [Setup Terminal shell](/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Terminal-shell)  &nbsp;&#93;
 
-# Git Bash with CLI
+# Git via Terminal (CLI)
 
-* «**CLI**» : _Command Line Interface_
-* **Git Bash** app is installed by default when you install the [Git app](/martindubenet/wed-dev-design/wiki/app-•-Git) globally on your workstation.
+> #### CLI
+> _**C**ommand **L**ine **I**nterface_, refers to the Linux Terminal application on macOS.
+> #### Bash
+> Depending on the OS the «**_Git Bash_**» term refers to one of the applications included by default with the [_**GitForWindows**_ installer](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git#git-for-windows-mingw-w64), or the optional «**Bash shell**» for Linux Terminal used on macOS that was **privously** the default shell before macOS Terminals. Since macOS Catalina the [default shell is now **Zsh**](/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Terminal-shell#zsh-vs-bash).
 
 
 &nbsp;
