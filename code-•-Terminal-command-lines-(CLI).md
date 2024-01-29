@@ -4,7 +4,6 @@
 
 | Command | Description | CLI example
 | :---: | --- | ---
-| `chsh -s /bin/bash` | Switch Terminal Shell to Bash
 | `chsh -s /bin/zsh` | Switch to [Zsh Terminal Shell]()
 | `pwd` | The full path to your home directory
 | `ls -la` | List all files from the repository (including hidden files) sorted by name
