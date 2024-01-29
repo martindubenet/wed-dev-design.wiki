@@ -1,9 +1,11 @@
-&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp;  [Git Bash with CLI](/martindubenet/wed-dev-design/wiki/code-•-Git-Bash-with-CLI) &nbsp;&#93;&#91;&nbsp; _Terminal command lines (CLI)_  &nbsp;&#93;&#91;&nbsp; [Setup Zsh Terminal](/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Zsh-Terminal)  &nbsp;&#93;
+&#91;&nbsp; [Git apps](/martindubenet/wed-dev-design/wiki/app-•-Git)  &nbsp;&#93;&#91;&nbsp;  [Git Bash with CLI](/martindubenet/wed-dev-design/wiki/code-•-Git-Bash-with-CLI) &nbsp;&#93;&#91;&nbsp; _Terminal command lines (CLI)_  &nbsp;&#93;&#91;&nbsp; [Setup Terminal shell](/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Terminal-shell)  &nbsp;&#93;
 
 # Terminal command lines
 
 | Command | Description | CLI example
 | :---: | --- | ---
+| `chsh -s /bin/bash` | Switch Terminal Shell to Bash
+| `chsh -s /bin/zsh` | Switch to [Zsh Terminal Shell]()
 | `pwd` | The full path to your home directory
 | `ls -la` | List all files from the repository (including hidden files) sorted by name
 | `ls -d */` | List all (sub)directories within the current path
