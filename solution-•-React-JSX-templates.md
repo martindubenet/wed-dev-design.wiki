@@ -2,7 +2,22 @@
 
 # React JSX templates
 
-https://react.school
+## [React School](https://react.school)
+
+### JSX vs HTML
+
+1. Any HTML element can be used within JSX,
+1. JSX requires all (HTML) tags to be closed either by a dedicated closing tag `<*>…</*>` OR by a **self-closing** orphan tag  `<* … />`.
+1. HTML tag attributes MUST be « _camelCase_ » and CAN NOT contain [JavaScript reserved words](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#reserved_words).
+   > * HTML ~~`class="…"`~~ is `className="…"` in JSX,
+   > * HTML ~~`onclick=(…)`~~ is `onClick={…}` in JSX.
+1. In JSX, JavaScript expressions can be evaluated when within curly brackets `{…}` but JavaScript statements (like `if`) are invalid.
+1. Style attributes must be in object notation and values wrapped in signgle-quotes instead of a plain string within double-quotes of the HTML
+   > * HTML : `<div style="margin: 10px; padding: 5px">…</div>`
+   > * JSX : `<div style={{margin: '10px'; padding: '5px'}}>…</div>`
+
+
+&nbsp;
 
 ## Ui Libraries
 
