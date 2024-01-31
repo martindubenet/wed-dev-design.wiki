@@ -309,7 +309,7 @@ You can sync an existing local repository to GitHub server or vice-versa but in 
 > 1. Back to your « `known_hosts` » file editer, <kbd>paste</kbd> the content from GitHub's _code block_ as new lines below the ones you want to keep,
 >    * If editing via Nano/Pico, _Exit_ (<kbd>Ctrl</kbd>+<kbd>X</kbd>) then choose _Save_ (<kbd>Y</kbd>).
 >    * If editing from VS CODE, <kbd>Save</kbd>.
-> 1. Now from your Terminal repeat the last git command line that you were trying to do (`clone` or `fetch`) when you first got the warning message.
+> 1. Back to your Terminal repeat the last git command line that you were trying to do (`clone` or `fetch`) when you first got the warning message.
 >
 > It should now execute as expected, without warning abour remote host identification.
 
