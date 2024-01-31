@@ -293,11 +293,11 @@ Temporary Items
 1. [First time Git set-up](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 1. [Cache your GitHub password in Git](https://help.github.com/articles/caching-your-github-password-in-git/)
 
-### Set the repository : Sync local VS remote
+### Clone the repository : Sync local VS remote
 
-> _You can sync an existing repository to GitHub server or vice-versa but in any case GitHub recommend to first create the new repository online from the GitHub.com._
-> 
-> ![Create New Repository from Github menu](https://help.github.com/assets/images/help/repository/repo-create.png)
+> _You can sync an existing local repository to GitHub server or vice-versa but in any case GitHub recommend to first create the new repository online from the GitHub.com._
+
+If you get a warning message that reads like « `REMOTE HOST IDENTIFICATION HAS CHANGED!` » edit the file « `~/.ssh/known_hosts` » by adding the latest key entries listed as a code block in [GitHub's SSH key fingerprints](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints) documentation. Add those below the ones you already had listed for other git repository providers. <kbd>Save</kbd> the file then from Terminal repeat the last command line that you've tried before getting the warning message. It should now execute as expected, without warning abour remote host identification.
 
 #### From _Github server_ to PC
 
