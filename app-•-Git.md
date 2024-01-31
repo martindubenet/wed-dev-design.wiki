@@ -295,9 +295,23 @@ Temporary Items
 
 ### Clone the repository : Sync local VS remote
 
-> _You can sync an existing local repository to GitHub server or vice-versa but in any case GitHub recommend to first create the new repository online from the GitHub.com._
+You can sync an existing local repository to GitHub server or vice-versa but in any case GitHub recommend to first create the new repository online from the GitHub.com.
 
-If you get a warning message that reads like « `REMOTE HOST IDENTIFICATION HAS CHANGED!` » edit the file « `~/.ssh/known_hosts` » by adding the latest key entries listed as a code block in [GitHub's SSH key fingerprints](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints) documentation. Add those below the ones you already had listed for other git repository providers. <kbd>Save</kbd> the file then from Terminal repeat the last command line that you've tried before getting the warning message. It should now execute as expected, without warning abour remote host identification.
+> #### ⚠ `Warning : REMOTE HOST IDENTIFICATION HAS CHANGED!`
+> If you get a warning message that reads like « _remote host identification has changed_ » it is because GitHub updated his host keys. To avoid manually verifying GitHub hosts update the file « `~/.ssh/known_hosts` » on your workstation by adding the latest key entries listed as a code block in [GitHub's SSH key fingerprints](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints) documentation. 
+>
+> 1. Update  your **known SSH hosts**,
+>    * Open within Terminal via Nano/Pico : `nano ~/.ssh/known_hosts`
+>    * Open in VS CODE : `code ~/.ssh/known_hosts`
+> 1. You may already have key lines from other git repository providers then github.com, that is fine. <kbd>Search</kbd> for listed key lines that **starts with** « `github.com ssh-` » or « `github.com ecdsa-` ».
+>    1. If you find some, <kbd>Cut</kbd> and <kbd>Paste</kbd> those lines (and only them) in a side note as back-up.
+> 1. <kbd>Copy</kbd> latest ssh host key entries listed as a _code block_ in « [_GitHub's SSH key fingerprints_](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints) » documentation,
+> 1. Back to your « `known_hosts` » file editer, <kbd>paste</kbd> the content from GitHub's _code block_ as new lines below the ones you want to keep,
+>    * If editing via Nano/Pico, _Exit_ (<kbd>Ctrl</kbd>+<kbd>X</kbd>) then choose _Save_ (<kbd>Y</kbd>).
+>    * If editing from VS CODE, <kbd>Save</kbd>.
+> 1. Now from your Terminal repeat the last git command line that you were trying to do (`clone` or `fetch`) when you first got the warning message.
+>
+> It should now execute as expected, without warning abour remote host identification.
 
 #### From _Github server_ to PC
 
