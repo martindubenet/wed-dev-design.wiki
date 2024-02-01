@@ -32,6 +32,12 @@ Arrow function example as functional component
 const Phrase = () => <p>This string is an arrow functional component</p>;
 ```
 
+### Styled components
+
+Since it is a bad practice write CSS inside an Object, we avoid using HTML’s inline `style` attributes on components.
+
+Instead using a **`styled-component`** is the preferable practice since this allow us to rely on props flexibility commonly refereed to as « CSS-in-JS ». In these case props allow us to set parameters for our component to follow style guides from designers.
+
 
 
 &nbsp;
