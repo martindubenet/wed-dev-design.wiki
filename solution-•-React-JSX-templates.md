@@ -29,8 +29,7 @@ Function FunctionalComponentExample() {
 
 Arrow function example as functional component
 ```js
-  const Phrase = () => <p>This string is an arrow functional component</p>;
-}
+const Phrase = () => <p>This string is an arrow functional component</p>;
 ```
 
 
