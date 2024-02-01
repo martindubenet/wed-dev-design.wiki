@@ -16,6 +16,24 @@
    > * HTML : `<div style="margin: 10px; padding: 5px">…</div>`
    > * JSX : `<div style={{margin: '10px'; padding: '5px'}}>…</div>`
 
+## React Components
+
+### Functional component
+
+This is simply a normal JavaScript function
+```js
+Function FunctionalComponentExample() {
+  return <p>This string is a functional component</p>;
+}
+```
+
+Arrow function example as functional component
+```js
+  const Phrase = () => <p>This string is an arrow functional component</p>;
+}
+```
+
+
 
 &nbsp;
 
