@@ -2,6 +2,23 @@
 
 # React JSX templates
 
+## React Lexicon
+
+<dl><dt>Components</dt>
+<dd>Independent and reusable bits of code. They serve the same purpose as JavaScript functions, but work in isolation and return HTML. Components come in two types, « <i>Class</i> » components and « <i>Function</i> » components.</dd>
+<dt>Helmet</dt>
+<dd>Refers to the HTML <b><code>&lt;head></code></b> section that contains <code>&lt;meta></code> datas for SEO but also global <code>&lt;link type="stylesheet"></code> files and component relative CSS  <code>&lt;style></code> loaded in the page.</dd>
+<dt>JSX</dt>
+<dd>Acronyme for « <i>JavaScript XML</i> ». JSX allows us to write HTML in React. JSX makes it easier to write and add HTML in React. This is a commonly used as file extension for <b>React templates</b>.</dd>
+<dt>Props</dt>
+<dd>Props are <b>arguments</b> passed into React components. Props are passed to components via HTML attributes. props stands for properties.</dd>
+<dt></dt>
+<dd></dd>
+</dl>
+
+
+&nbsp;
+
 ## [React School](https://react.school)
 
 ### JSX vs HTML
