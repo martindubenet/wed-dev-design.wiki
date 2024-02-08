@@ -24,7 +24,7 @@ _React.JSX example_
 
 ### Theme customization
 
-#### Adding our custom class in React
+#### Extending our custom class to a Tailwind/React project
 
 Class names are _snake-case_ and needs to be organized by sub-arrays of sceme within the `theme` array.
 
@@ -33,8 +33,10 @@ Class names are _snake-case_ and needs to be organized by sub-arrays of sceme wi
 > export default {
 >   content: { … }
 >   theme: {
->     colors: {
->       my-color-example: #faf,
+>     extend: {
+>       colors: {
+>         my-color-example: #faf,
+>       }
 >     }
 >   }
 > }
