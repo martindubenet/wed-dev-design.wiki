@@ -4,24 +4,27 @@
 ## Set-up
 
 
-### Install Tailwind
+### Install Tailwind locally
 
 1. Find the **npm install** command that match your Framework : https://tailwindcss.com/docs/installation.
 1. Add the optional **node module** [`prettier-plugin—tailwindcss`](https://www.npmjs.com/package/prettier-plugin-tailwindcss)
    > When running the build script, this Prettier plugin looks for Tailwind classes in your templates to sort your CSS according to the recommanded layer VS class order.
 1. Install this **VS Code plugin** [_Tailwind CSS Intellisense_](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
    > This plugin displays the detailed CSS code of a particular class when you mouse-hover it.
+1. Import the 3 Tailwind layers in your project’s main CSS file **`~/index.css`** using Tailwind’s proprietary method `@tailwind`.
+   > ```css
+   > @tailwind base;
+   > @tailwind components;
+   > @tailwind utilities;
+   >  ```
+1. Run your project locally
+   >  ```zsh
+   >  npm run dev
+   >  ```
 
-### `@import` Tailwind in your project
+### `@tailwind` : Importing Tailwind in your project
 
-It its core logic, Tailwind is composed of these 3 layers `base`, `components` and `utilities`. You need to import theme in your **`~/index.css`** using Tailwind’s proprietary method `@tailwind`.
-
-###### `~/index.css`
-```css
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-```
+It its core logic, Tailwind is composed of these 3 layers `base`, `components` and `utilities`. You need to import theme in your `~/index.css`.
 
 #### `base` layer
 What affects the styling of the entire app such as color palets, `font-size`, `a,a:hover,a:focus` etc.
@@ -31,8 +34,6 @@ Reusable modular styles
 
 #### `utilities` layer
 Any short hand class that are not covered natively by Tailwind.
-
-
 
 &nbsp;
 
