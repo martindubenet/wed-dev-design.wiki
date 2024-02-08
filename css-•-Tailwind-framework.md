@@ -59,11 +59,7 @@ Class names are _snake-case_ and needs to be organized by sub-arrays of sceme wi
 >   }
 > }
 
-1. Edit `~/tailwind.config.js` to add your own class to Tailwind,
-1. Add your array
 
-
-Define your
 
 
 &nbsp;
