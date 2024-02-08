@@ -4,11 +4,14 @@
 
 ### [Responsive breakpoints](https://tailwindcss.com/docs/responsive-design)
 
-```html
-<div className=‘breakpoint:className’ />
+```jsx
+<div className=‘$breakpoint:class’ />
+```
+```scss
+@media (min-width: $pixelValue) { … }
 ```
 
-| breakpoint | Bootstrap convention | device | default values
+| `$breakpoint` | Bootstrap convention | device | `$pixelValue` (_default_)
 | :-- | :-- | :—- | :—-
 | . | _Extra small_ | Phone | .
 | `sm` | _Small_ | Phone | `640px`
