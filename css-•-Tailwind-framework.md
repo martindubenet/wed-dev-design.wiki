@@ -4,7 +4,11 @@
 
 ### [Responsive breakpoints](https://tailwindcss.com/docs/responsive-design)
 
-| class prefix | Bootstrap convention | device | default values
+```html
+<div className=‘breakpoint:className’ />
+```
+
+| breakpoint | Bootstrap convention | device | default values
 | :-- | :-- | :—- | :—-
 | . | _Extra small_ | Phone | .
 | `sm` | _Small_ | Phone | 640px
