@@ -1,15 +1,17 @@
 # Tailwind CSS framework
 
-## Code Editing
+## Coding
+
 
 ### [Responsive breakpoints](https://tailwindcss.com/docs/responsive-design)
 
-```jsx
-<div className=‘$breakpoint:class’ />
-```
-```scss
-@media (min-width: $pixelValue) { … }
-```
+_React.JSX example_
+> ```jsx
+> <div className=‘$breakpoint:class’ />
+> ```
+> ```scss
+> @media (min-width: $pixelValue) { … }
+> ```
 
 | `$breakpoint` | Bootstrap convention | device | `$pixelValue` (_default_)
 | :-- | :-- | :—- | :—-
@@ -19,6 +21,32 @@
 | `lg` | _Large_ | Tablet vertical + Laptop screen | `1024px` 
 | `xl` | _Extra Large_ | Tablet horizontal + Laptop and Desktop screens | `1280px` 
 | `2xl` | _Extra Extra Large_ | Desktop screen and 4K TV | `1536px` 
+
+### Theme customization
+
+#### Adding our custom class in React
+
+Class names are _snake-case_ and needs to be organized by sub-arrays of sceme within the `theme` array.
+
+###### `~/tailwind.config.js`
+> ```jsx
+> export default {
+>   content: { … }
+>   theme: {
+>     colors: {
+>       my-color-example: #faf,
+>     }
+>   }
+> }
+
+1. Edit `~/tailwind.config.js` to add your own class to Tailwind,
+1. Add your array
+
+
+Define your
+
+
+&nbsp;
 
 ## Install
 
@@ -31,3 +59,33 @@
 
 * [Tailwind CSS Intellisense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss) by Tailwind Labs
    > This plugin displays the detailed CSS code of a particular class when you mouse-hover it.
+
+### `@import` Tailwind in your project
+
+It its core logic, Tailwind is composed of these 3 layers `base`, `components` and `utilities`. You need to import theme in your **`~/index.css`** using Tailwind’s proprietary method `@tailwind`.
+
+#### `base` layer
+What affects the styling of the entire app such as color palets, `font-size`, `a,a:hover,a:focus` etc.
+
+#### `component` layer
+Reusable modular styles
+
+#### `utilities` layer
+Any short hand class that are not covered natively by Tailwind.
+
+###### `~/index.css`
+```css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  /* your custom styles heres will over-rule stuff from Tailwind */
+}
+
+@layer components {
+  .card {
+    …
+  }
+}
+```
