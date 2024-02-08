@@ -5,7 +5,7 @@
 ### NPM packages
 
 #### [`prettier-plugin—tailwindcss`](https://www.npmjs.com/package/prettier-plugin-tailwindcss)
-Un build, this Prettier plugin looks for Tailwind classes in your templates to sorts your CSS to optimize the recommanded class order.
+When running the build script, this Prettier plugin looks for Tailwind classes in your templates to sorts your CSS to optimize the recommanded class order.
 
 ### VS Code Plugin
 
