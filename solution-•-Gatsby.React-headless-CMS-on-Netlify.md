@@ -2,6 +2,20 @@
 
 # React headless CMS Gatsby on Netlify
 
+## Install Gatsby CLI
+
+* https://www.gatsbyjs.com/docs/reference/gatsby-cli/#how-to-use-gatsby-cli
+
+Installing it globally on my workstation allows us to use the `cd MY_PROJECT && gatsby new` to install Gatsby in « _MY_PROJECT_ » via Terminal's command line.
+> ```zsh
+> npm install -g gatsby-cli
+> ```
+But I can also install Gatsby as a dependency to « _MY_PROJECT_ » by instead basic [`npm i gatsby-cli` from npmjs.com](https://www.npmjs.com/package/gatsby-cli).
+
+&nbsp;
+
+## On Netlify
+
 > **Gatsby** is a React-based, open source static site generator that pulls in data using a GraphQL API layer that can connect to a wide array of content sources. It provides several key features that are beneficial for sites and apps, especially those built and deployed with Netlify. Here are some of the key features:
 > 
 > #### Content aggregation
