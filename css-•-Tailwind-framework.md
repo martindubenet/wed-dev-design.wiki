@@ -1,5 +1,42 @@
 # Tailwind CSS framework
 
+
+## Install
+
+### Node package 
+
+* [`prettier-plugin—tailwindcss`](https://www.npmjs.com/package/prettier-plugin-tailwindcss) from npmjs
+   > When running the build script, this Prettier plugin looks for Tailwind classes in your templates to sorts your CSS to optimize the recommanded class order.
+
+### VS Code Plugin
+
+* [Tailwind CSS Intellisense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss) by Tailwind Labs
+   > This plugin displays the detailed CSS code of a particular class when you mouse-hover it.
+
+### `@import` Tailwind in your project
+
+It its core logic, Tailwind is composed of these 3 layers `base`, `components` and `utilities`. You need to import theme in your **`~/index.css`** using Tailwind’s proprietary method `@tailwind`.
+
+#### `base` layer
+What affects the styling of the entire app such as color palets, `font-size`, `a,a:hover,a:focus` etc.
+
+#### `component` layer
+Reusable modular styles
+
+#### `utilities` layer
+Any short hand class that are not covered natively by Tailwind.
+
+###### `~/index.css`
+```css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
+
+
+
+&nbsp;
+
 ## Coding
 
 ###### `~/index.css`
@@ -61,37 +98,6 @@ Class names are _snake-case_ and needs to be organized by sub-arrays of sceme wi
 
 
 
-
 &nbsp;
 
-## Install
-
-### Node package 
-
-* [`prettier-plugin—tailwindcss`](https://www.npmjs.com/package/prettier-plugin-tailwindcss) from npmjs
-   > When running the build script, this Prettier plugin looks for Tailwind classes in your templates to sorts your CSS to optimize the recommanded class order.
-
-### VS Code Plugin
-
-* [Tailwind CSS Intellisense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss) by Tailwind Labs
-   > This plugin displays the detailed CSS code of a particular class when you mouse-hover it.
-
-### `@import` Tailwind in your project
-
-It its core logic, Tailwind is composed of these 3 layers `base`, `components` and `utilities`. You need to import theme in your **`~/index.css`** using Tailwind’s proprietary method `@tailwind`.
-
-#### `base` layer
-What affects the styling of the entire app such as color palets, `font-size`, `a,a:hover,a:focus` etc.
-
-#### `component` layer
-Reusable modular styles
-
-#### `utilities` layer
-Any short hand class that are not covered natively by Tailwind.
-
-###### `~/index.css`
-```css
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-```
+&nbsp;
