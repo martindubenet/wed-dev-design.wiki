@@ -3,16 +3,13 @@
 
 ## Set-up
 
-* Install Tailwind according your Framework : https://tailwindcss.com/docs/installation
 
-### Node package 
+### Install Tailwind
 
-* [`prettier-plugin—tailwindcss`](https://www.npmjs.com/package/prettier-plugin-tailwindcss) from npmjs
+1. Find the **npm install** command that match your Framework : https://tailwindcss.com/docs/installation
+1. Add the **node module** [`prettier-plugin—tailwindcss`](https://www.npmjs.com/package/prettier-plugin-tailwindcss) from npmjs
    > When running the build script, this Prettier plugin looks for Tailwind classes in your templates to sorts your CSS to optimize the recommanded class order.
-
-### VS Code Plugin
-
-* [Tailwind CSS Intellisense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss) by Tailwind Labs
+1. Install this **VS Code plugin** [Tailwind CSS Intellisense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss) by Tailwind Labs
    > This plugin displays the detailed CSS code of a particular class when you mouse-hover it.
 
 ### `@import` Tailwind in your project
