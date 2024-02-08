@@ -6,7 +6,7 @@
 
 | class prefix | Bootstrap convention | device | default values
 | :-- | :-- | :—- | :—-
-| | _Extra small_ | Phone | - -
+| . | _Extra small_ | Phone | .
 | `sm` | _Small_ | Phone | 640px
 | `md` | _Medium_ | Phone horizontal + Tablet vertical | 768px
 | `lg` | _Large_ | Tablet vertical + Laptop screen | 1024px
