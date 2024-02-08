@@ -22,9 +22,9 @@
    >  npm run dev
    >  ```
 
-### `@tailwind` : Importing Tailwind in your project
+### `@tailwind` : Importing Tailwind layers in your project
 
-It its core logic, Tailwind is composed of these 3 layers `base`, `components` and `utilities`. You need to import theme in your `~/index.css`.
+In its core logic, Tailwind is composed of these 3 layers `base`, `components` and `utilities`. You need to import them in the main CSS file located at the root of your project.
 
 #### `base` layer
 What affects the styling of the entire app such as color palets, `font-size`, `a,a:hover,a:focus` etc.
