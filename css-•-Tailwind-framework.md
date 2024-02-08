@@ -1,9 +1,9 @@
 # Tailwind CSS framework
 
 
-## Install
+## Set-up
 
-https://tailwindcss.com/docs/installation
+* Install Tailwind according your Framework : https://tailwindcss.com/docs/installation
 
 ### Node package 
 
