@@ -3,6 +3,8 @@
 
 ## Install
 
+https://tailwindcss.com/docs/installation
+
 ### Node package 
 
 * [`prettier-plugin—tailwindcss`](https://www.npmjs.com/package/prettier-plugin-tailwindcss) from npmjs
