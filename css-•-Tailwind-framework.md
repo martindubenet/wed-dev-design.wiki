@@ -11,11 +11,11 @@
 | breakpoint | Bootstrap convention | device | default values
 | :-- | :-- | :—- | :—-
 | . | _Extra small_ | Phone | .
-| `sm` | _Small_ | Phone | 640px
-| `md` | _Medium_ | Phone horizontal + Tablet vertical | 768px
-| `lg` | _Large_ | Tablet vertical + Laptop screen | 1024px
-| `xl` | _Extra Large_ | Tablet horizontal + Laptop and Desktop screens | 1280px
-| `2xl` | _Extra Extra Large_ | Desktop screen and 4K TV | 1536px
+| `sm` | _Small_ | Phone | `640px`
+| `md` | _Medium_ | Phone horizontal + Tablet vertical | `768px`
+| `lg` | _Large_ | Tablet vertical + Laptop screen | `1024px` 
+| `xl` | _Extra Large_ | Tablet horizontal + Laptop and Desktop screens | `1280px` 
+| `2xl` | _Extra Extra Large_ | Desktop screen and 4K TV | `1536px` 
 
 ## Install
 
