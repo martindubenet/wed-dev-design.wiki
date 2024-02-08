@@ -2,6 +2,24 @@
 
 ## Coding
 
+###### `~/index.css`
+```css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  /* this custom style will over-rule stuff from EVERYWHERE in Tailwind */
+}
+
+@layer components {
+  .card {
+    @apply flex items-center justify-center; /* the @apply method extends Tailwind’s class within our own CSS */
+    …
+  }
+}
+```
+
 
 ### [Responsive breakpoints](https://tailwindcss.com/docs/responsive-design)
 
@@ -80,14 +98,4 @@ Any short hand class that are not covered natively by Tailwind.
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-* {
-  /* your custom styles heres will over-rule stuff from Tailwind */
-}
-
-@layer components {
-  .card {
-    …
-  }
-}
 ```
