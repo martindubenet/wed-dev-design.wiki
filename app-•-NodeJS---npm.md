@@ -28,8 +28,10 @@ _NVM_ allows you to quickly install and use different versions of node via the c
 nvm install 16
 nvm use 16
   ## Now using node v16.9.1 (npm v7.21.1).
-$ nvm use 14
+nvm use 14
   ## Now using node v14.18.0 (npm v6.14.15)
+nvm use 16
+  ## Now using node v16.9.1 (npm v7.21.1).
   ## You can confirm by looking for the node and/or npm version
 node -v
 npm -v
