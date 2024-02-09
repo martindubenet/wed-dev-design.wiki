@@ -23,6 +23,7 @@ Now using the installer from Gatsby CLI you just have to answer questions
 > ```
 
 ### Set the **Node** version required via [Multiple Node Version](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-NodeJS---npm#multiple-node-version-nvm)
+You can find the required Node version for deploying in your Netlify site dasboard under <kbd>Site configuration</kbd> ➥ <kbd>Build and Deploy</kbd> ➥ <kbd>Continuous deployment</kbd> in the « **_Dependency management_** » section.
 > ```zsh
 > mnv install 18
 > mnv run 18
