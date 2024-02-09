@@ -49,9 +49,9 @@ Compiles and serves a development build of your site that reflects your source c
 
 &nbsp;
 
-## On Netlify
+## Gatsby via Netlify plugin
 
-> **Gatsby** key features:
+> Key features:
 > 
 > #### Content aggregation
 > Gatsby provides a diverse ecosystem of data plugins that allow developers to use a centralized GraphQL API to pull in content from files, APIs, and SaaS platforms. This makes development feel familiar, even if content sources are completely different.
