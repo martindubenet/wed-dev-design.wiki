@@ -1,8 +1,11 @@
 &#91;&nbsp; [_React TypeScript coding_](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; [_React JSX templates_](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates)  &nbsp;&#93;&#91;&nbsp; Gatsby.React headless CMS on Netlify  &nbsp;&#93;
 
 # React headless CMS Gatsby on Netlify
+**Gatsby** is a React-based, open source static site generator that pulls in data using a GraphQL API layer that can connect to a wide array of content sources. It provides several key features that are beneficial for sites and apps, especially those built and deployed with **Netlify**… [_Read more_](https://docs.netlify.com/integrations/frameworks/gatsby/)
 
-## Install Gatsby CLI
+## Setup a Gatsby project locally
+
+### Install Gatsby CLI globally
 
 * https://www.gatsbyjs.com/docs/reference/gatsby-cli/#how-to-use-gatsby-cli
 
@@ -12,11 +15,36 @@ Installing it globally on my workstation allows us to use the `cd MY_PROJECT && 
 > ```
 But I can also install Gatsby as a dependency to « _MY_PROJECT_ » by instead basic [`npm i gatsby-cli` from npmjs.com](https://www.npmjs.com/package/gatsby-cli).
 
+### Create your new Gatsby projet
+Now using the installer from Gatsby CLI you just have to answer questions 
+
+> ```zsh
+> gatsby new
+> ```
+
+### Set the **Node** version required via [Multiple Node Version](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-NodeJS---npm#multiple-node-version-nvm)
+> ```zsh
+> mnv install 18
+> mnv run 18
+> ```
+
+### Install the `node_modules`
+> ```zsh
+> npm install
+> ```
+
+### Run your project locally
+Compiles and serves a development build of your site that reflects your source code changes in the browser in real time.
+> ```zsh
+> gatsby develop
+> ```
+
+
 &nbsp;
 
 ## On Netlify
 
-> **Gatsby** is a React-based, open source static site generator that pulls in data using a GraphQL API layer that can connect to a wide array of content sources. It provides several key features that are beneficial for sites and apps, especially those built and deployed with Netlify. Here are some of the key features:
+> **Gatsby** key features:
 > 
 > #### Content aggregation
 > Gatsby provides a diverse ecosystem of data plugins that allow developers to use a centralized GraphQL API to pull in content from files, APIs, and SaaS platforms. This makes development feel familiar, even if content sources are completely different.
