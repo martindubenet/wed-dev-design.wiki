@@ -1,7 +1,9 @@
-&#91;&nbsp; [_React TypeScript coding_](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; [_React JSX templates_](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates)  &nbsp;&#93;&#91;&nbsp; Gatsby.React headless CMS on Netlify  &nbsp;&#93;
+&#91;&nbsp; [_React TypeScript coding_](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; [_React JSX templates_](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates)  &nbsp;&#93;&#91;&nbsp; Gatsby.React on Netlify  &nbsp;&#93;
 
-# React headless CMS Gatsby on Netlify
+# Gatsby.React on Netlify
 **Gatsby** is a React-based, open source static site generator that pulls in data using a GraphQL API layer that can connect to a wide array of content sources. It provides several key features that are beneficial for sites and apps, especially those built and deployed with **Netlify**… [_Read more_](https://docs.netlify.com/integrations/frameworks/gatsby/)
+
+&nbsp;
 
 ## Setup a Gatsby project locally
 
