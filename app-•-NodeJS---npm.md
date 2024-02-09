@@ -2,13 +2,13 @@
 
 NodeJS includs _NPM_ but these are two different applications. _NPM_ is known to be the best **package management system for javascript** but it is not the only option for doing so. **Yarn**, **Webpack** are the latest trends.
 
-#### Check your versions
+### Check your version
 ```bash
 node -v
 npm -v
 ```
 
-#### Download and install
+### Download and install
 
 * Latest (LTS) version :
    * Windows : [NodeJS.org ➥ Download](https://nodejs.org/en/download/)
@@ -18,6 +18,21 @@ npm -v
 > _You can also rely on_ « **nvm** » _(Node Version Manager) to [switch to different versions of node (and npm)](https://github.com/nvm-sh/nvm#intro) for specific repositories on your workstation._
 
 
+### Multiple Node Version (NVM)
+
+* https://nvm.sh/
+
+_NVM_ allows you to quickly install and use different versions of node via the command line. Use command line « `nvm use *` » to select the version you want active.
+```zsh
+  ## Command to use latest version of node v16
+nvm use 16
+  ## Now using node v16.9.1 (npm v7.21.1).
+$ nvm use 14
+  ## Now using node v14.18.0 (npm v6.14.15)
+  ## You can confirm by looking for the node and/or npm version
+node -v
+npm -v
+```
 
 &nbsp;
 
