@@ -30,6 +30,21 @@ Now using the installer from Gatsby CLI you just have to answer questions
 > gatsby new
 > ```
 
+#### Installer questions
+> 1. What would you like to call your site?
+> 1. What would you like to name the folder where your site will be created?
+> 1. Will you be using JavaScript or TypeScript? (_boolean_)
+> 1. Will you be using a CMS? (_choose one_)
+> 1. Would you like to install a styling system? (_choose one_)
+> 1. Would you like to install additional features with other plugins? (_multiple choice_)
+>    * Add the Google gtag script for e.g. Google Analytics
+>    * Add responsive images
+>    * Add an automatic sitemap
+>    * Generate a manifest file
+>    * Add Markdown and MDX support
+>    * Add Markdown support (without MDX)
+>    * _**Done**_
+
 ### Set the **Node** version required via [Multiple Node Version](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-NodeJS---npm#multiple-node-version-nvm)
 You can find the required Node version for deploying in your Netlify site dasboard under <kbd>Site configuration</kbd> ➥ <kbd>Build and Deploy</kbd> ➥ <kbd>Continuous deployment</kbd> in the « **_Dependency management_** » section.
 > ```zsh
