@@ -25,6 +25,7 @@ npm -v
 _NVM_ allows you to quickly install and use different versions of node via the command line. Use command line « `nvm use *` » to select the version you want active.
 ```zsh
   ## Command to use latest version of node v16
+nvm install 16
 nvm use 16
   ## Now using node v16.9.1 (npm v7.21.1).
 $ nvm use 14
