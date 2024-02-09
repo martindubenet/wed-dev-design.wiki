@@ -15,6 +15,12 @@ Installing it globally on my workstation allows us to use the `cd MY_PROJECT && 
 > ```
 But I can also install Gatsby as a dependency to « _MY_PROJECT_ » by instead basic [`npm i gatsby-cli` from npmjs.com](https://www.npmjs.com/package/gatsby-cli).
 
+#### Gatsby API commands
+
+[`gatsby new`](https://www.gatsbyjs.com/docs/reference/gatsby-cli/#new), [`gatsby new`](https://www.gatsbyjs.com/docs/reference/gatsby-cli/#new), [`gatsby develop`](https://www.gatsbyjs.com/docs/reference/gatsby-cli/#develop), [`gatsby build`](https://www.gatsbyjs.com/docs/reference/gatsby-cli/#build), [`gatsby serve`](https://www.gatsbyjs.com/docs/reference/gatsby-cli/#serve), [`gatsby info`](https://www.gatsbyjs.com/docs/reference/gatsby-cli/#info), [`gatsby clean`](https://www.gatsbyjs.com/docs/reference/gatsby-cli/#clean), [`gatsby repl`](https://www.gatsbyjs.com/docs/reference/gatsby-cli/#repl).
+
+All the documentation for the above commands is available in the tool by running « `gatsby --help` » within your Terminal.
+
 ### Create your new Gatsby projet
 Now using the installer from Gatsby CLI you just have to answer questions 
 
