@@ -13,7 +13,7 @@ Installing it globally on my workstation allows us to use the `cd MY_PROJECT && 
 > ```zsh
 > npm install -g gatsby-cli
 > ```
-But I can also install Gatsby as a dependency to « _MY_PROJECT_ » by instead basic [`npm i gatsby-cli` from npmjs.com](https://www.npmjs.com/package/gatsby-cli).
+But I can also install Gatsby as a dependency to « _MY_PROJECT_ » by instead using the basic install command `npm i gatsby-cli` [from npmjs.com](https://www.npmjs.com/package/gatsby-cli). But doing so I loose the benefit of the the API command lines.
 
 #### Gatsby API commands
 
