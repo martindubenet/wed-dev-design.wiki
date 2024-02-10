@@ -127,7 +127,7 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 
 &nbsp;
 
-## Using FontAwesome icons in Photoshop
+## Using [FontAwesome icons](/martindubenet/contents/wiki/Design-custom-FontAwesome-icons#using-fontawesome-icons-in-adobe-photoshop) in Photoshop
 
 1. Download and install [FontAwesome for Desktop](https://fontawesome.com/download),
 1. From the downloaded folder, find the `.otf` files to install in your Font Manager app (_Font Book_ on macOS),
