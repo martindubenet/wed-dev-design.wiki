@@ -97,6 +97,13 @@ Class names are _snake-case_ and needs to be organized by sub-arrays of sceme wi
 > }
 
 
+&nbsp;
+
+## More ressources
+
+* https://www.material-tailwind.com
+* https://tailwind.components.com
+* https://flowbite.com
 
 &nbsp;
 
