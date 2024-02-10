@@ -66,6 +66,15 @@ Compiles and serves a development build of your site that reflects your source c
 
 &nbsp;
 
+## Optional ressources for Gatsby
+
+1. [gatsby-plugin-react-helmet](https://www.npmjs.com/package/gatsby-plugin-react-helmet) is a component which lets you control your document's `<head>` content like SEO `meta` tags using their React component.
+
+
+
+
+&nbsp;
+
 ## Gatsby via Netlify plugin
 
 > Key features:
