@@ -27,9 +27,11 @@ _NVM_ allows you to quickly install and use different versions of node via the c
 #### [Usage](https://github.com/nvm-sh/nvm/blob/master/README.md#usage)
 
 <dl>
-<dt><code>nvm install node</code></dt><dd>Install the latest stable version of NodeJS.</dd>
-<dt><code>nvm use node</code></dt><dd>Use the latest version installed on my station.</dd>
 <dt><code>nvm ls-remote</code></dt><dd>List all the versions of NodeJs available to install.</dd>
+<dt><code>nvm install node</code></dt><dd>Install the latest stable version of NodeJS.</dd>
+<dt><code>nvm use node</code></dt><dd>Enable the last version used my station.</dd>
+<dt><code>nvm install *</code></dt><dd>Replace «<code>*</code>» by the version number you want to install.</dd>
+<dt><code>nvm use *</code></dt><dd>Replace «<code>*</code>» by the version number to enable.</dd>
 <dt><code>nvm which *</code></dt><dd>Replace «<code>*</code>» by the version number to know where it is located on your driver.</dd>
 </dl>
 
