@@ -101,6 +101,12 @@ Class names are _snake-case_ and needs to be organized by sub-arrays of sceme wi
 
 ## More ressources
 
+### Dynamic Cheatsheets
+
+1. https://flowbite.com/tools/tailwind-cheat-sheet/
+
+### Prebuild components
+
 * [material-tailwind.com](https://www.material-tailwind.com/) : An open-source library that uses the power of Tailwind CSS and React to help you build unique web projects faster and easier.
 * [tailwindcomponents.com](https://tailwindcomponents.com) : A free repository for community components using Tailwind CSS.
 * [flowbite.com](https://flowbite.com) : Prebuild components on top of Tailwind CSS.
