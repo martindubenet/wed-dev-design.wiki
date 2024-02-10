@@ -23,15 +23,23 @@ npm -v
 * https://nvm.sh/
 
 _NVM_ allows you to quickly install and use different versions of node via the command line. Use command line « `nvm use *` » to select the version you want active.
+
+#### [Usage](https://github.com/nvm-sh/nvm/blob/master/README.md#usage)
+
+1. `nvm install node` = Install the latest stable version of NodeJS,
+1. `nvm use node` = Use the latest version installed on my station,
+1. `nvm ls-remote` = List all the versions of NodeJs available to install
+1, `nvm which *` = Replace `*` by the version number to know where it is located on your driver.
+
+#### Example
 ```zsh
-  ## Command to use latest version of node v16
-nvm install 16
-nvm use 16
-  ## Now using node v16.9.1 (npm v7.21.1).
+nvm install 18
+nvm use 18
+  ## Now using node v18.19.0 (npm v10.2.3)
 nvm use 14
   ## Now using node v14.18.0 (npm v6.14.15)
-nvm use 16
-  ## Now using node v16.9.1 (npm v7.21.1).
+nvm use 18
+  ## Now using node v18.19.0 (npm v10.2.3)
   ## You can confirm by looking for the node and/or npm version
 node -v
 npm -v
