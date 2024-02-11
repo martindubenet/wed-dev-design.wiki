@@ -295,9 +295,35 @@ softwareupdate --install-rosetta
 ```
 
 
-### #2 [**Xcode**](https://apps.apple.com/ca/app/xcode/id497799835?mt=12)
+### #2 Xcode
 
-To install/upgrade the **Command Line Tools for Xcode** go to [my « **_Xcode IDE setup guide for Git_** » documentation](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git#xcode-ide).
+You can either install the full **Xcode app** available on [developer.apple.com/xcode](https://developer.apple.com/xcode/) or, if you want to save space on your drive, install only the **Xcode IDE**.
+
+#### Install Xcode IDE via this command line in your Terminal
+> ```zsh
+> xcode-select --install
+> ```
+
+#### Update to latest Xcode IDE version
+To [update to lastest version of **Xcode Command Line Tools**](https://stackoverflow.com/questions/34617452/how-to-update-xcode-from-command-line#answer-34617930) the easiest way is by first removing the old version of the tools then runing the install command line.
+
+1. Remove the existing `CommandLineTools`
+   > ```zsh
+   > sudo rm -rf /Library/Developer/CommandLineTools
+   > ```
+1. Go to <kbd>System Settings</kbd> > <kbd>Software Update</kbd>. Under the <kbd>Updates Available</kbd> section you should see« _Command Line Tools for Xcode_ »
+   > Click the button « **Update Now** ».
+1. Return to the Terminal and type this command
+   > ```zsh
+   > xcode-select -p
+   > ```
+1. After receiving this message « `/Applications/Xcode.app/Contents/Developer` » [[+]](https://developer.apple.com/forums/thread/677124#736198022) type this command
+   > ```zsh
+   > sudo xcode-select --switch /Library/Developer/CommandLineTools
+   > ```
+
+If unsuccessful, get the `.dmg` file from the download link below.
+   > [developer.apple.com/download : _Command Line Tools for Xcode_](https://developer.apple.com/download/all/?q=Command%20Line%20Tools%20for%20Xcode)
 
 
 ### #3 [**Homebrew**](https://brew.sh)
