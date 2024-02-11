@@ -9,13 +9,19 @@
 &nbsp;
 
 ##  macOS users
-First you need to install either Appel’s **_Command Line Tools for Xcode_** -OR- the full **Xcode App** on your station.
 
-> _It’s weird since you will probably not use Xcode application but by installing it you enable all the features that will allow Git to work properly via Terminal’s command lines (CLI) and more. But to save space on your driver you can install only the **Command Line Tools**._
+### Xcode option
+
+You can either install the full **Xcode app** available on [developer.apple.com/xcode](https://developer.apple.com/xcode/) or, if you want to save space on your drive, [install or update the **Xcode IDE**](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-#2-xcode).
+> ```zsh
+> xcode-select --install
+> ```
 
 ### Brew option
 
-1. Make sure you have Brew installed
+Make sure you have the `brew` IDE installed. If not read [how to install Homebrew](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-#3-homebrew).
+
+1. Look for Homebrew version
    > ```zsh
    > brew -v
    > ```
@@ -24,16 +30,7 @@ First you need to install either Appel’s **_Command Line Tools for Xcode_** -O
    > brew install git
    > ```
 
-### Xcode option
 
-#### Xcode full application
-* [developer.apple.com/xcode](https://developer.apple.com/xcode/)
-
-#### Xcode IDE
-Via the following command line in your Terminal. [Read this link](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-/#update-to-latest-xcode-ide-version) if your need to update to latest Xcode version.
-> ```zsh
-> xcode-select --install
-> ```
 
 
 &nbsp;
