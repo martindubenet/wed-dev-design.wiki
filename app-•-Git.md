@@ -30,27 +30,10 @@ First you need to install either Appel’s **_Command Line Tools for Xcode_** -O
 * [developer.apple.com/xcode](https://developer.apple.com/xcode/)
 
 #### Xcode IDE
-   1. Via this command line in your Terminal :
-      ```zsh
-      xcode-select --install
-      ```
-      > _To [update to lastest version of **Xcode Command Line Tools**](https://stackoverflow.com/questions/34617452/how-to-update-xcode-from-command-line#answer-34617930) the easiest way is by first removing the old version of the tools then runing the install command line._
-      1. > ```zsh
-         > sudo rm -rf /Library/Developer/CommandLineTools
-         > ```
-      1. Go to <kbd>System Settings</kbd> > <kbd>Software Update</kbd>. Under the <kbd>Updates Available</kbd> section you should see« _Command Line Tools for Xcode_ »
-         > Click the button « **Update Now** ».
-      1. Return to the Terminal and type this command
-         > ```zsh
-         > xcode-select -p
-         > ```
-      1. After receiving this message « `/Applications/Xcode.app/Contents/Developer` » [[+]](https://developer.apple.com/forums/thread/677124#736198022) type this command
-         > ```zsh
-         > sudo xcode-select --switch /Library/Developer/CommandLineTools
-         > ```
-      > If unsuccessful, get the `.dmg` file from the download link below.
-   1. [developer.apple.com/download : _Command Line Tools for Xcode_](https://developer.apple.com/download/all/?q=Command%20Line%20Tools%20for%20Xcode)
-
+Via the following command line in your Terminal. [Read this link](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-/#update-to-latest-xcode-ide-version) if your need to update to latest Xcode version.
+> ```zsh
+> xcode-select --install
+> ```
 
 
 &nbsp;
