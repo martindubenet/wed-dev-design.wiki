@@ -297,9 +297,9 @@ softwareupdate --install-rosetta
 
 ### #2 Xcode
 
-You can either install the full **Xcode app** available on [developer.apple.com/xcode](https://developer.apple.com/xcode/) or, if you want to save space on your drive, install only the **Xcode IDE**.
+You can either install the full **Xcode IDE** available on [developer.apple.com/xcode](https://developer.apple.com/xcode/) or, if you want to save space on your drive, install only the **Xcode CLT**.
 
-#### Install Xcode IDE via this command line in your Terminal
+#### Install Xcode _Command Line Tool_ (CLT) via this command line in your Terminal
 > ```zsh
 > xcode-select --install
 > ```
