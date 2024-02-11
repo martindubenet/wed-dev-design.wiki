@@ -12,7 +12,7 @@
 
 ### Xcode option
 
-You can either install the full **Xcode IDE** available on « [developer.apple.com/xcode](https://developer.apple.com/xcode/) » or, if you want to save space on your drive, install only the **Xcode CMT** or update it](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-#2-xcode).
+You can either install the full **Xcode IDE** available on « [developer.apple.com/xcode](https://developer.apple.com/xcode/) » or, if you want to save space on your drive, install only the [**Xcode CMT** or update it](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-#2-xcode).
 > ```zsh
 > xcode-select --install
 > ```
