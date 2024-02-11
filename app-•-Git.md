@@ -10,13 +10,6 @@
 
 ##  macOS users
 
-### Xcode option
-
-You can either install the full **Xcode IDE** available on « [developer.apple.com/xcode](https://developer.apple.com/xcode/) » or, if you want to save space on your drive, install only the [**Xcode CMT** or update it](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-#2-xcode).
-> ```zsh
-> xcode-select --install
-> ```
-
 ### Brew option
 
 Make sure you have the `brew` IDE installed. If not read [how to install Homebrew](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-#3-homebrew).
@@ -30,6 +23,14 @@ Make sure you have the `brew` IDE installed. If not read [how to install Homebre
    > brew install git
    > ```
 
+### Xcode option
+
+You can either install the full **Xcode IDE** available on « [developer.apple.com/xcode](https://developer.apple.com/xcode/) » or, if you want to save space on your drive, install only the lighter **Xcode _Command Line Tool_**. Note that Xcode CMT should have been installed by the Homebrew installer script.
+
+Check if you have **Xcode CMT** installed. If not, read this doc to [install (or update) it](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS-#2-xcode).
+> ```zsh
+> xcode-select --version
+> ```
 
 
 
