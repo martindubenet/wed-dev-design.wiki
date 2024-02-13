@@ -34,11 +34,7 @@
 * [**Material Theme Builder**](https://www.figma.com/community/plugin/1034969338659738588), by [Material Design](https://www.figma.com/@materialdesign), built to assist in exploring the possibilities of dynamic color, harmonizing brand colors, and providing a type scale
    * [**Material Theme Switcher**](https://www.figma.com/community/plugin/1197529767444553259), by ThingOS, helps you to switch seamlessly between _Light_ and _Dark_ mode themes of your design library.
 * [**Streamline Icons, Illustrations, Elements, Emoji**](https://www.figma.com/community/plugin/852192486284901337), by Streamline.
-* [**Table Creator**](https://www.figma.com/community/plugin/885838970710285271/Table-Creator) helps with creating HTML data-table templates.
-
-### Free Widgets
-
-* [**Table**](https://www.figma.com/community/widget/1027585818512741999), by Gavin McFarland, to generate data-grid tables in your mockup.
+* [**Table**](https://www.figma.com/community/widget/1027585818512741999) or [**Table Creator**](https://www.figma.com/community/plugin/885838970710285271/Table-Creator), both by Gavin McFarland, helps with creating HTML data-table templates.
 
 ### Free Templates
 
