@@ -61,6 +61,7 @@ Any short hand class that are not covered natively by Tailwind.
 ### [Responsive breakpoints](https://tailwindcss.com/docs/responsive-design)
 
 _React.JSX example_
+
 > ```jsx
 > <div className=‘$breakpoint:class’ />
 > ```
@@ -69,8 +70,8 @@ _React.JSX example_
 > ```
 
 | `$breakpoint` | Bootstrap convention | device | `$pixelValue` (_default_)
-| :-- | :-- | :—- | :—-
-| . | _Extra small_ | Phone | .
+| :--- | :--- | :--- | :---
+| - | _Extra small_ | Phone | -
 | `sm` | _Small_ | Phone | `640px`
 | `md` | _Medium_ | Phone horizontal + Tablet vertical | `768px`
 | `lg` | _Large_ | Tablet vertical + Laptop screen | `1024px` 
