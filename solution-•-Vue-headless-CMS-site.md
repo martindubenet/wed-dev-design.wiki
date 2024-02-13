@@ -65,9 +65,11 @@ Follow step-by-step instructions « [_Deploying a VuePress site to Netlify_](htt
 >      ```
 > 1. Initialize [nodeJS in your project](https://vuepressbook.com/netlify.html#make-your-project-a-node-module) and update your `./package.json` file details.
 >      ```zsh
->      ## The `--force` option applies sensible defaults for this demo.
+>      ## The optional `--force` command applies sensible defaults for a fast start.
 >      ## Without it, npm will ask you a bunch questions that aren't relevant here.
 >      npm init --force
+>      ## Or for a real project
+>      npm init
 >      ```
 > 1. Findout what version of VuePress you have:
 >      ```zsh
