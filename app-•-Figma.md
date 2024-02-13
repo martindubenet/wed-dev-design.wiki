@@ -27,23 +27,23 @@
 
 ### Free Plugins
 
-1. [**Font Awesome Official Icon Component**](https://www.figma.com/community/file/994237671938398148), by 
+* [**Font Awesome Official Icon Component**](https://www.figma.com/community/file/994237671938398148), by 
 [Font Awesome](https://www.figma.com/@fontawesome) and Jory Raphael, an official FontAwesome 5 + 6 icon component that uses OTF files and ligatures to make adding icons (and swapping styles) simple and easy.
-1. [**Material Symbols**](https://www.figma.com/community/plugin/1088610476491668236), by [Google Fonts](https://www.figma.com/@googlefonts).
-1. [**Material Design Icons**](https://www.figma.com/community/plugin/740272380439725040), by [icons8](https://icons8.com/).
-1. [**Material Theme Builder**](https://www.figma.com/community/plugin/1034969338659738588), by [Material Design](https://www.figma.com/@materialdesign), built to assist in exploring the possibilities of dynamic color, harmonizing brand colors, and providing a type scale
-   1. [**Material Theme Switcher**](https://www.figma.com/community/plugin/1197529767444553259), by ThingOS, helps you to switch seamlessly between _Light_ and _Dark_ mode themes of your design library.
-1. [**Streamline Icons, Illustrations, Elements, Emoji**](https://www.figma.com/community/plugin/852192486284901337), by Streamline.
-1. [**Table Creator**](https://www.figma.com/community/plugin/885838970710285271/Table-Creator) helps with creating HTML data-table templates.
+* [**Material Symbols**](https://www.figma.com/community/plugin/1088610476491668236), by [Google Fonts](https://www.figma.com/@googlefonts).
+* [**Material Design Icons**](https://www.figma.com/community/plugin/740272380439725040), by [icons8](https://icons8.com/).
+* [**Material Theme Builder**](https://www.figma.com/community/plugin/1034969338659738588), by [Material Design](https://www.figma.com/@materialdesign), built to assist in exploring the possibilities of dynamic color, harmonizing brand colors, and providing a type scale
+   * [**Material Theme Switcher**](https://www.figma.com/community/plugin/1197529767444553259), by ThingOS, helps you to switch seamlessly between _Light_ and _Dark_ mode themes of your design library.
+* [**Streamline Icons, Illustrations, Elements, Emoji**](https://www.figma.com/community/plugin/852192486284901337), by Streamline.
+* [**Table Creator**](https://www.figma.com/community/plugin/885838970710285271/Table-Creator) helps with creating HTML data-table templates.
 
 ### Free Widgets
 
-1. [**Table**](https://www.figma.com/community/widget/1027585818512741999), by Gavin McFarland, to generate data-grid tables in your mockup.
+* [**Table**](https://www.figma.com/community/widget/1027585818512741999), by Gavin McFarland, to generate data-grid tables in your mockup.
 
 ### Free Templates
 
-1. [**Android App Icons**](https://www.figma.com/community/file/1131374111452281708), by [Material Design](https://www.figma.com/@materialdesign), easily create all the system assets needed for your Android app, including the new adaptive color icons.
-1. [**Material 3 Design Kit**](https://www.figma.com/community/file/1035203688168086460), by [Material Design](https://www.figma.com/@materialdesign), provides a comprehensive introduction to the Material 3 Design system, with styles and components to help you get started.
+* [**Android App Icons**](https://www.figma.com/community/file/1131374111452281708), by [Material Design](https://www.figma.com/@materialdesign), easily create all the system assets needed for your Android app, including the new adaptive color icons.
+* [**Material 3 Design Kit**](https://www.figma.com/community/file/1035203688168086460), by [Material Design](https://www.figma.com/@materialdesign), provides a comprehensive introduction to the Material 3 Design system, with styles and components to help you get started.
 
 
 &nbsp;
