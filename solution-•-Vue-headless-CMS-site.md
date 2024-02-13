@@ -68,6 +68,7 @@ Follow step-by-step instructions « [_Deploying a VuePress site to Netlify_](htt
 >      ## The optional `--force` command applies sensible defaults for a fast start.
 >      ## Without it, npm will ask you a bunch questions that aren't relevant here.
 >      npm init --force
+
 >      ## Or for a real project
 >      npm init
 >      ```
