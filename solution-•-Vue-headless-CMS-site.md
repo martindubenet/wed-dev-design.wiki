@@ -64,7 +64,7 @@ Follow step-by-step instructions « [_Deploying a VuePress site to Netlify_](htt
 >      git remote add origin git@github.com:yourUserId/vpdemo1
 >      ```
 > 1. Initialize [nodeJS in your project](https://vuepressbook.com/netlify.html#make-your-project-a-node-module) and update your `./package.json` file details.<br />
-   > _You probably gonna get error if you don't « `--force` » the initialisation._
+   > _You probably gonna get **error messages** if you don't « `--force` » the initialisation._
 >      ```zsh
 >      npm init --force
 >      ```
