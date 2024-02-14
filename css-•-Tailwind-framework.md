@@ -6,7 +6,10 @@
 
 ### Install Tailwind locally
 
-1. Find the **npm install** command that match your Framework : https://tailwindcss.com/docs/installation.
+1. Find the **npm install** commands that match your Framework : https://tailwindcss.com/docs/installation.
+   1. Initialize it in your project : `npx tailwindcss init`
+   1. Set it up : `~/tailwind.config.js`
+   1. Build your CSS : `npx tailwindcss build -o output.css`
 1. Add the optional **node module** [`prettier-plugin—tailwindcss`](https://www.npmjs.com/package/prettier-plugin-tailwindcss)
    > When running the build script, this Prettier plugin looks for Tailwind classes in your templates to sort your CSS according to the recommanded layer VS class order.
 1. Install this **VS Code plugin** [_Tailwind CSS Intellisense_](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
