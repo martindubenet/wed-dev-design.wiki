@@ -17,6 +17,20 @@ npm -v
 
 > _You can also rely on_ « **nvm** » _(Node Version Manager) to [switch to different versions of node (and npm)](https://github.com/nvm-sh/nvm#intro) for specific repositories on your workstation._
 
+### Start fresh
+1. Clear NPM cache
+   > ```zsh
+   > npm cache clean --force
+   > ```
+1. Delete contents
+   > ```zsh
+   > rm -rf node_modules package-lock.json
+   > ```
+1. Re-install
+   > ```zsh
+   > npm install
+   > ```
+
 
 ### Multiple Node Version (NVM)
 
@@ -38,6 +52,8 @@ node -v
 npm -v
 ```
 > _Type_ `nvm --help` to see all the options
+
+
 
 &nbsp;
 
