@@ -7,7 +7,8 @@
 ### Install Tailwind locally
 
 1. Find the **npm install** commands that match your Framework : https://tailwindcss.com/docs/installation.
-   1. Initialize it in your project : `npx tailwindcss init`
+   1. Install it in your project's package : `npm install -D tailwindcss`
+   1. Initialize it : `npx tailwindcss init`
    1. Set it up : `~/tailwind.config.js`
    1. Build your CSS : `npx tailwindcss build -o output.css`
 1. Add the optional **node module** [`prettier-plugin—tailwindcss`](https://www.npmjs.com/package/prettier-plugin-tailwindcss)
@@ -29,14 +30,15 @@
 
 In its core logic, Tailwind is composed of these 3 layers `base`, `components` and `utilities`. You need to import them in the main CSS file located at the root of your project.
 
-#### `base` layer
-What affects the styling of the entire app such as color palets, `font-size`, `a,a:hover,a:focus` etc.
+<dl>
+<dt><code>base</code> layer</dt>
+<dd>What affects the styling of the entire app such as color palets, <code>font-size</code>, <code>a,a:hover,a:focus</code> etc.</dd>
+<dt><code>component</code> layer</dt>
+<dd>Reusable modular styles.</dd>
+<dt><code>utilities</code> layer</dt>
+<dd>Any short hand class that are not covered natively by Tailwind.</dd>
+</dl>
 
-#### `component` layer
-Reusable modular styles
-
-#### `utilities` layer
-Any short hand class that are not covered natively by Tailwind.
 
 &nbsp;
 
@@ -60,30 +62,7 @@ Any short hand class that are not covered natively by Tailwind.
 }
 ```
 
-
-### [Responsive breakpoints](https://tailwindcss.com/docs/responsive-design)
-
-_React.JSX example_
-
-> ```jsx
-> <div className=‘$breakpoint:class’ />
-> ```
-> ```scss
-> @media (min-width: $pixelValue) { … }
-> ```
-
-| `$breakpoint` | Bootstrap convention | device | `$pixelValue` (_default_)
-| :--- | :--- | :--- | :---
-| - | _Extra small_ | Phone | -
-| `sm` | _Small_ | Phone | `640px`
-| `md` | _Medium_ | Phone horizontal + Tablet vertical | `768px`
-| `lg` | _Large_ | Tablet vertical + Laptop screen | `1024px` 
-| `xl` | _Extra Large_ | Tablet horizontal + Laptop and Desktop screens | `1280px` 
-| `2xl` | _Extra Extra Large_ | Desktop screen and 4K TV | `1536px` 
-
-### Theme customization
-
-#### Extending our custom class to a Tailwind/React project
+### Extending our custom class to a Tailwind/React project
 
 Class names are _snake-case_ and needs to be organized by sub-arrays of sceme within the `theme` array.
 
@@ -99,6 +78,46 @@ Class names are _snake-case_ and needs to be organized by sub-arrays of sceme wi
 >     }
 >   }
 > }
+
+
+### [Responsive breakpoints](https://tailwindcss.com/docs/responsive-design)
+
+_React.JSX example_
+
+> ```jsx
+> <div className="$breakpoint:class" />
+> ```
+> ```scss
+> @media (min-width: $pixelValue) { … }
+> ```
+
+| `$breakpoint` | Bootstrap convention | device | `$pixelValue` (_default_)
+| :--- | :--- | :--- | :---
+| - | _Extra small_ | Phone | -
+| `sm` | _Small_ | Phone | `640px`
+| `md` | _Medium_ | Phone horizontal + Tablet vertical | `768px`
+| `lg` | _Large_ | Tablet vertical + Laptop screen | `1024px` 
+| `xl` | _Extra Large_ | Tablet horizontal + Laptop and Desktop screens | `1280px` 
+| `2xl` | _Extra Extra Large_ | Desktop screen and 4K TV | `1536px` 
+
+### [Theming _Dark_ VS _Light_ modes](https://tailwindcss.com/docs/dark-mode)
+
+_**⚠ IMPORTANT!**_ By default (as of v2.2) Tailwind is by default the Light version of your project. There is **NO built-in « `light:` » class prefix** equivalent to « `dark:` ».
+
+> ```jsx
+> <div className="bg-black dark:bg-white" />
+> ```
+
+You can also build sites that support toggling dark mode manually using the [`class` strategy](https://tailwindcss.com/docs/dark-mode#toggling-dark-mode-manually).
+
+> ```js
+> module.exports = {
+>   darkMode: 'class',
+>   …
+> }
+> ```
+
+Read about « [_Supporting system preference and manual selection_](https://tailwindcss.com/docs/dark-mode#supporting-system-preference-and-manual-selection) » to know how you can support Light VS Dark mode, as well as respecting the operating system preference.
 
 
 &nbsp;
