@@ -102,7 +102,7 @@ _React.JSX example_
 
 ### [Theming _Dark_ VS _Light_ modes](https://tailwindcss.com/docs/dark-mode)
 
-_**⚠ IMPORTANT!**_<br />By default (as of v2.2) Tailwind is by default the Light version of your project. There is **NO built-in « `light:` » class prefix** equivalent to « `dark:` ».
+_**⚠ IMPORTANT!**_<br />Tailwind is **by default a Light mode scheme**. As of the current version of Tailwind CSS (v2.2), there is no built-in `light:` variant like there is a `dark:` class prefix. So fundamentally « _Dark mode_ » is ALWAYS the exception.
 
 > ```jsx
 > <div className="bg-black dark:bg-white" />
