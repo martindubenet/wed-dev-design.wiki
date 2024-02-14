@@ -220,12 +220,15 @@ CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/comple
 
 ## Prefered Color Scheme
 Refered to as « _Dark mode theme_ », this [media feature](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries#targeting_media_features) used to detect if a user has requested _Light_ or _Dark_ color themes. A user indicates their preference through an **operating system** setting **or a user agent** setting.
+
 > ```css
 > .container { background-color: black; }
 >
 > @media (prefers-color-scheme: dark) {
 >   .container { background-color: white; }
 > }
+
+See « [Window: `matchMedia()` method](https://developer.mozilla.org/en-US/docs/Web/API/Window/matchMedia) » on MDN for using JavaScript to detect the active `prefers-color-scheme` on user's station.
 
 
 &nbsp;
