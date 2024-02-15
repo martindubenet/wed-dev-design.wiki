@@ -41,6 +41,14 @@ Modular collection of reusable components, guided by clear standards, that can b
 #### Pattern Library
 Pattern Library, sometime referred to as Style Guide, is a collection of the assets and components you use to build a digital product.
 
+#### Mobile First Rule
+On the [2010 Mobile World Congress (00:15)](https://www.mobileworldlive.com/videos/mobile-world-congress-2010-keynote-eric-schmidt-ceo-google/), Eric Schmidt, the CEO of Google put forward that designers should follow the **«_mobile first_» rule** in (web) product design.
+
+This rule is about starting your thinking and wireframing by designing for the more limited and most popular devices, small phone's viewports. Then **gradually enhance** the user's experience (UX) at different break-points by adding variations of models from the most limited device to the most free and interactive devices with (in this case) larger viewports.
+
+#### Progressive Enhancement Rule
+Means that when we design a product, first we build a version for the relatively lower browser (like that on a mobile phone). This version includes the most basic functions & features. After that, we tend to the advanced version for a tablet or PC, which is created by adding interactions, more complicated effects, etc. on the basic version for a better [user experience](https://www.mockplus.com/blog/post/user-experience-definition).
+
 #### Slot
 A window or frame within a content that contains or includes a duplicated part of content or code (known as _partials_ in .NET, modules, widgets or _content fragment_).
 
