@@ -42,8 +42,8 @@ button[aria-pressed="false"] {
 #### `tel:`
 Fill in the (North American) 10 digits phone number, including regional code, **without any punctuation**.
 > ```html
-> <a href="tel:5145559999">
->     Click to Email
+> <a href="tel:1234567890" title="Click to call">
+>     (123) 456-7890
 > </a>
 > ```
 
