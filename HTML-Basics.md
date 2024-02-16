@@ -1,5 +1,7 @@
 > _Usefull and valid HTML markup that should be used more often_
 
+
+
 &nbsp;
 
 ## Best practices
@@ -136,7 +138,7 @@ Use the `<search>` tag to contain filter and search forms in the DOM and consist
 > ```
 
 ### [Mark](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/mark)
-The `<mark>` <mark>highlighting</mark> `</mark>` tag is for highlighting inline text with a Yellow (by default) background-color.
+The `<mark>`**highlight**`</mark>` tag is for highlighting inline text with a Yellow `background-color`. The color can be managed by CSS.
 
 ### [Meter](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meter)
 It share the same UI as the `<progress>` but is for displaying volumes or quantities of content (scalar value within a known range or a fractional value).
