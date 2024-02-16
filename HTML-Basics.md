@@ -143,6 +143,14 @@ Use the `<search>` tag to contain filter and search forms in the DOM and consist
 > </div>
 > ```
 
+### [Progress bar](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/progress)
+> ```html
+> <label for="file">File progress:</label>
+> <progress id="file" max="100" value="70">70%</progress>
+> <!-- OR -->
+> <progress id="file" max="100" value="70" aria-valuenow="70%" />
+> ```
+
 ### [Nested parts using `exportparts`](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/exportparts)
 > ```html
 > <template id="ancestor-component">
