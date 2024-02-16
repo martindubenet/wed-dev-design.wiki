@@ -135,6 +135,18 @@ Use the `<search>` tag to contain filter and search forms in the DOM and consist
 > </article>
 > ```
 
+### [Mark](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/mark)
+The `<mark>` <mark>highlighting</mark> `</mark>` tag is for highlighting inline text with a Yellow (by default) background-color.
+
+### [Meter](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meter)
+It share the same UI as the `<progress>` but is for displaying volumes or quantities of content (scalar value within a known range or a fractional value).
+
+
+> ```html
+> <label for="fuel">Fuel level:</label>
+> <meter id="fuel" min="0" max="100" low="33" high="66" optimum="80" value="50">at 50/100</meter>
+> ```
+
 ### [Popover modals](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/popover) : `popovertarget`+`popover id`
 > ```html
 > <button popovertarget="my-popover">Call To Action</button>
