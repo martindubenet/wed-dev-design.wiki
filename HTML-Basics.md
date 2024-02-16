@@ -2,56 +2,43 @@
 
 &nbsp;
 
-## Valid anchors and controllers without an `href` attribute
+## Best practices
+
+### Use available ARIA attributes for your hooks
+* 
+* `aria-pressed="true/false"` for a toggle switch,
+
+### Valid anchors and controllers without an `href` attribute
 
 Instead of polluting the HTML with **invalid _HREF_ attribute** values like `href="#"` or `href="javascript:…"` in order to show a pointer cursor, since **this is a styling issue**, you should use a [W3 valid HTML markup](https://www.w3.org/TR/wai-aria-practices-1.1/examples/button/button.html#rps_label):
 
 ```html
-<a role="button" tabindex="0" aria-pressed="false" class="btn">
-    Pointing cursor buttons
-</a>
-<a role="button" tabindex="0" aria-pressed="false"> 
+<a role="button" aria-pressed="false"> 
     Underlined + Pointing cursor links
 </a>
+<a role="button" aria-pressed="false" class="btn">
+    Pointing cursor buttons
+</a>
+<button type="button" aria-pressed="false">
+    Pointing cursor buttons
+</button>
 
 ```
 
 To make it look clickable rely on this CSS:
 
 ```css
-a[role="button"][tabindex="0"] {
+a[role="button"] {
     cursor: pointer;
     text-decoration: none;
 }
-a[role="button"][tabindex="0"][aria-pressed="false"]:not(.btn) {
+a[role="button"][aria-pressed="false"]:not(.btn)
+button[aria-pressed="false"] {
     text-decoration: underline;
 }
 ```
 
-&nbsp;
-
-## HTML5 native accordion : `<details>`+`<summary>`
-The `<details>` HTML element creates a disclosure widget in which information is visible only when the widget is toggled into an "_open_" state. An string or inline HTML tags must be provided wrapped in `<summary>` element located within the `<details>` container. - ([MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details))
-
-Basic HTML
-```html
-<details>
-  <summary>Controller</summary>
-  Lorem ipsum
-</details>
-```
-Basic style
-```css
-details { boder-left: 2px solid blue; }
-details[open] { border-left-color: green; }
-```
-> _See an [interactive example in this CodePen](https://codepen.io/Gintoki006/pen/gQpjmy)_
-
-
-
-&nbsp;
-
-## `mailto`
+### `mailto`
 
 Clicking on a `href="mailto:someone@example.com"` launch the user's default email application as set on his device and starts un new E-mail addressed to «_someone@example.com_».
 
@@ -71,9 +58,7 @@ But we can also code other parameters using those `mailto` like in this example:
    1. `body=` : **Email body**.
 
 
-&nbsp;
-
-## `tabindex`
+### `tabindex`
 
 The tabindex attribute allow a manipulation of the **focus** on DOM elements using **tab key** `[↦]` on the keyboard.
 
@@ -81,15 +66,93 @@ The tabindex attribute allow a manipulation of the **focus** on DOM elements usi
 1. Mozilla Developers ➥ Global attribute : [tabindex](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/tabindex)
 
 
-&nbsp;
-
-## `accesskey`
+### `accesskey`
 
 This attribute allow us to set a **keyboard shortcut** combination associated with the browser that we use. See each [browser’s shortcut on Wikipedia](https://en.wikipedia.org/wiki/Access_key) for a reference.
 
 **Bootstrap** use it as a feature of their [v.5 documentation](https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements)
 
 ![How Bootstrap layed out `accesskey` instructions for their users](https://i.imgur.com/ysKvUeF.png)
+
+
+
+&nbsp;
+
+## Advance HTML for UI
+
+### Accordion HTML5 native tags : `<details>`+`<summary>`
+The `<details>` HTML element creates a disclosure widget in which information is visible only when the widget is toggled into an "_open_" state. An string or inline HTML tags must be provided wrapped in `<summary>` element located within the `<details>` container. - ([MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details))
+> HTML
+> ```html
+> <details>
+>   <summary>Controller</summary>
+>   Lorem ipsum
+> </details>
+> ```
+> CSS
+> ```css
+> details { boder-left: 2px solid blue; }
+> details[open] { border-left-color: green; }
+> ```
+> _See an [interactive example in this CodePen](https://codepen.io/Gintoki006/pen/gQpjmy)_
+
+### [Popover modals](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/popover) : `popovertarget`+`popover id`
+> ```html
+> <button popovertarget="my-popover">Call To Action</button>
+> <div popover id="my-popover">
+>    …
+> </div>
+> ```
+
+### [Nested parts using `exportparts`](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/exportparts)
+> ```html
+> <template id="ancestor-component">
+>   <nested-component exportparts="part1, part2, part5"></nested-component>
+> </template>
+> ```
+
+
+### Table as data grids
+
+> ```html
+> <table role="grid" cellpadding="0" cellspacing="0" align="center">
+>     <caption>Describe what this table is about</caption>
+>     <thead>
+>         <tr>
+>             <th scope="col" valign="middle">Table heading col.1</th>
+>             <th scope="col" valign="middle">Table heading col.2</th>
+>         </tr>
+>     </thead>
+>     <tfoot>
+>         <tr>
+>             <td colspan="2">Table footer joined cells</td>
+>         </tr>
+>     </tfoot>
+>     <tbody>
+>         <tr>
+>             <th scope="row">Table body col.1, row heading</th>
+>             <td rowspan="2">Table body col.2 joined with the cell of the next row below</td>
+>         </tr>
+>         <tr>
+>             <th scope="row">Table body col.1, row heading</th>
+>         </tr>
+>     </tbody>
+> </table>
+> ```
+
+### [Template slots](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/slot)
+Part of the [Web Components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components) technology suite, `<slot>` is a child element of a `<template>` tag. It gives the flexibility to group separate DOM trees, populated with their unique contents, and present them together. Read about [_Using templates and slots_](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_templates_and_slots).
+> ```html
+> <template id="my-list">
+>   <style>…</style>
+>   <h3>List title</h3>
+>   <slot name="list-item">First item</slot>
+>   <slot name="list-item">Second item</slot>
+> </template>
+
+
+&nbsp;
+
 
 ## `<title>` tag VS `title` attribute
 
@@ -103,66 +166,6 @@ The [`title="…"` global attribute](https://developer.mozilla.org/en-US/docs/We
 
 
 
-&nbsp;
-
-## Vanilla markup ready for copy/pasting
-
-### HTML document
-
-> `<html dir="rtl" lang="ar">` : _For persian (arabic) and other **«Right To Left» languages** WC3 requires to set the dir attribute on the HTML tag_.
-
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-	<meta charset="UTF-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Page Title</title>
-	<meta name="description" content="Page_Descrition">
-</head>
-<body>
-	<header>
-		<nav aria-label="primary navigation">
-			<a href="/home">Home</a>
-		</nav>
-	</header>
-	<main>
-		<h1>Page Title</h1>
-		<img srcset="image-highrez-1400w.jpg 1400w, image-midrez-900w.jpg 900w" src="https://via.placeholder.com/150" alt="Placeholder">
-		<p>Paragraph text</p>
-	</main>
-</body>
-</html>
-```
-
-### Tables data grids
-
-```html
-<table role="grid" cellpadding="0" cellspacing="0" align="center">
-    <caption>Describe what this table is about</caption>
-    <thead>
-        <tr>
-            <th scope="col" valign="middle">Table heading col.1</th>
-            <th scope="col" valign="middle">Table heading col.2</th>
-        </tr>
-    </thead>
-    <tfoot>
-        <tr>
-            <td colspan="2">Table footer joined cells</td>
-        </tr>
-    </tfoot>
-    <tbody>
-        <tr>
-            <th scope="row">Table body col.1, row heading</th>
-            <td rowspan="2">Table body col.2 joined with the cell of the next row below</td>
-        </tr>
-        <tr>
-            <th scope="row">Table body col.1, row heading</th>
-        </tr>
-    </tbody>
-</table>
-```
 
 
 &nbsp;
