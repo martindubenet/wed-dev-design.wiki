@@ -143,6 +143,14 @@ Use the `<search>` tag to contain filter and search forms in the DOM and consist
 > </div>
 > ```
 
+### Portal for a static preview of a website
+`<portal>` enables the embedding of another HTML page into the current one **like `<iframe>` do but without allowing interactivity** with the DOM of that embedded page.
+
+Portals are given a default label which is the `<title>` attribute content of the embedded page. If no title is present the visible text in the preview is concatenated to create a label. The [aria-label](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label) attribute can be used to override this.
+> ```html
+> <portal id="exampleportal" src="https://example.com/"></portal>
+> ```
+
 ### [Progress bar](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/progress)
 > ```html
 > <label for="file">File progress:</label>
