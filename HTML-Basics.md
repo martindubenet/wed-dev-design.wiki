@@ -149,6 +149,8 @@ Part of the [Web Components](https://developer.mozilla.org/en-US/docs/Web/API/We
 >   <slot name="list-item">First item</slot>
 >   <slot name="list-item">Second item</slot>
 > </template>
+> ```
+> _Note that the above example is a poor semantic. It would be better looping `<li>item</li>`within a `<ul for>`._
 
 
 &nbsp;
