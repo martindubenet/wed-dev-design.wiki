@@ -42,7 +42,7 @@ button[aria-pressed="false"] {
 #### `tel:`
 Fill in the (North American) 10 digits phone number, including regional code, **without any punctuation**.
 > ```html
-> <a href="tel:1234567890" title="Click to call">
+> <a href="tel:1234567890" role=button title="Click to call">
 >     (123) 456-7890
 > </a>
 > ```
@@ -52,14 +52,15 @@ Clicking on a `href="mailto:someone@example.com"` launch the user's default emai
 
 Simple email
 > ```html
-> <a href="mailto:someone@example.com">
+> <a href="mailto:someone@example.com" role=button>
 >     Click to Email
 > </a>
 > ```
 But we can also code other parameters using those `mailto` like in this example:
 > ```html
 > <a href="mailto:someone@example.com?cc=someoneelse@example.com,
->   another@example.com&bcc=lastperson@theirsite.com&subject=Big%20News&body=Body-goes-here">
+>   another@example.com&bcc=lastperson@theirsite.com&subject=Big%20News&body=Body-goes-here"
+>   role=button>
 >     Click to Email
 > </a>
 > ```
