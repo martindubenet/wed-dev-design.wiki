@@ -5,7 +5,6 @@
 ## Best practices
 
 ### Use available ARIA attributes for your hooks
-* 
 * `aria-pressed="true/false"` for a toggle switch,
 
 ### Valid anchors and controllers without an `href` attribute
@@ -38,32 +37,43 @@ button[aria-pressed="false"] {
 }
 ```
 
-### `mailto`
+### Clickable « Mail to » and telephone links
 
+#### `tel:`
+Fill in the (North American) 10 digits phone number, including regional code, **without any punctuation**.
+> ```html
+> <a href="tel:5145559999">
+>     Click to Email
+> </a>
+> ```
+
+#### `mailto:`
 Clicking on a `href="mailto:someone@example.com"` launch the user's default email application as set on his device and starts un new E-mail addressed to «_someone@example.com_».
 
+Simple email
+> ```html
+> <a href="mailto:someone@example.com">
+>     Click to Email
+> </a>
+> ```
 But we can also code other parameters using those `mailto` like in this example:
-```
-<a href="mailto:someone@example.com?cc=someoneelse@example.com, another@example.com&bcc=lastperson@theirsite.com&subject=Big%20News&body=Body-goes-here">Click to Email</a>
-```
-1. Seperators:
-   1. `?` : Required as the first seperator.
-   1. `&` : Seperates any additionnal parameter after the first one.
-   1. `, ` : Comma + white-space seperates an array of emails.
-   1. `%20` : Replace white spaces in URLs.
-1. Fields
-   1. `cc=` : **CC** (_Carbon Copy_).
-   1. `bbc=` : **BCc** (_Blind Carbon Copy_) or **CCi** in French.
-   1. `subject=` : **Subject**.
-   1. `body=` : **Email body**.
+> ```html
+> <a href="mailto:someone@example.com?cc=someoneelse@example.com,
+>   another@example.com&bcc=lastperson@theirsite.com&subject=Big%20News&body=Body-goes-here">
+>     Click to Email
+> </a>
+> ```
+> 1. Seperators:
+>    1. `?` : Required as the first seperator.
+>    1. `&` : Seperates any additionnal parameter after the first one.
+>    1. `, ` : Comma + white-space seperates an array of emails.
+>    1. `%20` : Replace white spaces in URLs.
+> 1. Mail Fields:
+>    1. `cc=` : **CC** (_Carbon Copy_).
+>    1. `bbc=` : **BCc** (_Blind Carbon Copy_) or **CCi** in French.
+>    1. `subject=` : **Subject**.
+>    1. `body=` : **Email body**.
 
-
-### `tabindex`
-
-The tabindex attribute allow a manipulation of the **focus** on DOM elements using **tab key** `[↦]` on the keyboard.
-
-1. Google Developers fundamentals ➥ Focus order : [tabindex](https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex)
-1. Mozilla Developers ➥ Global attribute : [tabindex](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/tabindex)
 
 
 ### `accesskey`
@@ -73,6 +83,13 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 **Bootstrap** use it as a feature of their [v.5 documentation](https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/#docs-improvements)
 
 ![How Bootstrap layed out `accesskey` instructions for their users](https://i.imgur.com/ysKvUeF.png)
+
+### `tabindex`
+
+The tabindex attribute allow a manipulation of the **focus** on DOM elements using **tab key** `[↦]` on the keyboard.
+
+1. Google Developers fundamentals ➥ Focus order : [tabindex](https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex)
+1. Mozilla Developers ➥ Global attribute : [tabindex](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/tabindex)
 
 
 
@@ -95,6 +112,27 @@ The `<details>` HTML element creates a disclosure widget in which information is
 > details[open] { border-left-color: green; }
 > ```
 > _See an [interactive example in this CodePen](https://codepen.io/Gintoki006/pen/gQpjmy)_
+
+
+### Filters
+Use the `<search>` tag to contain filter and search forms in the DOM and consistent `accesskey` on your buttons
+`<search><form action="…">…</form></search>`
+> ```html
+> <search class="filter">
+>   <h2>Filter by criteria</h2>
+>   <form action="…">
+>     <fieldset>…</fieldset>
+>     <fieldset class="action">
+>       <button type="submit" accesskey="s" title="Submit [S]"><span aria-label="Confirm your selection">✅</span></button>
+>       <button type="reset" accesskey="r" title="Reset [R]"><span aria-label="Reset all fields">❌</span></button>
+>     </fieldset>
+>   </form>
+> </search>
+> <article>
+>   <h2>Your selection</h2>
+>   …
+> </article>
+> ```
 
 ### [Popover modals](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/popover) : `popovertarget`+`popover id`
 > ```html
