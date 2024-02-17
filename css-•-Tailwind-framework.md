@@ -71,6 +71,12 @@ You can also add base styles by [writing a plugin](https://tailwindcss.com/docs/
 
 ### Colors
 
+#### Color classes
+
+1. [Backgrounds](https://tailwindcss.com/docs/background-color) : `bg-{color}`
+1. [Borders](https://tailwindcss.com/docs/border-color) : `border-{color}`
+1. [Text](https://tailwindcss.com/docs/text-color) : `text-{color}`
+
 #### [Custom color palet](https://tailwindcss.com/docs/customizing-colors#using-custom-colors)
 ###### `~/tailwind.config.js`
 > ```jsx
@@ -79,12 +85,11 @@ You can also add base styles by [writing a plugin](https://tailwindcss.com/docs/
 >     colors: {
 >       transparent: 'transparent',
 >       current: 'currentColor',
->       brand: {
+>       'brand': {
 >         light: 'hsl(147, 50%, 60%)',
 >         DEFAULT: 'hsl(147, 50%, 47%);',
 >         dark: 'hsl(147, 50%, 35%);',
 >       }
->       'primary-100':
 >     }
 >   }
 > }
