@@ -105,21 +105,27 @@ Class names are _snake-case_ and needs to be organized by sub-arrays of sceme wi
 
 _React.JSX example_
 
-> ```jsx
-> <div className="$breakpoint:class" />
+> ```html
+> <div class="$breakpoint:class-name" />
 > ```
 > ```scss
 > @media (min-width: $pixelValue) { … }
 > ```
+> 
+> | `$breakpoint` | Bootstrap convention | device | `$pixelValue` (_default_)
+> | :--- | :--- | :--- | :---
+> | - | _Extra small_ | Phone | -
+> | `sm` | _Small_ | Phone | `640px`
+> | `md` | _Medium_ | Phone horizontal + Tablet vertical | `768px`
+> | `lg` | _Large_ | Tablet vertical + Laptop screen | `1024px` 
+> | `xl` | _Extra Large_ | Tablet horizontal + Laptop and Desktop screens | `1280px` 
+> | `2xl` | _Extra Extra Large_ | Desktop screen and 4K TV | `1536px` 
 
-| `$breakpoint` | Bootstrap convention | device | `$pixelValue` (_default_)
-| :--- | :--- | :--- | :---
-| - | _Extra small_ | Phone | -
-| `sm` | _Small_ | Phone | `640px`
-| `md` | _Medium_ | Phone horizontal + Tablet vertical | `768px`
-| `lg` | _Large_ | Tablet vertical + Laptop screen | `1024px` 
-| `xl` | _Extra Large_ | Tablet horizontal + Laptop and Desktop screens | `1280px` 
-| `2xl` | _Extra Extra Large_ | Desktop screen and 4K TV | `1536px` 
+#### `@media max-width`
+An example of a `div` that is `{display: flex}` from _Medium_ (`min-width: 768px`) to _Large_ (`max-width: 1024px`) breakpoints only.
+> ```html
+> <div class="md:max-lg:flex" />
+> ```
 
 ### [Theming _Dark_ VS _Light_ modes](https://tailwindcss.com/docs/dark-mode)
 
