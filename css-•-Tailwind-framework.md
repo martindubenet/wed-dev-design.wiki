@@ -39,6 +39,9 @@ In its core logic, Tailwind is composed of these 3 layers `base`, `components` a
 <dd>Any short hand class that are not covered natively by Tailwind.</dd>
 </dl>
 
+### [Learn the _Preflight_](https://tailwindcss.com/docs/preflight)
+« Preflight » is an opinionated set of base styles that comes as default style rules with Tailwind.
+
 
 &nbsp;
 
@@ -61,10 +64,14 @@ In its core logic, Tailwind is composed of these 3 layers `base`, `components` a
   }
 }
 ```
+### [Adding Base Styles](https://tailwindcss.com/docs/adding-custom-styles)
+
+#### `addBase` for custom plugin
+You can also add base styles by [writing a plugin](https://tailwindcss.com/docs/plugins#adding-base-styles) and [using the `addBase` function](https://tailwindcss.com/docs/adding-custom-styles#writing-plugins).
 
 ### Colors
 
-#### [Custom color palet](https://v2.tailwindcss.com/docs/customizing-colors#custom-colors)
+#### [Custom color palet](https://tailwindcss.com/docs/customizing-colors#using-custom-colors)
 ###### `~/tailwind.config.js`
 > ```jsx
 > module.exports = {
