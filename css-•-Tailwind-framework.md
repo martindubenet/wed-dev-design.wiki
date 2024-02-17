@@ -121,7 +121,7 @@ _React.JSX example_
 > | `xl` | _Extra Large_ | Tablet horizontal + Laptop and Desktop screens | `1280px` 
 > | `2xl` | _Extra Extra Large_ | Desktop screen and 4K TV | `1536px` 
 
-#### `@media max-width`
+#### `@media maximum`
 An example of a `div` that is `{display: flex}` from _Medium_ (`min-width: 768px`) to _Large_ (`max-width: 1024px`) breakpoints only.
 > ```html
 > <div class="md:max-lg:flex" />
