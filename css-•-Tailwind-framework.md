@@ -62,6 +62,27 @@ In its core logic, Tailwind is composed of these 3 layers `base`, `components` a
 }
 ```
 
+### Colors
+
+#### [Custom color palet](https://v2.tailwindcss.com/docs/customizing-colors#custom-colors)
+###### `~/tailwind.config.js`
+> ```jsx
+> module.exports = {
+>   theme: {
+>     colors: {
+>       transparent: 'transparent',
+>       current: 'currentColor',
+>       brand: {
+>         light: 'hsl(147, 50%, 60%)',
+>         DEFAULT: 'hsl(147, 50%, 47%);',
+>         dark: 'hsl(147, 50%, 35%);',
+>       }
+>       'primary-100':
+>     }
+>   }
+> }
+
+
 ### Extending our custom class to a Tailwind/React project
 
 Class names are _snake-case_ and needs to be organized by sub-arrays of sceme within the `theme` array.
@@ -118,6 +139,16 @@ You can also build sites that support toggling dark mode manually using the [`cl
 > ```
 
 Read about « [_Supporting system preference and manual selection_](https://tailwindcss.com/docs/dark-mode#supporting-system-preference-and-manual-selection) » to know how you can support Light VS Dark mode, as well as respecting the operating system preference.
+
+### Typographie
+
+1. **[Font Family](https://tailwindcss.com/docs/font-family#setting-the-font-family) :** By default, Tailwind provides three font family utilities: a cross-browser **sans-serif** stack (`font-sans`), a cross-browser **serif** stack (`font-serif`), and a cross-browser **monospaced** stack (`font-mono`). [Custom font families can be manage](https://tailwindcss.com/docs/font-family#customizing-your-theme) either from « `~/tailwind.config.js`» or with `@layer components{}` in the main CSS file.
+1. **[Hover, Focus and other link states](https://tailwindcss.com/docs/font-family#hover-focus-and-other-states)**
+   ```jsx
+   <div class="font-sans hover:font-serif" />
+   ```
+1. 
+
 
 
 &nbsp;
