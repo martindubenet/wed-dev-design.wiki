@@ -126,6 +126,9 @@ An example of a `div` that is `{display: flex}` from _Medium_ (`min-width: 768px
 > <div class="md:max-lg:flex" />
 > ```
 
+#### `@container`
+In Tailwind the [`container` class](https://tailwindcss.com/docs/container) is NOT exactly like the [CSS `@container`](https://developer.mozilla.org/en-US/docs/Web/CSS/@container); In the later it sets the `max-width` of an element to match the `min-width` of the current breakpoint.
+
 ### [Theming _Dark_ VS _Light_ modes](https://tailwindcss.com/docs/dark-mode)
 
 _**⚠ IMPORTANT!**_<br />Tailwind is **by default a Light mode scheme**. As of the current version of Tailwind CSS (v2.2), there is no built-in `light:` variant like there is a `dark:` class prefix. So fundamentally « _Dark mode_ » is ALWAYS the exception.
