@@ -103,8 +103,7 @@ Class names are _snake-case_ and needs to be organized by sub-arrays of sceme wi
 
 ### [Responsive breakpoints](https://tailwindcss.com/docs/responsive-design)
 
-_React.JSX example_
-
+#### `@media minimum` (default)
 > ```html
 > <div class="$breakpoint:class-name" />
 > ```
