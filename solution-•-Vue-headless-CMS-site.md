@@ -32,13 +32,13 @@ Here's a list of lest popular npm packages that may suit my needs:
 
 &nbsp;
 
-## Tutorials
-
-### References
+## References
    * [Command Line Interface (_CLI_)](https://vuepress.github.io/reference/cli.html)
 
-### Videos
+### Tutorials
+
 1. [Building the Code Monkeys Blog with VuePress](https://www.youtube.com/watch?v=RvIb2BJAbz8&list=PLGR7Axzvu1uyrMhld39BK1BqP7ncPkTaV)
+1. [How to create a custom VuePress theme with **Vuetify** (v1)](https://medium.com/vue-mastery/how-to-create-a-custom-vuepress-theme-with-vuetify-651b7d7e5092)
 
 
 
