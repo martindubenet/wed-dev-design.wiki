@@ -33,6 +33,10 @@ Therefor when editing _Atoms_, _Molecules_ and _Organisms_ styles it is the **de
 
 ## Systems
 
+### Figma for VS Code extension
+
+The « [_Figma for VS Code extension_](https://marketplace.visualstudio.com/items?itemName=figma.figma-vscode-extension) » provides an easy way for developers to access and inspect designs right from VS Code. You can navigate and inspect design files, collaborate with designers, track changes, and speed up design implementation—all without leaving your development environment.
+
 ### _Atomic Patern Systems_ solutions
 
 * [**Fractal**](/frctl/fractal)
