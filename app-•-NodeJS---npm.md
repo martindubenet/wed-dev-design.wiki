@@ -181,6 +181,13 @@ For versioning `node_modules` listed in **package.json**
 * [prettier](https://www.npmjs.com/package/prettier)
 * [webp-converter](https://www.npmjs.com/package/webp-converter) to convert `base64`, `gif`, `png`, `jpg` image files to or from `*.webp`. images.
 
+&nbsp;
+
+## Netlify builds
+
+* [Manage Node.js and JavaScript dependencies for build](https://docs.netlify.com/configure-builds/manage-dependencies/)
+
+
 
 &nbsp;
 
