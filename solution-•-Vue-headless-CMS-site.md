@@ -21,19 +21,17 @@ Minimal setup with markdown files compiled as a static website. The simplicity o
 
 &nbsp;
 
-## Plugins
+## Tools
+
+### References
+   * [Command Line Interface (_CLI_)](https://vuepress.github.io/reference/cli.html)
+
+### Plugins
 
 Basic plugins are proposed in the nav of the official VuePress website.
 
 Here's a list of lest popular npm packages that may suit my needs:
 1. [vuepress-markdown-it-wikilink](https://www.npmjs.com/package/vuepress-markdown-it-wikilink)
-
-
-
-&nbsp;
-
-## References
-   * [Command Line Interface (_CLI_)](https://vuepress.github.io/reference/cli.html)
 
 ### Tutorials
 
