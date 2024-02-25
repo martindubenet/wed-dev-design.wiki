@@ -116,6 +116,11 @@ The `<details>` HTML element creates a disclosure widget in which information is
 > ```
 > _See an [interactive example in this CodePen](https://codepen.io/Gintoki006/pen/gQpjmy)_
 
+### Dialogs
+
+* https://blog.webdevsimplified.com/2023-04/html-dialog/
+
+
 
 ### Filters
 Use the `<search>` tag to contain filter and search forms in the DOM and consistent `accesskey` on your buttons
