@@ -155,6 +155,9 @@ It share the same UI as the `<progress>` but is for displaying volumes or quanti
 > ```
 
 ### [Popover modals](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/popover) : `popovertarget`+`popover id`
+
+Note that both **`popover`** attributes and **`<dialog>`** tags refers to modal windows but their usage differs.
+
 > ```html
 > <button popovertarget="my-popover">Call To Action</button>
 > <div popover id="my-popover">
