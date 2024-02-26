@@ -41,6 +41,10 @@
 * [**Android App Icons**](https://www.figma.com/community/file/1131374111452281708), by [Material Design](https://www.figma.com/@materialdesign), easily create all the system assets needed for your Android app, including the new adaptive color icons.
 * [**Material 3 Design Kit**](https://www.figma.com/community/file/1035203688168086460), by [Material Design](https://www.figma.com/@materialdesign), provides a comprehensive introduction to the Material 3 Design system, with styles and components to help you get started.
 
+### Figma extensions for other applications
+
+* [Figma for VS Code](https://marketplace.visualstudio.com/items?itemName=figma.figma-vscode-extension) : _Bring Figma into the text editor. Inspect designs, receive notifications, and get code suggestions_.
+
 
 &nbsp;
 
