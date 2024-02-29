@@ -22,3 +22,7 @@ Eleventy is a simpler static site generator that allow you to create a static CM
 * https://www.11ty.dev/docs/i18n/
 
 you can use [Netlify’s Redirects and Rewrites features](https://docs.netlify.com/routing/redirects/)
+
+## Ressources
+
+See [**11ty Rocks**](https://11ty.rocks) for more possibilities.
