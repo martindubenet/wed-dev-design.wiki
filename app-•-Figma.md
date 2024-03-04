@@ -28,7 +28,7 @@
 
 ### Plugins
 
-* [MUI (Material Design Component Figma Library For React)](https://www.figma.com/community/file/1062292530585891793/mui-material-design-component-figma-library-for-react?searchSessionId=ltd38vuc-mhqhmidnne) (~~$~~ _free_)
+* [**MUI** (_Material Design Component Figma Library For React_)](https://www.figma.com/community/file/1062292530585891793/mui-material-design-component-figma-library-for-react?searchSessionId=ltd38vuc-mhqhmidnne) (~~$~~ _free_)
 * [**Font Awesome Official Icon Component**](https://www.figma.com/community/file/994237671938398148), by 
 [Font Awesome](https://www.figma.com/@fontawesome)  (~~$~~ _free_) : An official FontAwesome 5 + 6 icon component that uses OTF files and ligatures to make adding icons (and swapping styles) simple and easy.
 * [**Material Symbols**](https://www.figma.com/community/plugin/1088610476491668236), by [Google Fonts](https://www.figma.com/@googlefonts) (~~$~~ _free_).
