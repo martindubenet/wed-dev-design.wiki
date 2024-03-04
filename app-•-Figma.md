@@ -27,7 +27,8 @@
 
 ## AI tools in Figma
 * [**Anima**](https://www.figma.com/community/plugin/857346721138427857), by [AnimaApp.com](https://www.animaapp.com/pricing), is a **paid solution** to export from Figma to HTML for [React](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates) or [Vue](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-coding) code.
-* [bulder.io](https://www.figma.com/community/plugin/747985167520967365/builder-io-ai-powered-figma-to-code-react-vue-tailwind-more)
+* [**bulder.io**](https://www.figma.com/community/plugin/747985167520967365/builder-io-ai-powered-figma-to-code-react-vue-tailwind-more)
+   * [Figma to React: Convert designs to clean React code in a click](https://www.builder.io/blog/convert-figma-to-react-code)
 
 
 ### Plugins
