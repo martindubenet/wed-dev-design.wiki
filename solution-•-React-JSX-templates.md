@@ -1,4 +1,4 @@
-&#91;&nbsp; [_React TypeScript coding_](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; _React JSX templates_  &nbsp;&#93;&#91;&nbsp; [React MUI tools](/martindubenet/wed-dev-design/wiki/solution-•-React-MUI-tools)  &nbsp;&#93;&#91;&nbsp; [_Gatsby.React on Netlify_](/martindubenet/wed-dev-design/wiki/solution-•-Gatsby.React-on-Netlify)  &nbsp;&#93;
+&#91;&nbsp; [React TypeScript coding](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; _React JSX templates_  &nbsp;&#93;&#91;&nbsp; [React MUI tools](/martindubenet/wed-dev-design/wiki/solution-•-React-MUI-tools)  &nbsp;&#93;&#91;&nbsp; [_Gatsby.React on Netlify_](/martindubenet/wed-dev-design/wiki/solution-•-Gatsby.React-on-Netlify)  &nbsp;&#93;
 
 # React JSX templates
 
