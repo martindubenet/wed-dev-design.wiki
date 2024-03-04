@@ -26,26 +26,24 @@
 * [**Anima**](https://www.figma.com/community/plugin/857346721138427857), by [AnimaApp.com](https://www.animaapp.com/pricing), is a **paid solution** to export from Figma to HTML for [React](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates) or [Vue](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-coding) code.
 * [**Tokens Studio for Figma** (_Figma Tokens_)](https://www.figma.com/community/plugin/843461159747178978/tokens-studio-for-figma-figma-tokens) : Generate Tokens with the UI or with your own JSON. Create or update Type, Color or Shadow Styles based on tokens. Reference tokens in each other to create type scales, container paddings or semantic colors.
 
-### UI kit
-* [**MUI for Figma**](https://www.figma.com/community/file/1062292530585891793/mui-material-design-component-figma-library-for-react?searchSessionId=ltd38vuc-mhqhmidnne) **79$** ([buy here](https://mui.com/store/items/figma-react/)) : Large UI kit **coded for React** with over 600 handcrafted MUI symbols for Figma.
+### Plugins
 
-### Free Plugins
-
+* [MUI (Material Design Component Figma Library For React)](https://www.figma.com/community/file/1062292530585891793/mui-material-design-component-figma-library-for-react?searchSessionId=ltd38vuc-mhqhmidnne) (~~$~~ _free_)
 * [**Font Awesome Official Icon Component**](https://www.figma.com/community/file/994237671938398148), by 
-[Font Awesome](https://www.figma.com/@fontawesome) and Jory Raphael, an official FontAwesome 5 + 6 icon component that uses OTF files and ligatures to make adding icons (and swapping styles) simple and easy.
-* [**Material Symbols**](https://www.figma.com/community/plugin/1088610476491668236), by [Google Fonts](https://www.figma.com/@googlefonts).
+[Font Awesome](https://www.figma.com/@fontawesome)  (~~$~~ _free_) : An official FontAwesome 5 + 6 icon component that uses OTF files and ligatures to make adding icons (and swapping styles) simple and easy.
+* [**Material Symbols**](https://www.figma.com/community/plugin/1088610476491668236), by [Google Fonts](https://www.figma.com/@googlefonts) (~~$~~ _free_).
 * [**Material Design Icons**](https://www.figma.com/community/plugin/740272380439725040), by [icons8](https://icons8.com/).
-* [**Material Theme Builder**](https://www.figma.com/community/plugin/1034969338659738588), by [Material Design](https://www.figma.com/@materialdesign), built to assist in exploring the possibilities of dynamic color, harmonizing brand colors, and providing a type scale
+* [**Material Theme Builder**](https://www.figma.com/community/plugin/1034969338659738588), by [Material Design](https://www.figma.com/@materialdesign) (~~$~~ _free_) : Built to assist in exploring the possibilities of dynamic color, harmonizing brand colors, and providing a type scale
    * [**Material Theme Switcher**](https://www.figma.com/community/plugin/1197529767444553259), by ThingOS, helps you to switch seamlessly between _Light_ and _Dark_ mode themes of your design library.
 * [**Streamline Icons, Illustrations, Elements, Emoji**](https://www.figma.com/community/plugin/852192486284901337), by Streamline.
-* [**Table**](https://www.figma.com/community/widget/1027585818512741999) or [**Table Creator**](https://www.figma.com/community/plugin/885838970710285271/Table-Creator), both by Gavin McFarland, helps with creating HTML data-table templates.
+* [**Table**](https://www.figma.com/community/widget/1027585818512741999) or [**Table Creator**](https://www.figma.com/community/plugin/885838970710285271/Table-Creator), both by Gavin McFarland (~~$~~ _free_) : Helps with creating HTML data-table templates.
 
-### Free Templates
-
+### UI kit
+* [**MUI for Figma**](https://mui.com/store/items/figma-react/) **79$/year** : Large UI kit **coded for React** with over 600 handcrafted MUI symbols for Figma.
 * [**Android App Icons**](https://www.figma.com/community/file/1131374111452281708), by [Material Design](https://www.figma.com/@materialdesign), easily create all the system assets needed for your Android app, including the new adaptive color icons.
 * [**Material 3 Design Kit**](https://www.figma.com/community/file/1035203688168086460), by [Material Design](https://www.figma.com/@materialdesign), provides a comprehensive introduction to the Material 3 Design system, with styles and components to help you get started.
 
-### Figma extensions for other applications
+### Figma official extensions for other applications
 
 * [Figma for VS Code](https://marketplace.visualstudio.com/items?itemName=figma.figma-vscode-extension) : _Bring Figma into the text editor. Inspect designs, receive notifications, and get code suggestions_.
 
