@@ -1,4 +1,4 @@
-&#91;&nbsp; [_React TypeScript coding_](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; [_React JSX templates_](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates)  &nbsp;&#93;&#91;&nbsp; [React MUI tools](/martindubenet/wed-dev-design/wiki/solution-•-React-MUI-tools) &nbsp;&#93;&#91;&nbsp; _Gatsby.React on Netlify_  &nbsp;&#93;
+&#91;&nbsp; [React TypeScript coding](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; [React JSX templates](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates)  &nbsp;&#93;&#91;&nbsp; [React MUI tools](/martindubenet/wed-dev-design/wiki/solution-•-React-MUI-tools) &nbsp;&#93;&#91;&nbsp; _Gatsby.React on Netlify_  &nbsp;&#93;
 
 # Gatsby.React on Netlify
 **Gatsby** is a React-based, open source static site generator that pulls in data using a GraphQL API layer that can connect to a wide array of content sources. It provides several key features that are beneficial for sites and apps, especially those built and deployed with **Netlify**… [_Read more_](https://docs.netlify.com/integrations/frameworks/gatsby/)
