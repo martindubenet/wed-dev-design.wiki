@@ -25,6 +25,9 @@
 
 * [**Anima**](https://www.figma.com/community/plugin/857346721138427857), by [AnimaApp.com](https://www.animaapp.com/pricing), is a **paid solution** to export from Figma to HTML for [React](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates) or [Vue](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-coding) code.
 
+### UI kit
+* [MUI for Figma](https://mui.com/store/items/figma-react/) **79$** : Large UI kit with over 600 handcrafted MUI symbols for Figma.
+
 ### Free Plugins
 
 * [**Font Awesome Official Icon Component**](https://www.figma.com/community/file/994237671938398148), by 
