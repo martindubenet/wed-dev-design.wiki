@@ -12,4 +12,8 @@ React components and utilities, ready-to-use, free forever, and with accessibili
 
 ## [MUI X](https://mui.com/x/)
 
-Build complex and data-rich applications using a growing list of advanced React components, like the Data Grid, Date and Time Pickers, Charts, etc.
+Build complex and data-rich applications using a growing list of advanced React components, like the [Data Grid](https://mui.com/x/react-data-grid/), [Date and Time Pickers](https://mui.com/x/react-date-pickers/), [Charts](https://mui.com/x/react-charts/), [Tree Views](https://mui.com/x/react-tree-view/), etc.
+
+## [Design kits](https://mui.com/design-kits/)
+
+Pick your favorite design tool to enjoy and use Material UI components. Boost consistency and facilitate communication when working with developers.
