@@ -19,3 +19,5 @@ Build complex and data-rich applications using a growing list of advanced React 
 ## [Design kits](https://mui.com/design-kits/)
 
 Pick your favorite design tool to enjoy and use Material UI components. Boost consistency and facilitate communication when working with developers.
+
+* [MUI for Figma](https://mui.com/store/items/figma-react/) : A large UI kit with over 600 handcrafted MUI symbols for Figma.
