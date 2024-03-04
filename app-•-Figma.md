@@ -24,9 +24,10 @@
 ## Extensions for Figma
 
 * [**Anima**](https://www.figma.com/community/plugin/857346721138427857), by [AnimaApp.com](https://www.animaapp.com/pricing), is a **paid solution** to export from Figma to HTML for [React](/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates) or [Vue](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-coding) code.
+* [**Tokens Studio for Figma** (_Figma Tokens_)](https://www.figma.com/community/plugin/843461159747178978/tokens-studio-for-figma-figma-tokens) : Generate Tokens with the UI or with your own JSON. Create or update Type, Color or Shadow Styles based on tokens. Reference tokens in each other to create type scales, container paddings or semantic colors.
 
 ### UI kit
-* [MUI for Figma](https://mui.com/store/items/figma-react/) **79$** : Large UI kit with over 600 handcrafted MUI symbols for Figma.
+* [**MUI for Figma**](https://www.figma.com/community/file/1062292530585891793/mui-material-design-component-figma-library-for-react?searchSessionId=ltd38vuc-mhqhmidnne) **79$** ([buy here](https://mui.com/store/items/figma-react/)) : Large UI kit **coded for React** with over 600 handcrafted MUI symbols for Figma.
 
 ### Free Plugins
 
