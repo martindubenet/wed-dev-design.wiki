@@ -1,0 +1,15 @@
+&#91;&nbsp; [_React TypeScript coding_](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; [React JSX templates](https://github.com/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates)  &nbsp;&#93;&#91;&nbsp; React MUI tools  &nbsp;&#93;&#91;&nbsp; [_Gatsby.React on Netlify_](/martindubenet/wed-dev-design/wiki/solution-•-Gatsby.React-on-Netlify)  &nbsp;&#93;
+
+# React MUI tools
+
+## [MUI Core](https://mui.com/core/)
+
+React components and utilities, ready-to-use, free forever, and with accessibility always in mind. We've built the foundational UI blocks for your design system so you don't have to.
+
+1. [MUI System](https://mui.com/system/getting-started/) : MUI System is **a set of CSS utilities** to help you build custom designs more efficiently using **React properties** (`prop`). It makes it possible to rapidly lay out custom designs.
+1. [Base UI](https://mui.com/base-ui/) : Base UI gives you a set of foundational **_headless_ components** that you can build with using any styling solution you choose—no need to override any default style engine or theme.
+1. [Material UI](https://mui.com/material-ui/) : Material UI is an **open-source React component library** that implements Google's Material Design. It's comprehensive and can be used in production out of the box.
+
+## [MUI X](https://mui.com/x/)
+
+Build complex and data-rich applications using a growing list of advanced React components, like the Data Grid, Date and Time Pickers, Charts, etc.
