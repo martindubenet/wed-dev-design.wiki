@@ -18,6 +18,9 @@
 
 > _https://developers.google.com/speed/webp : WebP is a modern image format maintain by Google to provides superior lossless and lossy compression for images on the web._<br>
 
+#### IMPORTANT note from Adobe
+> [_Since Photoshop 23.2, Photoshop provides full support to the WebP file format_](https://helpx.adobe.com/ca/photoshop/kb/support-webp-image-format.html)
+
 #### Install the plugin for Photoshop
 
 1. Go to the [**WebPShop project on GitHub**](https://github.com/webmproject/WebPShop),
