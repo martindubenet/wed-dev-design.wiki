@@ -40,7 +40,9 @@ ssh-keygen -t rsa -b 2048 -C "<comment>"
 
 # How to use it
 
-* Open « `id_rsa.pub` » with your prefered text editor and **copy** the content of the file.
+* Open the « **_`*.pub`_** » file with your prefered text editor and **copy** the content of the file.
+   *  macOS : `~/.rss/id_rsa.pub`
+   * Windows : `~/.rss/ls.pub`
 * Go to your account settings, go to `Profile` > `Settings` > `SSH Keys`:
   * **BitBucket** : https://bitbucket.org/account/ > `Security / SSH keys`
   * **GitHub** : https://github.com/settings/keys
