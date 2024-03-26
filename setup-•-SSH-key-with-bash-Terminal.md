@@ -28,13 +28,18 @@ mkdir .rss && cd .rss
 
 Then generate the two SSH required files « `id_rsa` » and « `id_rsa.pub` » using one of the two command lines : 
 
-```
-ssh-keygen -o
-```
-Or
-```
-ssh-keygen -t rsa -b 2048 -C "<comment>"
-```
+1. macOS
+   ```
+   ssh-keygen -o
+   ```
+2. Windows
+   ```
+   ssh-keygen -t ed25519 -C "account@email.com"
+   ```
+3. macOS and/or Windows
+   ```
+   ssh-keygen -t rsa -b 2048 -C "<comment>"
+   ```
 
 > _The **password is optional**. If you don't want to provide one simple click « Enter » when the command ask to provide one._
 
