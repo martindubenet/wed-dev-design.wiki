@@ -14,34 +14,35 @@ C:\Users\YOUR_USERNAME\.ssh
 
 ### Can't find that folder !?
 
-> _First make sur that you have the access rights to view **System files**._
+First make sur that you have the access rights to view **System files**.
 
-#### Step 1
-If you don't have an « .ssh » folder on your workstation, here's the Bash Terminal command lines to create it:
+> _The **password is optional**. If you don't want to provide one simple click « <kbd>Enter</kbd> » when the command ask to provide one._
 
-```
-cd ~/
-mkdir .rss && cd .rss
-```
+#### macOS
+1. If you don't have an « .ssh » folder on your workstation, here's the Bash Terminal command lines to create it:
+   > ```
+   > cd ~/
+   > mkdir .rss && cd .rss
+   > ```
+1. Generate the key
+   > ```
+   > ssh-keygen -o
+   > ```
+   > -OR-
+   > ```
+   > ssh-keygen -t rsa -b 2048 -C "<comment>"
+   > ```
 
-#### Step 2
+#### Windows
 
 Then generate the two SSH required files « `id_rsa` » and « `id_rsa.pub` » using one of the two command lines : 
 
-1. macOS
-   ```
-   ssh-keygen -o
-   ```
-2. Windows
-   ```
-   ssh-keygen -t ed25519 -C "account@email.com"
-   ```
-3. macOS and/or Windows
-   ```
-   ssh-keygen -t rsa -b 2048 -C "<comment>"
-   ```
+```
+ssh-keygen -t ed25519 -C "account@email.com"
+```
 
-> _The **password is optional**. If you don't want to provide one simple click « Enter » when the command ask to provide one._
+
+
 
 # How to use it
 
