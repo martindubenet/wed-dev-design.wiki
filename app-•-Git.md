@@ -42,10 +42,7 @@ Check if you have **Xcode CMT** installed. If not, read this doc to [install (or
 
 [**MinGW64** app](https://mingw-w64.org/) is an open source Linux Terminal emulator for Windows PC. It allows you to run Git with Bash command lines (CLI) just like the Terminal from macOS.
 
-#### Rename the app window
-
-> « [_How To Customize The Git For Windows Bash Shell Prompt_](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) » by Alan Barber.
-> 
+> #### Rename the app window
 > 1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
 > 1. VS Code ➥ Open file ➥ Browse to `C:\Program Files\Git\etc\profile.d\` ➥ **`git-prompt.sh`**,
 > 1. To rename the app windows name to « **_Git Bash — Git for Windows_** » you can edit the line number 12 « `PS1='\[\033]0;$TITLEPREFIX:$PWD\007\]' # set window title` » by replacing « ~`$TITLEPREFIX:$PWD\007\`~ » by « `Git Bash — Git for Windows\007` » 
@@ -54,6 +51,7 @@ Check if you have **Xcode CMT** installed. If not, read this doc to [install (or
 >     PS1="$PS1"'\[\033[35m\]'       # change to purple
 >     PS1="$PS1"'$MSYSTEM '          # show MSYSTEM
 >     ```
+> ↳ Above tutorial reference: « [_How To Customize The Git For Windows Bash Shell Prompt_](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) » by Alan Barber.
 
 
 
