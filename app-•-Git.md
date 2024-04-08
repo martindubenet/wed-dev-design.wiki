@@ -45,7 +45,7 @@ Check if you have **Xcode CMT** installed. If not, read this doc to [install (or
 > #### Rename the app window
 > 1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
 > 1. VS Code ➥ Open file ➥ Browse to `C:\Program Files\Git\etc\profile.d\` ➥ **`git-prompt.sh`**,
-> 1. To rename the app windows name to « **_Git Bash Prompt — Git for Windows_** » you can edit the line number 12 « `PS1='\[\033]0;$TITLEPREFIX:$PWD\007\]' # set window title` » by replacing « ~`$TITLEPREFIX:$PWD\007\]`~ » by « `Git Bash — Git for Windows\007` » 
+> 1. To rename the app windows name to « **_Git Bash Prompt — Git for Windows_** » you can edit the line number 12 « `PS1='\[\033]0;$TITLEPREFIX:$PWD\007\]' # set window title` » by replacing « ~`$TITLEPREFIX:$PWD\007\]`~ » by « `Git Bash Prompt — Git for Windows\007` » 
 > 1. To remove the purple « `MINGW64` » you need to comment the following two lines numbers 16 and 17:
 >     ```
 >     PS1="$PS1"'\[\033[35m\]'       # change to purple
