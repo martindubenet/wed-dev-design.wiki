@@ -46,19 +46,28 @@ Using « _Git for Windows_ » is a bit confusing because from the Windows Start 
 
 #### Customize Git Bash (MinGW64)
 
-1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
-1. VS Code ➥ Open file ➥ Browse to `C:\Program Files\Git\etc\profile.d\` ➥ **`git-prompt.sh`**,
-1. To **rename the app windows** from « _MingGM64_ » to « _Git Bash Prompt — Git for Windows_ » you can edit the line number 12 « `PS1='\[\033]0;$TITLEPREFIX:$PWD\007\]'` » by replacing « ~`$TITLEPREFIX:$PWD\007\]`~ » with « `Git Bash Prompt — Git for Windows\007` »,
-1. To **reduce the green string** displaying your user name and host info, edit line number 15 « PS1="$PS1"'\u@\h ' » by removing « ~`\u`~ ».
-1. To **remove the purple « `MINGW64` »** you need to comment the following two lines numbers 16 and 17:
-   ```
-   PS1="$PS1"'\[\033[35m\]'       # change to purple
-   PS1="$PS1"'$MSYSTEM '          # show MSYSTEM
-   ```
-   ↳ Above tutorial reference: « [_How To Customize The Git For Windows Bash Shell Prompt_](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) » by Alan Barber.
+1. Launch your [Visual Studio Code](/martindubenet/wed-dev-design/wiki/app-•-Visual-Studio-Code) by selecting « **_Run as administrator_** » from the Windows Start menu,
+1. **Reformat the application**
+   1. VS Code ➥ Open file ➥ Browse to `C:\Program Files\Git\etc\profile.d\` ➥ **`git-prompt.sh`**,
+   1. To **rename the app windows** from « _MingGM64_ » to « _Git Bash Prompt — Git for Windows_ » you can edit the line number 12 « `PS1='\[\033]0;$TITLEPREFIX:$PWD\007\]'` » by replacing « ~`$TITLEPREFIX:$PWD\007\]`~ » with « `Git Bash Prompt — Git for Windows\007` »,
+   1. To **reduce the green string** displaying your user name and host info, edit line number 15 « PS1="$PS1"'\u@\h ' » by removing « ~`\u`~ ».
+   1. To **remove the purple « `MINGW64` »** you need to comment the following two lines numbers 16 and 17:
+      ```
+      PS1="$PS1"'\[\033[35m\]'       # change to purple
+      PS1="$PS1"'$MSYSTEM '          # show MSYSTEM
+      ```
+      ↳ Above tutorial reference: « [_How To Customize The Git For Windows Bash Shell Prompt_](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) » by Alan Barber.
+   1. Save.
+1. **Add custom alias**
+   1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
+   1. VS Code ➥ Open file ➥ Browse to `C:\Program Files\Git\etc\profile.d\` ➥ **`aliases.sh`**,
+   1. Paste your alias
+      ```
+      $ alias
+      alias cdp='cd /c/Project/'
+      ```
 
 #### Customize user and host values in your Bash preferences
-
 
 User and Host values are displayed as a green string at every new command line within _Git Bash_. That string can be reformat to please your eyes.
 
@@ -69,7 +78,9 @@ User and Host values are displayed as a green string at every new command line w
    ```
    PS1="$PS1 "
    ```
-1. Save and close
+1. Save.
+
+
 
 
 
