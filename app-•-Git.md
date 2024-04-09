@@ -68,7 +68,7 @@ Using « _Git for Windows_ » is a bit confusing because from the Windows Start 
       ```
    1. Save.
 1. **Customize your Bash preferences**
-> User and Host values are displayed as a green string at every new command line within _Git Bash_. That string can be reformat to please your eyes.
+   > _User and Host values are displayed as a green string at every new command line within Git Bash. That string can be reformat to please your eyes._
    1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
    1. VS Code ➥ Open file ➥ Browse to `C:\Users\` ➥ Open your own username repository ➥ Look for this hidden file « **`.bashrc`** »,
    1. If you don't have this file, create a blank one using CLI `cd ~/ && touch .bashrc`,
@@ -77,7 +77,7 @@ Using « _Git for Windows_ » is a bit confusing because from the Windows Start 
       PS1="$PS1 "
       ```
    1. Save.
-1. Close all 3 files and VS Code itself.
+1. **Close all** 3 files and VS Code itself.
 
 
 
