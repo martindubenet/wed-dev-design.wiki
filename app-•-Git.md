@@ -42,16 +42,31 @@ Check if you have **Xcode CMT** installed. If not, read this doc to [install (or
 
 [**MinGW64** app](https://mingw-w64.org/) is an open source Linux Terminal emulator for Windows PC. It allows you to run Git with Bash command lines (CLI) just like the Terminal from macOS.
 
-> #### Rename the app window
-> 1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
-> 1. VS Code ➥ Open file ➥ Browse to `C:\Program Files\Git\etc\profile.d\` ➥ **`git-prompt.sh`**,
-> 1. To rename the app windows name to « **_Git Bash Prompt — Git for Windows_** » you can edit the line number 12 « `PS1='\[\033]0;$TITLEPREFIX:$PWD\007\]' # set window title` » by replacing « ~`$TITLEPREFIX:$PWD\007\]`~ » by « `Git Bash Prompt — Git for Windows\007` » 
-> 1. To remove the purple « `MINGW64` » you need to comment the following two lines numbers 16 and 17:
->     ```
->     PS1="$PS1"'\[\033[35m\]'       # change to purple
->     PS1="$PS1"'$MSYSTEM '          # show MSYSTEM
->     ```
-> ↳ Above tutorial reference: « [_How To Customize The Git For Windows Bash Shell Prompt_](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) » by Alan Barber.
+Using « _Git for Windows_ » is a bit confusing because from the Windows Start menu the _MinGW64_ application is named **_Git Bash_**.
+
+#### Customize Git Bash (MinGW64)
+
+1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
+1. VS Code ➥ Open file ➥ Browse to `C:\Program Files\Git\etc\profile.d\` ➥ **`git-prompt.sh`**,
+1. To **rename the app windows** from « _MingGM64_ » to « _Git Bash Prompt — Git for Windows_ » you can edit the line number 12 « `PS1='\[\033]0;$TITLEPREFIX:$PWD\007\]'` » by replacing « ~`$TITLEPREFIX:$PWD\007\]`~ » with « `Git Bash Prompt — Git for Windows\007` »,
+1. To **reduce the green string** displaying your user name and host info, edit line number 15 « PS1="$PS1"'\u@\h ' » by removing « ~`\u`~ ».
+1. To **remove the purple « `MINGW64` »** you need to comment the following two lines numbers 16 and 17:
+   ```
+   PS1="$PS1"'\[\033[35m\]'       # change to purple
+   PS1="$PS1"'$MSYSTEM '          # show MSYSTEM
+   ```
+   ↳ Above tutorial reference: « [_How To Customize The Git For Windows Bash Shell Prompt_](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) » by Alan Barber.
+
+#### Customize user and host values in your Bash preferences
+
+User and Host values are displayed as a green string at every new command line within _Git Bash_. That string can be reformat to please your eyes.
+
+1. Edit you Bash preference (hidden) file located at the root of your Windows user name using VS Code : `code ~/.bashrc`,
+1. If you don't have this file, create a blank one `cd ~/ && touch .bashrc` then repeat `code ~/.bashrc`,
+1. Paste the following one liner will generate a white space after the white dollar sign.
+   ```
+   PS1="$PS1 "
+   ```
 
 
 
