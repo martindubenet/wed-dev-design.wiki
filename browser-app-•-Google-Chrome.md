@@ -55,39 +55,39 @@ This is important for developers that works on webapps. If you have too much tok
 
 > https://chrome.google.com/webstore/category/extensions
 
-1. [_aXe_ DevTools](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) web accessibility testing. Follow this [tutorial on how to use it](https://youtu.be/jC_7NnRdYb0)
-1. [All in one web searcher](https://chrome.google.com/webstore/detail/all-in-one-web-searcher/enofjgiadilpmldfknojklfjbeaooiap)
-1. [Alt CSS](https://chrome.google.com/webstore/detail/alt-css/deaodobjfcolfhkecnnghdclnlmfjdje?hl=en)
-1. [Bit.ly](https://chrome.google.com/webstore/detail/bitly-powerful-short-link/iabeihobmhlgpkcgjiloemdbofjbdcic) : URL shortener
+1. [_aXe_ DevTools](https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) web accessibility testing. Follow this [tutorial on how to use it](https://youtu.be/jC_7NnRdYb0)
+1. [All in one web searcher](https://chromewebstore.google.com/detail/all-in-one-web-searcher/enofjgiadilpmldfknojklfjbeaooiap)
+1. [Alt CSS](https://chromewebstore.google.com/detail/alt-css/deaodobjfcolfhkecnnghdclnlmfjdje?hl=en)
+1. [Bit.ly](https://chromewebstore.google.com/detail/bitly-powerful-short-link/iabeihobmhlgpkcgjiloemdbofjbdcic) : URL shortener
 1. [Bit Warden](https://bitwarden.com/download/) password manager.
-1. [Bitbucket Server Extension](https://chrome.google.com/webstore/detail/bitbucket-server-extensio/hlagecmhpppmpfdifmigdglnhcpnohib)
-1. [Clear Cache](https://chrome.google.com/webstore/detail/clear-cache/cppjkneekbjaeellbfkmgnhonkkjfpdn?hl=en)
-1. [Color Zilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp?hl=fr) color picker
-1. [Google Maps API Checker](https://chrome.google.com/webstore/detail/google-maps-api-checker/mlikepnkghhlnkgeejmlkfeheihlehne?hl=en)
-1. [Google Translate](https://chrome.google.com/webstore/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb?hl=en)
-1. [IE Tab](https://chrome.google.com/webstore/detail/ie-tab/hehijbfgiekmjfkfjpbkbammjbdenadd?hl=fr)
-1. [LastPass free password manager](https://chrome.google.com/webstore/detail/lastpass-free-password-ma/hdokiejnpimakedhajhdlcegeplioahd)
-1. [Let’s Get Color Blind](https://chrome.google.com/webstore/detail/lets-get-color-blind/bkdgdianpkfahpkmphgehigalpighjck)
-1. [LingvaNex translator](https://chrome.google.com/webstore/detail/lingvanex-translator-and/kdamfjkjgaidaigdfelkpgdnbigclccc)
-1. [JSON Viewer Pro](https://chrome.google.com/webstore/detail/json-viewer-pro/eifflpmocdbdmepbjaopkkhbfmdgijcc/)
-1. [Markdown Viewer](https://chrome.google.com/webstore/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk/)
-1. [META SEO Inspector](https://chrome.google.com/webstore/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef?hl=en)
-1. [Page Ruler](https://chrome.google.com/webstore/detail/page-ruler/jcbmcnpepaddcedmjdcmhbekjhbfnlff?hl=en)
-1. ~[Page Ruler Redux](https://chrome.google.com/webstore/detail/page-ruler-redux/giejhjebcalaheckengmchjekofhhmal)~ _got banned by Google_
-1. [Office Online](https://chrome.google.com/webstore/detail/office-online/ndjpnladcallmjemlbaebfadecfhkepb?hl=en)
+1. [Bitbucket Server Extension](https://chromewebstore.google.com/detail/bitbucket-server-extensio/hlagecmhpppmpfdifmigdglnhcpnohib)
+1. [Clear Cache](https://chromewebstore.google.com/detail/clear-cache/cppjkneekbjaeellbfkmgnhonkkjfpdn?hl=en)
+1. [Color Zilla](https://chromewebstore.google.com/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp?hl=fr) color picker
+1. [Google Maps API Checker](https://chromewebstore.google.com/detail/google-maps-api-checker/mlikepnkghhlnkgeejmlkfeheihlehne?hl=en)
+1. [Google Translate](https://chromewebstore.google.com/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb?hl=en)
+1. [IE Tab](https://chromewebstore.google.com/detail/ie-tab/hehijbfgiekmjfkfjpbkbammjbdenadd?hl=fr)
+1. [LastPass free password manager](https://chromewebstore.google.com/detail/lastpass-free-password-ma/hdokiejnpimakedhajhdlcegeplioahd)
+1. [Let’s Get Color Blind](https://chromewebstore.google.com/detail/lets-get-color-blind/bkdgdianpkfahpkmphgehigalpighjck)
+1. [LingvaNex translator](https://chromewebstore.google.com/detail/lingvanex-translator-and/kdamfjkjgaidaigdfelkpgdnbigclccc)
+1. [JSON Viewer Pro](https://chromewebstore.google.com/detail/json-viewer-pro/eifflpmocdbdmepbjaopkkhbfmdgijcc/)
+1. [Markdown Viewer](https://chromewebstore.google.com/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk/)
+1. [META SEO Inspector](https://chromewebstore.google.com/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef?hl=en)
+1. [Page Ruler](https://chromewebstore.google.com/detail/page-ruler/jcbmcnpepaddcedmjdcmhbekjhbfnlff?hl=en)
+1. ~[Page Ruler Redux](https://chromewebstore.google.com/detail/page-ruler-redux/giejhjebcalaheckengmchjekofhhmal)~ _got banned by Google_
+1. [Office Online](https://chromewebstore.google.com/detail/office-online/ndjpnladcallmjemlbaebfadecfhkepb?hl=en)
 1. [React Developper Tools](https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
-1. [Session Buddy](https://chrome.google.com/webstore/detail/session-buddy/edacconmaakjimmfgnblocblbcdcpbko?hl=en) saves tabs
+1. [Session Buddy](https://chromewebstore.google.com/detail/session-buddy/edacconmaakjimmfgnblocblbcdcpbko?hl=en) saves tabs
 1. [SVG Crowbar](http://nytimes.github.io/svg-crowbar/) is a Chrome-specific bookmarklet that extracts SVG nodes and accompanying styles from an HTML document and downloads them as an SVG file.
-1. [Vue.js devtools](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-1. [WAVE Evaluation Tool](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh/) for accessibility check.
-1. [Web Developper](https://chrome.google.com/webstore/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm?hl=en)
-1. [WPSniffer - Wordpress Theme Sniffer](https://chrome.google.com/webstore/detail/wpsniffer-wordpress-theme/kihhefcbenhkjgjhchanjfhhflaojldn?hl=en)
-1. [XML Tree](https://chrome.google.com/webstore/detail/xml-tree/gbammbheopgpmaagmckhpjbfgdfkpadb?hl=en)
+1. [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
+1. [WAVE Evaluation Tool](https://chromewebstore.google.com/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh/) for accessibility check.
+1. [Web Developper](https://chromewebstore.google.com/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm?hl=en)
+1. [WPSniffer - Wordpress Theme Sniffer](https://chromewebstore.google.com/detail/wpsniffer-wordpress-theme/kihhefcbenhkjgjhchanjfhhflaojldn?hl=en)
+1. [XML Tree](https://chromewebstore.google.com/detail/xml-tree/gbammbheopgpmaagmckhpjbfgdfkpadb?hl=en)
 
 ### Screenshot extensions
 
-1. [Awesome Screenshot](https://chrome.google.com/webstore/detail/awesome-screenshot-screen/nlipoenfbbikpbjkfpfillcgkoblgpmj?hl=en-US&utm_source=chrome-ntp-launcher)
-1. [Fireshot](https://chrome.google.com/webstore/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg?hl=en) : Options > Nomenclature model: `%y%m%d_%Hh%M • %t • %S`
+1. [Awesome Screenshot](https://chromewebstore.google.com/detail/awesome-screenshot-screen/nlipoenfbbikpbjkfpfillcgkoblgpmj?hl=en-US&utm_source=chrome-ntp-launcher)
+1. [Fireshot](https://chromewebstore.google.com/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg?hl=en) : Options > Nomenclature model: `%y%m%d_%Hh%M • %t • %S`
 
 
 
