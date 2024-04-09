@@ -53,8 +53,8 @@ Using « _Git for Windows_ » is a bit confusing because from the Windows Start 
    1. To **reduce the green string** displaying your user name and host info, edit line number 15 « PS1="$PS1"'\u@\h ' » by removing « ~`\u`~ ».
    1. To **remove the purple « `MINGW64` »** you need to comment the following two lines numbers 16 and 17:
       ```
-      PS1="$PS1"'\[\033[35m\]'       # change to purple
-      PS1="$PS1"'$MSYSTEM '          # show MSYSTEM
+      # PS1="$PS1"'\[\033[35m\]'       # change to purple
+      # PS1="$PS1"'$MSYSTEM '          # show MSYSTEM
       ```
       ↳ Above tutorial reference: « [_How To Customize The Git For Windows Bash Shell Prompt_](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) » by Alan Barber.
    1. Save.
