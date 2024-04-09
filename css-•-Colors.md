@@ -92,6 +92,16 @@ This value takes the computed value of the property from its parent element. ([D
 }
 ```
 
+&nbsp;
+
+## Color picker standalone application for designers
+
+* **Windows OS**
+   1. [Just Color Picker](https://just-color-picker.en.softonic.com/download)
+   1. [ColorPic](https://colorpic.en.softonic.com/download)
+* **macOS**
+   1. Apple native « Color picker » app
+      > <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>C</kbd> : Copy color values as text. _More about **Digital Color Meter** native app is available on [support.apple.com](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
 
 
 &nbsp;
