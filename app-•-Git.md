@@ -61,9 +61,8 @@ Using « _Git for Windows_ » is a bit confusing because from the Windows Start 
 1. **Add custom alias to CLI**
    1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
    1. VS Code ➥ Open file ➥ Browse to `C:\Program Files\Git\etc\profile.d\` ➥ **`aliases.sh`**,
-   1. Paste your alias
+   1. Paste this alias example and add as many as you wish.
       ```
-      $ alias
       alias cdp='cd /c/Project/'
       ```
    1. Save.
