@@ -58,7 +58,7 @@ Using « _Git for Windows_ » is a bit confusing because from the Windows Start 
       ```
       ↳ Above tutorial reference: « [_How To Customize The Git For Windows Bash Shell Prompt_](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) » by Alan Barber.
    1. Save.
-1. **Add custom alias**
+1. **Add custom alias to CLI**
    1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
    1. VS Code ➥ Open file ➥ Browse to `C:\Program Files\Git\etc\profile.d\` ➥ **`aliases.sh`**,
    1. Paste your alias
@@ -66,19 +66,18 @@ Using « _Git for Windows_ » is a bit confusing because from the Windows Start 
       $ alias
       alias cdp='cd /c/Project/'
       ```
-
-#### Customize user and host values in your Bash preferences
-
-User and Host values are displayed as a green string at every new command line within _Git Bash_. That string can be reformat to please your eyes.
-
-1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
-1. VS Code ➥ Open file ➥ Browse to `C:\Users\` ➥ Open your own username repository ➥ Look for this hidden file « **`.bashrc`** »,
-1. If you don't have this file, create a blank one using CLI `cd ~/ && touch .bashrc`,
-1. Open it with VS Code and paste the following one line. This will generate a white space after the white dollar sign.
-   ```
-   PS1="$PS1 "
-   ```
-1. Save.
+   1. Save.
+1. **Customize your Bash preferences**
+> User and Host values are displayed as a green string at every new command line within _Git Bash_. That string can be reformat to please your eyes.
+   1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
+   1. VS Code ➥ Open file ➥ Browse to `C:\Users\` ➥ Open your own username repository ➥ Look for this hidden file « **`.bashrc`** »,
+   1. If you don't have this file, create a blank one using CLI `cd ~/ && touch .bashrc`,
+   1. Open it with VS Code and paste the following one line. This will generate a white space after the white dollar sign.
+      ```
+      PS1="$PS1 "
+      ```
+   1. Save.
+1. Close all 3 files and VS Code itself.
 
 
 
