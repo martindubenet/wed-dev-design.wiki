@@ -69,8 +69,8 @@ This is important for developers that works on webapps. If you have too much tok
 1. [LastPass free password manager](https://chromewebstore.google.com/detail/lastpass-free-password-ma/hdokiejnpimakedhajhdlcegeplioahd)
 1. [Let’s Get Color Blind](https://chromewebstore.google.com/detail/lets-get-color-blind/bkdgdianpkfahpkmphgehigalpighjck)
 1. [LingvaNex translator](https://chromewebstore.google.com/detail/lingvanex-translator-and/kdamfjkjgaidaigdfelkpgdnbigclccc)
-1. [JSON Viewer Pro](https://chromewebstore.google.com/detail/json-viewer-pro/eifflpmocdbdmepbjaopkkhbfmdgijcc/)
-1. [Markdown Viewer](https://chromewebstore.google.com/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk/)
+1. [JSON Viewer Pro](https://chromewebstore.google.com/detail/json-viewer-pro/eifflpmocdbdmepbjaopkkhbfmdgijcc)
+1. [Markdown Viewer](https://chromewebstore.google.com/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
 1. [META SEO Inspector](https://chromewebstore.google.com/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef?hl=en)
 1. [Page Ruler](https://chromewebstore.google.com/detail/page-ruler/jcbmcnpepaddcedmjdcmhbekjhbfnlff?hl=en)
 1. ~[Page Ruler Redux](https://chromewebstore.google.com/detail/page-ruler-redux/giejhjebcalaheckengmchjekofhhmal)~ _got banned by Google_
@@ -79,7 +79,7 @@ This is important for developers that works on webapps. If you have too much tok
 1. [Session Buddy](https://chromewebstore.google.com/detail/session-buddy/edacconmaakjimmfgnblocblbcdcpbko?hl=en) saves tabs
 1. [SVG Crowbar](http://nytimes.github.io/svg-crowbar/) is a Chrome-specific bookmarklet that extracts SVG nodes and accompanying styles from an HTML document and downloads them as an SVG file.
 1. [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-1. [WAVE Evaluation Tool](https://chromewebstore.google.com/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh/) for accessibility check.
+1. [WAVE Evaluation Tool](https://chromewebstore.google.com/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh) for accessibility check.
 1. [Web Developper](https://chromewebstore.google.com/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm?hl=en)
 1. [WPSniffer - Wordpress Theme Sniffer](https://chromewebstore.google.com/detail/wpsniffer-wordpress-theme/kihhefcbenhkjgjhchanjfhhflaojldn?hl=en)
 1. [XML Tree](https://chromewebstore.google.com/detail/xml-tree/gbammbheopgpmaagmckhpjbfgdfkpadb?hl=en)
