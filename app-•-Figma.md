@@ -6,6 +6,8 @@
 1. **_Teams_** : Teams is a set of users grouped by access rights.
 1. **_Presentation_** : When clicking the «_Play_» icon (located in the upper-right corner) opens a new tab to display the mockups in a «**_preview mode_**» where dimension are adjusted to **viewport dimensions** and **animated events** are clickable.
 
+&nbsp;
+
 ## Shortcuts
 
 > _Keys reference are all (**en-US**)_
@@ -57,6 +59,7 @@
 
 ## Tutorials
 
+* [**MUI for Figma 5.16** — _Getting Started_](https://www.youtube.com/watch?v=vpC-cMbjgpQ?si=-3qhXgYgsFrxqmZe)
 * [**DesignCourse**](https://www.youtube.com/c/DesignCourse)
    1. [The UI/UX of Designing Effective Search Bars](https://www.youtube.com/watch?v=iLWaIx7tMnU)
-* [Fom Figma to Tailwind CSS](https://youtu.be/6XIT2nXIbLU?si=TKNQ36jZflyWtZuc)
+* [From Figma to Tailwind CSS](https://youtu.be/6XIT2nXIbLU?si=TKNQ36jZflyWtZuc)
