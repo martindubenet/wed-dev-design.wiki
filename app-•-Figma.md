@@ -1,10 +1,15 @@
 ## Figma lexicon
 
-1. **_Frames_** : Any designed element of a page or a file (_if no pages are used_).
-1. **_Pages_** : Contains frames within a file. These are optional but useful in complexe mockups.
-1. **_Files_** : Contains pages and/or frames.
-1. **_Teams_** : Teams is a set of users grouped by access rights.
-1. **_Presentation_** : When clicking the «_Play_» icon (located in the upper-right corner) opens a new tab to display the mockups in a «**_preview mode_**» where dimension are adjusted to **viewport dimensions** and **animated events** are clickable.
+1. **ANIMATE / ANIMATION** : Creating an interaction between two graphical elements. The interaction have a complete set of options to choose from. 1. 1. 1. **ASSETS** : A library of reusable elements.
+1. **COMPONENT** : A reusable element saved in a library of assets.
+1. **COMPONENT SET** : Two variation of a single component that differs based on his state. 
+1. **FILES** : Contains pages and/or frames.
+1. **FRAMES** : Any designed element of a page or a file (_if no pages are used_).
+1. **PAGES** : Contains frames within a file. These are optional but useful in complexe mockups.
+1. **PRESENTATION** : When clicking the «_Play_» icon (located in the upper-right corner) opens a new tab to display the mockups in a «**_preview mode_**» where dimension are adjusted to **viewport dimensions** and **animated events** are clickable.
+1. **PROTOTYPE** : An interactive presentation of a selected frame or component. These can be shared via an URL.
+1. **TEAMS** : Teams is a set of users grouped by access rights.
+1. **VARIABLES** : Like JavaScript variables but managed via a GUI instead of a Terminal.
 
 &nbsp;
 
