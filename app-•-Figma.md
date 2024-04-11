@@ -1,6 +1,7 @@
 ## Figma lexicon
 
-1. **ANIMATE / ANIMATION** : Creating an interaction between two graphical elements. The interaction have a complete set of options to choose from. 1. 1. 1. **ASSETS** : A library of reusable elements.
+1. **ANIMATE / ANIMATION** : Creating an interaction between two graphical elements. The interaction have a complete set of options to choose from.
+1. **ASSETS** : A library of reusable elements.
 1. **COMPONENT** : A reusable element saved in a library of assets.
 1. **COMPONENT SET** : Two variation of a single component that differs based on his state. 
 1. **FILES** : Contains pages and/or frames.
