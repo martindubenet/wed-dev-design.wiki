@@ -68,8 +68,9 @@
 
 ### Toggle between Light and Dark palettes within Figma's layers
 
-![[Figma tutorial on Youtube](https://i.ibb.co/CKVMHX1/Toggle-between-LIGHT-vs-DARK-palettes-within-Figma-layers.png)](https://www.youtube.com/watch?v=Rz698lynx_g)
+[![Figma tutorial on Youtube](https://i.ibb.co/CKVMHX1/Toggle-between-LIGHT-vs-DARK-palettes-within-Figma-layers.png)](https://www.youtube.com/watch?v=Rz698lynx_g)
 
+### Links
 
 * [**MUI for Figma 5.16** — _Getting Started_](https://www.youtube.com/watch?v=vpC-cMbjgpQ?si=-3qhXgYgsFrxqmZe)
 * [**DesignCourse**](https://www.youtube.com/c/DesignCourse)
