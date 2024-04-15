@@ -32,11 +32,24 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 @media print { … }
 ```
 
+### Viewport for high pixel ration
+
+```css
+@media only screen and (-webkit-min-device-pixel-ratio: 2),
+       only screen and (-min--moz-device-pixel-ratio: 2),
+       only screen and (min-device-pixel-ratio: 2) {
+  /* high pixel density devices */
+}
+```
+
 ### Viewport sizes by device
 
-```
-@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) { 
-    /* 4K/UHD/Retina specific stuff here */
+```css
+@media only screen and (-webkit-min-device-pixel-ratio: 2),
+       only screen and (-min--moz-device-pixel-ratio: 2),
+       only screen and (min-device-pixel-ratio: 2),
+       only screen and (min-resolution: 192dpi) { 
+  /* 4K/UHD/Retina devices */
 }
 ```
 
