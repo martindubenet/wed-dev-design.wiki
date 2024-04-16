@@ -22,13 +22,15 @@ Follow this link to know [more Terminal common command lines]().
 
 &nbsp;
 
-## [Customize your Terminal](https://www.maketecheasier.com/customize-mac-terminal/)
+## Customize your Terminal
+
+### [Customize MacOS Terminal](https://www.maketecheasier.com/customize-mac-terminal/)
 
 By default Terminal displays «`$USERNAME@hostname ~ % `» (<kbd>%n@%m %c %# </kbd>) as a prefix to every command line. This repetitive string can get quite long and create noise when reading the Terminal.
 
 As explained in this [unix.stackexchange comment](https://unix.stackexchange.com/questions/645156/how-to-change-the-terminal-user-name-on-macos#answer-645174) we can edit the « `~/.zshrc` » file to add a customized **prompt** line by choosing from available [Prompt expansions](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html).
 
-### Customize your **Zsh** config file
+#### Customize your **Zsh** config file
 
 These 3 command lines will redirects to your Username's root directory and creates the config file.
 > ```zsh
@@ -39,13 +41,13 @@ Open that config file in your _VS Code_ editor.
 > code ~/.zshrc
 > ```  
 
-### Change the displayed command line prefix
+#### Change the displayed command line prefix
 The following prompt [login info](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Login-information) followed by 2 different [shell states](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Shell-state) will print a shorter «`$USERNAME ~ % `» whithout your your macOs’s ~~`HostName`~~.
 > ```zsh
 > PROMPT="%n %c %# "
 > ```
 
-### Add color to the command line prefix
+#### Add color to the command line prefix
 Edit the the above prompt expansions by wrapping it within a [visual effect](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html#Visual-effects): (1) uppercase `%F` to **_Start_** a foreground (text) color declaration, (2) **_Apply_** the `{cyan}` color then (3) lowercase `%f` to **_Close_** the color declaration.
 > ```zsh
 > PROMPT="%F{cyan}%n %c %# %f"
@@ -54,17 +56,44 @@ Edit the the above prompt expansions by wrapping it within a [visual effect](htt
 > _See how to [configurate Git shortcuts with alias](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git#custom-git-global-alias)_
 
 
-### Custom shortcuts via Terminal alias
+#### Custom shortcuts via Terminal alias
 In order to speed-up changing directory to the root of my git repositories:
 > ```zsh
 > alias cdwww="cd ~/Projects/www"
 > ```
 
-### Reload Zsh Terminal
+#### Reload Zsh Terminal
 Reload the shell profile with your saved configuration [[+]](https://osxdaily.com/2016/06/07/reload-bash_profile-zsh-profiles-command-line/)
 > ```zsh
 > source ~/.zshrc
 > ```
+
+### Customize Windows Bash Terminal from [_Git For Windows_](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git#git-for-windows-mingw-w64)
+
+1. Ouvrez le fichier `~/.bashrc` dans un éditeur de texte de votre choix (par exemple, `nano`, `vim`, ou `gedit`).
+1. Ajoutez la personnalisation souhaitée à la variable `PS1`. La variable `PS1` contrôle l'apparence de l'invite de commande. Voici quelques exemples de personnalisation que vous pouvez utiliser :
+   1. Pour afficher votre nom d'utilisateur et le nom de l'hôte (machine) :
+        ```bash
+        PS1="\u@\h $ "
+        ```
+        Cela affichera quelque chose comme `votre_nom@définition_du_nom_de_votre_machine $`.
+   1. Pour afficher uniquement le nom de l'hôte (machine) :
+        ```bash
+        PS1="\h $ "
+        ```
+        Cela affichera quelque chose comme `définition_du_nom_de_votre_machine $`.
+   1. Pour afficher un symbole personnalisé (par exemple, une flèche) :
+        ```bash
+        PS1="❯ "
+        ```
+        Cela affichera simplement `❯ `.
+3. Une fois que vous avez ajouté la personnalisation souhaitée, enregistrez le fichier `~/.bashrc`.
+4. Pour appliquer les modifications, exécutez la commande suivante dans votre terminal :
+    ```bash
+    source ~/.bashrc
+    ```
+
+Maintenant, lorsque vous ouvrirez un nouveau terminal Git Bash (sur Windows), l'invite de commande sera personnalisée selon vos préférences ! N'hésitez pas à ajuster la variable `PS1` en fonction de vos besoins.
 
 
 &nbsp;
