@@ -41,6 +41,7 @@
 
 ### Plugins
 
+* [GitHub](https://www.figma.com/community/plugin/1220512233196109878/github) : Links files from **GitHub Enterprise Server** (_required_), issues, and pull requests to Figma component and designs
 * [**MUI** (_Material Design Component Figma Library For React_)](https://www.figma.com/community/file/1062292530585891793/mui-material-design-component-figma-library-for-react?searchSessionId=ltd38vuc-mhqhmidnne) (~~$~~ _free_)
 * [MUI **Connect**](https://www.figma.com/community/plugin/1336346114713490235/connect) : Exports complete Material UI themes directly from the Material UI Design Kit to code.
 * [**Font Awesome Official Icon Component**](https://www.figma.com/community/file/994237671938398148), by 
