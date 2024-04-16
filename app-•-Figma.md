@@ -64,6 +64,17 @@
 
 &nbsp;
 
+## Set-up
+
+### [Adjust the scale of the Figma interface](https://help.figma.com/hc/en-us/articles/360049549913-Adjust-the-scale-of-the-Figma-UI)
+
+> Useful if you have a 4K monitor
+
+* Mac OS desktop app: <kbd>[⌥Option]</kbd>+<kbd>[⌘Command]</kbd>+<kbd>ꜛSHIFT]</kbd> + _either_ <kbd>[=/+]</kbd> _or_ <kbd>[-/_]</kbd>
+* Windows desktop app: <kbd>[Ctrl]</kbd>+<kbd>[Alt]</kbd>+<kbd>[ꜛSHIFT]</kbd> + _either_ <kbd>[=/+]</kbd> _or_ <kbd>[-/_]</kbd>
+
+&nbsp;
+
 ## Tutorials
 
 ### Toggle between Light and Dark palettes within Figma's layers
