@@ -68,7 +68,7 @@ Reload the shell profile with your saved configuration [[+]](https://osxdaily.co
 > source ~/.zshrc
 > ```
 
-### Customize Windows Bash Terminal from [_Git For Windows_](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git#git-for-windows-mingw-w64)
+### Customize Bash Terminal from [_Git For Windows_](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git#git-for-windows-mingw-w64)
 
 1. Ouvrez le fichier `~/.bashrc` dans un éditeur de texte de votre choix (par exemple, `nano`, `vim`, ou `gedit`).
 1. Ajoutez la personnalisation souhaitée à la variable `PS1`. La variable `PS1` contrôle l'apparence de l'invite de commande. Voici quelques exemples de personnalisation que vous pouvez utiliser :
