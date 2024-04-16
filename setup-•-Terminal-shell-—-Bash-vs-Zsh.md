@@ -67,7 +67,9 @@ Reload the shell profile with your saved configuration [[+]](https://osxdaily.co
 
 &nbsp;
 
-## [Terminal text editors on macOS](https://support.apple.com/en-ca/guide/terminal/apdb02f1133-25af-4c65-8976-159609f99817/mac)
+## Terminal text editors
+
+> [_Nano_ and _Vim_ on macOS](https://support.apple.com/en-ca/guide/terminal/apdb02f1133-25af-4c65-8976-159609f99817/mac)
 
 1. **Nano**, now replaced by **Pico**, a simple command-line editor. It’s a good introduction to using a command-line editor because it includes easy-to-follow on-screen help.<br/>Paste this line in your browser to launch `pico` (or `nino` on older version) _General Commands Manual_ in your Terminal app:
    * [`x-man-page://nano`](x-man-page://nano)
