@@ -92,6 +92,17 @@
 
 [![Figma tutorial on Youtube](https://i.ibb.co/PMk86G8/Toggle-between-LIGHT-vs-DARK-palettes-within-Figma-layers.png)](https://www.youtube.com/watch?v=Rz698lynx_g)
 
+### Combine multiple shapes as one object ([youtube](https://www.youtube.com/watch?v=hbZhq-SMjco))
+1. Select the shapes,
+1. If you want to merge them by grouping them as idividual items, choose from :
+   1. **_Group selection_** (<kbd>Ctrl/⌘</kbd>+<kbd>G</kbd>)
+   1. **_Flatten selection_** (<kbd>Ctrl/⌘</kbd>+<kbd>E</kbd>)
+   1. **_Boolean groups_** from the center top-bar of the window choose between
+      * _Union selection_
+      * _Substract selection_
+      * _Interact selection_
+      * _Exclude selection_
+
 ### Links
 
 * [**MUI for Figma 5.16** — _Getting Started_](https://www.youtube.com/watch?v=vpC-cMbjgpQ?si=-3qhXgYgsFrxqmZe)
