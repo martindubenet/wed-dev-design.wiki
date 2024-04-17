@@ -33,8 +33,8 @@
 | ↑ Bring selection **Forward** | <kbd>Ctrl</kbd>+<kbd>]</kbd> | - | `Main menu`➥`Object`➥`Bring forward`
 | ↓ Send selection **Backward** | <kbd>Ctrl</kbd>+<kbd>[</kbd> | - | `Main menu`➥`Object`➥`Send backward`
 | ⇓ Send selection **to Back** | <kbd>[</kbd> | - | `Main menu`➥`Object`➥`Send to back`
-| 👁 **Show/Hide** selection | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>H</kbd> | - | `Main menu`➥`Object`➥`Show/Hide selection`
-| 🔒/🔓 **Lock/Unlock** selection | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>L</kbd> | - | `Main menu`➥`Object`➥`Lock/Unlock selection`
+| **Show/Hide** selection 👁 | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>H</kbd> | - | `Main menu`➥`Object`➥`Show/Hide selection`
+| **Lock/Unlock** selection 🔒/🔓 | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>L</kbd> | - | `Main menu`➥`Object`➥`Lock/Unlock selection`
 
 &nbsp;
 
