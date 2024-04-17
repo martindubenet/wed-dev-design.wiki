@@ -87,3 +87,14 @@ Useful for template layouts
 | Macro name | Description (En) | French name | French description |
 | :---: | --- | :---: | --- |
 | **Widget Connector** | Embed YouTube videos, CodePen emulators, Flickr slideshows, Twitter streams, Google Docs and other content from the web. | **Connecteur de gadgets** | Intégrez des vidéos YouTube, des émulateurs de CodePen, des diaporamas Flickr, des fils Twitter, des Google Docs and d'autre contenus depuis le web. |
+
+&nbsp;
+
+## Content design tips
+
+### Space overview header image
+
+> [_What are the dimensions?_](https://community.atlassian.com/t5/Confluence-questions/What-dimensions-are-best-for-an-image-header-on-a-space-homepage/qaq-p/1285088)
+
+1. `192px` : Max height dimension
+1. `13.255:1` : Image ratio
