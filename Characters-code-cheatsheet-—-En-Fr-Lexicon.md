@@ -347,7 +347,7 @@ Lettres accentuées couramment utilisées en français
 
 ### Find more unicode characters
 
-1. [(◕‿◕) SYMBL unicode-table⌝](https://symbl.cc/en/unicode-table/)
+1. [(◕‿◕) SYMBL⌝](https://symbl.cc/en/)
 1. Wikipedia’s
    1. [_Box drawing characters_ ⌝](https://en.wikipedia.org/wiki/Box-drawing_character),
    1. [_List of XML and HTML character entity references_ ⌝](https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references),
