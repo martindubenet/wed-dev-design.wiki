@@ -20,7 +20,7 @@
 
 | Description | Windows keys | MacOS keys | Menu 
 | --- | --- | --- | ---
-| Go to Figma 🏠 Dashbaord,<br>(_or to 1st tab if in a browser_) | <kbd>Ctrl</kbd>+<kbd>1</kbd> | <kbd>⌘Command</kbd>+<kbd>1</kbd> |
+| Go to Figma 🏠 Dashbaord _or to 1st tab if in a browser_ | <kbd>Ctrl</kbd>+<kbd>1</kbd> | <kbd>⌘Command</kbd>+<kbd>1</kbd> |
 | Show **Quick actions** dialog | <kbd>Ctrl</kbd>+<kbd>/</kbd> | <kbd>⌘Command</kbd>+<kbd>/</kbd> | `Main menu`➥`Quick actions …`
 | Toggle app Ui menus | <kbd>Ctrl</kbd>+<kbd>&bsol;</kbd> | <kbd>⌘Command</kbd>+<kbd>&bsol;</kbd> | `Main menu`➥`View`➥`Show/Hide UI`
 | Switch to **Dev Mode** | <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd> | `Main menu`➥`View`➥`Open Dev Mode`
