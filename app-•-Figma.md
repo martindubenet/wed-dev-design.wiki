@@ -28,6 +28,7 @@
 | Zoom reset (100%) | <kbd>Ctrl</kbd>+<kbd>0</kbd> | <kbd>⌘Command</kbd>+<kbd>0</kbd> | `Main menu`➥`View`➥`Zoom to 100%`
 | Zoom out to view all frames | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | `Main menu`➥`View`➥`Zoom to fit`
 | Zoom in to the active element | <kbd>ꜛSHIFT</kbd>+<kbd>2</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>2</kbd> | `Main menu`➥`View`➥`Zoom to selection`
+| **Make a component** from selection | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>K</kbd> | - | `Main menu`➥`Object`➥`Create component`
 
 &nbsp;
 
