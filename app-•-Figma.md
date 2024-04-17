@@ -103,6 +103,11 @@
       * _Interact selection_
       * _Exclude selection_
 
+### Resize with fixed aspect ratio
+1. Select an object,
+1. From the top-left menu, under the arrow icon, select **Scale** (<kbd>K</kbd>)
+1. Find the _Scape_ options in the right aside bar.
+
 ### Links
 
 * [**MUI for Figma 5.16** — _Getting Started_](https://www.youtube.com/watch?v=vpC-cMbjgpQ?si=-3qhXgYgsFrxqmZe)
