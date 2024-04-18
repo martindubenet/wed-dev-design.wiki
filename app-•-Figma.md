@@ -6,6 +6,7 @@
 1. **COMPONENT SET** : Two variation of a single component that differs based on his state. 
 1. **FILES** : Contains pages and/or frames.
 1. **FRAMES** : Any designed element of a page or a file (_if no pages are used_).
+1. **LAYOUT GRIDS** : The pixel grid gives us precision and control over placement. A **layout grid** gives us greater flexibility in implementing our designs.
 1. **PAGES** : Contains frames within a file. These are optional but useful in complexe mockups.
 1. **PRESENTATION** : When clicking the «_Play_» icon (located in the upper-right corner) opens a new tab to display the mockups in a «**_preview mode_**» where dimension are adjusted to **viewport dimensions** and **animated events** are clickable.
 1. **PROTOTYPE** : An interactive presentation of a selected frame or component. These can be shared via an URL.
