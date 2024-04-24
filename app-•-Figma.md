@@ -2,6 +2,7 @@
 
 1. **ANIMATE / ANIMATION** : Creating an interaction between two graphical elements. The interaction have a complete set of options to choose from.
 1. **ASSETS** : A library of reusable elements.
+1. [**CODE CONNECT**](https://www.figma.com/blog/introducing-code-connect/) : An [npm package](https://www.npmjs.com/package/@figma/code-connect) maintain by [Figma.com](http://figma.com/) to sync your **React coded components**, including all there parameters, within Figma so both designers and developers work using the same props.
 1. **COMPONENT** : A reusable element saved in a library of assets.
 1. **COMPONENT SET** : Two variation of a single component that differs based on his state. 
 1. **FILES** : Contains pages and/or frames.
