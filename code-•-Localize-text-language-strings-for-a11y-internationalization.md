@@ -16,3 +16,9 @@ A numeronym is a number-based word with **11 for the number of letters** between
 1. [Le grand dictionnaire terminologique](), or _GDT_, is an official product of the Government of Québec agency « _Office de la langue française_ » which is very good at proposing the equivalence of English technical terms in the **official** (_you can't get more official than that_) **French Canadian** (fr_CA) language, which in many cases contains fewer semantic English words than the French of France (fr_FR).
 1. [Google Translate](https://translate.google.com/?hl=fr)
 1. [DeepL Translator](https://www.deepl.com/) for **Windows** OS and/or [Linguee](https://www.linguee.com/) for **iOS or Android** OS devices, both are German made products that translate many European languages for free in. They do offer an optional payed _PRO_ version but it is not required.
+
+
+
+&nbsp;
+
+&nbsp;
