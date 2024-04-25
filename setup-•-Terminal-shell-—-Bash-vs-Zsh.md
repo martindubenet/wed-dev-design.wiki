@@ -98,11 +98,11 @@ Pour personnaliser la chaîne de charactère verte qui s'affiche dans Git Bash, 
       ```
       Cela affichera simplement `❯ `.
 1. Pour créer des shortcuts de vos lignes de commandes usuelles :
-   > _Puisqu'il s'agit d'un **Terminal Linux** c'est la même syntaxe ici que pour macOS._
+   > _Puisqu'il s'agit d'un **Terminal Linux** c'est la même syntaxe ici que pour macOS seul le path vers le driver « <kbd>C:/</kbd> » change pour `/c/`._
    ```bash
    # Custom shortcuts
-   alias cdgit="cd ~/Projects"
-   alias cdwww="cd ~/Projects/www"
+   alias cdgit="cd /c/Projects"
+   alias cdwww="cd /c/Projects/www"
    ```
 1. Une fois que vous avez ajouté la personnalisation souhaitée, enregistrez le fichier `~/.bashrc`.
 1. Pour appliquer les modifications, exécutez la commande suivante dans votre terminal :
