@@ -1,5 +1,9 @@
 &#91;&nbsp; [Localize text language strings](/martindubenet/wed-dev-design/wiki/code-•-Localize-text-language-strings-for-a11y-internationalization)  &nbsp;&#93;&#91;&nbsp; [Common UI strings](/martindubenet/contents/wiki/Translation-•-Common-UI-strings-•-en_CA-—-fr_CA-—-fr_FR)  &nbsp;&#93;&#91;&nbsp; _Script languages syntaxes_  &nbsp;&#93;
 
+# Script languages syntaxes
+
+&nbsp;
+
 ## Common MVCs
 
 Useful for doing fast « Search & Replace » actions in a temples page.
