@@ -1,4 +1,4 @@
-&#91;&nbsp; _Localize text language strings_  &nbsp;&#93;&#91;&nbsp; [Common UI strings](/martindubenet/contents/wiki/Translation-•-Common-UI-strings-•-en_CA-—-fr_CA-—-fr_FR)  &nbsp;&#93;&#91;&nbsp; [script languages syntaxes](/martindubenet/wed-dev-design/wiki/mvc-•-Compare-script-languages-syntaxes)  &nbsp;&#93;
+&#91;&nbsp; _Localize text language strings_  &nbsp;&#93;&#91;&nbsp; [Common UI strings](/martindubenet/contents/wiki/Translation-•-Common-UI-strings-•-en_CA-—-fr_CA-—-fr_FR)  &nbsp;&#93;&#91;&nbsp; [Script languages syntaxes](/martindubenet/wed-dev-design/wiki/mvc-•-Compare-script-languages-syntaxes)  &nbsp;&#93;
 
 ## Translation tools
 
