@@ -75,34 +75,35 @@ Pour personnaliser la chaîne de charactère verte qui s'affiche dans Git Bash, 
 1. Ouvrez le fichier `~/.bashrc` dans un éditeur de texte de votre choix (par exemple, `nano`, `vim`, ou `gedit`).
 1. Ajoutez la personnalisation souhaitée à la variable `PS1`. La variable `PS1` contrôle l'apparence de l'invite de commande. Voici quelques exemples de personnalisation que vous pouvez utiliser :
    1. Pour afficher une version épurée de la string des nouvelles lignes de commande :
-        ```bash
-        # Manage how the new (command) line is displayed
-        PS1="$PS1 "
-        ```
+      ```bash
+      # Manage how the new (command) line is displayed
+      PS1="$PS1 "
+      ```
    1. Pour afficher votre nom d'utilisateur et le nom de l'hôte (machine) :
-        ```bash
-        # Manage how the new (command) line is displayed
-        PS1="\u@\h $ "
-        ```
-        Cela affichera quelque chose comme `votre_nom@définition_du_nom_de_votre_machine $`.
+      ```bash
+      # Manage how the new (command) line is displayed
+      PS1="\u@\h $ "
+      ```
+      Cela affichera quelque chose comme `votre_nom@définition_du_nom_de_votre_machine $`.
    1. Pour afficher uniquement le nom de l'hôte (machine) :
-        ```bash
-        # Manage how the new (command) line is displayed
-        PS1="\h $ "
-        ```
-        Cela affichera quelque chose comme `définition_du_nom_de_votre_machine $`.
+      ```bash
+      # Manage how the new (command) line is displayed
+      PS1="\h $ "
+      ```
+      Cela affichera quelque chose comme `définition_du_nom_de_votre_machine $`.
    1. Pour afficher un symbole personnalisé (par exemple, une flèche) :
-        ```bash
-        # Manage how the new (command) line is displayed
-        PS1="❯ "
-        ```
-        Cela affichera simplement `❯ `.
-1. Pour créer des shortcuts de vos lignes de commandes usuelles, puisqu'il s'agit d'un **Terminal Linux** c'est la même syntaxe ici que pour macOS :
-     ```bash
-     # Custom shortcuts
-     alias cdgit="cd ~/Projects"
-     alias cdwww="cd ~/Projects/www"
-     ```
+      ```bash
+      # Manage how the new (command) line is displayed
+      PS1="❯ "
+      ```
+      Cela affichera simplement `❯ `.
+1. Pour créer des shortcuts de vos lignes de commandes usuelles :
+   > _Puisqu'il s'agit d'un **Terminal Linux** c'est la même syntaxe ici que pour macOS._
+   ```bash
+   # Custom shortcuts
+   alias cdgit="cd ~/Projects"
+   alias cdwww="cd ~/Projects/www"
+   ```
 1. Une fois que vous avez ajouté la personnalisation souhaitée, enregistrez le fichier `~/.bashrc`.
 1. Pour appliquer les modifications, exécutez la commande suivante dans votre terminal :
     ```bash
