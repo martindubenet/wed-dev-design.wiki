@@ -97,13 +97,12 @@ Pour personnaliser la chaîne de charactère verte qui s'affiche dans Git Bash, 
         PS1="❯ "
         ```
         Cela affichera simplement `❯ `.
-1. Pour créer des shortcuts de vos lignes de commandes usuelles :
-   1. Pour afficher uniquement le nom de l'hôte (machine) :
-        ```bash
-        # Custom shortcuts
-        alias cdgit="cd ~/Projects"
-        alias cdwww="cd ~/Projects/www"
-        ```
+1. Pour créer des shortcuts de vos lignes de commandes usuelles, puisqu'il s'agit d'un **Terminal Linux** c'est la même syntaxe ici que pour macOS :
+     ```bash
+     # Custom shortcuts
+     alias cdgit="cd ~/Projects"
+     alias cdwww="cd ~/Projects/www"
+     ```
 1. Une fois que vous avez ajouté la personnalisation souhaitée, enregistrez le fichier `~/.bashrc`.
 1. Pour appliquer les modifications, exécutez la commande suivante dans votre terminal :
     ```bash
