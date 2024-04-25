@@ -18,3 +18,8 @@ Useful for doing fast « Search & Replace » actions in a temples page.
 | PHP Silex or Symfony ||||| `/*` `*/` |
 | VueJS | `{{` `}}`, `@click=""`,<br>`return this.key;` | `:prop`, `:class="{ css-class: vueParameter }"`, `v-if` `v-else`
 
+
+&nbsp;
+
+&nbsp;
+
