@@ -111,6 +111,18 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 >
 > ![screenshut](https://i.imgur.com/i1gAspi.png)
 
+### Disable the _Transform/Resize_ tool on selected layer
+
+Since 2024 when selecting a layer the Transform/Resize tool's anchors are auto-enabled. This UX appears even after enabling the `✅ Use Legacy Free Transform` in the first Preference window.
+
+1. Close your Photoshop,
+1. Go to your Photoshop Setting repository
+   * Windows : `C:\Users\[User_Name]\AppData\Roaming\Adobe\Adobe Photoshop CC 2019\Adobe Photoshop CC 2019 Settings\`
+   * MacOS : `//Users/[User Name]/Library/Preferences/Adobe Photoshop CC 2019 Settings/`
+1. If it does not exist yet, create a new file named « `PSUserConfig.txt` »,
+1. Copy/Paste this line : `TransformProportionalScale 0`,
+1. <kbd>Save</kbd> and <kbd>Close</kbd>.
+
 
 ### Stop « _Save For Web_ » tool to rename the files by adding hyphen
 
