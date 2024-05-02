@@ -130,6 +130,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ☰ | `&#9776;` | 2630 | Three lines menu, Hamburger, Burger menu, Navigation bars, Navicon | Icon de navigation principale | [fa](https://fontawesome.com/v5.15/icons/bars?style=solid)
 | ፧ | `` | 1367 | Contextual menu, Vertical Ellipsis, 3 dots, Ethiopic Question Mark | Menu contextuel, 3 points verticaux, Points de suspension verticaux
 | ⚙ | `&#9881;` | 2699 | Geared wheel, Cog, Settings | Roue dentelée, Engrenage, Réglages | [fa](https://fontawesome.com/icons/cog?style=light) |
+| 🚧 | `???` | ### | Construction sign ||
 | 🔑 | `&#x1F511;` | 1f511 | Key, Token, Lock | Clé, Jeton, Serrure
 | 🔐 | `&#x1F510;` | 1f510 | Closed Lock with Key | Cadenas barré avec sa clé
 | ℹ | `&#8505;` | 2139 | Information source, Info CTA usually designed as a `i` within a small circle | Source d’information, Insigne habituellement circulaire affichant la lettre «i» en son centre | [fa](https://fontawesome.com/v5.15/icons/info-circle?style=solid)
