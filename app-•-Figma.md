@@ -12,7 +12,7 @@
 1. **PRESENTATION** : When clicking the «_Play_» icon (located in the upper-right corner) opens a new tab to display the mockups in a «**_preview mode_**» where dimension are adjusted to **viewport dimensions** and **animated events** are clickable.
 1. **PROTOTYPE** : An interactive presentation of a selected frame or component. These can be shared via an URL.
 1. **TEAMS** : Teams is a set of users grouped by access rights.
-1. **TOKENS** : Same as `props` in _Ract.js_ but for Figma.
+1. **TOKENS** : Same as `props` in _Ract.js_ but for Figma. It is a method for managing **design properties** and values across a design system.
 1. **VARIABLES** : Like JavaScript variables but managed via a GUI instead of a Terminal. _Read this [overview of variables, collections, and modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)_.
 
 &nbsp;
