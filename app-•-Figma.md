@@ -5,7 +5,7 @@
 1. [**CODE CONNECT**](https://www.figma.com/blog/introducing-code-connect/) : An [npm package](https://www.npmjs.com/package/@figma/code-connect) maintain by [Figma.com](http://figma.com/) to sync your **React coded components**, including all there parameters, within Figma so both designers and developers work using the same props.
 1. **COMPONENT** : A reusable element saved in a library of assets.
 1. **COMPONENT SET** : Two variation of a single component that differs based on his state. 
-1. **FILES (DESIGN FIILES)** : Contains pages and/or frames.
+1. **DESIGN FIILES** : Contains pages and/or frames.
 1. **FRAMES** : From main menu arrow, Frame is a designed element of a page or a file (_if no pages are used_).
 1. **LAYOUT GRIDS** : From right sidebar, it gives us greater flexibility in implementing our designs since a pixel grid is precision and un-responsive.
 1. **PAGES** : Contains frames within a file. These are optional but useful in complexe mockups.
