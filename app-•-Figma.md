@@ -6,6 +6,7 @@
 1. **COMPONENT** : A reusable element saved in a library of assets.
 1. **COMPONENT SET** : Two variation of a single component that differs based on his state. 
 1. **DESIGN FIILES** : Contains pages and/or frames.
+1. **FIGJAM BOARD** : Ideation environment where fast drawing is required for brainstorming and/or presentations.
 1. **FRAMES** : From main menu arrow, Frame is a designed element of a page or a file (_if no pages are used_).
 1. **LAYOUT GRIDS** : From right sidebar, it gives us greater flexibility in implementing our designs since a pixel grid is precision and un-responsive.
 1. **PAGES** : Contains frames within a file. These are optional but useful in complexe mockups.
