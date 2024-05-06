@@ -21,12 +21,15 @@ Figma
 ➥ FigJam board
 ➥ Design file
 .. ➥ Page
+.... ➥ Layout Grid
 .... ➥ Frame
 .... ➥ Section
-...... ➥ Components
+...... ➥ Component
+........ ➥ Component set
 ...... ➥ Frame
 .. ➥ Token
 .... ➥ Variables
+➥ Presentation
 ```
 
 &nbsp;
