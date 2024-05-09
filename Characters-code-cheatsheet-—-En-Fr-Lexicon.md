@@ -125,7 +125,8 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 | Sign | HTML | HEX | English description | Description française | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| 👤 | `&#128100;` | 1F464 | Anonymous avatar / Bust In Silhouette Emoji | Avatar anonyme ||
+| 🎨 | `&#127912;` | 1f3a8 | Artist Palette Emoji / UI Mockups (Figma, Illustrator, etc) | Palette de couleurs d'artiste peintre | [fa](https://fontawesome.com/icons/palette?f=classic&s=solid)
+| 👤 | `&#128100;` | 1F464 | Anonymous avatar / Bust In Silhouette Emoji | Avatar anonyme | [fa](https://fontawesome.com/icons/circle-user?f=classic&s=solid) |
 | 🏠 | `&#127968;` | 1f3e0 | House building, Home, Homepage | Maison, Accueil | [fa](https://fontawesome.com/v5.15/icons/home?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-alt?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-lg-alt?style=solid)
 | ☰ | `&#9776;` | 2630 | Three lines menu, Hamburger, Burger menu, Navigation bars, Navicon | Icon de navigation principale | [fa](https://fontawesome.com/v5.15/icons/bars?style=solid)
 | ፧ | `` | 1367 | Contextual menu, Vertical Ellipsis, 3 dots, Ethiopic Question Mark | Menu contextuel, 3 points verticaux, Points de suspension verticaux
