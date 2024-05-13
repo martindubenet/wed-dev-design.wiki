@@ -241,8 +241,60 @@ The [`<title>…</title>` tag](https://developer.mozilla.org/en-US/docs/Web/HTML
 
 ![HTML title attribute](https://i.imgur.com/CijWjMP.png)
 
-The [`title="…"` global attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/title) contains text representing advisory information related to the element it is declared on. It can be used as needed within a same HTML `<body>` tag, but only one attribute per tag is valid.
+The [`title="…"` global attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/title) contains text representing advisory information related to the element it is declared on. You could call them a sort of « **_Alt Text Tooltip_** », although this term will never be promoted as this officially.
 
+This attribute can be used as needed within a same HTML `<body>` tag, but only one attribute per tag is valid.
+
+### Accessibility `aria-label` VS `title`
+
+It is important to know that because of the unsuported `:hover` state on touchscreen devices, these attributes are today seen as deprecated. The WCAG accessibility good practices is to replace the use of `title` by the `aria-label` attributes. Doing so is bether for **Screen Reader devices** support but you loose the practicle native **tooltip** for all your other users.
+
+![Native tooltip](https://i.imgur.com/HGAFIH0.jpg)
+
+> [Ignatius Bagussuptra came up with this CSS (kinda) hack](https://mauss.dev/posts/aria-label-vs-title-attribute) to add a tooltip to display the text string (value) of an `aria-label` meta attribute as a native tooltip like the obsolete `title` allow us.
+> 
+> ```CSS
+> /* arrow pointing to the element */
+> [aria-label]::before {
+>   content: '';
+>   opacity: 0;
+>   pointer-events: none;
+>   position: absolute;
+> 
+>   /* customize this yourself */
+>   bottom: -0.2rem;
+>   left: 2.5rem;
+>   border-right: 0.5rem solid transparent;
+>   border-bottom: 0.5rem solid rgb(48, 64, 81);
+>   border-left: 0.5rem solid transparent;
+>   transition: opacity 0.2s;
+> }
+> /* tooltip text container */
+> [aria-label]::after {
+>   content: attr(aria-label);
+>   z-index: 1;
+>   opacity: 0;
+>   pointer-events: none;
+>   position: absolute;
+> 
+>   /* customize this yourself */
+>   bottom: 0;
+>   left: 0;
+>   display: flex;
+>   padding: 0.25rem 0.375rem;
+>   border-radius: 0.25rem;
+>   transition: opacity 0.2s;
+>   transform: translateY(100%);
+>   background-color: rgb(48, 64, 81);
+>   color: white;
+> }
+> /* only show the tooltip on hover */
+> [aria-label]:hover::after,
+> [aria-label]:hover::before {
+>   opacity: 1;
+>   pointer-events: auto;
+> }
+> ```
 
 
 
