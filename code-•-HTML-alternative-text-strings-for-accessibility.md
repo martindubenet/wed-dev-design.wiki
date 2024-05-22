@@ -2,7 +2,7 @@ HTML attribute | [title](https://developer.mozilla.org/en-US/docs/Web/HTML/Globa
 -- | -- | --
 Protocol | HTML 2.0 (1995) | HTML5 (2014)
 HTML code | `title=""` | `aria-label=""`
-UX | ![HTML global title attribute](https://i.ibb.co/C5yLbqf/HTML-title-attribute.png) | ![HTML aria-label attribute](https://i.ibb.co/TW7TvRT/HTML-aria-label-attribute.png)
+UX | ![UX demo of HTML global title attribute on an anchor tag](https://i.ibb.co/C5yLbqf/HTML-title-attribute.png)<br />![UX demo of HTML global title attribute on a abbr tag](https://i.ibb.co/b1ZHD3y/HTML-Abbr-title-attribute.png) | ![UX demo of HTML aria-label attribute](https://i.ibb.co/TW7TvRT/HTML-aria-label-attribute.png)
 Event on Mouse Hover | Browser native tooltip | None
 Supported by Screen Readers (SR) | Yes | Yess
 Supported content | Any plain text string | A predefine list of [ARIA role types](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles#aria_role_types)
