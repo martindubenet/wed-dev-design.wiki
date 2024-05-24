@@ -1,3 +1,9 @@
+## Design SVG image for CSS
+
+Only SVG that are **coded inline within the DOM** of a document can be then styled via CSS.
+
+
+
 ## Inline SVG image within the DOM
 
 The best practice to integrate multiple SVG images into a site, especially if they are reused multiple times, is through the use of the `<symbol>` and `<use>` tags as described in this Mozilla documentation and that you can observe on the Google Business site (among others).
