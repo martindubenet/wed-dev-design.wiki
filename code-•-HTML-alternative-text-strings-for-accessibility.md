@@ -1,3 +1,5 @@
+The goal here is to maximize both User’s Experience (**_UX_**) for internationalization of the interfaces (**_Ui_**). Concretely it means using very short text labels on CTA while adding contextualized informative text to explain to a new user either (1) **what will happens** AFTER clicking or (2) instructions on **how to** use a particular control or (3) **definition** of technical abbreviations or acronyms.
+
 HTML attribute | [title](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/title) | [aria-label](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label)
 -- | -- | --
 Protocol | HTML 2.0 (1995) | HTML5 (2014)
@@ -30,6 +32,14 @@ Since HTML5 (2014) and the emerging of mobile touchscreen devices, because these
 > The purpose of `aria-labelledby` is the same as aria-label. Both provide an accessible name for an element. If there is no visible name for the element you can reference, use aria-label to provide the user with a recognizable accessible name. If label text is available in the DOM and it's possible to reference it for an acceptable user experience, prefer to use aria-labelledby. Don't use both on the same element because aria-labelledby will take precedence over aria-label if both are applied.
 > 
 > — [mdn (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label#sect2)
+
+# Alt text tooltips
+
+## Title global attribute for SaaS webapps
+
+Because of the controlled nature of a web application (SaaS), since it is designed for logged in operators and NOT a public website, we use « `title` » attribute instead of the modern « `aria-label` » for designing « Alt text tooltips » feature.
+
+This vintage global attribute offers a better  <abbr title="Return On Investments">ROI</abbr> since title offers us the benefit of a native tooltip for our **mouse device users while enhancing accessibility** for the one who needs it.
 
 ## POC
 
