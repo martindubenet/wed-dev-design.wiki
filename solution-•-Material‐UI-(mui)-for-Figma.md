@@ -18,7 +18,7 @@ All Figma groups [sorted by palettes](https://m1.material.io/style/color.html#co
 1. deepOrange
 1. deepPurple
 1. [green](https://materialui.co/colors/green)
-1. [grey](https://materialui.co/colors/colors/grey)
+1. [grey](https://materialui.co/colors/grey)
 1. [indigo](https://materialui.co/colors/indigo)
 1. lightBlue
 1. lightGreen
