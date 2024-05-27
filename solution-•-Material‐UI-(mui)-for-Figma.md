@@ -1,0 +1,31 @@
+
+# Matertial Design colors
+
+These are the default colors that are available from the [`../node_modules/@mui/material/colors`](https://materialui.co/colors)
+
+## All default colors
+
+All [groups sorted by color range](https://materialui.co/colors) or below, each sets of variables by alphabetical order:
+
+> Most of the following sets of variables contains hex color values (`#`) for keys `50`, `100`, `200`, `300`, `400`, `500`, `600`, `700`, `800` and `900`. Some also contains alpha value `A100`, `A200`, `A400` and `A700`.
+
+1. [amber](https://materialui.co/colors/amber)
+1. [blue](https://materialui.co/colors/blue)
+1. blueGrey
+1. [brown](https://materialui.co/colors/brown)
+1. common `{ black: '#000', white: '#fff' }`
+1. [cyan](https://materialui.co/cyan)
+1. deepOrange
+1. deepPurple
+1. [green](https://materialui.co/colors/green)
+1. [grey](https://materialui.co/colors/colors/grey)
+1. [indigo](https://materialui.co/colors/indigo)
+1. lightBlue
+1. lightGreen
+1. [lime](https://materialui.co/colors/lime)
+1. [orange](https://materialui.co/colors/orange)
+1. [pink](https://materialui.co/colors/pink)
+1. [purple](https://materialui.co/colors/purple)
+1. [red](https://materialui.co/colors/red)
+1. [teal](https://materialui.co/colors/teal)
+1. [yellow](https://materialui.co/colors/yellow)
