@@ -7,7 +7,8 @@ These are the default colors that are available from the [`../node_modules/@mui/
 
 All Figma groups [sorted by palettes](https://m1.material.io/style/color.html#color-color-palette), [sorted by color range](https://materialui.co/colors) or below, each sets of variables by alphabetical order:
 
-> Most of the following sets of variables contains hex color values (`#`) for keys `50`, `100`, `200`, `300`, `400`, `500`, `600`, `700`, `800` and `900`. Some also contains alpha value `A100`, `A200`, `A400` and `A700`.
+> Most of the following sets of variables contains hex color values (`#`) for keys `50`, `100`, `200`, `300`, `400`, `500`, `600`, `700`, `800` and `900`.<br/>
+> Except for the _**Blue Grey**_, _**Brown**_ and _**Grey**_ tones, all colors also contains thse four alpha value `A100`, `A200`, `A400` and `A700`.
 
 1. [amber](https://materialui.co/colors/amber)
 1. [blue](https://materialui.co/colors/blue)
