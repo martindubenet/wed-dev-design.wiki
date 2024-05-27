@@ -39,7 +39,7 @@ Since HTML5 (2014) and the emerging of mobile touchscreen devices, because these
 
 Because of the controlled nature of a web application (SaaS), since it is designed for logged in operators and NOT a public website, we use ✅ « `title` » attribute instead of the modern ❌ « `aria-label` » for designing « Alt text tooltips » feature.
 
-This vintage global attribute offers a better  <abbr title="Return On Investments">ROI</abbr> since title offers us the benefit of a native tooltip for our **mouse device users while enhancing accessibility** for the one who needs it.
+This vintage global attribute offers a better <abbr title="Return On Investments">ROI</abbr> since `title` comes with the benefit of a native tooltip for our **mouse device users while enhancing accessibility** for the one who needs it.
 
 ## POC
 
