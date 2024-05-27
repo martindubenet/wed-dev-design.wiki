@@ -1,5 +1,4 @@
-
-# Matertial Design colors
+# Material Design colors
 
 These are the default colors that are available from the [`../node_modules/@mui/material/colors`](https://materialui.co/colors)
 
