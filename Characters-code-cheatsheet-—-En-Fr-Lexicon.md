@@ -9,7 +9,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 # LEXICON
 
-[🔗](https://tinyurl.com/hex-characters-lexicon) &#91; [Validation states &amp; form actions](#validation-states--form-actions) &#93;&#91; [Arrows](#arrows) &#93;&#91; [Devices](#devices) &#93;&#91; [Computer keyboard keys](#computer-keyboard-keys) &#93;&#91; [Ui](#ui) &#93;&#91; [Ui Rating](#ui-rating) &#93;&#91; [Medias](#medias) &#93;&#91; [Punctuations](#punctuations) &#93;&#91; [Units](#units) &#93;&#91; [Coding utilities](#Coding-utilities) &#93;&#91; [Mathematical characters](#mathematical-characters) &#93;&#91; [Random characters or icons](#random-characters-or-icons) &#93;&#91; [Latin characters with accent](#latin-characters-with-accent) &#93;<br/>
+[🔗](https://bit.ly/code-characters) &#91; [Validation states &amp; form actions](#validation-states--form-actions) &#93;&#91; [Arrows](#arrows) &#93;&#91; [Devices](#devices) &#93;&#91; [Computer keyboard keys](#computer-keyboard-keys) &#93;&#91; [Ui](#ui) &#93;&#91; [Ui Rating](#ui-rating) &#93;&#91; [Medias](#medias) &#93;&#91; [Punctuations](#punctuations) &#93;&#91; [Units](#units) &#93;&#91; [Coding utilities](#Coding-utilities) &#93;&#91; [Mathematical characters](#mathematical-characters) &#93;&#91; [Random characters or icons](#random-characters-or-icons) &#93;&#91; [Latin characters with accent](#latin-characters-with-accent) &#93;<br/>
 
 > _Find more characters at_ [(◕‿◕) SYMBL⌝](https://symbl.cc/en/), [Wikipedia⌝](https://en.wikipedia.org/wiki/Miscellaneous_Symbols_and_Pictographs) _or_ [unicode-table.com⌝](https://old.unicode-table.com/en/).
 
