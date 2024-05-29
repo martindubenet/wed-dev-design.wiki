@@ -90,6 +90,7 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
     "css.lint.ieHack": "warning",
     "editor.autoClosingBrackets": "always",
     "editor.codeLens": false,
+    "editor.colorDecorators": true,
     "editor.fontSize": 16,
     "editor.formatOnSave": true,
     "editor.defaultFormatter": "esbenp.prettier-vscode",
