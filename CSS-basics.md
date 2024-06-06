@@ -541,14 +541,14 @@ writing-mode: initial;
 ## SVG fill vs Background-color
 
 Background-color property is supported for the `<svg>` tag itself. NOT for the child tags within the SVGs.
-To assign background colors SVGs use the `fill` property. This is supported for about any child tags within SVGs (ex: `<path class="any" fill="…"`)
+To assign background colors SVGs use the `fill` property. This is supported for about any child tags within SVGs (ex: `<path class="pathClassExample" fill="…"`)
 
 This works for inline SVG and JavaScript injected SVGs. **But NOT for CSS** ~{ background-image: url(*.svg) }~
 
 ```css
 svg.icon { background-color: transparent; }
 svg.icon path { fill: Red; }
-svg.icon .any { fill: transparent; }
+svg.icon .pathClassExample { fill: transparent; }
 ```
 
 
