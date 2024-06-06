@@ -235,7 +235,7 @@ See « [Window: `matchMedia()` method](https://developer.mozilla.org/en-US/docs/
 
 ## Specificity Formula
 
-Read more about this on « [**_Specifics on CSS Specificity_**](https://css-tricks.com/specifics-on-css-specificity/) » on CSS-Tricks.com
+This cheatsheet is based on « [**_Specifics on CSS Specificity_**](https://css-tricks.com/specifics-on-css-specificity/) » from CSS-Tricks.com. You can see a detailed [article about _Specificity_](https://www.smashingmagazine.com/2007/07/css-specificity-things-you-should-know/) and [real usage examples](https://www.smashingmagazine.com/2007/07/css-specificity-things-you-should-know/#specificity-examples-test-yourself)
 
 ![graph](https://i.imgur.com/GNy321z.png)
 
