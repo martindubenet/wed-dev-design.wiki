@@ -685,7 +685,8 @@ a:not([class]) {
 #### Screen Readers Only
 
 Contents gets hidden (invisible) but still accessible for [web crawler](https://en.wikipedia.org/wiki/Web_crawler) and screen reader devices (WCAG compliant).
-```
+
+```css
 .sr-only {
   position: absolute;
   overflow: hidden;
