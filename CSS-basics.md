@@ -654,7 +654,7 @@ a:not([class]) {
 
 ### Common utility classes
 
-#### Flex
+#### Flex display
 ```css
 .d-flex, d-grid {
   gap: var(--gap, 1rem);
@@ -662,13 +662,18 @@ a:not([class]) {
 .d-flex {
   display: flex;
 }
-.d-grid {
-  display: grid;
-}
 .d-flex-centers {
   display: flex;
   align-items: center;
   text-align: center;
+}
+```
+
+#### Grid display
+
+```css
+.d-grid {
+  display: grid;
 }
 ```
 #### Screen Readers Only
