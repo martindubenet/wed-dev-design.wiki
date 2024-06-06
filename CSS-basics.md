@@ -684,7 +684,7 @@ a:not([class]) {
 
 #### Screen Readers Only
 
-Contents gets hidden (invisible) but still accessible for [web crawler](https://en.wikipedia.org/wiki/Web_crawler) and screen reader devices (WCAG compliant). _©Bootstrap_
+Contents gets hidden (invisible) but still accessible for [web crawler](https://en.wikipedia.org/wiki/Web_crawler) and screen reader devices (WCAG compliant). _©Bootstrap [screen readers](https://getbootstrap.com/docs/4.1/utilities/screenreaders/)_.
 
 ```css
 .sr-only {
