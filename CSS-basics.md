@@ -177,9 +177,9 @@ A [grid is⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/
 
 CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/complete-guide-grid/) is an other must read for this subject. Also they have an [introduction to `fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) that is pretty useful for creating grids via _grid_ property.
 
-> ### Display an inline data-grid
+> ### Display an inline definition list (`<dl>`) as data-grid
 > ```css
-> .display-grid {
+> .definition-grid {
 >     display: grid;
 >     grid-row-gap: 1rem;
 >     grid-column-gap: 1rem;
@@ -190,11 +190,11 @@ CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/comple
 >     }
 > }
 > /* reset margins of dt and dd */
-> dl.display-grig dt+dd, dl.display-grig dd+dt { margin-top:0; }
-> dl.display-grig dd { margin-bottom:0; margin-left:0; }
+> dl.definition-grid dt+dd, dl.display-grig dd+dt { margin-top:0; }
+> dl.definition-grid dd { margin-bottom:0; margin-left:0; }
 > ```
 > ```html
-> <dl class="display-grid">
+> <dl class="definition-grid">
 >     <dt>Label</dt>
 >     <dd>Value</dd>
 > </dl>
