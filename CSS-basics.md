@@ -577,7 +577,7 @@ svg.icon .pathClassExample { fill: transparent; }
 
 ## My CSS 
 
-### Custom resets
+### My custom resets
 
 * «[_CSS Remedy - rethinking the approach to CSS resets_](https://www.kevinpowell.co/article/css-remedy/)» by Kevin Powell about the [_CSS Remedy_](https://github.com/jensimmons/cssremedy) project on Github,
 * «[_A Modern CSS Reset_](https://piccalil.li/blog/a-modern-css-reset/)» by Andy Bell.
@@ -654,9 +654,10 @@ a:not([class]) {
   }
 }
 ```
+
 &nbsp;
 
-### Common utility classes
+### My common utility classes
 
 #### Flex display
 ```css
