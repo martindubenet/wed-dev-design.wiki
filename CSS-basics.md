@@ -309,8 +309,11 @@ This is duplicated from «[_A Striped Barberpole Animation_](https://css-tricks.
 }
 ```
 
+### Break lines
 
-### Break line within CSS content
+In HTML we rely on either the _white space character_ (`&nbsp;`) or `<br>` and/or `<pre>…</pre>` tags to control rendering of text requiring controled line breaks. But since _responsive design_ is a thing it is safer to rely on CSS to manage those special rendering requests within `@media{}` queries.
+
+#### Break line within CSS content
 
 To generate a `<br>` effect within a `content` string you need :
 
@@ -323,6 +326,28 @@ To generate a `<br>` effect within a `content` string you need :
     white-space: pre;
 }
 ```
+
+#### No wrap
+
+```css
+white-space: nowrap;   /* brutal one liner */
+white-space: pre;      /* keeps tabing and/or white space. Same as HTML <pre> tag. */
+white-space: normal;   /* revert */
+```
+> _In depricated HTML formats we use to rely on the HTML tag `<nobr>…</nobr>` to force the rendering of text as a one liner like (at the risk of breaking the layout) `nowrap` does in CSS. So it makes sense to use this nomenclature as a **utility class** in your stylesheets :_ `.nobr{ white-space: nowrap; }`.
+
+### Click event disabled
+
+The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to a clicking events. It is a pure CSS solution to disables links on CTA and more without requiring JavaScript.
+
+```css
+.disabled,
+*[disabled] {
+    pointer-events: none;
+    cursor: auto;
+}
+```
+
 ### Data grid
 
 Display an inline data-grid
@@ -343,44 +368,6 @@ dl.data-inline-grid {
 }
 ```
 
-### Click event disabled
-
-The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to a clicking events. It is a pure CSS solution to disables links on CTA and more without requiring JavaScript.
-
-```css
-.disabled,
-*[disabled] {
-    pointer-events: none;
-    cursor: auto;
-}
-```
-
-### Break lines
-
-In HTML we rely on either the _white space character_ (`&nbsp;`) or `<br>` and/or `<pre>…</pre>` tags to control rendering of text requiring controled line breaks. But since _responsive design_ is a thing it is safer to rely on CSS to manage those special rendering requests within `@media{}` queries.
-
-#### No wrap
-
-```css
-white-space: nowrap;   /* brutal one liner */
-white-space: pre;      /* keeps tabing and/or white space. Same as HTML <pre> tag. */
-white-space: normal;   /* revert */
-```
-> _In depricated HTML formats we use to rely on the HTML tag `<nobr>…</nobr>` to force the rendering of text as a one liner like (at the risk of breaking the layout) `nowrap` does in CSS. So it makes sense to use this nomenclature as a **utility class** in your stylesheets :_ `.nobr{ white-space: nowrap; }`.
-
-
-### Click event disabled
-
-The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp) property set whether or not an element should react to a clicking events. It is a pure CSS solution to disables links on CTA and more without requiring JavaScript.
-
-```css
-.disabled,
-*[disabled] {
-    pointer-events: none;
-    cursor: auto;
-}
-```
-
 ### Parallax full page unscrollable background
 
 This is a pure CSS recipe to get a **parallax effect**, where you scroll down your page to access the content over a fixed image.
@@ -394,26 +381,6 @@ This is a pure CSS recipe to get a **parallax effect**, where you scroll down yo
   background-attachment: scroll;
 }
 ```
-
-
-### Responsive aspect ratio
-
-Bootstrap with their [_Ratio_ helper](https://getbootstrap.com/docs/5.0/helpers/ratio/) propose the best solution to apply an image-ratio (without JavaScript) on a container that change height according to viewport width (responsive)
-
-```html
-<div class="ratio ratio-16x9"><img /></div>
-```
-```css
-:root {
-  .ratio-16x9: --bs-aspect-ratio: calc(9 / 16 * 100%);
-}
-.ratio::before {
-    display: block;
-    padding-top: var(--bs-aspect-ratio);
-    content: "";
-}
-```
-
 
 ### Quotation marks for latin characters ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
 
@@ -441,6 +408,24 @@ q {
 }
 ```
 
+
+### Responsive aspect ratio
+
+Bootstrap with their [_Ratio_ helper](https://getbootstrap.com/docs/5.0/helpers/ratio/) propose the best solution to apply an image-ratio (without JavaScript) on a container that change height according to viewport width (responsive)
+
+```html
+<div class="ratio ratio-16x9"><img /></div>
+```
+```css
+:root {
+  .ratio-16x9: --bs-aspect-ratio: calc(9 / 16 * 100%);
+}
+.ratio::before {
+    display: block;
+    padding-top: var(--bs-aspect-ratio);
+    content: "";
+}
+```
 
 ### Shadow
 
