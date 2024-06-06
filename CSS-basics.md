@@ -79,7 +79,7 @@ References:
 
 ### Clipped background
 
-The [`background-clip` is⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/background-clip) a property that allow us to dictate where starts the `background-image` on the « _X &amps; Y axis » of the container's content.
+The [`background-clip` is⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/background-clip) a property that allow us to dictate where starts the `background-image` on the « `X` and `Y` axis » of the container's content.
 
 This will set it on the external edge, under any `dotted` or `dashed` styled border.
 ```css
