@@ -140,6 +140,8 @@ The clip-path CSS property creates a clipping region that sets what part of an e
 
 ### Upper case
 
+> _Because I keep forgetting them._
+
 ```css
 text-transform: uppercase;
 text-transform: lowercase;
