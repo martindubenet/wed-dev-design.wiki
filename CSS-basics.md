@@ -656,9 +656,9 @@ a:not([class]) {
 ```
 &nbsp;
 
-## Common utility classes
+### Common utility classes
 
-### Flex display
+#### Flex display
 ```css
 .d-flex, d-grid {
   gap: var(--gap, 1rem);
@@ -673,7 +673,7 @@ a:not([class]) {
 }
 ```
 
-### Grid display
+#### Grid display
 
 ```css
 .d-grid {
@@ -681,7 +681,7 @@ a:not([class]) {
 }
 ```
 
-### Screen Readers Only
+#### Screen Readers Only
 
 Contents gets hidden (invisible) but still accessible for [web crawler](https://en.wikipedia.org/wiki/Web_crawler) and screen reader devices (WCAG compliant).
 ```
@@ -699,7 +699,7 @@ Contents gets hidden (invisible) but still accessible for [web crawler](https://
 }
 ```
 
-### Truncate text
+#### Truncate text
 
 Truncate string of text with hellips (`…`) within the end.
 
