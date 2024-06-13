@@ -108,6 +108,48 @@ Any color that is trigged by [**_Dark_** or **_Light_** Modes](https://m2.materi
 * [Flex](https://vuetifyjs.com/en/styles/flex/)
 * [Spacing](https://vuetifyjs.com/en/styles/spacing/) margin and padding
 
+### Custom utility class for Vuetify projects
+
+#### Responsive Column Gaps based on Vuetify's `$grid-gutter` variable for any Flex positionned elements
+```scss
+// Hard values (duplicated from Vuetify)
+$mainrv-grid-gutter-xs: 12px;
+$mainrv-grid-gutter-sm: 20px;
+$mainrv-grid-gutter-md: 24px;
+$mainrv-grid-gutter-lg: 32px;
+$mainrv-grid-gutter-xl: 40px;
+
+// Create one reponsive Grid Gutter variable adapted for every breakpoints
+--grid-gutter: #{$mainrv-grid-gutter-xs};
+@media ($mainrv-sm-min) {
+    --grid-gutter: #{$rv-grid-gutter-sm};
+}
+@media ($mainrv-md-min) {
+    --grid-gutter: #{$rv-grid-gutter-md};
+}
+@media ($mainrv-lg-min) {
+    --grid-gutter: #{$rv-grid-gutter-lg};
+}
+@media ($mainrv-xl-min) {
+    --grid-gutter: #{$rv-grid-gutter-xl};
+}
+
+// Generate inline-margins between childs of `d-flex`
+.flex-column-gap {
+  column-gap: var(--grid-gutter);
+}
+.flex-small-column-gap {
+  column-gap: calc(var(--grid-gutter) / 2);
+}
+.flex-button-column-gap {
+  column-gap: 8px;
+
+  > .v-btn.flex-grow-1 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+```
 
 &nbsp;
 
@@ -282,17 +324,17 @@ The following responsive variables are safe to use within any component since th
   // Responsive Variables
   --rv-font-size-base: #{$rv-font-size-xs};
   --rv-grid-gutter: #{$rv-gutter-xs};
-  @media ($wx-sm-min) {
+  @media ($mainrv-sm-min) {
     --rv-font-size-base: #{$rv-font-size-sm};
     --rv-grid-gutter: #{$rv-gutter-sm};
   }
-  @media ($wx-md-min) {
+  @media ($mainrv-md-min) {
     --rv-grid-gutter: #{$rv-gutter-md};
   }
-  @media ($wx-lg-min) {
+  @media ($mainrv-lg-min) {
     --rv-grid-gutter: #{$rv-gutter-lg};
   }
-  @media ($wx-xl-min) {
+  @media ($mainrv-xl-min) {
     --rv-font-size-base: #{$rv-font-size-xl};
     --rv-grid-gutter: #{$rv-gutter-xl};
   }
