@@ -112,27 +112,29 @@ Any color that is trigged by [**_Dark_** or **_Light_** Modes](https://m2.materi
 
 #### Flex column gap
 
-Custom column gaps based on Vuetify's responsive `$grid-gutter` variable for any Flex positionned elements
+Custom column gaps based on Vuetify's responsive `$grid-gutter` variable for any Flex positionned elements.
+> _You will [find below my «`$rv-*`» set of variable values](#_sass-responsive-variablesscss)_.
+
 ```scss
 // Hard values (duplicated from Vuetify)
-$mainrv-grid-gutter-xs: 12px;
-$mainrv-grid-gutter-sm: 20px;
-$mainrv-grid-gutter-md: 24px;
-$mainrv-grid-gutter-lg: 32px;
-$mainrv-grid-gutter-xl: 40px;
+$rv-grid-gutter-xs: 12px;
+$rv-grid-gutter-sm: 20px;
+$rv-grid-gutter-md: 24px;
+$rv-grid-gutter-lg: 32px;
+$rv-grid-gutter-xl: 40px;
 
 // Create one reponsive Grid Gutter variable adapted for every breakpoints
---grid-gutter: #{$mainrv-grid-gutter-xs};
-@media ($mainrv-sm-min) {
+--grid-gutter: #{$rv-grid-gutter-xs};
+@media ($rv-sm-min) {
     --grid-gutter: #{$rv-grid-gutter-sm};
 }
-@media ($mainrv-md-min) {
+@media ($rv-md-min) {
     --grid-gutter: #{$rv-grid-gutter-md};
 }
-@media ($mainrv-lg-min) {
+@media ($rv-lg-min) {
     --grid-gutter: #{$rv-grid-gutter-lg};
 }
-@media ($mainrv-xl-min) {
+@media ($rv-xl-min) {
     --grid-gutter: #{$rv-grid-gutter-xl};
 }
 
