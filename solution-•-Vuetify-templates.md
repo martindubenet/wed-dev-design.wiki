@@ -157,8 +157,8 @@ $mainrv-grid-gutter-xl: 40px;
 
 Container show vertical scrollbar when child overflows
 ```scss
-// Hard value (from inspecting Chromio/Webkit browsers)
---scrollbar-y-width: 10px;
+// Hard values
+--scrollbar-y-width: 10px; // from inspecting Chromio/Webkit browsers
 --color-control-theme: lime; // ............. replace by your color
 --color-control-contrast-theme: red; // ..... replace by your color
 
