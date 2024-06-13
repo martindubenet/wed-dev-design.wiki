@@ -153,6 +153,34 @@ $mainrv-grid-gutter-xl: 40px;
 }
 ```
 
+#### Scroolbar Y container
+
+Container show vertical scrollbar when child overflows
+```scss
+// Hard value (from inspecting Chromio/Webkit browsers)
+--scrollbar-y-width: 10px;
+
+// styling
+.scrollbar-y-container {
+  overflow-x: hidden; // prevent horizontal scroll
+  overflow-y: scroll;
+  max-height: 100%;
+
+  // cross-browser style hack: No Gecko/Firefox compatibility
+  &::-webkit-scrollbar {
+    width: var(--scrollbar-y-width);
+    background-color: transparent;
+  }
+  &::-webkit-scrollbar-thumb {
+    background-color: var(--color-control-theme);
+    border-radius: var(--scrollbar-y-width);
+    &:hover {
+      background-color: var(--color-control-contrast-theme);
+    }
+  }
+}
+```
+
 &nbsp;
 
 ## [Vuetify Responsive Grid](https://vuetifyjs.com/en/components/grids/)
