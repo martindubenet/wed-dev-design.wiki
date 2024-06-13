@@ -110,7 +110,9 @@ Any color that is trigged by [**_Dark_** or **_Light_** Modes](https://m2.materi
 
 ### Custom utility class for Vuetify projects
 
-#### Responsive Column Gaps based on Vuetify's `$grid-gutter` variable for any Flex positionned elements
+#### Flex column gap
+
+Custom column gaps based on Vuetify's responsive `$grid-gutter` variable for any Flex positionned elements
 ```scss
 // Hard values (duplicated from Vuetify)
 $mainrv-grid-gutter-xs: 12px;
