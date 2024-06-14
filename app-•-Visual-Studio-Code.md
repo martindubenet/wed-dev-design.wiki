@@ -38,7 +38,7 @@
 
 ### Emmet abbreviations
 
-* Shortcut to create and HTML document skeleton including `<!DOCTYPE html>`, `<html />`, `<head />`and `<body />` tags all at one : **<kbd>!</kbd>+<kbd>⎆ENTER</kbd>**
+* Shortcut to create and HTML document skeleton including « `<!DOCTYPE html>`,`<html><head /><body /></html>` » tags all at one : **<kbd>!</kbd>+<kbd>⎆ENTER</kbd>**
 * https://docs.emmet.io/cheat-sheet/
 
 
