@@ -38,8 +38,14 @@
 
 ### Emmet abbreviations
 
-* Shortcut to create and HTML document skeleton including « `<!DOCTYPE html>`,`<html><head /><body /></html>` » tags all at one : **<kbd>!</kbd>+<kbd>⎆ENTER</kbd>**
-* https://docs.emmet.io/cheat-sheet/
+<dl>
+<dt><kbd>!</kbd>+<kbd>⎆ENTER</kbd></dt>
+<dd>Shortcut to create and HTML document skeleton including « <code>&lt;!DOCTYPE html>, &lt;html>&lt;head />&lt;body />&lt;/html></code> » tags all at one.</dd>
+<dt>CheatSheet</dt>
+<dd>
+<a href="https://docs.emmet.io/cheat-sheet/" target="emmet">https://docs.emmet.io/cheat-sheet/</a>
+</dd>
+</dl>
 
 
 &nbsp;
