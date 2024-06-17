@@ -1,4 +1,8 @@
-## Figma lexicon
+&#91;&nbsp; _Figma 101_ &nbsp;&#93;&#91;&nbsp; [Figma components with props](/martindubenet/wed-dev-design/wiki/app-•-Figma-components-with-props)  &nbsp;&#93;
+
+# Figma 101
+
+## Lexicon
 
 1. **ANIMATE / ANIMATION** : Creating an interaction between two graphical elements. The interaction have a complete set of options to choose from.
 1. **ASSETS** : A library of reusable elements.
