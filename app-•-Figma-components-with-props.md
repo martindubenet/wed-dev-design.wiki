@@ -15,7 +15,7 @@ So everytime a new version of that component is saved and pushed on Figma's serv
 | Instance Swap | Dropdown
 | Text | Text input
 | Bolean | Switch (toggle)
-| Variant | _A duplicated component_
+| Variant | _A duplicated (child) interactive component that is styled differently according to the parent in which he is used_
 
 Component properties can be created from two levels: the parent layer or the child layer of a main component or component set. [Learn about the relationship between parent and child layers →](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
 
