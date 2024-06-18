@@ -134,9 +134,13 @@ Figma
 1. From the top-left menu, under the arrow icon, select **Scale** (<kbd>K</kbd>)
 1. Find the _Scape_ options in the right aside bar.
 
-### Links
+&nbsp;
 
-* [**MUI for Figma 5.16** — _Getting Started_](https://www.youtube.com/watch?v=vpC-cMbjgpQ?si=-3qhXgYgsFrxqmZe)
-* [**DesignCourse**](https://www.youtube.com/c/DesignCourse)
+## Video tutorials
+
+1. [**Material UI (MUI) for Figma 5.16** — _Getting Started_](https://www.youtube.com/watch?v=vpC-cMbjgpQ?si=-3qhXgYgsFrxqmZe)
+1. [**DesignCourse**](https://www.youtube.com/c/DesignCourse)
    1. [The UI/UX of Designing Effective Search Bars](https://www.youtube.com/watch?v=iLWaIx7tMnU)
-* [From Figma to Tailwind CSS](https://youtu.be/6XIT2nXIbLU?si=TKNQ36jZflyWtZuc)
+1. [From Figma to Tailwind CSS](https://youtu.be/6XIT2nXIbLU?si=TKNQ36jZflyWtZuc)
+1. My First Variable: 
+   1. [Typography variables | Figma](https://www.youtube.com/watch?v=icqlb2EdSKA)
