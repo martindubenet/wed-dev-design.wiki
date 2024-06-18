@@ -10,12 +10,12 @@ So everytime a new version of that component is saved and pushed on Figma's serv
 
 ### 4 types of properties
 
-| Type | UI within Figma's right sidebar
-| :-- | :--
-| Instance Swap | Dropdown
-| Text | Text input
-| Bolean | Switch (toggle)
-| Variant | _A duplicated (child) interactive component that is styled differently according to the parent in which he is used_
+| Type | Description | UI within Figma's right sidebar
+| :-- | :-- | :--
+| Instance Swap || Dropdown
+| Text || Text input
+| Bolean || Switch (toggle)
+| Variant | A duplicated (child) component that either is styled differently according to the parent in which he is used, or is an interactive component. |
 
 Component properties can be created from two levels: the parent layer or the child layer of a main component or component set. [Learn about the relationship between parent and child layers →](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
 
