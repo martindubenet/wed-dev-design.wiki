@@ -19,13 +19,13 @@ So everytime a new version of that component is saved and pushed on Figma's serv
 
 Component properties can be created from two levels: the parent layer or the child layer of a main component or component set. [Learn about the relationship between parent and child layers →](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
 
-&nbsp;
-
-## Tutorials
-
 ### Figma documentation
 
 [Figma Design](https://help.figma.com/hc/en-us/categories/360002042553-Figma-Design) ➥ [Build design systems](https://help.figma.com/hc/en-us/sections/23536356509975-Build-design-systems) ➥ [Components](https://help.figma.com/hc/en-us/sections/4403935997847-Components) ➥ [**Create and manage component properties**](https://help.figma.com/hc/en-us/articles/8883756012823-Create-and-manage-component-properties)
+
+&nbsp;
+
+## Video tutorials
 
 ### [_Component properties_ video tutorial](https://www.youtube.com/watch?v=iIq8FLt1hUY) from Figma's YouTube channel
 
