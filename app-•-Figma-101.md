@@ -150,5 +150,6 @@ Figma
 1. [**DesignCourse**](https://www.youtube.com/c/DesignCourse)
    1. [The UI/UX of Designing Effective Search Bars](https://www.youtube.com/watch?v=iLWaIx7tMnU)
 1. [From Figma to Tailwind CSS](https://youtu.be/6XIT2nXIbLU?si=TKNQ36jZflyWtZuc)
+1. Build your first plugin (playlist)
 1. [My First Variable (playlist)](https://www.youtube.com/watch?v=vqlBwcAzGdQ&list=PLXDU_eVOJTx6V9PNAxvagzaMWHDFOsYQI): 
    1. [Typography variables | Figma](https://www.youtube.com/watch?v=icqlb2EdSKA)
