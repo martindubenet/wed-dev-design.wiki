@@ -29,18 +29,18 @@ Component properties can be created from two levels: the parent layer or the chi
 
 > Play with Figma's [_Component Properties Playground_ file](https://www.figma.com/community/file/1100581138025393004) while following the tutorial.
 
-1. [01:19 - Introduction to the 4 Types of properties](https://youtu.be/iIq8FLt1hUY?si=doHHFL9hLBnQqx0m&t=79)
-1. [02:32 - Instance swap property](https://youtu.be/iIq8FLt1hUY?si=NgYPs68YPImSyWFw&t=152)
-1. [03:39 - Text property](https://youtu.be/iIq8FLt1hUY?si=EMV-L3urAJ88gw6P&t=219)
-1. [04:07 - Boolean property](https://youtu.be/iIq8FLt1hUY?si=aYcA77AEi3ADUxls&t=249)
-1. [05:24 - Consume component properties](https://youtu.be/iIq8FLt1hUY?si=LcvLs1clKgZ4xYNs&t=324)
-1. [05:53 - Variant property](https://youtu.be/iIq8FLt1hUY?si=Ymv1OP6NpcZuMbT7&t=353)
-1. [07:36 - Example of editing an E-commerce card component](https://youtu.be/iIq8FLt1hUY?si=d9jWxdILH4Rcg-u5&t=456)
-1. [09:26 - Add component properties to an existing variaty of buttons from a Design System](https://youtu.be/iIq8FLt1hUY?si=TsXqUxI6fRLnMmaa&t=566)
-   1. [12:04 - Set-up a Left icon](https://youtu.be/iIq8FLt1hUY?si=x5J-niGqTHRdoFNO&t=724)
-   1. [12:58 - Set-up the Right icon](https://youtu.be/iIq8FLt1hUY?si=2wPwhO2x6h0pujou&t=778)
-   1. [14:18 - Set-up the text layer](https://youtu.be/iIq8FLt1hUY?si=R1wq6teoa0_P6gPw&t=858)
-   1. [16:07 - Clean up by removing obsolete props](https://youtu.be/iIq8FLt1hUY?si=PsYTgbkbuZLjqkhi&t=967)
+1. [01:18 - Introduction to the **4 Types** of properties](https://youtu.be/iIq8FLt1hUY?si=doHHFL9hLBnQqx0m&t=78)
+1. [02:32 - **Instance swap** property](https://youtu.be/iIq8FLt1hUY?si=NgYPs68YPImSyWFw&t=152)
+1. [03:39 - **Text** property](https://youtu.be/iIq8FLt1hUY?si=EMV-L3urAJ88gw6P&t=219)
+1. [04:07 - **Boolean** property](https://youtu.be/iIq8FLt1hUY?si=aYcA77AEi3ADUxls&t=249)
+1. [05:24 - **Apply component** properties](https://youtu.be/iIq8FLt1hUY?si=LcvLs1clKgZ4xYNs&t=324)
+1. [05:53 - **Variant** property](https://youtu.be/iIq8FLt1hUY?si=Ymv1OP6NpcZuMbT7&t=353)
+1. [07:36 - **Example of editing** an E-commerce card component](https://youtu.be/iIq8FLt1hUY?si=d9jWxdILH4Rcg-u5&t=456)
+1. [09:26 - **Add component properties** to an existing variaty of buttons from a Design System](https://youtu.be/iIq8FLt1hUY?si=TsXqUxI6fRLnMmaa&t=566)
+   1. [12:04 - Set-up a **Left icon**](https://youtu.be/iIq8FLt1hUY?si=x5J-niGqTHRdoFNO&t=724)
+   1. [12:58 - Set-up the **Right icon**](https://youtu.be/iIq8FLt1hUY?si=2wPwhO2x6h0pujou&t=778)
+   1. [14:18 - Set-up the **text layer**](https://youtu.be/iIq8FLt1hUY?si=R1wq6teoa0_P6gPw&t=858)
+   1. [16:07 - **Clean up** by removing obsolete props](https://youtu.be/iIq8FLt1hUY?si=PsYTgbkbuZLjqkhi&t=967)
 
 
 &nbsp;
