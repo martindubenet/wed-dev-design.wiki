@@ -6,7 +6,7 @@
 
 | Basic | Professional | Organization | Enterprise
 | :-- | :-- | :-- | :-- 
-| _● 3 pages only_ | ● Unlimited pages,<br />● Components,<br />● **Dev mode**,<br />● Basic admin. | ● Unlimited pages,<br />● Components,<br />● Dev mode with **_Code Connect_**,<br />● **Centralized** admin. | ● Unlimited pages,<br />● Components,<br />● **Synchonized** dev mode with _Code Connect_,<br />● **Advanced** centralized admin.
+| _● ~$$$~ Free_<br />● 3 pages only | ● Unlimited pages,<br />● Components,<br />● **Dev mode**,<br />● Basic admin. | ● Unlimited pages,<br />● Components,<br />● Dev mode with **_Code Connect_**,<br />● **Centralized** admin. | ● Unlimited pages,<br />● Components,<br />● **Synchonized** dev mode with _Code Connect_,<br />● **Advanced** centralized admin.
 
 
 ## Lexicon
