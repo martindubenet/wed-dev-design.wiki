@@ -150,6 +150,7 @@ Figma
 1. [**DesignCourse**](https://www.youtube.com/c/DesignCourse)
    1. [The UI/UX of Designing Effective Search Bars](https://www.youtube.com/watch?v=iLWaIx7tMnU)
 1. [From Figma to Tailwind CSS](https://youtu.be/6XIT2nXIbLU?si=TKNQ36jZflyWtZuc)
+1. [**Auto layout: Learn to create flexible designs and components** (playlist)](https://www.youtube.com/watch?v=PNJxeD29ZTg&list=PLXDU_eVOJTx55HFubfbTL3ellJjBM2QE2)
 1. [**Building block**s (playlist)](https://www.youtube.com/watch?v=4LiXk_T3O74&list=PLXDU_eVOJTx4ubs6h9Y0KkhLSx4uCOseA)
    1. [Crafting components](https://www.youtube.com/watch?v=tylj01SkbmM&list=PLXDU_eVOJTx4ubs6h9Y0KkhLSx4uCOseA&index=2&pp=iAQB)
    1. [Polishing your components to publishing a v1](https://www.youtube.com/watch?v=aPmlzyBJYXM&list=PLXDU_eVOJTx4ubs6h9Y0KkhLSx4uCOseA&index=3&pp=iAQB)
