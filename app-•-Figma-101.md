@@ -1,4 +1,4 @@
-&#91;&nbsp; _Figma 101_ &nbsp;&#93;&#91;&nbsp; [Figma components with props](/martindubenet/wed-dev-design/wiki/app-•-Figma-components-with-props)  &nbsp;&#93;
+&#91;&nbsp; _Figma 101_ &nbsp;&#93;&#91;&nbsp; [Figma components with props](/martindubenet/wed-dev-design/wiki/app-•-Figma-components-with-props)  &nbsp;&#93;&#91;&nbsp; [Figma to React code](/martindubenet/wed-dev-design/wiki/app-•-Figma-vs-React-code/) &nbsp;&#93;
 
 # Figma 101
 
