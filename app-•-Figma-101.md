@@ -150,6 +150,10 @@ Figma
 1. [**DesignCourse**](https://www.youtube.com/c/DesignCourse)
    1. [The UI/UX of Designing Effective Search Bars](https://www.youtube.com/watch?v=iLWaIx7tMnU)
 1. [From Figma to Tailwind CSS](https://youtu.be/6XIT2nXIbLU?si=TKNQ36jZflyWtZuc)
-1. Build your first plugin (playlist)
+1. [Build your first plugin (playlist)](https://www.youtube.com/watch?v=4G9RHt2OyuY&list=PLXDU_eVOJTx5YBAszyuOTyxlgIxkQVyii&index=2&pp=iAQB)
+   1. [Introduction to plugins and API](https://www.youtube.com/watch?v=wMpa8GoM0lk&list=PLXDU_eVOJTx5YBAszyuOTyxlgIxkQVyii&index=3&pp=iAQB)
+   1. [Plugin environment setup](https://www.youtube.com/watch?v=p-z566ILvxc&list=PLXDU_eVOJTx5YBAszyuOTyxlgIxkQVyii&index=4&pp=iAQB)
+   1. [Building your plugin](https://www.youtube.com/watch?v=ExwP3Kmh-vI&list=PLXDU_eVOJTx5YBAszyuOTyxlgIxkQVyii&index=5&pp=iAQB)
+   1. [Publishing (your plugin) to the community](https://www.youtube.com/watch?v=ZpJ_z1WNRgA&list=PLXDU_eVOJTx5YBAszyuOTyxlgIxkQVyii&index=6&pp=iAQB)
 1. [My First Variable (playlist)](https://www.youtube.com/watch?v=vqlBwcAzGdQ&list=PLXDU_eVOJTx6V9PNAxvagzaMWHDFOsYQI): 
    1. [Typography variables | Figma](https://www.youtube.com/watch?v=icqlb2EdSKA)
