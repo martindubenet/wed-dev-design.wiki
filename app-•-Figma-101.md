@@ -2,6 +2,13 @@
 
 # Figma 101
 
+## Paid princing plans VS Free
+
+| Basic | Professional | Organization | Enterprise
+| :-- | :-- | :-- | :-- 
+| _3 pages only_ | **Dev mode**,<br />Design unlimited pages,<br />Components,<br />Basic admin | Dev mode with **_Code Connect_**,<br />Design unlimited pages,<br />Components,<br />Centralized admin | **Synchonized** dev mode with _Code Connect_,<br />Design unlimited pages,<br />Components,<br />Advanced admin
+
+
 ## Lexicon
 
 1. **ANIMATE / ANIMATION** : Creating an interaction between two graphical elements. The interaction have a complete set of options to choose from.
