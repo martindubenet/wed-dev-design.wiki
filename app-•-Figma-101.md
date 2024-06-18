@@ -2,11 +2,12 @@
 
 # Figma 101
 
-> [Paid princing plans VS Free](https://www.figma.com/pricing/)
-> 
+> #### Paid princing plans VS Free
 > | Basic | Professional | Organization | Enterprise
 > | :-- | :-- | :-- | :-- 
 > | ● ~$$$~ _Free!_<br />● 3 pages only | ● Unlimited pages,<br />● Components,<br />● **Dev mode**,<br />● Basic admin. | ● Unlimited pages,<br />● Components,<br />● Dev mode with [_Code Connect_](https://www.figma.com/developers/code-connect),<br />● **Centralized** admin. | ● Unlimited pages,<br />● Components,<br />● **Synchonized** dev mode with _Code Connect_,<br />● **Advanced** centralized admin.
+> 
+> [_Detailed Figma pricing_](https://www.figma.com/pricing/)
 
 
 ## Lexicon
