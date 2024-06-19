@@ -147,6 +147,9 @@ Figma
       1. [Create interactions](https://help.figma.com/hc/en-us/articles/360040315773-Create-interactions)
       1. [Create and manage prototype flows](https://help.figma.com/hc/en-us/articles/360039823894-Create-and-manage-prototype-flows)
       1. [Preserve scroll position in prototypes](https://help.figma.com/hc/en-us/articles/360051747774-Preserve-scroll-position-in-prototypes)
+1. ### SWAPING STUFF AROUND
+   1. [Swap components and instances](https://help.figma.com/hc/en-us/articles/360039150413-Swap-components-and-instances)
+   1. [Swap libraries](https://help.figma.com/hc/en-us/articles/4404856784663)
 
 ### Toggle between Light and Dark palettes within Figma's layers
 
