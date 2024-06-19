@@ -39,6 +39,8 @@
 ### Emmet abbreviations
 
 <dl>
+<dt>VS Code plugin</dt>
+<dd><a href="https://marketplace.visualstudio.com/items?itemName=ysemeniuk.emmet-live" target="plugin">Emmet Live</a></dd>
 <dt>[<kbd>!</kbd>+<kbd>⎆ENTER</kbd>]</dt>
 <dd>Shortcut to create and HTML document skeleton including « <code>&lt;!DOCTYPE html>, &lt;html>&lt;head />&lt;body />&lt;/html></code> » tags all at one.</dd>
 <dt>CheatSheet</dt>
