@@ -8,6 +8,8 @@ Instead of displaying all of your component's variants in a Design System file s
 
 So everytime a new version of that component is saved and pushed on Figma's server everywhere the component is used gets the added features (and fixes).
 
+* [Component Properties Playground](https://www.figma.com/community/file/1100581138025393004) (figma design file)
+
 ### 4 types of properties
 
 | Type | Description | UI within Figma's right sidebar
