@@ -10,7 +10,7 @@
 > [_Detailed Figma pricing_](https://www.figma.com/pricing/)
 
 
-## Lexicon
+## Figma lexicon
 
 1. **ANIMATE / ANIMATION** : Creating an interaction between two graphical elements. The interaction have a complete set of options to choose from.
 1. **ASSETS** : A library of reusable elements.
