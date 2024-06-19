@@ -120,29 +120,27 @@ Figma
 
 &nbsp;
 
-## Support and Help
+## Support and Help documentation
 
-### Common requests
-
-1. [**CREATE DESIGNS**](https://help.figma.com/hc/en-us/sections/4403912808599-Create-designs)
+1. ### [**CREATE DESIGNS**](https://help.figma.com/hc/en-us/sections/4403912808599-Create-designs)
    1. [Sketch on the canvas with the pencil tool](https://help.figma.com/hc/en-us/articles/4402723791511-Sketch-on-the-canvas-with-the-pencil-tool)
    1. [The difference between frames and groups](https://help.figma.com/hc/en-us/articles/360039832054-The-difference-between-frames-and-groups)
    1. [Masks](https://help.figma.com/hc/en-us/articles/360040450253-Masks)
    1. [Copy and paste properties between layers](https://help.figma.com/hc/en-us/articles/4412765442967-Copy-and-paste-properties-between-layers)
    1. [Convert text to vector paths](https://help.figma.com/hc/en-us/articles/360047239073-Convert-text-to-vector-paths)
-   1. TYPOGRAPHY
+   1. #### TYPOGRAPHY
       1. [Use OpenType features](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features)
       1. [Use variable fonts](https://help.figma.com/hc/en-us/articles/5579502031511-Use-variable-fonts)
       1. [Add text in Chinese, Japanese, and Korean](https://help.figma.com/hc/en-us/articles/360040449673-Add-text-in-Chinese-Japanese-and-Korean)
       1. [Add icons to text layers with icon fonts](https://help.figma.com/hc/en-us/articles/360040449513-Add-icons-to-text-layers-with-icon-fonts)
       1. [Create and apply text styles](https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles)
-1. [**CREATE PROTOTYPES**](https://help.figma.com/hc/en-us/sections/360006534454-Create-prototypes)
-   1. GUIDES
+1. ### [**CREATE PROTOTYPES**](https://help.figma.com/hc/en-us/sections/360006534454-Create-prototypes)
+   1. #### GUIDES
       1. [Prototype triggers](https://help.figma.com/hc/en-us/articles/360040035834-Prototype-triggers)
       1. [Prototype animations](https://help.figma.com/hc/en-us/articles/360040522373-Prototype-animations)
       1. [Prototype actions](https://help.figma.com/hc/en-us/articles/360040035874-Prototype-actions)
       1. [Prototype easing and spring animations](https://help.figma.com/hc/en-us/articles/360051748654-Prototype-easing-and-spring-animations)
-   1. CREATE
+   1. #### CREATE
       1. [Add prototype connections to components](https://help.figma.com/hc/en-us/articles/4404380377367-Add-prototype-connections-to-components)
       1. [Create overlays in your prototypes](https://help.figma.com/hc/en-us/articles/360039818254-Create-overlays-in-your-prototypes)
       1. [Prototype scrollable overflowing contents within a container](https://help.figma.com/hc/en-us/articles/360039818734-Prototype-scroll-and-overflow-behavior)
