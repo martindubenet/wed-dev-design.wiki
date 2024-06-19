@@ -47,7 +47,7 @@ Figma
 
 &nbsp;
 
-## Shortcuts
+## [Shortcuts](https://help.figma.com/hc/en-us/articles/360040328653-Keyboard-shortcuts-in-Figma)
 
 > _Keys reference are all (**en-US**)_
 
@@ -121,6 +121,22 @@ Figma
 &nbsp;
 
 ## Tutorials
+
+### Common requests
+
+1. [Create prototypes](https://help.figma.com/hc/en-us/sections/360006534454-Create-prototypes)
+   1. GUIDES
+      1. [Prototype triggers](https://help.figma.com/hc/en-us/articles/360040035834-Prototype-triggers)
+      1. [Prototype animations](https://help.figma.com/hc/en-us/articles/360040522373-Prototype-animations)
+      1. [Prototype actions](https://help.figma.com/hc/en-us/articles/360040035874-Prototype-actions)
+      1. [Prototype easing and spring animations](https://help.figma.com/hc/en-us/articles/360051748654-Prototype-easing-and-spring-animations)
+   1. CREATE
+      1. [Add prototype connections to components](https://help.figma.com/hc/en-us/articles/4404380377367-Add-prototype-connections-to-components)
+      1. [Create overlays in your prototypes](https://help.figma.com/hc/en-us/articles/360039818254-Create-overlays-in-your-prototypes)
+      1. [Prototype scrollable overflowing contents within a container](https://help.figma.com/hc/en-us/articles/360039818734-Prototype-scroll-and-overflow-behavior)
+      1. [Create interactions](https://help.figma.com/hc/en-us/articles/360040315773-Create-interactions)
+      1. [Create and manage prototype flows](https://help.figma.com/hc/en-us/articles/360039823894-Create-and-manage-prototype-flows)
+      1. [Preserve scroll position in prototypes](https://help.figma.com/hc/en-us/articles/360051747774-Preserve-scroll-position-in-prototypes)
 
 ### Toggle between Light and Dark palettes within Figma's layers
 
