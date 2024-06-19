@@ -120,7 +120,7 @@ Figma
 
 &nbsp;
 
-## Tutorials
+## Support and Help
 
 ### Common requests
 
