@@ -31,7 +31,7 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 
 ## MUI components details
 
-### [MUI Dialogs](https://mui.com/material-ui/react-dialog) width dimensions
+### [MUI Dialogs](https://mui.com/material-ui/react-dialog) `maxWidth` prop dimensions
 
 > Gutters (`margin`) value is always `32px` all around.
 
