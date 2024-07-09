@@ -9,8 +9,6 @@
 
 ## How to use the MUI library
 
-
-
 ### [MUI Core](https://mui.com/core/)
 
 React components and utilities, ready-to-use, free forever, and with accessibility always in mind. We've built the foundational UI blocks for your design system so you don't have to.
@@ -29,7 +27,22 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 
 * [MUI for Figma](https://mui.com/store/items/figma-react/) : A large UI kit with over 600 handcrafted MUI symbols for [Figma](/martindubenet/wed-dev-design/wiki/app-•-Figma).
 
+&nbsp;
 
+## MUI components details
+
+### [MUI Dialogs dimensions](https://mui.com/material-ui/react-dialog)
+
+> Gutters (`margin`) value is always `32px` all around.
+
+| Vars | Max-width dimensions
+| :--- | :---
+| `false` | `100%`
+| `xs` | `444px`
+| `sm` | `600px`
+| `md` | `900px`
+| `lg` | `1200px`
+| `xl` | `1536px`
 
 
 
