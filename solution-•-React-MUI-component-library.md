@@ -1,10 +1,17 @@
-&#91;&nbsp; [React TypeScript coding](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; [React JSX templates](https://github.com/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates)  &nbsp;&#93;&#91;&nbsp; _React MUI tools_  &nbsp;&#93;&#91;&nbsp; [_Gatsby.React on Netlify_](/martindubenet/wed-dev-design/wiki/solution-•-Gatsby.React-on-Netlify)  &nbsp;&#93;
+&#91;&nbsp; [React TypeScript coding](/martindubenet/wed-dev-design/wiki/solution-•-React-TypeScript-coding)  &nbsp;&#93;&#91;&nbsp; [React JSX templates](https://github.com/martindubenet/wed-dev-design/wiki/solution-•-React-JSX-templates)  &nbsp;&#93;&#91;&nbsp; _React MUI component library_  &nbsp;&#93;&#91;&nbsp; [_Gatsby.React on Netlify_](/martindubenet/wed-dev-design/wiki/solution-•-Gatsby.React-on-Netlify)  &nbsp;&#93;
 
-# React MUI (_Material UI_) tools
+# React MUI (_Google Material UI_) component library
 
-* https://mui.com/
+* [**mui.com**](https://mui.com/)
+* Google's [**material.io**](https://material.io/) and it's [Material Design Kit for _Figma_](https://www.figma.com/community/file/1035203688168086460/material-3-design-kit)
 
-## [MUI Core](https://mui.com/core/)
+&nbsp;
+
+## How to use the MUI library
+
+
+
+### [MUI Core](https://mui.com/core/)
 
 React components and utilities, ready-to-use, free forever, and with accessibility always in mind. We've built the foundational UI blocks for your design system so you don't have to.
 
@@ -12,11 +19,11 @@ React components and utilities, ready-to-use, free forever, and with accessibili
 1. [Base UI](https://mui.com/base-ui/) : Base UI gives you a set of foundational **_headless_ components** that you can build with using any styling solution you choose — _no need to override any default style engine or theme_.
 1. [Material UI](https://mui.com/material-ui/) : Material UI is an **open-source React component library** that implements Google's Material Design. It's comprehensive and can be used in production out of the box.
 
-## [MUI X](https://mui.com/x/)
+### [MUI X](https://mui.com/x/)
 
 Build complex and data-rich applications using a growing list of advanced React components, like the [Data Grid](https://mui.com/x/react-data-grid/), [Date and Time Pickers](https://mui.com/x/react-date-pickers/), [Charts](https://mui.com/x/react-charts/), [Tree Views](https://mui.com/x/react-tree-view/), etc.
 
-## [Design kits](https://mui.com/design-kits/)
+### [Design kits](https://mui.com/design-kits/)
 
 Pick your favorite design tool to enjoy and use Material UI components. Boost consistency and facilitate communication when working with developers.
 
