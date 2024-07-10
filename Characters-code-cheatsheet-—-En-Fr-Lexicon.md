@@ -16,7 +16,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Validation states & form actions
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | 🔘 | `&#128280;` | 1f518 | Radio button control | Contrôle de type bouton radio | [fa](https://fontawesome.com/icons/Dot-circle) |
 | ⬜ | `&#11036;` | 2b1c | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
@@ -42,7 +42,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Arrows
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ↑ | `&uarr;` | 2191 | Arrow to Top, Top-pointing | Flèche vers le Haut | [fa](https://fontawesome.com/icons/Arrow-up&c=arrows) |
 | ↓ | `&darr;` | 2193 | Arrow to Bottom, Bottom-pointing | Flèche vers le Bas | [fa](https://fontawesome.com/icons/Arrow-down&c=arrows) |
@@ -80,7 +80,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Devices
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ⌨ | `&#9000;` | 2328 | Computer Keyboard device | Symbol du périphérique clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid)
 | 🖱 | `&#128433;` | 1f5b1 | Computer mouse device | Symbol du périphérique de souris informatique | [fa](https://fontawesome.com/v5.15/icons/mouse?style=solid)
@@ -102,7 +102,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Computer keyboard keys
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ` | `&grave;` | 0060 | [Backticks](https://en.wikipedia.org/wiki/Backtick) also known as « _Backquote_ » used as code character in wiki syntaxe. | Accent grâve français utilisé en tant que caractère en programmation
 | @ | `&#64;` | 0040 | Commercial at | Arobase | [fa](https://fontawesome.com/icons/At&c=communication) |
@@ -123,7 +123,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Ui
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | 🎨 | `&#127912;` | 1f3a8 | Artist Palette Emoji / UI Mockups (Figma, Illustrator, etc) | Palette de couleurs d'artiste peintre | [fa](https://fontawesome.com/icons/palette?f=classic&s=solid)
 | 👤 | `&#128100;` | 1F464 | Anonymous avatar / Account circle user / Bust In Silhouette Emoji | Avatar anonyme / Compte d'utilisateur encerclé | [fa](https://fontawesome.com/icons/circle-user?f=classic&s=solid), [mui](https://fonts.google.com/icons?selected=Material%20Icons%3Aaccount_circle%3A)
@@ -174,7 +174,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Ui Rating
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | 👍 | `&#128077;` | 1f44d | Thumbs up sign, Facebook like | Pouce en haut, Positif | [fa](https://fontawesome.com/icons/Thumbs-up) |
 | 👎 | `&#128078;` | 1f44e | Thumbs down sign, Facebook dislike | Pouce en bas, Négatif | [fa](https://fontawesome.com/icons/Thumbs-down) |
@@ -188,7 +188,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Medias
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ⏩ | `&#9193;` | 23e9 | Double triangle to Right for FAST FORWARD within the track | Double triangles vers la droite pour AVANCER dans la piste | [fa](https://fontawesome.com/icons/forward?style=solid) |
 | ⏪ | `&#9194;` | 23ea | Double triangle to Left for BACKWARD/REWIND within the track | Double triangles vers la gauche pour RECULER dans la piste | [fa](https://fontawesome.com/icons/backward?style=solid) |
@@ -207,7 +207,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Punctuations
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character), `%20` in URLs | Espacement, espace blanc | |
 | , | `&comma;` | 002c | Comma | Virgule
@@ -250,7 +250,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Units
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ° | `&deg;` | 00b0 | Degree sign | Degré | |
 | ℃ | `&deg;C` | 2103 | Celsius degree | Degré Celsius | |
@@ -266,7 +266,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Coding utilities
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 || `&#9;` | 0009 | Tabulation invisible spacing character | Caractère invisible d'espacement par tabulation ||
 | & | `&amp;` | 0026 | Ampersand | [Esperluette](https://fr.wikipedia.org/wiki/Esperluette) ||
@@ -286,7 +286,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Mathematical characters
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | % | `&percnt;` | 0025 | Percent | Pourcent | [fa](https://fontawesome.com/icons/Percentage) |
 | ‰ | `&permil;` | 2030 | Per thousand, Per mille, Permil | Pour mille | |
@@ -320,7 +320,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 ## Random characters or icons
 
-| Sign | HTML | HEX | English description | Description française | Glyphicons |
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ℄ | `&#8452;` | 2104 | Center line, the central axis of a shape in technical engineering drawings. | Le centre médiant d’une forme dessinées dans les plans techniques et dessins d’ingénierie. | |
 | ♦ | `&diams;` | 2662 | Black Diamond Suit | Carreaux _(jeux de cartes)_ | [fa](https://fontawesome.com/icons/Diamond&c=shapes) |
