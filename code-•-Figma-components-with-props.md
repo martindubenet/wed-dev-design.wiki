@@ -2,6 +2,13 @@
 
 # Figma components with props
 
+## [Building flexible components with "slots"](https://www.figma.com/community/file/969234311094210750)
+
+We often find ourselves creating lots of different variations of similar components, this can be tedious and difficult to maintain. Using a technique called « **_slots_** », we can swap out components very easily from a single component. This gives our teams flexibility to create new designs whilst still using the guidelines from our design system.
+
+* [2021 tutorial on YouTube](https://www.youtube.com/watch?v=FOGgsPz3UTk) with it's related [Figma file](https://www.youtube.com/watch?v=FOGgsPz3UTk)
+
+
 ## _Props_ as in « _Available Properties_ »
 
 Instead of displaying all of your component's variants in a Design System file since we can now rely on properties, just as developers do within their ReactJS or VueJS templating files. The advantage with this feature is that the component now contains all his allowed variants within himself.
@@ -24,7 +31,6 @@ Component properties can be created from two levels: the parent layer or the chi
 
 * Until Figma optimise it a plugin « [_Safely **delete components**_](https://www.figma.com/community/plugin/746849770992339499/safely-delete-components) » is available.
 * Forum : [_How to **delete a property variant**_](https://forum.figma.com/t/how-to-delete-a-variant-property/22940)
-
 
 ### Figma documentation
 
