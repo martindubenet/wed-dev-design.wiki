@@ -20,6 +20,12 @@ So everytime a new version of that component is saved and pushed on Figma's serv
 
 Component properties can be created from two levels: the parent layer or the child layer of a main component or component set. [Learn about the relationship between parent and child layers →](https://help.figma.com/hc/en-us/articles/360039959014-Parent-child-and-sibling-relationships)
 
+### Managing existing components
+
+* Until Figma optimise it a plugin « [_Safely **delete components**_](https://www.figma.com/community/plugin/746849770992339499/safely-delete-components) » is available.
+* Forum : [_How to **delete a property variant**_](https://forum.figma.com/t/how-to-delete-a-variant-property/22940)
+
+
 ### Figma documentation
 
 * [Component Properties Playground](https://www.figma.com/community/file/1100581138025393004) (figma design file)
