@@ -61,7 +61,7 @@ Figma
 | Within left _Main Sidebar_, toggle to **_Layers_ tab** | <kbd>Alt</kbd>+<kbd>1</kbd> | <kbd>⌥Option</kbd>+<kbd>1</kbd> | `Main menu`➥`View`➥`Panels`➥`Open layers panel`
 | Within left _Main Sidebar_, toggle to **_Assets_ tab** | <kbd>Alt</kbd>+<kbd>2</kbd> | <kbd>⌥Option</kbd>+<kbd>2</kbd> | `Main menu`➥`View`➥`Panels`➥ ~`Libraries`~
 | Open the **Ressources** dialog window from which you can search of navigate within a list of available _`Components`_, _`Plugins`_ or _`Widgets`_ items via tabs | <kbd>ꜛSHIFT</kbd>+<kbd>i</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>i</kbd> |
-| Open the **Libraries** (and **Updates**) dialog window | <kbd>Alt</kbd>+<kbd>3</kbd> | <kbd>⌥Option</kbd>+<kbd>3</kbd> | ~`Main menu`➥`View`➥`Panels`➥`Libraries`~
+| Open the **Libraries** dialog window from where you can review _**Updates**_ | <kbd>Alt</kbd>+<kbd>3</kbd> | <kbd>⌥Option</kbd>+<kbd>3</kbd> | ~`Main menu`➥`View`➥`Panels`➥`Libraries`~
 | Toggle to **Design** mode in the right _Aside Sidebar_ | <kbd>Alt</kbd>+<kbd>8</kbd> | <kbd>⌥Option</kbd>+<kbd>8</kbd> | `Main menu`➥`View`➥`Panels`➥`Open design panel`
 | Toggle to **Prototype** mode in the right _Aside Sidebar_ | <kbd>Alt</kbd>+<kbd>9</kbd> | <kbd>⌥Option</kbd>+<kbd>9</kbd> | `Main menu`➥`View`➥`Panels`➥`Open prototype panel`
 | Toggle vector view | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | `Main menu`➥`View`➥`Outlines`➥`Show outlines`
