@@ -68,7 +68,7 @@ Figma
 | Zoom reset (100%) | <kbd>Ctrl</kbd>+<kbd>0</kbd> | <kbd>⌘Command</kbd>+<kbd>0</kbd> | `Main menu`➥`View`➥`Zoom to 100%`
 | Zoom out to view all frames | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | `Main menu`➥`View`➥`Zoom to fit`
 | Zoom in to the active element | <kbd>ꜛSHIFT</kbd>+<kbd>2</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>2</kbd> | `Main menu`➥`View`➥`Zoom to selection`
-| **Make a component** from selection ◆ | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>K</kbd> | - | `Main menu`➥`Object`➥`Create component`
+| **Make a ❖ component** from the active selection | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>K</kbd> | - | `Main menu`➥`Object`➥`Create component`
 | ⇑ Bring selection **to Front** | <kbd>]</kbd> | - | `Main menu`➥`Object`➥`Bring to front`
 | ↑ Bring selection **Forward** | <kbd>Ctrl</kbd>+<kbd>]</kbd> | - | `Main menu`➥`Object`➥`Bring forward`
 | ↓ Send selection **Backward** | <kbd>Ctrl</kbd>+<kbd>[</kbd> | - | `Main menu`➥`Object`➥`Send backward`
