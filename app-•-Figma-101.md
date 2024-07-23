@@ -56,6 +56,7 @@ Figma
 | 🏠 Go to Figma **Dashbaord**<br/>or **1st&nbsp;tab** if in browser | <kbd>Ctrl</kbd>+<kbd>1</kbd> | <kbd>⌘Command</kbd>+<kbd>1</kbd> |
 | Show **Quick actions** dialog | <kbd>Ctrl</kbd>+<kbd>/</kbd> | <kbd>⌘Command</kbd>+<kbd>/</kbd> | `Main menu`➥`Quick actions …`
 | Toggle all **app GUI** visibility | <kbd>Ctrl</kbd>+<kbd>&bsol;</kbd> | <kbd>⌘Command</kbd>+<kbd>&bsol;</kbd> | `Main menu`➥`View`➥`Show/Hide Ui`
+| Toggle topbar's **Dev Mode** On &amp; Off | <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd> | `Main menu`➥`View`➥`Open Dev Mode`
 | Show GUI's left **Main Sidebar** menu visible | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>&bsol;</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>&bsol;</kbd> | `Main menu`➥`View`➥`Panels`➥`Show left sidebar`
 | Within left _Main Sidebar_, toggle to **_Layers_ tab** | <kbd>Alt</kbd>+<kbd>1</kbd> | <kbd>⌥Option</kbd>+<kbd>1</kbd> | `Main menu`➥`View`➥`Panels`➥`Open layers panel`
 | Within left _Main Sidebar_, toggle to **_Assets_ tab** | <kbd>Alt</kbd>+<kbd>2</kbd> | <kbd>⌥Option</kbd>+<kbd>2</kbd> | `Main menu`➥`View`➥`Panels`➥ ~`Libraries`~
@@ -63,7 +64,6 @@ Figma
 | Open the **Libraries** (and **Updates**) dialog window | <kbd>Alt</kbd>+<kbd>3</kbd> | <kbd>⌥Option</kbd>+<kbd>3</kbd> | ~`Main menu`➥`View`➥`Panels`➥`Libraries`~
 | Toggle to **Design** mode in the right _Aside Sidebar_ | <kbd>Alt</kbd>+<kbd>8</kbd> | <kbd>⌥Option</kbd>+<kbd>8</kbd> | `Main menu`➥`View`➥`Panels`➥`Open design panel`
 | Toggle to **Prototype** mode in the right _Aside Sidebar_ | <kbd>Alt</kbd>+<kbd>9</kbd> | <kbd>⌥Option</kbd>+<kbd>9</kbd> | `Main menu`➥`View`➥`Panels`➥`Open prototype panel`
-| Switch to **Dev Mode** | <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd> | `Main menu`➥`View`➥`Open Dev Mode`
 | Toggle vector view | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | `Main menu`➥`View`➥`Outlines`➥`Show outlines`
 | Zoom reset (100%) | <kbd>Ctrl</kbd>+<kbd>0</kbd> | <kbd>⌘Command</kbd>+<kbd>0</kbd> | `Main menu`➥`View`➥`Zoom to 100%`
 | Zoom out to view all frames | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | `Main menu`➥`View`➥`Zoom to fit`
