@@ -55,7 +55,12 @@ Figma
 | --- | --- | --- | ---
 | 🏠 Go to Figma **Dashbaord**<br/>or **1st&nbsp;tab** if in browser | <kbd>Ctrl</kbd>+<kbd>1</kbd> | <kbd>⌘Command</kbd>+<kbd>1</kbd> |
 | Show **Quick actions** dialog | <kbd>Ctrl</kbd>+<kbd>/</kbd> | <kbd>⌘Command</kbd>+<kbd>/</kbd> | `Main menu`➥`Quick actions …`
-| Toggle app Ui menus | <kbd>Ctrl</kbd>+<kbd>&bsol;</kbd> | <kbd>⌘Command</kbd>+<kbd>&bsol;</kbd> | `Main menu`➥`View`➥`Show/Hide UI`
+| Toggle app left **Main Sidebar** menu visible | <kbd>Ctrl</kbd>+<kbd>&bsol;</kbd> | <kbd>⌘Command</kbd>+<kbd>&bsol;</kbd> | `Main menu`➥`View`➥`Show left sidebar`
+| Within left _Main Sidebar_, toggle to **_Layers_ tab** | <kbd>Alt</kbd>+<kbd>1</kbd> | <kbd>⌥Option</kbd>+<kbd>1</kbd> | `Main menu`➥`View`➥`Panels`➥`Open layers panel`
+| Within left _Main Sidebar_, toggle to **_Assets_ tab** | <kbd>Alt</kbd>+<kbd>2</kbd> | <kbd>⌥Option</kbd>+<kbd>2</kbd> | `Main menu`➥`View`➥`Panels`➥`Libraries`
+| Open the **_Libraries_ dialog window** | <kbd>Alt</kbd>+<kbd>3</kbd> | <kbd>⌥Option</kbd>+<kbd>3</kbd> |
+| Open the **_Design_ dialog window** | <kbd>Alt</kbd>+<kbd>8</kbd> | <kbd>⌥Option</kbd>+<kbd>8</kbd> | `Main menu`➥`View`➥`Panels`➥`Open design panel`
+| Open the **_Prototype_ dialog window** | <kbd>Alt</kbd>+<kbd>9</kbd> | <kbd>⌥Option</kbd>+<kbd>9</kbd> | `Main menu`➥`View`➥`Panels`➥`Open prototype panel`
 | Switch to **Dev Mode** | <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd> | `Main menu`➥`View`➥`Open Dev Mode`
 | Toggle vector view | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | `Main menu`➥`View`➥`Outlines`➥`Show outlines`
 | Zoom reset (100%) | <kbd>Ctrl</kbd>+<kbd>0</kbd> | <kbd>⌘Command</kbd>+<kbd>0</kbd> | `Main menu`➥`View`➥`Zoom to 100%`
