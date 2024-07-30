@@ -76,6 +76,7 @@ Figma
 | **Show/Hide** selection 👁 | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>H</kbd> | - | `Main menu`➥`Object`➥`Show/Hide selection`
 | **Lock/Unlock** selection 🔒/🔓 | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>L</kbd> | - | `Main menu`➥`Object`➥`Lock/Unlock selection`
 | Create/Add **Auto-Layout** | <kbd>ꜛSHIFT</kbd>+<kbd>A</kbd> | - |
+| Toggle **Ruler** visibility 📏 | <kbd>ꜛSHIFT</kbd>+<kbd>R</kbd> | - | `Main menu`➥`View`➥`Rulers`
 
 &nbsp;
 
