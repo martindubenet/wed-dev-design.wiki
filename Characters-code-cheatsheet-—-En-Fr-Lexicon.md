@@ -19,7 +19,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | 🔘 | `&#128280;` | 1f518 | Radio button control | Contrôle de type bouton radio | [fa](https://fontawesome.com/icons/dot-circle?f=classic) |
-| ⬜ | `&#11036;` | 2b1c | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?f=classic) |
+| ⬜ | `&#11036;` | 2b1c | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?f=classic&s=regular) |
 | ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait | [fa](https://fontawesome.com/icons/check-square?f=classic) |
 | ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | [fa](https://fontawesome.com/icons/times-square?f=classic) |
 | ☑ | `&#9745;` | 2611 | Checked square, Check marked, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons/check-square?f=classic) |
