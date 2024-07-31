@@ -20,9 +20,9 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | :---: | :---: | :---: | --- | --- | :---: |
 | 🔘 | `&#128280;` | 1f518 | Radio button control | Contrôle de type bouton radio | [fa](https://fontawesome.com/icons/dot-circle?f=classic&s=regular) |
 | ⬜ | `&#11036;` | 2b1c | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?f=classic&s=regular) |
-| ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait | [fa](https://fontawesome.com/icons/check-square?f=classic) |
-| ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | [fa](https://fontawesome.com/icons/times-square?f=classic) |
-| ☑ | `&#9745;` | 2611 | Checked square, Check marked, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons/check-square?f=classic) |
+| ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait | [fa](https://fontawesome.com/icons/check-square?f=classic&s=regular) |
+| ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | [fa](https://fontawesome.com/icons/times-square?f=classic&s=regular) |
+| ☑ | `&#9745;` | 2611 | Checked square, Check marked, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons/check-square?f=classic&s=regular) |
 | ✓ | `&#10003;` | 2713 | Regular check mark, `state=True`, Approved, Successful state sign | Crochet (_régulier_), Approuvé, Symbole d’approbation à la validation, Statut positif | [fa](https://fontawesome.com/icons/check?f=classic) |
 | ✔ | `&#10004;` | 2714 | Heavy check mark, Approved, Successful status, Done | Crochet bold, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons/check?f=classic) |
 | ✗ | `&cross;` | 2717 | Sign here, Strike out, Cross out | Signez ici, Biffer, Raturer | [fa](https://fontawesome.com/icons/times?f=classic) |
