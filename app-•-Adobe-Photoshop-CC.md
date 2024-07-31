@@ -123,6 +123,9 @@ Since 2024 when selecting a layer the Transform/Resize tool's anchors are auto-e
 1. Copy/Paste this line : `TransformProportionalScale 0`,
 1. <kbd>Save</kbd> and <kbd>Close</kbd>.
 
+Also, Uncheck the option 
+
+![Photoshop 2024 - From the MOVE option top toolbar, UNCHECK the option SHOW TRANSFORM CONTROLS](https://i.ibb.co/KmWZqD3/Photoshop-2024-From-the-MOVE-option-top-toolbar-UNCHECK-the-option-SHOW-TRANSFORM-CONTROLS.png)
 
 ### Stop « _Save For Web_ » tool to rename the files by adding hyphen
 
