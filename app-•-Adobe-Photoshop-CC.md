@@ -102,8 +102,11 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 ![Auto-select](https://i.stack.imgur.com/3Ms4U.png)
 
 1. Select a layer and press the « **_Move_** » (<kbd>V</kbd>) tool.
-1. From the « _Move_ » tool's Options Bar, above the artboard, <kbd>Uncheck</kbd>`⬜ Auto-select` option.
+1. From the « _Move_ » tool's Options Bar, above the artboard, 
+   1. <kbd>Uncheck</kbd>`⬜ Auto-select` option,
+   1. <kbd>Uncheck</kbd>`⬜ Show Transform Controls` option listed under the « _Cog_ » button.
 
+> ![Photoshop 2024 - From the MOVE option top toolbar, UNCHECK the option SHOW TRANSFORM CONTROLS](https://i.ibb.co/KmWZqD3/Photoshop-2024-From-the-MOVE-option-top-toolbar-UNCHECK-the-option-SHOW-TRANSFORM-CONTROLS.png)
 
 ### Disable left tools popup tutorials
 
@@ -123,9 +126,6 @@ Since 2024 when selecting a layer the Transform/Resize tool's anchors are auto-e
 1. Copy/Paste this line : `TransformProportionalScale 0`,
 1. <kbd>Save</kbd> and <kbd>Close</kbd>.
 
-Also, Uncheck the option 
-
-![Photoshop 2024 - From the MOVE option top toolbar, UNCHECK the option SHOW TRANSFORM CONTROLS](https://i.ibb.co/KmWZqD3/Photoshop-2024-From-the-MOVE-option-top-toolbar-UNCHECK-the-option-SHOW-TRANSFORM-CONTROLS.png)
 
 ### Stop « _Save For Web_ » tool to rename the files by adding hyphen
 
