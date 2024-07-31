@@ -40,7 +40,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ⛔ | `&#9940;` | 26d4 | No entry, Do not enter, No trespassing | Interdiction d'entrée, Ne pas entrer, Passage interdit ||
 | 🟢 | `&#128994;` | 1f7e2 | Positive approval green circle, Active | Cercle vert d'approbation positive, Oui, Accepté |
 | 🟥 | `&#128997;` | Negative approval red square emoji, Stopped | Carré rouge d'approbation négative, Non, Refusé |
-| ◆ | `&#9670;` | 25c6 | Black diamond, Warning symbol | Losange noir, Forme de mise en garde |
+| ◆ | `&#9670;` | 25c6 | Black diamond, Warning road sign shape | Losange noir, Forme des panneaux de mise en garde routière |
 
 
 ## Arrows
