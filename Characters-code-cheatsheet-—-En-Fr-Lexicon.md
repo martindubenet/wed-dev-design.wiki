@@ -18,25 +18,25 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 | Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| 🔘 | `&#128280;` | 1f518 | Radio button control | Contrôle de type bouton radio | [fa](https://fontawesome.com/icons/Dot-circle) |
-| ⬜ | `&#11036;` | 2b1c | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
-| ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait | [fa](https://fontawesome.com/icons/Check-square) |
-| ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | [fa](https://fontawesome.com/icons/Times-square) |
-| ☑ | `&#9745;` | 2611 | Checked square, Check marked, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons/Check-square) |
-| ✓ | `&#10003;` | 2713 | Regular check mark, `state=True`, Approved, Successful state sign | Crochet (_régulier_), Approuvé, Symbole d’approbation à la validation, Statut positif | [fa](https://fontawesome.com/icons/Check) |
-| ✔ | `&#10004;` | 2714 | Heavy check mark, Approved, Successful status, Done | Crochet bold, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons/Check)
-| ✗ | `&cross;` | 2717 | Sign here, Strike out, Cross out | Signez ici, Biffer, Raturer | [fa](https://fontawesome.com/icons/Times) |
-| ❌ | `&#10060;` | 274c | Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs | [fa](https://fontawesome.com/icons/Times) |
-| ☐ | `&#9744;` | 2610 | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?style=regular) |
-| ☒ | `&#9746;` | 2612 | X marked square, Selected | Case côchée, Option cochée sélectionnée | [fa](https://fontawesome.com/icons/Times-square) |
+| 🔘 | `&#128280;` | 1f518 | Radio button control | Contrôle de type bouton radio | [fa](https://fontawesome.com/icons/dot-circle?f=classic) |
+| ⬜ | `&#11036;` | 2b1c | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?f=classic) |
+| ✅ | `&#9989;` | 2705 | White heavy check mark, Done | Crochet _(icône graphique)_, Fait | [fa](https://fontawesome.com/icons/check-square?f=classic) |
+| ❎ | `&#10062;` | 274e | Close window, Negative squared cross mark | Fermeture, Fermer la fenêtre, Situation négative | [fa](https://fontawesome.com/icons/times-square?f=classic) |
+| ☑ | `&#9745;` | 2611 | Checked square, Check marked, input type="Checkbox" checked | Case côchée | [fa](https://fontawesome.com/icons/check-square?f=classic) |
+| ✓ | `&#10003;` | 2713 | Regular check mark, `state=True`, Approved, Successful state sign | Crochet (_régulier_), Approuvé, Symbole d’approbation à la validation, Statut positif | [fa](https://fontawesome.com/icons/check?f=classic) |
+| ✔ | `&#10004;` | 2714 | Heavy check mark, Approved, Successful status, Done | Crochet bold, Approuvé, Statut positif, Fait | [fa](https://fontawesome.com/icons/check?f=classic) |
+| ✗ | `&cross;` | 2717 | Sign here, Strike out, Cross out | Signez ici, Biffer, Raturer | [fa](https://fontawesome.com/icons/times?f=classic) |
+| ❌ | `&#10060;` | 274c | Failed, Not valid, Clear field, Greek capital letter "Chi" | Erreur, Réinialiser un champs | [fa](https://fontawesome.com/icons/times?f=classic) |
+| ☐ | `&#9744;` | 2610 | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?f=classic) |
+| ☒ | `&#9746;` | 2612 | X marked square, Selected | Case côchée, Option cochée sélectionnée | [fa](https://fontawesome.com/icons/times-square?f=classic) |
 | × | `&times;` | 00d7 | Times, `state=False`, Error state sign | _X_, Symbole d’erreur à la validation
-| ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée | [fa](https://fontawesome.com/icons/Times-circle) |
-| ⊙ | `&#8857;` | 2299 | Circled dot | Point encerclé, Option non sélectionnée | [fa](https://fontawesome.com/icons/Circle&c=audio-video&s=regular) |
-| ⦿ | `&#10687;` | 29bf | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée | [fa](https://fontawesome.com/icons/Dot-circle) |
+| ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée | [fa](https://fontawesome.com/icons/times-circle?f=classic) |
+| ⊙ | `&#8857;` | 2299 | Circled dot | Point encerclé, Option non sélectionnée | [fa](https://fontawesome.com/icons/circle&c=audio-video&s=regular?f=classic) |
+| ⦿ | `&#10687;` | 29bf | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée | [fa](https://fontawesome.com/icons/dot-circle?f=classic) |
 | ⌾ | `&#9022;` | 233e | Circle JOT, Unselected radio button, functional symbol | Boulet vide encerclé, Option non-sélectionnée ||
 | ⌽ | `&#9021;` | 233d | Circled vertical bar, Reverse functional symbol |  
-|  ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé | [fa](https://fontawesome.com/icons/Empty-set) |
-| 🚫 | `&#128683;` | 1f6ab | No entry sign | Interdiction d’entrée | [fa](https://fontawesome.com/icons/Empty-set) |
+|  ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé | [fa](https://fontawesome.com/icons/empty-set?f=classic) |
+| 🚫 | `&#128683;` | 1f6ab | No entry sign | Interdiction d’entrée | [fa](https://fontawesome.com/icons/empty-set?f=classic) |
 | ⛔ | `&#9940;` | 26d4 | No entry, Do not enter, No trespassing | Interdiction d'entrée, Ne pas entrer, Passage interdit ||
 
 
@@ -44,19 +44,19 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 | Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
-| ↑ | `&uarr;` | 2191 | Arrow to Top, Top-pointing | Flèche vers le Haut | [fa](https://fontawesome.com/icons/Arrow-up&c=arrows) |
-| ↓ | `&darr;` | 2193 | Arrow to Bottom, Bottom-pointing | Flèche vers le Bas | [fa](https://fontawesome.com/icons/Arrow-down&c=arrows) |
-| ↥ | `&#8613;` | 21a5 | Upload, Arrow to top from bottom bar | Téléverser, Flèche vers le haut à partir de la base | [fa](https://fontawesome.com/icons/arrow-from-bottom?style=solid) |
-| ⭳ | `&#11123;` | 2b73 | Download, Arrow from top to bottom bar, ~_macOS_~ | Télécharger, Flèche vers la base à partir du haut | [fa](https://fontawesome.com/icons/arrow-to-bottom?style=solid) |
-| → | `&rarr;` | 2192 | Arrow to Right, Right-pointing | Flèche vers la Droite | [fa](https://fontawesome.com/icons/Arrow-right&c=arrows) |
-| ← | `&larr;` | 2190 | Arrow to Left, Left-pointing | Flèche vers la Gauche | [fa](https://fontawesome.com/icons/Arrow-left&c=arrows) |
-| ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | [fa](https://fontawesome.com/icons/Arrow-alt-h&c=arrows) |
-| ↕ | - | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas | [fa.1](https://fontawesome.com/icons/Arrow-alt-v&c=arrows) [fa.2](https://fontawesome.com/icons/Sort&c=arrows) |
+| ↑ | `&uarr;` | 2191 | Arrow to Top, Top-pointing | Flèche vers le Haut | [fa](https://fontawesome.com/icons/arrow-up?f=classic) |
+| ↓ | `&darr;` | 2193 | Arrow to Bottom, Bottom-pointing | Flèche vers le Bas | [fa](https://fontawesome.com/icons/arrow-down?f=classic) |
+| ↥ | `&#8613;` | 21a5 | Upload, Arrow to top from bottom bar | Téléverser, Flèche vers le haut à partir de la base | [fa](https://fontawesome.com/icons/arrow-from-bottom?f=classic) |
+| ⭳ | `&#11123;` | 2b73 | Download, Arrow from top to bottom bar, ~_macOS_~ | Télécharger, Flèche vers la base à partir du haut | [fa](https://fontawesome.com/icons/arrow-to-bottom?f=classic) |
+| → | `&rarr;` | 2192 | Arrow to Right, Right-pointing | Flèche vers la Droite | [fa](https://fontawesome.com/icons/arrow-right?f=classic) |
+| ← | `&larr;` | 2190 | Arrow to Left, Left-pointing | Flèche vers la Gauche | [fa](https://fontawesome.com/icons/arrow-left?f=classic) |
+| ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | [fa](https://fontawesome.com/icons/arrow-alt-h?f=classic) |
+| ↕ | - | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas | [fa.1](https://fontawesome.com/icons/Arrow-alt-v&c=arrows) [fa.2](https://fontawesome.com/icons/sort?f=classic) |
 | ↳ | `&#8627;` | 21b3 | Useful sign to illustrate a child-to-parent (sub-list) relation in plane text document | Symbole utile pour illustré le lien de parenté d'une sous-liste dans un document texte | |
-| ↴ | `&#8628;` | 21b4 | Rightwards down arrow | À droite en bas | [fa](https://fontawesome.com/icons/Level-down&c=arrows) |
+| ↴ | `&#8628;` | 21b4 | Rightwards down arrow | À droite en bas | [fa](https://fontawesome.com/icons/level-down?f=classic) |
 | ↵ | `&crarr;` | 21b5 | Return sign as illustrated in hidden caracters; Arrow with square corner leftwards; HTML break line icon | Symbole utilisé pour identifier un retour de ligne | |
-| ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente | [fa](https://fontawesome.com/icons/Undo&c=arrows) |
-| ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | [fa](https://fontawesome.com/icons/Redo&c=arrows) |
+| ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente | [fa](https://fontawesome.com/icons/undo?f=classic) |
+| ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | [fa](https://fontawesome.com/icons/redo?f=classic) |
 | ➥ | `&#10149;` | 27a5 | Heavy black curved down right arrow. Sub list | Grosse flèche grasse arrondie pointant en bas à droite. Sous liste ||
 | ➦ | `&#10150;` | 27a6 | Heavy black curved up right arrow | Grosse flèche grasse arrondie pointant en haut à droite ||
 | ⌝ | `&#8989;` | 231D | Redirecting to an **external link** / _Modifier Letter Right Arrowhead_ | Redirection vers un **lien externe** ||
@@ -68,10 +68,10 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ↤ | `&#8612;` | 21a4 | Arrow from Right bar to Left. Tab key, left indentation | Flèche de la bar de droite vers la gauche. Touche de tabulation vers la gauche ||
 | ▲ | `&#9660;` | 25b2 | Big carret Up, Black Up-pointing triangle | Pointe vers le haut ||
 | ▼ | `&#9660;` | 25bc | Big carret Down, Black Down-pointing triangle | Pointe vers le bas ||
-| ▴ | `&#9652;` | 25b4 | Carret to Top, Black Top-pointing small triangle | Pointe vers le haut | [fa](https://fontawesome.com/icons/caret-up?style=solid) |
-| ▸ | `&#9656;` | 25b8 | Carret to Right, Black Right-pointing small triangle | Pointe vers la droite | [fa](https://fontawesome.com/icons/caret-right?style=solid) |
-| ▾ | `&#9662;` | 25be | Carret to Down, Black Bottom-pointing small triangle | Pointe vers le bas | [fa](https://fontawesome.com/icons/caret-down?style=solid) |
-| ◂ | `&#9666;` | 25c2 | Carret to Left, Black Left-pointing small triangle | Pointe vers la gauche | [fa](https://fontawesome.com/icons/caret-left?style=solid) |
+| ▴ | `&#9652;` | 25b4 | Carret to Top, Black Top-pointing small triangle | Pointe vers le haut | [fa](https://fontawesome.com/icons/caret-up?f=classic) |
+| ▸ | `&#9656;` | 25b8 | Carret to Right, Black Right-pointing small triangle | Pointe vers la droite | [fa](https://fontawesome.com/icons/caret-right?f=classic) |
+| ▾ | `&#9662;` | 25be | Carret to Down, Black Bottom-pointing small triangle | Pointe vers le bas | [fa](https://fontawesome.com/icons/caret-down?f=classic) |
+| ◂ | `&#9666;` | 25c2 | Carret to Left, Black Left-pointing small triangle | Pointe vers la gauche | [fa](https://fontawesome.com/icons/caret-left?f=classic) |
 | ⬆ | `&#11014;` | 2b06 | Upwards heavy black arrow | Grosse flèche pointant vers le haut ||
 | ⮕ | `&#11157;` | 2b95 | Rightwards heavy black arrow | Grosse flèche pointant vers la droite ||
 | ⬇ | `&#11015;` | 2b07 | Downwards heavy black arrow | Grosse flèche pointant vers le bas ||
@@ -105,8 +105,9 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | ` | `&grave;` | 0060 | [Backticks](https://en.wikipedia.org/wiki/Backtick) also known as « _Backquote_ » used as code character in wiki syntaxe. | Accent grâve français utilisé en tant que caractère en programmation
-| @ | `&#64;` | 0040 | Commercial at | Arobase | [fa](https://fontawesome.com/icons/At&c=communication) |
-| # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon | [fa](https://fontawesome.com/icons/Hashtag) |
+| / | `&#47;` | 002f | Solidus, Slash forward | Barre oblique | [fa](https://fontawesome.com/icons/slash-forward?f=classic&s=solid) |
+| @ | `&#64;` | 0040 | Commercial at | Arobase | [fa](https://fontawesome.com/icons/at?f=classic&s=solid) |
+| # | `&num;` | 0023 | Hashtag, Hash, Number sign | Dièse, Croisillon | [fa](https://fontawesome.com/icons/hashtag?f=classic) |
 | ! | `&excl;` | 0021 | Exclamation mark | Point d’exclamation | [fa](https://fontawesome.com/icons/Exclamation) |
 | ? | `&quest;` | 003f | Question mark | Point d’interrogation | [fa](https://fontawesome.com/icons/Question) |
 | ¶ | `&para;` | 00b6 | `</p>`, Reversed pilcrow sign, Hard paragraph _Return_ symbol | Symbole de « _Retour de ligne dûre_ » sur les claviers | [fa](https://fontawesome.com/icons/Paragraph&c=writing) |
