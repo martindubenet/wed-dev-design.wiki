@@ -77,6 +77,7 @@ Figma
 | **Lock/Unlock** selection 🔒/🔓 | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>L</kbd> | - | `Main menu`➥`Object`➥`Lock/Unlock selection`
 | Create/Add **Auto-Layout** | <kbd>ꜛSHIFT</kbd>+<kbd>A</kbd> | - |
 | Toggle **Ruler** visibility 📏 | <kbd>ꜛSHIFT</kbd>+<kbd>R</kbd> | - | `Main menu`➥`View`➥`Rulers`
+| Toggle **Variables** dialog visibility | - | - | `Main menu`➥`View`➥`Panels`➥`Toggle variables`
 
 &nbsp;
 
