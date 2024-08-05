@@ -138,6 +138,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 🚧 | `???` | ### | Construction sign ||
 | 🔑 | `&#x1F511;` | 1f511 | Key, Token, Lock | Clé, Jeton, Serrure
 | 🔐 | `&#x1F510;` | 1f510 | Closed Lock with Key | Cadenas barré avec sa clé
+| 🔓 | `&#128275;` | 1F513 | Unlocked locker | Cadenas débarré
 | ℹ | `&#8505;` | 2139 | Information source, Info CTA usually designed as a `i` within a small circle | Source d’information, Insigne habituellement circulaire affichant la lettre «i» en son centre | [fa](https://fontawesome.com/v5.15/icons/info-circle?style=solid)
 | 🖊 | `&#128394;` | 1f58a | Ink pencil, Handwriting, Signature input, Edit | Crayon stylo, Écriture à main levée, Signature personnelle, Éditer | [fa](https://fontawesome.com/icons/signature?style=solid) |
 | 📁 | `&#128193;` | 1f4c1 | File folder, Repository | Dossier, Répertoire | [fa](https://fontawesome.com/icons/folder?style=regular) |
