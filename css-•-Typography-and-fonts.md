@@ -36,3 +36,10 @@ While the `em` size value is based on the latest defined `font-size` value inher
 | https://fonts.google.com/specimen/Roboto | 5 | 5 | 4 | Burned. Used everywhere since MATERIAL librairy exist.
 | Trebuchet MS* | 4 | 5 | 3 | Common but always great.
 | Verdana* | 5 | 1 | 5 | Created especially for Spreadsheet column/row readability
+
+
+
+
+&nbsp;
+
+&nbsp;
