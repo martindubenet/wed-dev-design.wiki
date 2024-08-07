@@ -17,7 +17,7 @@ The value of `em` is relative to the width of the uppercase **M** character.
 ## My Good Fonts that support latin characters
 
 > _Ratings on a score from 0 > 5 stars.<br>
-> All listed fonts supports latin (French) punctuations_ (`ÀÇçà haÏïtmMon-—l’éÉcoledDeGgarçon {(0>1<9)&(0123456789)}`)
+> All listed fonts supports latin punctuations. French test string:_ `ÀÇçà haÏïtmMon-—l’éÉcoledDeGgarçon {(0>1<9)&(0123456789)}`)
 
 | Name/Link | Readybility | Letters | Digits
 | :--- | :---: | :---: | :---:
