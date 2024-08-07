@@ -29,7 +29,7 @@ While the `em` size value is based on the latest defined `font-size` value inher
 
 | Name/Link | Readybility | Letters | Spreadsheets | Comment
 | :--- | :---: | :---: | :---: | :---
-| Arial* | 5 | 5 | 5 | Common but always great.
+| Arial* | 5 | 4 | 5 | Common but always great.
 | Consolas (OS Windows) | 5 | 3 | 5 | Perfect for digits
 | https://fonts.google.com/specimen/IBM+Plex+Sans | 4 | 4 | 4
 | https://fonts.google.com/specimen/Lexend | 5 | 5 | 5 | Proven UX
