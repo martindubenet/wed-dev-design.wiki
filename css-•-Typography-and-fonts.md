@@ -8,6 +8,7 @@
 |**B**| `font-size` | Font size | Corps du charactères
 |**C**| `vertical-align` | Baseline shift | Ligne de base
 || `margin-bottom` | Bottom gutter | Justification de paragraphe
+|| `text-align: left/right`<br>`flex-direction: flex-start/flex-end`<br>`justify-content: flex-start/flex-end` | Left or Right justified. | Justifié à gauche ou à droite.
 
 ### What is **em** !?
 The value of `em` is relative to the width of the uppercase **M** character.
