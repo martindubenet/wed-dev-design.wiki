@@ -19,7 +19,10 @@ The value of `em` is relative to the width of the uppercase **M** character.
 > _Ratings on a score from 0 > 5 stars.<br>
 > All listed fonts supports latin punctuations. French test string:_ `ÀÇçà haÏïtmMon-—l’éÉcoledDeGgarçon {(0>1<9)&(0123456789)}`)
 
-| Name/Link | Readybility | Letters | Digits
-| :--- | :---: | :---: | :---:
-| Consolas (Windows) | 5 | 5 | 5
-| https://fonts.google.com/specimen/IBM+Plex+Sans | 4 | 4
+| Name/Link | Readybility | Letters | Spreadsheets | Comment
+| :--- | :---: | :---: | :---: | :---
+| Arial | 5 | 5 | 5 | Common but always great.
+| Consolas (OS Windows) | 5 | 3 | 5 | Perfect for digits
+| https://fonts.google.com/specimen/IBM+Plex+Sans | 4 | 4 | 4
+| https://fonts.google.com/specimen/Lexend | 5 | 5 | 5 | Proven UX
+| https://fonts.google.com/specimen/Roboto | 5 | 5 | 4 | Burned. Used everywhere since MATERIAL librairy exist.
