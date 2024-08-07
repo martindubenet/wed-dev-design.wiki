@@ -26,3 +26,4 @@ The value of `em` is relative to the width of the uppercase **M** character.
 | https://fonts.google.com/specimen/IBM+Plex+Sans | 4 | 4 | 4
 | https://fonts.google.com/specimen/Lexend | 5 | 5 | 5 | Proven UX
 | https://fonts.google.com/specimen/Roboto | 5 | 5 | 4 | Burned. Used everywhere since MATERIAL librairy exist.
+| Trebuchet MS | 4 | 5 | 3 | Common but always great.
