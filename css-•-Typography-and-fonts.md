@@ -16,14 +16,16 @@ The value of `em` is relative to the width of the uppercase **M** character.
 
 ## My good font-families for web
 
-> * ★☆☆☆☆ _Ratings on a score from_ `0 > 5` _stars._
+> * `*` _Universal native OS fonts, supported in ALL 3 major Operating Systems._
+> * _Ratings on a score from_ `0 > 5` _stars._ ☆☆☆☆☆
 > * _All listed fonts supports latin punctuations.<br>French test string:_ `ÀÇçà haÏïtmMon-—l’éÉcoledDeGgarçon {(0>1<9)&(0123456789)}`)
 
 | Name/Link | Readybility | Letters | Spreadsheets | Comment
 | :--- | :---: | :---: | :---: | :---
-| Arial | 5 | 5 | 5 | Common but always great.
+| Arial* | 5 | 5 | 5 | Common but always great.
 | Consolas (OS Windows) | 5 | 3 | 5 | Perfect for digits
 | https://fonts.google.com/specimen/IBM+Plex+Sans | 4 | 4 | 4
 | https://fonts.google.com/specimen/Lexend | 5 | 5 | 5 | Proven UX
 | https://fonts.google.com/specimen/Roboto | 5 | 5 | 4 | Burned. Used everywhere since MATERIAL librairy exist.
-| Trebuchet MS | 4 | 5 | 3 | Common but always great.
+| Trebuchet MS* | 4 | 5 | 3 | Common but always great.
+| Verdana* | 5 | 1 | 5 | Created especially for Spreadsheet column/row readability
