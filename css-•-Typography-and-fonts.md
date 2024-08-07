@@ -2,19 +2,26 @@
 
 ![Typography vertical spacing](https://i.imgur.com/fKtQerF.png)
 
-| Reference | CSS| English terms
-| :---: | :--- | :---
-|**A**| `line-height`
-|**B**| `font-size`
-|**C**| `vertical-align` | Baseline shift 
+| Reference | CSS| English terms | French terms
+| :---: | :--- | :--- | :---
+|**A**| `line-height` | Line height | Interligne
+|**B**| `font-size` | Font size | Corps du charactères
+|**C**| `vertical-align` | Baseline shift | Ligne de base
+|| `rem` | Size value relative the to defined |
+|| `margin-bottom` || Justification de paragraphe
 
 ### What is **em** !?
 The value of `em` is relative to the width of the uppercase **M** character.
+
 ![1em](https://i.imgur.com/lpbXe8h.png)
 
-----
+#### _em_ VS _rem_
+While the `em` size value is based on the latest defined `font-size` value inherited from his parent while the **`rem`** (_**R**elative_ `em`) is relative to the base font-size value assigned to the `<body>` of an HTML document.
 
-## My good font-families for web
+
+&nbsp;
+
+# My font-families for web
 
 > * `*` _Universal native OS fonts, supported in ALL 3 major Operating Systems._
 > * _Ratings on a score from_ `0 > 5` _stars._ ☆☆☆☆☆
