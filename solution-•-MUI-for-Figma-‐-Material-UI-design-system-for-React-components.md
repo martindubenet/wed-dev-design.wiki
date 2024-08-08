@@ -1,8 +1,20 @@
-# Material Design colors
+# MUI for Figma
+
+* https://www.figma.com/community/file/912837788133317724
+
+&nbsp;
+
+## Material icons
+
+* https://mui.com/material-ui/material-icons/
+
+&nbsp;
+
+## Material Design colors
 
 These are the default colors that are available from the [`../node_modules/@mui/material/colors`](https://materialui.co/colors)
 
-## All default colors
+### All default colors
 
 All Figma groups [sorted by palettes](https://m1.material.io/style/color.html#color-color-palette), [sorted by color range](https://materialui.co/colors) or below, each sets of variables by alphabetical order:
 
