@@ -53,6 +53,11 @@ All Figma groups [sorted by palettes](https://m1.material.io/style/color.html#co
 
 This features request to install Figma within the (React) [NodeJS packages](/martindubenet/wed-dev-design/wiki/app-•-NodeJS-package-management).
 
+#### [_Figma Tip: Syncing variables to code_ (youtube)](https://www.youtube.com/watch?v=7gMOTX4f4rc)
+   > How the **Variables REST API** can be used to keep these values in sync with your code base, and how applications such as StyleDictionary can be used to transform them into usable code for multiple platforms.
+   > 
+   > See FigJam file « [Syncing design systems with Variables REST API](https://www.figma.com/community/file/1270821372236564565) »
+
 
 
 &nbsp;
