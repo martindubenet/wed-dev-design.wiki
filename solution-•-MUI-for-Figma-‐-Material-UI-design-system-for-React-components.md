@@ -51,7 +51,7 @@ All Figma groups [sorted by palettes](https://m1.material.io/style/color.html#co
 
 ### Sync Figma variables to coded tokens
 
-> _This features request to install Figma within the (React) [NodeJS packages](/martindubenet/wed-dev-design/wiki/app-•-NodeJS-package-management)._
+> _This features request to install Figma within the [NodeJS packages](/martindubenet/wed-dev-design/wiki/app-•-NodeJS-package-management) of your (ReactJS) development sources project._
 
 #### [_Figma Tip: Syncing variables to code_ (youtube)](https://www.youtube.com/watch?v=7gMOTX4f4rc)
 
