@@ -2,6 +2,10 @@
 
 * https://www.figma.com/community/file/912837788133317724
 
+### Recommendations from MUI
+1. Use « `Auto layout` » everywhere you can. This makes it very easy to design Responsive variants on a component or page layout.
+1. [Batch Styler](https://www.figma.com/community/plugin/818203235789864127/batch-styler) plugin to change multiple text and color styles at once.
+
 &nbsp;
 
 ## Material icons
@@ -41,3 +45,16 @@ All Figma groups [sorted by palettes](https://m1.material.io/style/color.html#co
 1. [red](https://materialui.co/colors/red)
 1. [teal](https://materialui.co/colors/teal)
 1. [yellow](https://materialui.co/colors/yellow)
+
+
+## Advance MUI Features
+
+### Sync Figma variables to coded tokens
+
+This features request to install Figma within the (React) [NodeJS packages](/martindubenet/wed-dev-design/wiki/app-•-NodeJS-package-management).
+
+
+
+&nbsp;
+
+&nbsp;
