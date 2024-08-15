@@ -1,5 +1,8 @@
-# VS2019
+# VS20XX
 
+* [Community edition ($ Free)](https://visualstudio.microsoft.com/vs/community/)
+
+## VS 2019
 
 ### Adding **Bash** to the list of available shells within new Terminal:
 1. Tools ➥ Options
