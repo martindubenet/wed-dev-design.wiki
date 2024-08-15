@@ -1,9 +1,11 @@
 # VS 20XX
 
-* Download [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) edition ($ Free).
-* When asked what task you plan to do, select the basic « ✅ _**Web and ASP.NET Development**_ » option if you don't know what to chose.
+## Instalation guide
 
-## VS 2019
+> _Choose in **which language** you want your GUI before downloading, it is easier then [switching after since it requires to install languages packages](https://www.youtube.com/watch?v=gJYGErPDbzw). These instructions are for English version._
+
+1. Download [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) edition ($ Free).
+1. When asked what task you plan to do, select the basic « ✅ _**Web and ASP.NET Development**_ » option if you don't know what to chose.
 
 ### Adding **Bash** to the list of available shells within new Terminal:
 1. Tools ➥ Options
