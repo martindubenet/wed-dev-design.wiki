@@ -1,6 +1,7 @@
-# VS20XX
+# VS 20XX
 
-* Download [Community edition ($ Free)](https://visualstudio.microsoft.com/vs/community/)
+* Download [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) edition ($ Free).
+* When asked what task you plan to do, select the basic « ✅ _**Web and ASP.NET Development**_ » option if you don't know what to chose.
 
 ## VS 2019
 
