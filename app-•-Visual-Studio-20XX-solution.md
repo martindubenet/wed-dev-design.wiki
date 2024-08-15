@@ -2,10 +2,27 @@
 
 ## Instalation guide
 
-> _Choose in **which language** you want your GUI before downloading, it is easier then [switching after since it requires to install languages packages](https://www.youtube.com/watch?v=gJYGErPDbzw). These instructions are for English version._
-
 1. Download [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) edition ($ Free).
 1. When asked what task you plan to do, select the basic « ✅ _**Web and ASP.NET Development**_ » option if you don't know what to chose.
+
+> _It is normal if you see multiple versions installed on your workstation. Deleting the obsolete ones is a good practice._
+
+### Change the GUI language
+
+> _Choose in **which language** you want your GUI before downloading, it is easier then [switching after since it requires to install languages packages](https://www.youtube.com/watch?v=gJYGErPDbzw). These instructions are for English version._
+
+By default VS20XX will be installed according to your Windows OS language. IF you want to have VS20XX displayed in English language (_and you probably should_) then you need to:
+
+1. First Exit the application,
+1. Launch « **_Visual Studio Installer_** » application,
+1. You may see multiple versions installed. Choose the one you want to switch to English and click on the « **_Modify_** » button available on the options on the right of this version,
+1. From the _Modify_ window, go to the 3rd tab « _**Language Packs**_ »,
+1. Check the (English) missing language that you want then click the « **_Modify_** » button in the bottom-right of the window.
+1. Launch the application,
+1. Go to Tools > Options. Then go to Environment > International Settings,
+1. Look for the « _**Language**_ » dropdown. Your installed language pack should appear as an option in that dropdown list.
+1. Choose your prefered language then click _**OK**_.
+
 
 ### Adding **Bash** to the list of available shells within new Terminal:
 1. Tools ➥ Options
