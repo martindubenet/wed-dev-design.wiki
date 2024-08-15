@@ -1,6 +1,6 @@
 # VS20XX
 
-* [Community edition ($ Free)](https://visualstudio.microsoft.com/vs/community/)
+* Download [Community edition ($ Free)](https://visualstudio.microsoft.com/vs/community/)
 
 ## VS 2019
 
