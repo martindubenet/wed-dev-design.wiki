@@ -11,6 +11,8 @@
 || `margin-bottom` | Buttom gutter | Justification de paragraphe
 || `text-align: left/right`<br>`flex-direction: flex-start/flex-end`<br>`justify-content: flex-start/flex-end` | Left or Right justified. | Justifié à gauche ou à droite.
 
+[![Thumbnail](https://img.youtube.com/vi/XD1y4Lf8DwE/0.jpg)](https://www.youtube.com/watch?v=XD1y4Lf8DwE)
+
 ### What is **em** !?
 The value of `em` is relative to the width of the uppercase **M** character.
 
