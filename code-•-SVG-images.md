@@ -22,11 +22,38 @@ Use the [_**SVGOMG**_ webapp](https://jakearchibald.github.io/svgomg/) to clean 
    * **Transparency :** `fill="none"`.
 1. `with`and `height` : Delete them from the file so you can set those 2 values via CSS rules. This helps with responsive design.
 
+
+
+## Use SVG
+
+### As background-image via CSS
+**PROs:** Good for static image. This technique makes source code very clean and easy to read for collegue developers.
+**CONs:** You can not interact with the layers of your SVG image as you can with inline SVG code that is in the DOM of your document.
+
+HTML
+```html
+<img class="svg mapped-image" alt="Alternative image description text" />
+```
+SCSS
+```scss
+.svg {
+  width: 24px;
+  height: 24px;
+  background: transparent no-repeat center center;
+  background-size: 100% auto;
+
+  &.mapped-image {
+    background-image: url(/assets/img/my-image.svg);
+  }
+}
+```
+
 ### _USE SYMBOLs_ for inline SVG image within the DOM
 
 The best practice to integrate multiple SVG images into a site, especially if they are reused multiple times, is through the use of the `<symbol>` and `<use>` tags as described in this Mozilla documentation and that you can observe on the Google Business site (among others).
 
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Element/symbol
+* https://developer.mozilla.org/en-US/docs/Web/SVG/Element/use
 
 #### SCSS example
 
