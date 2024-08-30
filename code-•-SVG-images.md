@@ -15,6 +15,7 @@ Use the [_**SVGOMG**_ webapp](https://jakearchibald.github.io/svgomg/) to clean 
 
 1. `xmlns` : This SVG tag attribute is required for W3C validation but depending on the project you may not need them.
 1. `viewBox` : Only required if your image ratio is not square.
+1. `name` : Identify your image for web inspectors by declaring `name="FileNameExample"` at the higher level possible. In some case on the `<svg>` tag it self or, add it if you don't have one, on a Group tag (`<g>`) that wraps the inner elements that compose your image.
 1. `fill` : 
    * **Mono-chrome :** If you design is only **1 color** you don't need any `fill` declaration in your file. Set it via global CSS.
    * **Duo-tone :** If you image has **2 colors and more**, replace `fill="#666"` attributes by `class="example"` and apply the inline `fill` declaration as a local CSS property within a `<style>.example{fill:#666;}</style>` declaration at the top, just after you opening `<svg>` tag.
