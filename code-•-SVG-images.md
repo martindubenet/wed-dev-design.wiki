@@ -27,8 +27,13 @@ Use the [_**SVGOMG**_ webapp](https://jakearchibald.github.io/svgomg/) to clean 
 ## Use SVG
 
 ### As background-image via CSS
-* **PROs:** Good for static image. This technique makes source code very clean and easy to read for collegue developers.
-* **CONs:** You can not interact with the layers of your SVG image as you can with inline SVG code that is in the DOM of your document.
+* **PROs:** 
+   * This technique makes source code very clean and easy to read for collegue developers.
+   * Supports the mouse events (`:hover`)
+   * Good for static image.
+* **CONs:** 
+   * Good for static image ONLY!
+   * You can not interact with the layers of your SVG image as you can with inline SVG code that is in the DOM of your document.
 
 ##### DOM
 ```html
