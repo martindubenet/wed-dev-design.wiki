@@ -13,9 +13,9 @@ Use the [_**SVGOMG**_ webapp](https://jakearchibald.github.io/svgomg/) to clean 
 
 #### Common metas that you may not need
 
+1. `xmlns` : This SVG tag attribute is required for W3C validation but depending on the project you may not need them.
 1. `viewBox` : Only required if your image ratio is not square.
 1. `with`and `height` : Delete them from the file so you can set those 2 values via CSS rules. This helps with responsive design.
-1. `xmlns` : This SVG tag attribute is required for W3C validation but depending on the project you may not need them.
 
 ### _USE SYMBOLs_ for inline SVG image within the DOM
 
