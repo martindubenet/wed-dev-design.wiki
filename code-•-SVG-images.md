@@ -11,6 +11,12 @@ Only SVG that are **coded inline within the DOM** of a document can be then styl
 
 Use the [_**SVGOMG**_ webapp](https://jakearchibald.github.io/svgomg/) to clean your SVF file of any propriatary code and garbage that comes from vectorial drawing application. Even if [Inkscape](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-InkScape-for-SVG-and-vectorial-image-editing) is more respectful in this regard, better then [Illustrator](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Adobe-Illustrator) who generates massive metas pollution, nothing does a better job then dropping your SVG file within SVGOMG.
 
+#### Common metas that you may not need
+
+1. `viewBox` : Only required if your image ratio is not square.
+1. `with`and `height` : Try deleting them. In some case you may need them.
+1. `xmlns` : This SVG tag attribute is required for W3C validation but depending on the project you may not need them.
+
 ### _USE SYMBOLs_ for inline SVG image within the DOM
 
 The best practice to integrate multiple SVG images into a site, especially if they are reused multiple times, is through the use of the `<symbol>` and `<use>` tags as described in this Mozilla documentation and that you can observe on the Google Business site (among others).
@@ -74,7 +80,7 @@ svg#icon-example {
 &nbsp;
 ## Specifications
 
-List of [all elements supported](https://developer.mozilla.org/en-US/docs/Web/SVG/Element) in an SVG file.
+List of [all elements and metas supported](https://developer.mozilla.org/en-US/docs/Web/SVG/Element) in an SVG file.
 
 
 
