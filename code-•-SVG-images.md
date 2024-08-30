@@ -78,5 +78,5 @@ List of [all elements supported](https://developer.mozilla.org/en-US/docs/Web/SV
 
 &nbsp;
 
-&nbap;
+&nbsp;
 
