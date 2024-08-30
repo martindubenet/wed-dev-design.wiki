@@ -27,14 +27,14 @@ Use the [_**SVGOMG**_ webapp](https://jakearchibald.github.io/svgomg/) to clean 
 ## Use SVG
 
 ### As background-image via CSS
-**PROs:** Good for static image. This technique makes source code very clean and easy to read for collegue developers.
-**CONs:** You can not interact with the layers of your SVG image as you can with inline SVG code that is in the DOM of your document.
+* **PROs:** Good for static image. This technique makes source code very clean and easy to read for collegue developers.
+* **CONs:** You can not interact with the layers of your SVG image as you can with inline SVG code that is in the DOM of your document.
 
-HTML
+##### DOM
 ```html
 <img class="svg mapped-image" alt="Alternative image description text" />
 ```
-SCSS
+##### SCSS
 ```scss
 .svg {
   width: 24px;
@@ -55,9 +55,8 @@ The best practice to integrate multiple SVG images into a site, especially if th
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Element/symbol
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Element/use
 
-#### SCSS example
-
-```
+##### SCSS
+```scss
 .shape {
 	position: relative;
 	width: 600px;
@@ -86,9 +85,8 @@ svg#icon-example {
 }
 ```
 
-#### DOM example
-
-```
+##### DOM
+```html
 <figure class="shape">
     <svg class="img-container" role="img" aria-label="@Resources.Image.TriangleDescription">
         <use xlink:href="#icon-example"></use>
