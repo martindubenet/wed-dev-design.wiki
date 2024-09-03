@@ -146,6 +146,19 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
 }
 ```
 
+#### [ESLint by Microsoft](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+
+This setting (implemented in [v2.0.4](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint#version-2.0.4)) below turns on « _**Auto Fix on Save**_ » for ESLint only.
+```bash
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "explicit"
+    }
+```
+There is also these 2 « Time Budget » boolean settings available since version [2.4.0](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint#version-2.4.0-same-as-2.3.5-pre-release):
+1. `eslint.timeBudget.onValidation` : _The time budget in milliseconds to spend on validation before showing an error_,
+1. `eslint.timeBudget.onFixes` : _The time budget in milliseconds to spend on computing fixes before showing a warning_.
+
+
 
 #### [Live Sass Compiler](https://github.com/ritwickdey/vscode-live-sass-compiler/blob/master/docs/settings.md)
 
