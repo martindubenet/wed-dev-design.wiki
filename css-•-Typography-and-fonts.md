@@ -3,7 +3,7 @@
 ```css
 body {
   font:  font-style  font-variant  font-weight  font-size/line-height  font-family;
-  font:  italic      small-caps    normal       13px/150%              Arial, Helvetica, sans-serif;
+  font:  italic      small-caps    normal       13px/150%              Arial, sans-serif;
 }
 ```
 
