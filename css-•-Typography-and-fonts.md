@@ -1,4 +1,13 @@
-# Typography lexicon
+## CSS Font shorthand
+
+```css
+body {
+  font:  font-style  font-variant  font-weight  font-size/line-height  font-family;
+  font:  italic      small-caps    normal       13px/150%              Arial, Helvetica, sans-serif;
+}
+```
+
+## Typography lexicon
 
 ![Typography vertical spacing](https://i.imgur.com/fKtQerF.png)
 
@@ -24,7 +33,7 @@ While the `em` size value is based on the latest defined `font-size` value inher
 
 &nbsp;
 
-# My font-families for web
+## My font-families for web
 
 > * `*` _Universal native OS fonts, supported in ALL 3 major Operating Systems._
 > * _Ratings on a score from_ `0 > 5` _stars._ ☆☆☆☆☆
