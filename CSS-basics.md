@@ -166,7 +166,7 @@ text-transform: none;
 | `align-items: stretch;` | Force to fill the available height on the **cross (Y)** axis.
 | `align-self: flex-end;` | Sets a specific item to an distinct position at the bottom where the others are somewhere else.
 
-> Scroll down to [utility classes](#utility-classes) for reference.
+> Scroll down to [_Utility classes_ ⭳](#utility-classes) for reference.
 
 
 &nbsp;
@@ -177,7 +177,7 @@ A [grid is⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/
 
 CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/complete-guide-grid/) is an other must read for this subject. Also they have an [introduction to `fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) that is pretty useful for creating grids via _grid_ property.
 
-> Scroll down to [_Data list grid_](#data-list-grid) model for reference.
+> Scroll down to [_Data list grid_ ⭳](#data-list-grid) model for reference.
 
 
 &nbsp;
