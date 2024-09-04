@@ -177,31 +177,8 @@ A [grid is⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/
 
 CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/complete-guide-grid/) is an other must read for this subject. Also they have an [introduction to `fr` (_fractions_) unit](https://css-tricks.com/introduction-fr-css-unit/) that is pretty useful for creating grids via _grid_ property.
 
-> ### Data definition grid
->
-> Display a definition list (`<dl>`) as a two columns data-grid
->
-> ```css
-> .definition-grid {
->     display: grid;
->     grid-row-gap: 1rem;
->     grid-column-gap: 1rem;
->     grid-template-columns: [title] 50% [definition] 50%;
->     /* Responsive for above phone size (optional) */
->     @media (min-width: 480px) {
->         grid-template-columns: [title] 30rem [definition] auto;
->     }
-> }
-> /* reset margins of dt and dd */
-> dl.definition-grid dt+dd, dl.definition-grid dd+dt { margin-top:0; }
-> dl.definition-grid dd { margin-bottom:0; margin-left:0; }
-> ```
-> ```html
-> <dl class="definition-grid">
->     <dt>Label</dt>
->     <dd>Value</dd>
-> </dl>
-> ```
+> See [Data list grid](#data-list-grid) for reference.
+
 
 &nbsp;
 
@@ -353,25 +330,50 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 }
 ```
 
-### Data grid
+### Data list as data grids
 
-Display an inline data-grid
-```css
-dl.data-inline-grid {
-  width: 100%;
-}
-.data-inline-grid > dt,
-.data-inline-grid > dd {
-    display: inline-block;
-    width: calc(50% - 0.25rem);
-    margin: 0;
-    padding: 0;
-}
-.data-inline-grid > dd {
-    margin-left: 0.5rem;
-    text-align: right;
-}
-```
+Display Definition List (`<dl>`) as a simple two columns data-grid with _**key**_ as _Data Title_ (`<dt>`) on the Left and value as _Data Definition_ (`<dd>`) on the Right.
+
+#### Data list grid
+> ```css
+> .data-list-grid {
+>     display: grid;
+>     grid-row-gap: 1rem;
+>     grid-column-gap: 1rem;
+>     grid-template-columns: [key] 50% [value] 50%;
+>     /* Responsive for above phone size (optional) */
+>     @media (min-width: 480px) {
+>         grid-template-columns: [key] 30rem [value] auto;
+>     }
+> }
+> /* reset margins of dt and dd */
+> dl.data-list-grid dt+dd, dl.data-list-grid dd+dt { margin-top:0; }
+> dl.data-list-grid dd { margin-bottom:0; margin-left:0; }
+> ```
+> ```html
+> <dl class="data-list-grid">
+>     <dt>Label</dt>
+>     <dd>Value</dd>
+> </dl>
+> ```
+
+#### Inline data list
+> ```css
+> dl.data-inline-list {
+>   width: 100%;
+> }
+> .data-inline-list > dt,
+> .data-inline-list > dd {
+>     display: inline-block;
+>     width: calc(50% - 0.25rem);
+>     margin: 0;
+>     padding: 0;
+> }
+> .data-inline-list > dd {
+>     margin-left: 0.5rem;
+>     text-align: right;
+> }
+> ```
 
 ### Parallax full page unscrollable background
 
