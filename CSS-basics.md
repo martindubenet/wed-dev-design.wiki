@@ -266,7 +266,7 @@ This attribute allow us to set a **keyboard shortcut** combination associated wi
 }
 ```
 
-### 💈 Barberpole style gradient background
+### Barberpole style gradient background 💈
 
 This is duplicated from «[_A Striped Barberpole Animation_](https://css-tricks.com/books/fundamental-css-tactics/striped-barberpole-animation/)» post on CSS-tricks.com
 
