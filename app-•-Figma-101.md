@@ -51,8 +51,18 @@ Figma
 
 1. **From DOM to Component to Props**
    > ![From DOM to Component to Props](https://i.ibb.co/WVdBFVn/Navigate-Figma-file-4-1-App-UI-2024-Clicked-Component-and-Props.png)
+   > 1. Figma **file**,
+   > 1. **Page** nomenclature according to a Sitemap convention,
+   > 1. **Frame** name is also matching a Sitemap convention,
+   > 1. Component location **in the DOM**,
+   > 1. Component details from the _**Design**_ view,
+   > 1. List of available `Props` for this component from which you can edit the displayed text.
 1. **From the Typography text string to Property value**
    > ![From the Typography text string to Property value](https://i.ibb.co/bdT87mG/Navigate-Figma-file-4-1-App-UI-2024-Clicked-Typography.png)
+   > 1. Click on the text string from the Artwork,
+   > 1. From the _**Design**_ view, _Mouse Hover_ the bottom field of the _**Typography**_ block,
+   > 1. Click on the tiny target icon button to « _Go to property_ » to edit this text string.
+   > 1. Scroll up to Component’s details at the top of the _**Design**_ view. From there you can edit the text strings set as Component's `Props`.
 
 
 &nbsp;
