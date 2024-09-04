@@ -347,7 +347,7 @@ Display Definition List (`<dl>`) as a simple two columns data-grid with _**key**
 >     }
 > }
 > /* Reset base margins on dt and dd */
-> dl.data-list-grid
+> dl.data-list-grid {
 >   dt+dd,
 >   dd+dt { 
 >     margin-top:0;
@@ -356,6 +356,7 @@ Display Definition List (`<dl>`) as a simple two columns data-grid with _**key**
 >     margin-bottom:0;
 >     margin-left:0;
 >   }
+> }
 > ```
 > ```html
 > <dl class="data-list-grid">
