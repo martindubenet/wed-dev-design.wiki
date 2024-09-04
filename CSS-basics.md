@@ -332,7 +332,7 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 
 ### Data list as data grids
 
-Display Definition List (`<dl>`) as a simple two columns data-grid with _**key**_ as _Data Title_ (`<dt>`) on the Left and value as _Data Definition_ (`<dd>`) on the Right.
+Display an HTML [_Description List_](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl) (`<dl>`) as a simple two columns data-grid with _Description Term_ (`<dt>`) on the Left and _Description Details_ (`<dd>`) on the Right.
 
 #### Data list grid
 > ```css
@@ -340,13 +340,13 @@ Display Definition List (`<dl>`) as a simple two columns data-grid with _**key**
 >     display: grid;
 >     grid-row-gap: 1rem;
 >     grid-column-gap: 1rem;
->     grid-template-columns: [key] 50% [value] 50%;
+>     grid-template-columns: [term] 50% [description] 50%;
 >     /* Responsive for above phone size (optional) */
 >     @media (min-width: 480px) {
->         grid-template-columns: [key] 30rem [value] auto;
+>         grid-template-columns: [term] 30rem [description] auto;
 >     }
 > }
-> /* Reset base margins on dt and dd */
+> /* Reset base margins on DT and DD */
 > dl.data-list-grid {
 >   dt+dd,
 >   dd+dt { 
