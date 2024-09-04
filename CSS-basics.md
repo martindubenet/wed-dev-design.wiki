@@ -352,8 +352,10 @@ Display Definition List (`<dl>`) as a simple two columns data-grid with _**key**
 > ```
 > ```html
 > <dl class="data-list-grid">
->     <dt>Label</dt>
->     <dd>Value</dd>
+>     <dt>Label 1</dt>
+>     <dd>Value 1</dd>
+>     <dt>Label 2</dt>
+>     <dd>Value 2</dd>
 > </dl>
 > ```
 
@@ -373,6 +375,16 @@ Display Definition List (`<dl>`) as a simple two columns data-grid with _**key**
 >     margin-left: 0.5rem;
 >     text-align: right;
 > }
+> ```
+> ```html
+> <dl class="data-inline-list">
+>     <dt>Label 1</dt>
+>     <dd>Value 1</dd>
+> </dl>
+> <dl class="data-inline-list">
+>     <dt>Label 2</dt>
+>     <dd>Value 2</dd>
+> </dl>
 > ```
 
 ### Parallax full page unscrollable background
