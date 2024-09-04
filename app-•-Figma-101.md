@@ -131,38 +131,17 @@ Figma
 
 ## Support and Help documentation
 
-1. ### [**CREATE DESIGNS**](https://help.figma.com/hc/en-us/sections/4403912808599-Create-designs)
-   1. [Sketch on the canvas with the pencil tool](https://help.figma.com/hc/en-us/articles/4402723791511-Sketch-on-the-canvas-with-the-pencil-tool)
-   1. [The difference between frames and groups](https://help.figma.com/hc/en-us/articles/360039832054-The-difference-between-frames-and-groups)
-   1. [Masks](https://help.figma.com/hc/en-us/articles/360040450253-Masks)
-   1. [Copy and paste properties between layers](https://help.figma.com/hc/en-us/articles/4412765442967-Copy-and-paste-properties-between-layers)
-   1. [Convert text to vector paths](https://help.figma.com/hc/en-us/articles/360047239073-Convert-text-to-vector-paths)
-   1. #### TYPOGRAPHY
-      1. [Use OpenType features](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features)
-      1. [Use variable fonts](https://help.figma.com/hc/en-us/articles/5579502031511-Use-variable-fonts)
-      1. [Add text in Chinese, Japanese, and Korean](https://help.figma.com/hc/en-us/articles/360040449673-Add-text-in-Chinese-Japanese-and-Korean)
-      1. [Add icons to text layers with icon fonts](https://help.figma.com/hc/en-us/articles/360040449513-Add-icons-to-text-layers-with-icon-fonts)
-      1. [Create and apply text styles](https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles)
-1. ### [**CREATE PROTOTYPES**](https://help.figma.com/hc/en-us/sections/360006534454-Create-prototypes)
-   1. #### GUIDES
-      1. [Prototype triggers](https://help.figma.com/hc/en-us/articles/360040035834-Prototype-triggers)
-      1. [Prototype animations](https://help.figma.com/hc/en-us/articles/360040522373-Prototype-animations)
-      1. [Prototype actions](https://help.figma.com/hc/en-us/articles/360040035874-Prototype-actions)
-      1. [Prototype easing and spring animations](https://help.figma.com/hc/en-us/articles/360051748654-Prototype-easing-and-spring-animations)
-   1. #### CREATE
-      1. [Add prototype connections to components](https://help.figma.com/hc/en-us/articles/4404380377367-Add-prototype-connections-to-components)
-      1. [Create overlays in your prototypes](https://help.figma.com/hc/en-us/articles/360039818254-Create-overlays-in-your-prototypes)
-      1. [Prototype scrollable overflowing contents within a container](https://help.figma.com/hc/en-us/articles/360039818734-Prototype-scroll-and-overflow-behavior)
-      1. [Create interactions](https://help.figma.com/hc/en-us/articles/360040315773-Create-interactions)
-      1. [Create and manage prototype flows](https://help.figma.com/hc/en-us/articles/360039823894-Create-and-manage-prototype-flows)
-      1. [Preserve scroll position in prototypes](https://help.figma.com/hc/en-us/articles/360051747774-Preserve-scroll-position-in-prototypes)
-1. ### SWAPING STUFF AROUND
-   1. [Swap components and instances](https://help.figma.com/hc/en-us/articles/360039150413-Swap-components-and-instances)
-   1. [Swap libraries](https://help.figma.com/hc/en-us/articles/4404856784663)
+* [**CREATE DESIGNS**](https://help.figma.com/hc/en-us/sections/4403912808599-Create-designs)
 
 ### Toggle between Light and Dark palettes within Figma's layers
 
 [![Figma tutorial on Youtube](https://i.ibb.co/PMk86G8/Toggle-between-LIGHT-vs-DARK-palettes-within-Figma-layers.png)](https://www.youtube.com/watch?v=Rz698lynx_g)
+
+### Create component's variants
+
+> _**IMPORTANT**_: You can NOT use any characters when naming a variant!
+
+#### Multiple
 
 ### Combine multiple shapes as one object ([youtube](https://www.youtube.com/watch?v=hbZhq-SMjco))
 1. Select the shapes,
@@ -179,6 +158,8 @@ Figma
 1. Select an object,
 1. From the top-left menu, under the arrow icon, select **Scale** (<kbd>K</kbd>)
 1. Find the _Scape_ options in the right aside bar.
+
+
 
 &nbsp;
 
