@@ -47,6 +47,16 @@ Figma
 
 &nbsp;
 
+## How to navigate within a Figma file
+
+1. **From DOM to Component to Props**
+   > ![From DOM to Component to Props](https://i.ibb.co/WVdBFVn/Navigate-Figma-file-4-1-App-UI-2024-Clicked-Component-and-Props.png)
+1. **From the Typography text string to Property value**
+   > ![From the Typography text string to Property value](https://i.ibb.co/bdT87mG/Navigate-Figma-file-4-1-App-UI-2024-Clicked-Typography.png)
+
+
+&nbsp;
+
 ## [Shortcuts](https://help.figma.com/hc/en-us/articles/360040328653-Keyboard-shortcuts-in-Figma)
 
 > _Keys reference are all (**en-US**)_
