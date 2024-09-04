@@ -1,4 +1,4 @@
-## CSS Font shorthand
+## CSS shorthand
 
 ```css
 body {
