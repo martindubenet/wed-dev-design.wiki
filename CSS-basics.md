@@ -401,7 +401,7 @@ This is a pure CSS recipe to get a **parallax effect**, where you scroll down yo
 }
 ```
 
-### Quotation marks for latin characters ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
+### Quotation marks for latin characters
 
 > _The language pseudo selector_ [`:lang`](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang) _is very useful for styling multi-lingual websites. It takkle the two first characters set in the parent HTML attribute (or meta) `lang` anywhere in the DOM structure. If any it reads all up to the (HTML5 required)_ `<html lang="fr-CA">` _declaration. The best of all, we don't need to replicate the DOM structure within our CSS alowing for a much cleaner stylesheet code._
 
@@ -409,21 +409,21 @@ French and Spanish commonly use a different set opening/closing character for qu
 
 ```scss
 q {
-	&:before {
-		content: '\201c';
-	}
-	&:after {
-		content: '\201d';
-	}
-	&:lang(es),
-	&:lang(fr) {
-		&:before {
-			content: '\00ab\0020';
-		}
-		&:after {
-			content: '\0020\00bb';
-		}
-	}
+  &:before {
+    content: '\201c';
+  }
+  &:after {
+    content: '\201d';
+  }
+  &:lang(es),
+  &:lang(fr) {
+    &:before {
+      content: '\00ab\0020';
+    }
+    &:after {
+      content: '\0020\00bb';
+    }
+  }
 }
 ```
 
@@ -458,7 +458,7 @@ Bootstrap with their [_Ratio_ helper](https://getbootstrap.com/docs/5.0/helpers/
 ```
 
 
-### Triangle shapes ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
+### Triangle shapes
 
 * https://css-tricks.com/the-shapes-of-css/
 
@@ -468,58 +468,55 @@ $cssTriangleDimension: 100px;
 
 // style
 .css-triangle {
-    width: 0;
-    height: 0;
-    border: 0 solid transparent;
+  width: 0;
+  height: 0;
+  border: 0 solid transparent;
 
-    // Up
-    &.pointing-up {
-            border-left-width: ($cssTriangleDimension /2);
-            border-right-width: ($cssTriangleDimension /2);
-            border-bottom-width: $cssTriangleDimension;
-            // Set background-color
-            border-bottom-color: red;
-    }
-    // Down
-    &.pointing-down {
-            border-left-width: ($cssTriangleDimension /2);
-            border-right-width: ($cssTriangleDimension /2);
-            border-top-width: $cssTriangleDimension;
-            // Set background-color
-            border-top-color: green;
-    }
-    // Right
-    &.pointing-right {
-            border-top-width: ($cssTriangleDimension /2);
-            border-bottom-width: ($cssTriangleDimension /2);
-            border-left-width: $cssTriangleDimension;
-            // Set background-color
-            border-left-color: orange;
-    }
-    // Left
-    &.pointing-left {
-            border-top-width: ($cssTriangleDimension /2);
-            border-bottom-width: ($cssTriangleDimension /2);
-            border-right-width: $cssTriangleDimension;
-            // Set background-color
-            border-right-color: blue;
-    }
+  // Up
+  &.pointing-up {
+    border-left-width: ($cssTriangleDimension /2);
+    border-right-width: ($cssTriangleDimension /2);
+    border-bottom-width: $cssTriangleDimension;
+    // Set background-color
+    border-bottom-color: red;
+  }
+  // Down
+  &.pointing-down {
+    border-left-width: ($cssTriangleDimension /2);
+    border-right-width: ($cssTriangleDimension /2);
+    border-top-width: $cssTriangleDimension;
+    // Set background-color
+    border-top-color: green;
+  }
+  // Right
+  &.pointing-right {
+    border-top-width: ($cssTriangleDimension /2);
+    border-bottom-width: ($cssTriangleDimension /2);
+    border-left-width: $cssTriangleDimension;
+    // Set background-color
+    border-left-color: orange;
+  }
+  // Left
+  &.pointing-left {
+    border-top-width: ($cssTriangleDimension /2);
+    border-bottom-width: ($cssTriangleDimension /2);
+    border-right-width: $cssTriangleDimension;
+    // Set background-color
+    border-right-color: blue;
+  }
 }
 ```
 
 
-### Remove glowing on clicked controls in Chrome and Webkit ([_sass_](/martindubenet/wed-dev-design/wiki/css-•-SASS.scss-preprocessor))
-
+### Remove glowing on clicked controls in Chrome and Webkit
+Simple CSS here «`a:focus, button:focus { outline: none; }`» or SCSS below:
 ```scss
 a,
 button {
-    &:focus {
-        outline: none;
-    }
+  &:focus {
+    outline: none;
+  }
 }
-```
-```css
-a:focus, button:focus { outline: none; }
 ```
 
 ### Writing modes for text orientation
