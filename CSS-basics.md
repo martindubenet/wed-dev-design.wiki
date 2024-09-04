@@ -346,9 +346,16 @@ Display Definition List (`<dl>`) as a simple two columns data-grid with _**key**
 >         grid-template-columns: [key] 30rem [value] auto;
 >     }
 > }
-> /* reset margins of dt and dd */
-> dl.data-list-grid dt+dd, dl.data-list-grid dd+dt { margin-top:0; }
-> dl.data-list-grid dd { margin-bottom:0; margin-left:0; }
+> /* Reset base margins on dt and dd */
+> dl.data-list-grid
+>   dt+dd,
+>   dd+dt { 
+>     margin-top:0;
+>   }
+>   dd {
+>     margin-bottom:0;
+>     margin-left:0;
+>   }
 > ```
 > ```html
 > <dl class="data-list-grid">
