@@ -215,3 +215,16 @@ Figma
    1. [Plugin environment setup](https://www.youtube.com/watch?v=p-z566ILvxc&list=PLXDU_eVOJTx5YBAszyuOTyxlgIxkQVyii&index=4&pp=iAQB)
    1. [Building your plugin](https://www.youtube.com/watch?v=ExwP3Kmh-vI&list=PLXDU_eVOJTx5YBAszyuOTyxlgIxkQVyii&index=5&pp=iAQB)
    1. [Publishing (your plugin) to the community](https://www.youtube.com/watch?v=ZpJ_z1WNRgA&list=PLXDU_eVOJTx5YBAszyuOTyxlgIxkQVyii&index=6&pp=iAQB)
+
+
+&nbsp;
+
+# Design Components
+
+## Variants
+
+### Naming convention
+* `Level=1st Level List`
+* `Variant=Filled, Size=Medium, State=Enabled, Has Value=True`
+
+## Properties
