@@ -2,7 +2,11 @@
 
 # React TypeScript coding
 
-to do
+## Dev tricks
+
+* When you get errors in VS Code Editor view:
+   1. position your cursor hover that (red underlined) error and click <kbd>⌃Ctrl</kbd>+<kbd>.</kbd>,
+   2. The pop-up will appear with a list of proposed actions to click to fix this error.
 
 
 
