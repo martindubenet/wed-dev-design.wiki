@@ -8,9 +8,6 @@
 
 ## Shortcuts
 
-> ### [Detecting keybinding conflicts](https://code.visualstudio.com/docs/getstarted/keybindings#_detecting-keybinding-conflicts)
-> The _Keyboard Shortcuts_ editor has a context menu command _**Show Same Keybindings**_, which will filter the keybindings based on a keyboard shortcut to display conflicts.
-
 [Keyboard Shortcuts Reference](https://code.visualstudio.com/docs/customization/keybindings#_keyboard-shortcuts-reference)
 
 1. Windows OS : <https://go.microsoft.com/fwlink/?linkid=832145>
@@ -38,6 +35,10 @@
 | View (_toggle panels_) |  macOS keys (en-CA) | Windows keys (en-CA) | (fr-CA Win) Logitech K800
 | --- | --- | --- | ---
 | Terminal | <kbd>Ctrl</kbd>+<kbd>`</kbd> || ∅
+
+### [**Detecting keybinding conflicts**](https://code.visualstudio.com/docs/getstarted/keybindings#_detecting-keybinding-conflicts)
+
+The _Keyboard Shortcuts_ editor has a context menu command _**Show Same Keybindings**_, which will filter the keybindings based on a keyboard shortcut to display conflicts.
 
 ### Emmet abbreviations
 
