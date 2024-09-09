@@ -18,16 +18,18 @@ These services are sometimes free, keeping the ROI features under a paid wall.
 
 ## Service provider
 
-> ### [Google Tag Manager](https://tagmanager.google.com/)
-> _GTM_ is an API that allows you to inject any Scripts within you web solution. It provides a slot in your code base for marketings ressources to inject their metas independently from your development cycle. This is not the same as _Google Analytics_, _GTM_ does not provides insights by itself. It is a vehicule for GA to get to your code base.
+### [Google Tag Manager](https://tagmanager.google.com/)
+_GTM_ is an API that allows you to inject Scripts within you web solution. It provides **a unique slot, an open tunnel** in your webapp’s `<header>` HTML tag for marketings ressources to inject their metas independently from your development cycle. But it can also be used to inject other API maximizing the loading speed by reducing the quantity of HTTP request to a single.
+
+> _**GTM**_ is not the same as _Google Analytics_, _GTM_ does not provides insights by itself. It is only a tunnel for _GA_ to get to your code base.
 
 ### Analytics
 
-| Product | Used by | My review | Pros | Cons
-| :--- | :--- | :---: | :--- |  :---
-| [**Google Analytics**](https://marketingplatform.google.com/about/analytics/) | Perso | ★★☆ | Powerfull. Google is always generous when you give it your datas. | If your webapp is depends on **sensitive datas** from your customers.
-| [**Pendi.io**](http://pendi.io/) | Workximity (2023) | ★★★ | Free version is generous in features | Free version is limited in user accounts.
-| [**Heap.io**](https://www.heap.io/) | Power Factors (2023) | ? |
+| Product | My review | Pros | Cons
+| :--- | :---: | :--- |  :---
+| [**Google Analytics**](https://marketingplatform.google.com/about/analytics/) | ★★☆ | Powerfull. Google is always generous when you give it your datas. | If your webapp is depends on **sensitive datas** from your customers.
+| [**Pendi.io**](http://pendi.io/) | ★★★ | Free version is generous in features | Free version is limited in user accounts.
+| [**Heap.io**](https://www.heap.io/) (2023) | ? |
 
 
 &nbsp;
