@@ -28,3 +28,9 @@ These services are sometimes free, keeping the ROI features under a paid wall.
 | [**Google Analytics**](https://marketingplatform.google.com/about/analytics/) | Perso | ★★☆ | Powerfull. Google is always generous when you give it your datas. | If your webapp is depends on **sensitive datas** from your customers.
 | [**Pendi.io**](http://pendi.io/) | Workximity (2023) | ★★★ | Free version is generous in features | Free version is limited in user accounts.
 | [**Heap.io**](https://www.heap.io/) | Power Factors (2023) | ? |
+
+
+&nbsp;
+
+&nbsp;
+
