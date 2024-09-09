@@ -20,8 +20,13 @@ These services are sometimes free, keeping the ROI features under a paid wall.
 
 ## Service provider
 
+> ### [Google Tag Manager](https://tagmanager.google.com/)
+> _GTM_ is an API that allows you to inject any Scripts within you web solution. It provides a slot in your code base for marketings ressources to inject their metas independently from your development cycle. This is not the same as _Google Analytics_, _GTM_ does not provides insights by itself. It is a vehicule for GA to get to your code base.
+
+### Analytics
+
 | Product | Used by | My review | Cons | Pros
 | :--- | :--- | :---: | :--- |  :---
-| [Google Analytics](https://marketingplatform.google.com/about/analytics/) | Perso | ★★☆ | If your webapp is depends on **sensitive datas** from your customers. | Powerfull. Google is always generous when you give it your datas.
-| [Pendi.io](http://pendi.io/) | Workximity (2023) | ★★★ |
-| [Heap.io](https://www.heap.io/) | Power Factors (2023) | ? |
+| [**Google Analytics**](https://marketingplatform.google.com/about/analytics/) | Perso | ★★☆ | If your webapp is depends on **sensitive datas** from your customers. | Powerfull. Google is always generous when you give it your datas.
+| [**Pendi.io**](http://pendi.io/) | Workximity (2023) | ★★★ |
+| [**Heap.io**](https://www.heap.io/) | Power Factors (2023) | ? |
