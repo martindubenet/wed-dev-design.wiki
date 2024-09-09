@@ -16,14 +16,14 @@
 
 > _Keys reference are all (**en-US**)_
 
-| Comments |  macOS keys (en-CA) | Windows keys (en-CA) | (fr-CA Win) Logitech K800
+| Comments |  macOS keys (en-CA) | Windows keys (en-CA) | fr-CA Logitech K800
 | --- | --- | --- | ---
 | Add Line | [<kbd>⌘Command</kbd>+<kbd>K</kbd>] ➥ [<kbd>⌘Command</kbd>+<kbd>C</kbd>] | [<kbd>Ctrl</kbd>+<kbd>K</kbd>] ➥ [<kbd>Ctrl</kbd>+<kbd>C</kbd>]
 | Remove Line | [<kbd>⌘Command</kbd>+<kbd>K</kbd>] ➥ [<kbd>⌘Command</kbd>+<kbd>U</kbd>] | [<kbd>Ctrl</kbd>+<kbd>K</kbd>] ➥ [<kbd>Ctrl</kbd>+<kbd>U</kbd>]
 | Toggle Line | <kbd>⌘Command</kbd>+<kbd>&sol;</kbd> | <kbd>Ctrl</kbd>+<kbd>&sol;</kbd> | <kbd>Ctrl</kbd>+<kbd>É</kbd>
 | Toggle Block | <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>A</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>Alt</kbd>+<kbd>A</kbd> | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>É</kbd>
 
-| Actions |  macOS keys (en-CA) | Windows keys (en-CA) | (fr-CA Win) Logitech K800
+| Actions |  macOS keys (en-CA) | Windows keys (en-CA) | fr-CA Logitech K800
 | --- | --- | --- | ---
 | Open file | <kbd>⌘Command</kbd>+<kbd>P</kbd> ➥ … | <kbd>Ctrl</kbd>+<kbd>P</kbd> ➥ …
 | Jump to line number | <kbd>↑</kbd>+<kbd>G</kbd> | <kbd>Ctrl</kbd>+<kbd>G</kbd>
@@ -31,6 +31,13 @@
 | Insert cursor Above _-or-_ Below | <kbd>⌘Command</kbd>+<kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>]
 | Move line Up _-or-_ Down | <kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>]
 | Copy line Up _-or-_ Down | <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>ꜛSHIFT</kbd>+<kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>]
+| Error & Warning messages<br />eazy fixing via Intellisense | (1) <kbd>Mouse hover</kbd>, (2) <kbd>⌘Command</kbd>+<kbd>.</kbd> | (1) <kbd>Mouse hover</kbd>, (2) <kbd>⌃Ctrl</kbd>+<kbd>.</kbd>
+
+## Dev tricks
+
+* When you get errors in VS Code Editor view:
+   1. position your cursor hover that (red underlined) error and click <kbd>⌃Ctrl</kbd>+<kbd>.</kbd>,
+   2. The pop-up will appear with a list of proposed actions to click to fix this error.
 
 | View (_toggle panels_) |  macOS keys (en-CA) | Windows keys (en-CA) | (fr-CA Win) Logitech K800
 | --- | --- | --- | ---
