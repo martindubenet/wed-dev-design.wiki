@@ -1,9 +1,9 @@
 # Click tracking metrics and insights for better User Experience
 
-## Type of datas that helps to acheive better UX :
+## Type of datas that helps to achieve better UX :
 
 1. Visited sections,
-1. Navigation path ounce loged in,
+1. Navigation path ounce logged in,
 1. Used features (components),
 1. **⏳** Time gap between clicks can indicate confusion in the UI about what action to choose,
 1. &nbsp; **↶** « _Back to previous view_ » actions can indicate a miss understood _Call-To-Action_ (CTA).
@@ -14,9 +14,7 @@ These services are sometimes free, keeping the ROI features under a paid wall.
 
 1. Import API and integrate basic account metas the the `<head>` of your SaaS webapp,
 1. Wait a few weeks to gatter datas from your users,
-1. Analyse datas examples.
-
-### Advanced interesting features
+1. Analyze datas examples.
 
 ## Service provider
 
