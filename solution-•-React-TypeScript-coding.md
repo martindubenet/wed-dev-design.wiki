@@ -9,7 +9,7 @@ React Router is a popular library for managing client-side routing in React appl
 ### _Using React Router to make content visible only if the URL contains localhost_
 
 1. Google Gimini answer : https://g.co/gemini/share/ab9b8348a7d9
-1. Stackoverflow : [[How to setup react-router to work on localhost and deployment URL under path](https://stackoverflow.com/questions/46186542/how-to-setup-react-router-to-work-on-localhost-and-deployment-url-under-path)](https://stackoverflow.com/questions/46186542/how-to-setup-react-router-to-work-on-localhost-and-deployment-url-under-path) 
+1. Stackoverflow : [How to setup react-router to work on localhost and deployment URL under path](https://stackoverflow.com/questions/46186542/how-to-setup-react-router-to-work-on-localhost-and-deployment-url-under-path)
 
 
 ## Dev tricks
