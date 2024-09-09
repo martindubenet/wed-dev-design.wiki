@@ -637,15 +637,6 @@ Use Text Shadow as wrapping border around text
 
 A bunch of application plugins exist to compile Sass and SCSS files for small personnal tasks but if your are developing an important project with coleagues the standard is to set-up an **npm** (or **yarn**) `package.json` file from where you will set scripts to either update you CSS files as you save your Sass files or executing simply _compiling all_ before doing your `git commit`.
 
-#### Dart Sass directives for CLI
-These 4 directives are used in Node's Scripts example below
-| directive | description
-| :--- | :---
-| [`--embed-sources`](https://sass-lang.com/documentation/cli/dart-sass#embed-sources) | Tells Sass to generate the «`*.css.map`» file that allow **traceback to SCSS file's line numbers** when Web Inspecting compiled CSS in the Browser. It is a good practice to push these files on Dev/QA/Staging servers but maybe not in Production.
-| [`--quiet`](https://sass-lang.com/documentation/cli/dart-sass#quiet) | Tells Sass NOT to emit any warnings.
-| [`--style=compressed`](https://sass-lang.com/documentation/cli/dart-sass#style) | Tells Sass to **minify** when exported as static CSS file.
-| [`--watch`](https://sass-lang.com/documentation/cli/dart-sass#watch) | Tells Sass to **keep on re-compiling** CSS files everytime the OS detects that you **save a changed file**.
-
 ### Example for a WordPress theme
 
 #### Stylesheet repositories :
@@ -654,6 +645,17 @@ These 4 directives are used in Node's Scripts example below
 * `myTheme/package.json**`
 
 #### Scripts to compile from SCSS to CSS locally
+
+These 4 Sass directives are used in the following Node's Scripts example below.
+
+| directive | description
+| :--- | :---
+| [`--embed-sources`](https://sass-lang.com/documentation/cli/dart-sass#embed-sources) | Tells Sass to generate the «`*.css.map`» file that allow **traceback to SCSS file's line numbers** when Web Inspecting compiled CSS in the Browser. It is a good practice to push these files on Dev/QA/Staging servers but maybe not in Production.
+| [`--quiet`](https://sass-lang.com/documentation/cli/dart-sass#quiet) | Tells Sass NOT to emit any warnings.
+| [`--style=compressed`](https://sass-lang.com/documentation/cli/dart-sass#style) | Tells Sass to **minify** when exported as static CSS file.
+| [`--watch`](https://sass-lang.com/documentation/cli/dart-sass#watch) | Tells Sass to **keep on re-compiling** CSS files everytime the OS detects that you **save a changed file**.
+
+package.json
 ```json
 {
   "name": "myTheme",
