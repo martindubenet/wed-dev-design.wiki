@@ -637,19 +637,23 @@ Use Text Shadow as wrapping border around text
 
 A bunch of application plugins exist to compile Sass and SCSS files for small personnal tasks but if your are developing an important project with coleagues the standard is to set-up an **npm** (or **yarn**) `package.json` file from where you will set scripts to either update you CSS files as you save your Sass files or executing simply _compiling all_ before doing your `git commit`.
 
-### Dart Sass CLI command lines : 
-* [`--embed-sources`](https://sass-lang.com/documentation/cli/dart-sass#embed-sources) tells Sass to generate the «`*.css.map`» file that allow the browsers web inspecters to traceback the lines numbers.
-* [`--quiet`](https://sass-lang.com/documentation/cli/dart-sass#quiet) tells Sass not to emit any warnings.
-* [`--style=compressed`](https://sass-lang.com/documentation/cli/dart-sass#style) tells Sass to minify when exported as css file.
-* [`--watch`](https://sass-lang.com/documentation/cli/dart-sass#watch) tells Sass to keep on re-compiling CSS files everytime the OS detects that you **save a changed file**.
+#### Dart Sass directives for CLI
+These 4 directives are used in Node's Scripts example below
+| directive | description
+| :--- | :---
+| [`--embed-sources`](https://sass-lang.com/documentation/cli/dart-sass#embed-sources) | Tells Sass to generate the «`*.css.map`» file that allow **traceback to SCSS file's line numbers** when Web Inspecting compiled CSS in the Browser. It is a good practice to push these files on Dev/QA/Staging servers but maybe not in Production.
+| [`--quiet`](https://sass-lang.com/documentation/cli/dart-sass#quiet) | Tells Sass NOT to emit any warnings.
+| [`--style=compressed`](https://sass-lang.com/documentation/cli/dart-sass#style) | Tells Sass to **minify** when exported as static CSS file.
+| [`--watch`](https://sass-lang.com/documentation/cli/dart-sass#watch) | Tells Sass to **keep on re-compiling** CSS files everytime the OS detects that you **save a changed file**.
 
 ### Example for a WordPress theme
 
-#### Proposed stylesheet repositories :
-* `myTheme/**dist/css**/myTheme.css`
-* `myTheme/**src/sass**/myTheme.scss`
-* `myTheme/**package.json**`
+#### Stylesheet repositories :
+* `myTheme/dist/css/myTheme.css`
+* `myTheme/src/sass/myTheme.scss`
+* `myTheme/package.json**`
 
+#### Scripts to compile from SCSS to CSS locally
 ```json
 {
   "name": "myTheme",
