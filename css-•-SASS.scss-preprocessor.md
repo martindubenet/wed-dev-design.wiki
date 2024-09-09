@@ -637,12 +637,13 @@ Use Text Shadow as wrapping border around text
 
 A bunch of application plugins exist to compile Sass and SCSS files for small personnal tasks but if your are developing an important project with coleagues the standard is to set-up an **npm** (or **yarn**) `package.json` file from where you will set scripts to either update you CSS files as you save your Sass files or executing simply _compiling all_ before doing your `git commit`.
 
-### Example for a WordPress theme
-
 | Directory | Description
 | :--- | :---
 | `/dist` | The « **distributable** files » are a production-ready compiled version of your code.
 | `/src` | The original development's « **source** files ».
+
+
+### Example for a WordPress theme
 
 #### Stylesheet repositories :
 * `myTheme/dist/css/myTheme.css`
