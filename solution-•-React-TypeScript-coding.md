@@ -12,10 +12,10 @@ React Router is a popular library for managing client-side routing in React appl
 1. Stackoverflow : [How to setup react-router to work on localhost and deployment URL under path](https://stackoverflow.com/questions/46186542/how-to-setup-react-router-to-work-on-localhost-and-deployment-url-under-path)
 
 
-## Dev tricks
+## Dev tips and tricks
 
-* When you get errors in VS Code Editor view:
-   1. position your cursor hover that (red underlined) error and click <kbd>⌃Ctrl</kbd>+<kbd>.</kbd>,
+### When you get EsLint errors in VS Code Editor view:
+   1. Position your cursor hover that (red underlined) error and click <kbd>⌃Ctrl</kbd>+<kbd>.</kbd>,
    2. The pop-up will appear with a list of proposed actions to click to fix this error.
 
 
