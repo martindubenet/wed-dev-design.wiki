@@ -639,6 +639,11 @@ A bunch of application plugins exist to compile Sass and SCSS files for small pe
 
 ### Example for a WordPress theme
 
+| Directory | Description
+| :--- | :---
+| `/dist` | The « **distributable** files » are a production-ready compiled version of your code.
+| `/src` | The original development's « **source** files ».
+
 #### Stylesheet repositories :
 * `myTheme/dist/css/myTheme.css`
 * `myTheme/src/sass/myTheme.scss`
@@ -648,7 +653,7 @@ A bunch of application plugins exist to compile Sass and SCSS files for small pe
 
 These 4 Sass directives are used in the following Node's Scripts example below.
 
-| directive | description
+| Directive | Description
 | :--- | :---
 | [`--embed-sources`](https://sass-lang.com/documentation/cli/dart-sass#embed-sources) | Tells Sass to generate the «`*.css.map`» file that allow **traceback to SCSS file's line numbers** when Web Inspecting compiled CSS in the Browser. It is a good practice to push these files on Dev/QA/Staging servers but maybe not in Production.
 | [`--quiet`](https://sass-lang.com/documentation/cli/dart-sass#quiet) | Tells Sass NOT to emit any warnings.
