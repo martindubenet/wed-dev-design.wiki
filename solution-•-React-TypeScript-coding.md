@@ -8,9 +8,19 @@ React Router is a popular library for managing client-side routing in React appl
 
 ### _Using React Router to make content visible only if the URL contains localhost_
 
-1. Google Gimini answer : https://g.co/gemini/share/ab9b8348a7d9
+1. Google Gimini = https://g.co/gemini/share/ab9b8348a7d9
 1. Stackoverflow : [How to setup react-router to work on localhost and deployment URL under path](https://stackoverflow.com/questions/46186542/how-to-setup-react-router-to-work-on-localhost-and-deployment-url-under-path)
 
+## Models.ts
+
+### Export methods
+
+* Type : `export type PropertyName {}`
+* Interface : ` export interface PropertyName {}`
+
+> **Github Copilot =** Both `interface` and `type` can be used to define object types in TypeScript. It ultimately depends on your personal preference and the specific requirements of your project.
+
+&nbsp;
 
 ## Dev tips and tricks
 
