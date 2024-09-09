@@ -31,7 +31,7 @@
 | Insert cursor Above _-or-_ Below | <kbd>⌘Command</kbd>+<kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>]
 | Move line Up _-or-_ Down | <kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>]
 | Copy line Up _-or-_ Down | <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>] | <kbd>ꜛSHIFT</kbd>+<kbd>Alt</kbd>+[<kbd>↓</kbd>_-or-_<kbd>↑</kbd>]
-| Error & Warning messages<br />eazy fixing via Intellisense | (1) <kbd>Mouse hover</kbd>, (2) <kbd>⌘Command</kbd>+<kbd>.</kbd> | (1) <kbd>Mouse hover</kbd>, (2) <kbd>⌃Ctrl</kbd>+<kbd>.</kbd>
+| EsLint Error & Warning messages<br />eazy fixing via Intellisense | (1) <kbd>Mouse hover</kbd>, (2) <kbd>⌘Command</kbd>+<kbd>.</kbd> | (1) <kbd>Mouse hover</kbd>, (2) <kbd>⌃Ctrl</kbd>+<kbd>.</kbd>
 
 ## Dev tricks
 
