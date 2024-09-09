@@ -314,12 +314,13 @@ background-image: url(#{$img-path-to-assets}/logo.png)
         background: red;                   background: red;
     }                                 }
 }
+```
 
 
 
 &nbsp;
 
-# Looping through an array with `@each`
+## Looping through an array with `@each`
 
 This loop is to assign any color from Bootstrap Theme to a custom call
 
@@ -626,14 +627,15 @@ Use Text Shadow as wrapping border around text
 }
 ```
 
-## Compiling Sass to CSS
+---
 
-A bunch of application plugins exist to compile Sass and SCSS files for small personnal tasks but if your are developing an important project with colegues the standard is to set-up an **npm** `package.json` file from where you will set scripts to either update you CSS files as you save your Sass files or executing simply _compiling all_ before doing your `git commit`.
+&nbsp;
 
-My stylesheet repositories :
-* myTheme/**dist/css**/myTheme.css
-* myTheme/**src/sass**/myTheme.scss
-* myTheme/**package.json**
+## Setting up your project from scratch
+
+### Compiling Sass to CSS in your new project
+
+A bunch of application plugins exist to compile Sass and SCSS files for small personnal tasks but if your are developing an important project with coleagues the standard is to set-up an **npm** (or **yarn**) `package.json` file from where you will set scripts to either update you CSS files as you save your Sass files or executing simply _compiling all_ before doing your `git commit`.
 
 ### Dart Sass CLI command lines : 
 * [`--embed-sources`](https://sass-lang.com/documentation/cli/dart-sass#embed-sources) tells Sass to generate the «`*.css.map`» file that allow the browsers web inspecters to traceback the lines numbers.
@@ -641,7 +643,13 @@ My stylesheet repositories :
 * [`--style=compressed`](https://sass-lang.com/documentation/cli/dart-sass#style) tells Sass to minify when exported as css file.
 * [`--watch`](https://sass-lang.com/documentation/cli/dart-sass#watch) tells Sass to keep on re-compiling CSS files everytime the OS detects that you **save a changed file**.
 
-### package.json
+### Example for a WordPress theme
+
+#### Proposed stylesheet repositories :
+* `myTheme/**dist/css**/myTheme.css`
+* `myTheme/**src/sass**/myTheme.scss`
+* `myTheme/**package.json**`
+
 ```json
 {
   "name": "myTheme",
@@ -660,14 +668,3 @@ My stylesheet repositories :
   }
 }
 ```
-
-----
-
-### Scss VS Less
-
-> _**LessCss** is kind of depricated since CSS variables are supported by major browsers._
-
-| preprocessor | prefix | mixin declaration | mixin usage |
-| :---: | :---: | :---: | :---: |
-| **sass** | `$` | `@mixin my-mixin(){…}` | `@includ my-mixin();` |
-| [less](/martindubenet/wed-dev/wiki/css-•-LESS-preprocessor) | `@` | `.my-mixin(){…}` | `@my-mixin();` |
