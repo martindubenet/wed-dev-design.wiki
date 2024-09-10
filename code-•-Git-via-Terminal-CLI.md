@@ -104,6 +104,13 @@ The following scenario is merging `OTHER_REMOTE_BRANCH` **within** my local `CHE
 git merge {{CHECKEDOUT_LOCAL_BRANCH}} origin/{{OTHER_REMOTE_BRANCH}}
 ```
 
+### Rebase branch
+Updating to the latest version of `master` branch **within** my local `CHECKEDOUT_LOCAL_BRANCH`:
+1. `git switch master`
+1. `git pull`
+1. `git switch CHECKEDOUT_LOCAL_BRANCH`
+1. `git rebase master`
+
 #### _Merge branch_ commit message!?
 
 > ```
