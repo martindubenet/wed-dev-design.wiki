@@ -11,6 +11,9 @@ React Router is a popular library for managing client-side routing in React appl
 1. Google Gimini = https://g.co/gemini/share/ab9b8348a7d9
 1. Stackoverflow : [How to setup react-router to work on localhost and deployment URL under path](https://stackoverflow.com/questions/46186542/how-to-setup-react-router-to-work-on-localhost-and-deployment-url-under-path)
 
+
+&nbsp;
+
 ## Models.ts
 
 ### Export methods
@@ -19,6 +22,24 @@ React Router is a popular library for managing client-side routing in React appl
 * Interface : ` export interface PropertyName {}`
 
 > **Github Copilot =** Both `interface` and `type` can be used to define object types in TypeScript. It ultimately depends on your personal preference and the specific requirements of your project.
+
+&nbsp;
+
+## Models.tsx
+
+### Importing
+
+```react
+import {
+  Paper,
+  SvgIcon,
+  useMediaQuery
+} from '@mui/material';
+import {
+  CloseFullscreen as CloseFullScreenIcon,
+  OpenInFull as OpenInFullScreenIcon
+} from '@mui/icons-material';
+```
 
 &nbsp;
 
