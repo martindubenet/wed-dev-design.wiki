@@ -98,18 +98,18 @@ git fetch
 git checkout -b {{LOCAL_BRANCH}} origin/{{REMOTE_BRANCH}}
 ```
 
-### Merging branches
-The following scenario is merging `OTHER_REMOTE_BRANCH` **within** my local `CHECKEDOUT_LOCAL_BRANCH`:
-```bash
-git merge {{CHECKEDOUT_LOCAL_BRANCH}} origin/{{OTHER_REMOTE_BRANCH}}
-```
-
 ### Rebase branch
 Updating to the latest version of `master` branch **within** my local `CHECKEDOUT_LOCAL_BRANCH`:
 1. `git switch master`
 1. `git pull`
 1. `git switch CHECKEDOUT_LOCAL_BRANCH`
 1. `git rebase master`
+
+### Merging branches
+The following scenario is merging `OTHER_REMOTE_BRANCH` **within** my local `CHECKEDOUT_LOCAL_BRANCH`:
+```bash
+git merge {{CHECKEDOUT_LOCAL_BRANCH}} origin/{{OTHER_REMOTE_BRANCH}}
+```
 
 #### _Merge branch_ commit message!?
 
