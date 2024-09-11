@@ -58,7 +58,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 | 🖥 UHD 8K | 7680 × 4320
 | 🖥 32in Pro XDR Display (Retina 6K) | 6016 x 3384
 | 🖥 32in iMac Pro 5K (UHD+) | 5120 × 2880 | 3200 x 1800
-| 🖥 27in UHD 4K [LG monitor](https://www.lg.com/ca_en/desktop-monitors/lg-27UL550-W) | 3840 x 2160 | 1860 | ~140dpi | ~2
+| 🖥 27in UHD 4K [LG monitor](https://www.lg.com/ca_en/desktop-monitors/lg-27UL550-W) | 3840 x 2160 | 1860 | ~140dpi | 1.5
 | 💻 [16in Macbook Pro](https://yesviz.com/devices/macbookpro-16-2019/#dp) | 3072 x 1920 | 1536 | 226dpi | 2.26
 | 💻 [13in Macbook Air](https://yesviz.com/devices/macbookair-2018-13/) | 2560 x 1600 | 1280 | 113dpi | 2
 | Tablet [iPad Air 4 (2020)](https://yesviz.com/devices/ipad-air-2020/) | 1640 x 2360 | 820 x 1180 | 264dpi | 2
@@ -72,7 +72,8 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 | 📱[Pixel 5](https://yesviz.com/devices/google-pixel-5/) | 1080 x 2340 | 393 x 851 | 432dpi | 2.75
 | 📱[Pixel 2](https://www.webmobilefirst.com/en/devices/google-pixel-2/) |-| 412 x 732 |-| 2.625
 
-> For displaying contents **within web browsers** we rely ONLY on the viewport values. Not the physical screen resolution of the device itself.
+#### Not ~[resolution](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/resolution)~
+For displaying contents **within web browsers we rely ONLY on the viewport values**. Not the screen resolution specifications of the device itself. Because the resolution does not directly reflect the physical size of the screen. A device may have a high resolution but a small screen, making content difficult to read based on resolution alone.
 
 | TV standards | Resolution (px) | PPI
 | :--- | :---: | :---:
