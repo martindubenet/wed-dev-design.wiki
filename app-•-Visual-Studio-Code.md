@@ -299,7 +299,8 @@ If you are in a **PHP project** (this MAMP path is personnal):
 1. [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 1. [Remote - WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl) by Microsoft (_Windows Subsystem for Linux_)
 1. [SVG Preview](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.svg-preview)
-1. [Tailwind CSS Intellisense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss) by Tailwind Labs
+1. [Snyk Security](https://marketplace.visualstudio.com/items?itemName=snyk-security.snyk-vulnerability-scanner) Easily find and fix issues in your code, open source dependencies.
+1. [Tailwind CSS Intellisense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss) by Tailwind Labs.
 1. [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight)
 1. [Volar - Vue Language Features](https://marketplace.visualstudio.com/items?itemName=Vue.volar) language support extension built for <kbd>Vue</kbd>, <kbd>Vitepress</kbd> and <kbd>petite-vue</kbd>.
 1. [Vue VSCode Snippets](https://marketplace.visualstudio.com/items?itemName=sdras.vue-vscode-snippets#snippets) ads common Vue tags as shortcuts.
