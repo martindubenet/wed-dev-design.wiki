@@ -10,7 +10,7 @@ From best to worst.
 | ★★☆ | `@media(min-resolution)`| The official W3C approved property that rely on [**dpi**](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) units used to refer to [PPI (_Pixels Per Inch_)](https://www.sebastien-gabriel.com/designers-guide-to-dpi/). | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/resolution)
 | ★★☆ | `@media(orientation: portrait/landscape)` | A standard boolean property usefull for mobile devices (only), allowing to fix granular layout issues. The only options are either `portrait` or `landscape`. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation)
 | ★★☆ | `@media(pointer: fine/coarse)` | This media query allows you to detect whether the device has a precise pointing device (**mouse device** = `fine`) or not (**touchscreen** = `coarse`), which can influence the user interface design. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/pointer)
-| ★☆☆ | `@media(-webkit-min-device-pixel-ratio)` | A non-standard boolean property for both **Google Chrome** and **Apple Safari** (mobile and regular) browsers. It rely on absolute values. ⚠ Even if it is commonly used you should rely on `min-resolution` instead since the later is W3C approved. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/-webkit-device-pixel-ratio)
+| ★☆☆ | `@media(-webkit-min-device-pixel-ratio)` | A non-standard boolean property for both **Google Chrome** and **Apple Safari** (mobile and regular) browsers. It rely on absolute values. ⚠ Even if it is commonly used you should rely on `min-resolution` instead since the later is W3C approved. [Test your device⌝](https://codepen.io/martindubenet/full/KKjEMyO) | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/-webkit-device-pixel-ratio)
 | ★☆☆ | `@media(aspect-ratio)` | Detect mobile device orientation, either horizontal or vertical. It rely on absolute values. ⚠ You should rely on `orientation` if you only need boolean result. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio)
 
 
@@ -41,7 +41,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 
 ### Device's display specifications
 
-> [Test your device's pixel density](https://codepen.io/martindubenet/full/KKjEMyO)
+> [Test your device's pixel density⌝](https://codepen.io/martindubenet/full/KKjEMyO)
 
 | Device | Resolution (px) | Browser viewport (px) | PPI | Resolution
 | :--- | :---: | :---: | :---: | :---:
