@@ -39,9 +39,9 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 @media print { … }
 ```
 
-### Devices specifications
+### Device's display specifications
 
-| Device | Resolution (px) | Browser viewport (px) | PPI | Pixel ratio
+| Device | Resolution (px) | Browser viewport (px) | PPI | Resolution
 | :--- | :---: | :---: | :---: | :---:
 | 🖥 UHD 8K | 7680 × 4320
 | 🖥 32in Pro XDR Display (Retina 6K) | 6016 x 3384
@@ -60,6 +60,14 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 | 📱[Pixel 5](https://yesviz.com/devices/google-pixel-5/) | 1080 x 2340 | 393 x 851 | 432dpi | 2.75
 | 📱[Pixel 2](https://www.webmobilefirst.com/en/devices/google-pixel-2/) |-| 412 x 732 |-| 2.625
 
+#### Television specifications
+
+| TV standards | Resolution (px) | PPI
+| :--- | :---: | :---:
+| 📺 UHD 4K | 3840 x 2160 | ~140dpi
+| 📺 HDTV 1080i | 1920 x 1080 | 72dpi
+| 📺 HDTV 720p | 1280 x 720 | 72dpi
+| 📺 TV 480p | 640 x 480 | 72dpi
 
 > ### ⚠ Do not rely on resolution values alone!
 > For displaying contents **within web browsers we rely ONLY on the viewport values**. Not the screen resolution specifications of the device itself. Because the resolution does not directly reflect the physical size of the screen. A device may have a high resolution but a small screen, making content difficult to read based on resolution alone.
@@ -78,12 +86,6 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 > }
 > ```
 
-| TV standards | Resolution (px) | PPI
-| :--- | :---: | :---:
-| 📺 UHD 4K | 3840 x 2160 | ~140dpi
-| 📺 HDTV 1080i | 1920 x 1080 | 72dpi
-| 📺 HDTV 720p | 1280 x 720 | 72dpi
-| 📺 TV 480p | 640 x 480 | 72dpi
 
 ## References:
 
