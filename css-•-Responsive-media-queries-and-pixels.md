@@ -6,7 +6,7 @@ From best to worst.
 
 | Rating | Property | Explanations | Link
 | :---: | :--- | :--- | :---:
-| ★★★ | `@media screen` | A CSS media type property very useful if your HTML is well formated since most CSS are done for screen disply only, when this boolean property is `false` it is the under lying basic HTML that will render the content. Making the content as eazy to read printed documents as if it was a PDF. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries#targeting_media_types)
+| ★★★ | `@media screen` | A CSS media type property very useful if your HTML is well formated since most CSS are done for screen disply only, when this boolean property is `false` it is the under lying basic HTML that will render the content. Making it as eazy to read printed documents as if it was a PDF. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries#targeting_media_types)
 | ★★★ | `@media print` | A CSS media type property that is useful to **debug style issues on printer devices**. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries#targeting_media_types)
 | ★★★ | `(min-width/max-width: *px)` | The basic media query to use, the saffer. It gets the job done. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/width)
 | ★★☆ | `(min-resolution: *dpi)`| The official W3C approved property that rely on [**dpi**](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) units used to refer to [PPI (_Pixels Per Inch_)](https://www.sebastien-gabriel.com/designers-guide-to-dpi/). **⚠ This property is NOT supported by Safari browsers!** | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/resolution)
