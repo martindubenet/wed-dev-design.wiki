@@ -41,6 +41,8 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 
 ### Device's display specifications
 
+> [Test your device's pixel density](https://codepen.io/martindubenet/full/KKjEMyO)
+
 | Device | Resolution (px) | Browser viewport (px) | PPI | Resolution
 | :--- | :---: | :---: | :---: | :---:
 | 🖥 UHD 8K | 7680 × 4320
