@@ -19,28 +19,29 @@ From best to worst.
 
 As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globalstats.php) the common large computer screens size to target would be the **1920 x 1080** of 1080i HDTVs.
 
-**Mobile first:**
+> Implicitly the _**mobile first**_ design approach implies the use of minimal values (`min-width`) ​​in our CSS.
+
 ```
-/* Phones */
+/* PHONES */
 @media screen and (min-width: 320px) and (pointer: coarse) { … }
 @media screen and (min-width: 600px) and (pointer: coarse) and (orientation: landscape) { … }
 
-/* Tablets */
+/* TABLETS */
 @media screen and (min-width: 800px) and (pointer: coarse) and (orientation: portrait) { … }
 @media screen and (min-width: 1024px) and (pointer: coarse) and (orientation: landscape) { … }
 
-/* Laptops with touchscreen feature enable */
+/* LAPTOPS with touchscreen feature enable */
 @media screen and (min-width: 1024px) and (pointer: coarse) { … }
-/* Laptops (without touchscreen feature) */
+/* LAPTOPS without touchscreen feature */
 @media screen and (min-width: 1024px) and (pointer: fine) { … }
 
-/* Desktops */
+/* DESKTOPS */
 @media screen and (min-width: 1200px) { … }
 
-/* Large desktops */
+/* LARGE DESKTOPS */
 @media screen and (min-width: 1800px) { … }
 
-/* Printers */
+/* PRINTERS */
 @media print { … }
 ```
 
