@@ -7,11 +7,12 @@ From best to worst.
 | Rating | Property | Explanations | Link
 | :---: | :--- | :--- | :---:
 | ★★★ | `@media(min-width/max-width)` | The basic media query to use, the saffer. It gets the job done. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/width)
-| ★★☆ | `@media(min-resolution)`| The official W3C approved property that rely on [**dpi**](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) units used to refer to [PPI (_Pixels Per Inch_)](https://www.sebastien-gabriel.com/designers-guide-to-dpi/). | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/resolution)
+| ★★☆ | `@media(min-resolution)`| The official W3C approved property that rely on [**dpi**](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) units used to refer to [PPI (_Pixels Per Inch_)](https://www.sebastien-gabriel.com/designers-guide-to-dpi/). **⚠ This property is NOT supported by Safari browsers!** | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/resolution)
 | ★★☆ | `@media(orientation: portrait/landscape)` | A standard boolean property usefull for mobile devices (only), allowing to fix granular layout issues. The only options are either `portrait` or `landscape`. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation)
 | ★★☆ | `@media(pointer: fine/coarse)` | This media query allows you to detect whether the device has a precise pointing device (**mouse device** = `fine`) or not (**touchscreen** = `coarse`), which can influence the user interface design. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/pointer)
 | ★☆☆ | `@media(-webkit-min-device-pixel-ratio)` | A non-standard boolean property for both **Google Chrome** and **Apple Safari** (mobile and regular) browsers. It rely on absolute values. ⚠ Even if it is commonly used you should rely on `min-resolution` instead since the later is W3C approved. [Test your device⌝](https://codepen.io/martindubenet/full/KKjEMyO) | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/-webkit-device-pixel-ratio)
 | ★☆☆ | `@media(aspect-ratio)` | Detect mobile device orientation, either horizontal or vertical. It rely on absolute values. ⚠ You should rely on `orientation` if you only need boolean result. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio)
+| ☆☆☆ | `@media(min-device-width)` | 🚫 Obsolete! Developers should use the `min-width` media feature instead. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/device-width)
 
 
 As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globalstats.php) the common large computer screens size to target would be the **1920 x 1080** of 1080i HDTVs.
@@ -19,21 +20,23 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 **Mobile first:**
 ```
 /* Phones */
-@media screen and (min-device-width: 320px) { … }
-@media screen and (min-device-width: 600px) and (orientation: landscape) { … }
+@media screen and (min-width: 320px) and (pointer: coarse) { … }
+@media screen and (min-width: 600px) and (pointer: coarse) and (orientation: landscape) { … }
 
 /* Tablets */
-@media screen and (min-device-width: 800px) and (orientation: portrait) { … }
-@media screen and (min-device-width: 1024px) and (orientation: landscape) { … }
+@media screen and (min-width: 800px) and (pointer: coarse) and (orientation: portrait) { … }
+@media screen and (min-width: 1024px) and (pointer: coarse) and (orientation: landscape) { … }
 
-/* Laptops */
-@media screen and (min-device-width: 1024px) { … }
+/* Laptops with touchscreen feature enable */
+@media screen and (min-width: 1024px) and (pointer: coarse) { … }
+/* Laptops (without touchscreen feature) */
+@media screen and (min-width: 1024px) and (pointer: fine) { … }
 
 /* Desktops */
-@media screen and (min-device-width: 1200px) { … }
+@media screen and (min-width: 1200px) { … }
 
 /* Large desktops */
-@media screen and (min-device-width: 1800px) { … }
+@media screen and (min-width: 1800px) { … }
 
 /* Printers */
 @media print { … }
@@ -78,11 +81,10 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 > The -webkit-device-pixel-ratio is a **non-standard boolean** CSS media feature which is an alternative to the standard `resolution` media feature.
 > 
 > #### @media ([resolution](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/resolution))
-> The resolution CSS media feature can be used to test the pixel density of the output device.
+> The resolution CSS media feature can be used to test the pixel density of the output device. **⚠ This property is NOT supported by Safari browsers**
 > 
 > ```css
 > @media only screen and (-webkit-min-device-pixel-ratio: 2),
->        only screen and (-min--moz-device-pixel-ratio: 2),
 >        only screen and (min-resolution: 192dpi) { 
 >   /* 4K/UHD/Retina devices */
 > }
