@@ -93,6 +93,10 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 > }
 > ```
 
+### Breakpoint helper for developers and QA
+
+* JsFiddle demo: [_Get Bootstrap 4 Responsive Breakpoint on window resize_](https://jsfiddle.net/MartinDubeNet/3yhb9uzr/34/)
+
 
 ## References:
 
