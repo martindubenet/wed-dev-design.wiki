@@ -1,11 +1,18 @@
 ## Media queries
 
-### CSS properties
+### CSS properties for responsive layout
 
-1. `min-width`/`max-width` is the basic media query to use. It gets the job done.
-1. [`min-resolution`](https://developer.mozilla.org/en-US/docs/Web/CSS/resolution) is the official W3C approved property that rely on [**dpi**](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) units used to refer to [PPI (_Pixels Per Inch_)](https://www.sebastien-gabriel.com/designers-guide-to-dpi/).
-1. [`-webkit-min-device-pixel-ratio`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/-webkit-device-pixel-ratio) is a non-standard property for both **Google Chrome** and **Apple Safari** (mobile and regular) browsers. It rely on absolute values.
-1. [`orientation`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation) is usefull for mobile devices (only), allowing to fix granular layout issues. Options are either `portrait` or `landscape`.
+From best to worst.
+
+| Rating | Property | Explanations | Link
+| :---: | :--- | :--- | :---:
+| ★★★ | `@media(min-width/max-width)` | The basic media query to use, the saffer. It gets the job done. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/width)
+| ★★☆ | `@media(min-resolution)`| The official W3C approved property that rely on [**dpi**](https://en.wikipedia.org/wiki/Pixel_density#Calculation_of_monitor_PPI) units used to refer to [PPI (_Pixels Per Inch_)](https://www.sebastien-gabriel.com/designers-guide-to-dpi/). | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/resolution)
+| ★★☆ | `@media(orientation: portrait/landscape)` | A standard boolean property usefull for mobile devices (only), allowing to fix granular layout issues. The only options are either `portrait` or `landscape`. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation)
+| ★★☆ | `@media(pointer: fine/coarse)` | This media query allows you to detect whether the device has a precise pointing device (**mouse device** = `fine`) or not (**touchscreen** = `coarse`), which can influence the user interface design. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/pointer)
+| ★☆☆ | `@media(-webkit-min-device-pixel-ratio)` | A non-standard boolean property for both **Google Chrome** and **Apple Safari** (mobile and regular) browsers. It rely on absolute values. ⚠ Even if it is commonly used you should rely on `min-resolution` instead since the later is W3C approved. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/-webkit-device-pixel-ratio)
+| ★☆☆ | `@media(aspect-ratio)` | Detect mobile device orientation, either horizontal or vertical. It rely on absolute values. ⚠ You should rely on `orientation` if you only need boolean result. | [⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio)
+
 
 As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globalstats.php) the common large computer screens size to target would be the **1920 x 1080** of 1080i HDTVs.
 
@@ -32,26 +39,7 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 @media print { … }
 ```
 
-### Viewport for high pixel ration
-
-```css
-@media only screen and (-webkit-min-device-pixel-ratio: 2),
-       only screen and (-min--moz-device-pixel-ratio: 2),
-       only screen and (min-device-pixel-ratio: 2) {
-  /* high pixel density devices */
-}
-```
-
-### Viewport sizes by device
-
-```css
-@media only screen and (-webkit-min-device-pixel-ratio: 2),
-       only screen and (-min--moz-device-pixel-ratio: 2),
-       only screen and (min-device-pixel-ratio: 2),
-       only screen and (min-resolution: 192dpi) { 
-  /* 4K/UHD/Retina devices */
-}
-```
+### Devices specifications
 
 | Device | Resolution (px) | Browser viewport (px) | PPI | Pixel ratio
 | :--- | :---: | :---: | :---: | :---:
@@ -72,8 +60,23 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 | 📱[Pixel 5](https://yesviz.com/devices/google-pixel-5/) | 1080 x 2340 | 393 x 851 | 432dpi | 2.75
 | 📱[Pixel 2](https://www.webmobilefirst.com/en/devices/google-pixel-2/) |-| 412 x 732 |-| 2.625
 
-#### Not ~[resolution](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/resolution)~
-For displaying contents **within web browsers we rely ONLY on the viewport values**. Not the screen resolution specifications of the device itself. Because the resolution does not directly reflect the physical size of the screen. A device may have a high resolution but a small screen, making content difficult to read based on resolution alone.
+
+> ### ⚠ Do not rely on resolution values alone!
+> For displaying contents **within web browsers we rely ONLY on the viewport values**. Not the screen resolution specifications of the device itself. Because the resolution does not directly reflect the physical size of the screen. A device may have a high resolution but a small screen, making content difficult to read based on resolution alone.
+> 
+> #### @media ([-webkit-device-pixel-ratio](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/-webkit-device-pixel-ratio))
+> The -webkit-device-pixel-ratio is a **non-standard boolean** CSS media feature which is an alternative to the standard `resolution` media feature.
+> 
+> #### @media ([resolution](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/resolution))
+> The resolution CSS media feature can be used to test the pixel density of the output device.
+> 
+> ```css
+> @media only screen and (-webkit-min-device-pixel-ratio: 2),
+>        only screen and (-min--moz-device-pixel-ratio: 2),
+>        only screen and (min-resolution: 192dpi) { 
+>   /* 4K/UHD/Retina devices */
+> }
+> ```
 
 | TV standards | Resolution (px) | PPI
 | :--- | :---: | :---:
