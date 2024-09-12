@@ -52,29 +52,38 @@ Using « _Git for Windows_ » is a bit confusing because from the Windows Start 
    1. To **rename the app windows** from « _MingGM64_ » to « _Git Bash Prompt — Git for Windows_ » you can edit the line number 12 « `PS1='\[\033]0;$TITLEPREFIX:$PWD\007\]'` » by replacing « ~`$TITLEPREFIX:$PWD\007\]`~ » with « `Git Bash Prompt — Git for Windows\007` »,
    1. To **reduce the green string** displaying your user name and host info, edit line number 15 « PS1="$PS1"'\u@\h ' » by removing « ~`\u`~ ».
    1. To **remove the purple « `MINGW64` »** you need to comment the following two lines numbers 16 and 17:
-      ```
-      # PS1="$PS1"'\[\033[35m\]'       # change to purple
-      # PS1="$PS1"'$MSYSTEM '          # show MSYSTEM
-      ```
+      > ```bash
+      > # PS1="$PS1"'\[\033[35m\]'       # change to purple
+      > # PS1="$PS1"'$MSYSTEM '          # show MSYSTEM
+      > ```
       ↳ Above tutorial reference: « [_How To Customize The Git For Windows Bash Shell Prompt_](https://alanbarber.com/post/how-to-customize-the-git-for-windows-bash-shell-prompt/) » by Alan Barber.
    1. Save.
 1. **Add custom alias to CLI**
    1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
    1. VS Code ➥ Open file ➥ Browse to `C:\Program Files\Git\etc\profile.d\` ➥ **`aliases.sh`**,
    1. Paste this alias example and add as many as you wish.
-      ```
-      alias cdp='cd /c/Project/'
-      ```
+      > ```bash
+      > alias cdp='cd /c/Project/'
+      > ```
    1. Save.
+1. **Preferences for _Git Bash Prompt_ (_MingGM64_)**
+   1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
+   1. VS Code ➥ Open file ➥ Browse to `C:\Users\` ➥ Open your own username repository ➥ Look for this hidden file « **`.minttyrc`** »,
+   1. Paste the following styles:
+      > ```bash
+      > Font=Consolas
+      > FontHeight=16
+      > windowpadding=0,0,0,40
+      > ```
 1. **Customize your Bash preferences**
    > _User and Host values are displayed as a green string at every new command line within Git Bash. That string can be reformat to please your eyes._
    1. Launch your code editor (VS Code) by selecting **_run as administrator_** from the Windows Start menu,
    1. VS Code ➥ Open file ➥ Browse to `C:\Users\` ➥ Open your own username repository ➥ Look for this hidden file « **`.bashrc`** »,
    1. If you don't have this file, create a blank one using CLI `cd ~/ && touch .bashrc`,
    1. Open it with VS Code and paste the following one line. This will generate a white space after the white dollar sign.
-      ```
-      PS1="$PS1 "
-      ```
+      > ```bash
+      > PS1="$PS1 "
+      > ```
    1. Save.
 1. **Close all** 3 files and VS Code itself.
 
