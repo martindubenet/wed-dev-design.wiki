@@ -97,7 +97,9 @@ _Drag&Drop_ it in your opened **Startup** repository.
 
 ### Capture screenshuts and screencast
 
-Windows native application « Snipping Tool » (« _Outils de capture d'écran_ » en français) is perfect for vidéo snapshots but it won't capture your microphone's audio unless you enable it in your app's _Settings_.
+Windows native application « _**Snipping Tool**_ » (« _Outils de capture d'écran_ » en français) is perfect for vidéo snapshots. 
+
+⚠ It won't capture your microphone's audio unless you enable it in your app's _Settings_.
 
 
 
