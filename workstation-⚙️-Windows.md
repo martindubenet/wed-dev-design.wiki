@@ -95,6 +95,9 @@ _Drag&Drop_ it in your opened **Startup** repository.
 
 * _System Settings_ ➥ _Define power buttons and define password protection_ ➥ When I close the lid : **Sleep**.
 
+### Capture screenshuts and screencast
+
+Windows native application « Snipping Tool » (« _Outils de capture d'écran_ » en français) is perfect for vidéo snapshots but it won't capture your microphone's audio.
 
 
 
