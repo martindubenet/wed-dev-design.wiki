@@ -58,7 +58,7 @@ This is my customized version of `~/@fortawesome/fontawesome-pro/scss/fontawesom
  * Font Awesome Pro 5.0.13 by @fontawesome - https://fontawesome.com
  * License - https://fontawesome.com/license (Commercial License)
  * --------------------------------
- * Wiki: teccenters.atlassian.net/wiki/x/ZADFGQ
+ * 2016 TEC Centers
  */
 
 // required for FA to load
