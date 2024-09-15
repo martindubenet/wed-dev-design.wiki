@@ -223,11 +223,17 @@ In macOS the naming convention cascade:
    * In the _Info_ window, <kbd>Check</kbd>`✅ Calculate all sizes` : _This will display the folder’s cumulative contents weight to display in the Finder’s **Sizes** columns._
 
 #### Set Apple media libraries on an external Hard Drive
-You're gonna regroup all the three Apple medias, **Movies**, **Music** and **Pictures** libraries location on your remote USB 4 Thunderbolt compliant USB-C driver to keep precious space on your Mac's native HD exclusively for your application's files.
+You're gonna regroup all the three Apple medias, (_iMovie_) **Movies**, **Music** and **Pictures** libraries location on your remote USB 4 Thunderbolt compliant USB-C driver to keep precious space on your Mac's native HD exclusively for your application's files.
 
 1. First create a dedicated « _**Apple Media Libraries files**_ » at the root of your remote driver where all your media libraries will be located,
 1. From _Finder Settings_'s _Sidebar_ tab, make sure that all 3 medias are checked to be visible in Sidebar,
 1. Drag and Drop each of the following repository file from their original location to their new common folder.
+
+##### Video tutorials
+
+* [_How To Move Your **iMovie Library** to an External Drive_](https://www.youtube.com/watch?v=LQXNCa3wnq4)
+* [_How To Move Your **Music Library** to an External Drive on a Mac_](https://www.youtube.com/watch?v=UtU8u-ZYVB4)
+* [_How to move **Photos (and Videos) Library** to External Hard Drive on Mac_](https://www.youtube.com/watch?v=-IwYhtEfByU)
 
 ### My git repositories
 
