@@ -222,6 +222,13 @@ In macOS the naming convention cascade:
 1. Finder ➥ View ➥ Show View Options (<kbd>⌘Command</kbd>+<kbd>J</kbd>)
    * In the _Info_ window, <kbd>Check</kbd>`✅ Calculate all sizes` : _This will display the folder’s cumulative contents weight to display in the Finder’s **Sizes** columns._
 
+#### Set Apple media libraries on an external Hard Drive
+You're gonna regroup all the three Apple medias, **Movies**, **Music** and **Pictures** libraries location on your remote USB 4 Thunderbolt compliant USB-C driver to keep precious space on your Mac's native HD exclusively for your application's files.
+
+1. First create a dedicated « _**Apple Media Libraries files**_ » at the root of your remote driver where all your media libraries will be located,
+1. From _Finder Settings_'s _Sidebar_ tab, make sure that all 3 medias are checked to be visible in Sidebar,
+1. Drag and Drop each of the following repository file from their original location to their new common folder.
+
 ### My git repositories
 
 ````
@@ -229,6 +236,8 @@ cd /Volumes/usbT7r/Projects/www/
 ````
 
 ### Photo library ➥ Preferences
+
+> Make sure that
 
 1. [Move your Photos library to save space on your Mac](https://support.apple.com/en-ca/HT201517)
 1. [Designate a System Photo Library in Photos](https://support.apple.com/en-ca/HT204414)
