@@ -235,15 +235,7 @@ You're gonna regroup all the three Apple medias, (_iMovie_) **Movies**, **Music*
 * [_How To Move Your **Music Library** to an External Drive on a Mac_](https://www.youtube.com/watch?v=UtU8u-ZYVB4)
 * [_How to move **Photos (and Videos) Library** to External Hard Drive on Mac_](https://www.youtube.com/watch?v=-IwYhtEfByU)
 
-### My git repositories
-
-````
-cd /Volumes/usbT7r/Projects/www/
-````
-
 ### Photo library ➥ Preferences
-
-> Make sure that
 
 1. [Move your Photos library to save space on your Mac](https://support.apple.com/en-ca/HT201517)
 1. [Designate a System Photo Library in Photos](https://support.apple.com/en-ca/HT204414)
@@ -283,6 +275,12 @@ chsh -s /bin/zsh
 #### Add custom aliases in Terminal
 
 See this documentation on [how to customize your Zsh Terminal](https://github.com/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Zsh-Terminal#customize-your-terminal)
+
+#### My git repositories
+
+````
+cd /Volumes/usbT7r/Projects/www/
+````
 
 
 ### Audio set-up for multiple external microphones
