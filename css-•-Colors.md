@@ -11,12 +11,13 @@
 > _Visit my «[Sass Colors](/martindubenet/wed-dev-design/wiki/css-%E2%80%A2-SASS.scss-preprocessor/_edit#colors)» documentation to know how to use **Sass native functions** to edit your color `$variables` via Sass `color.$parameters()`._
 
 
-## Hexadecimal colors
+## Hexadecimal colors `#123456`
 
 Starts by a pound character `#` followed by 6 alphanumeric characters.
 
-### 8 alphanumeric characters octodecimal color values
+### Transparent hexadecimal colors `#12345678`
 
+These are 8 alphanumeric characters octodecimal color values.
 The last 2 alphanumric characters stands for alpha value on an hexadecimal color.
 
 > Math formula
@@ -27,10 +28,16 @@ The last 2 alphanumric characters stands for alpha value on an hexadecimal color
 > ```
 > Link to get [alpha_dec `int('*', 16)`](https://www.rapidtables.com/convert/number/hex-to-decimal.html)
 
-| Hex color | Color | alpha_hex | alpha_dec | alpha_norm% | RGBA
-| :--- | :--- | :--- | :--- | :--- | :---
-| `#00000061` | `#000000` | 61 | `int('61', 16)` = 97 | `97/255` = ~ 0.38 | `rgba(0, 0, 0, 0.38)`
-| `#000000DE` | `#000000` | DE |
+| Hex color | alpha_hex | alpha_dec | alpha_norm% | HSLA
+| :--- | :---: | :--- | :--- | :---
+| `#0000001F` | **1f** | `int('1F', 16)` = 31 | `31/255` = 0.12 | `hsla(0, 0, 0, 12%)`
+| `#00000033` | **33** | `int('33', 16)` = 33 | `33/255` = 0.2 | `hsla(0, 0, 0, 20%)`
+| `#0000004D` | **4d** | `int('4d', 16)` = 77 | `77/255` = 0.3 | `hsla(0, 0, 0, 30%)`
+| `#00000061` | **61** | `int('61', 16)` = 97 | `97/255` = ~ 0.38 | `hsla(0, 0, 0, 38%)`
+| `#00000080` | **80** | `int('80', 16)` = 128 | `128/255` = ~ 0.5 | `hsla(0, 0, 0, 50%)`
+| `#00000099` | **99** | `int('99', 16)` = 97 | `97/255` = 0.6 | `hsla(0, 0, 0, 60%)`
+| `#000000BD` | **bd** | `int('BD', 16)` = 189 | `189/255` = 0.74 | `hsla(0, 0, 0, 74%)`
+| `#000000DE` | **de** | `int('DE', 16)` = 222 | `222/255` = 0.87 | `hsla(0, 0, 0, 87%)`
 
 &nbsp;
 
