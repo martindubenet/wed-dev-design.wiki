@@ -11,6 +11,25 @@
 > _Visit my «[Sass Colors](/martindubenet/wed-dev-design/wiki/css-%E2%80%A2-SASS.scss-preprocessor/_edit#colors)» documentation to know how to use **Sass native functions** to edit your color `$variables` via Sass `color.$parameters()`._
 
 
+## Hexadecimal colors
+
+Starts by a pound character `#` followed by 6 alphanumeric characters.
+
+### 8 alphanumeric characters octodecimal color values
+
+The last 2 alphanumric characters stands for alpha value on an hexadecimal color.
+
+> Math formula
+> ```
+> alpha_hex = '61'
+> alpha_dec = int('61', 16) = 97
+> alpha_norm = 97 / 255 ≈ 0.38
+> ```
+
+| Hex color | Color | Hex | Alpha decimal conversion | Alpha Percentage | RGBA
+| :--- | :--- | :--- | :--- | :--- | :---
+| `#00000061` | #000000 | 61 | `int('61', 16) =` 97 | `97/255 =` ~ 0.38 (38%) | `rgba(0, 0, 0, 0.38)`
+
 &nbsp;
 
 ## HSL color model
