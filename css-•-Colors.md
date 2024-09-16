@@ -23,13 +23,14 @@ The last 2 alphanumric characters stands for alpha value on an hexadecimal color
 > ```
 > alpha_hex = '61'
 > alpha_dec = int('61', 16) = 97
-> alpha_norm = 97 / 255 ≈ 0.38
+> alpha_norm = 97 / 255 ≈ 0.38 (38%)
 > ```
 > Link to get [alpha_dec `int('*', 16)`](https://www.rapidtables.com/convert/number/hex-to-decimal.html)
 
-| Hex color | Color | Hex | Alpha decimal conversion | Alpha Percentage | RGBA
+| Hex color | Color | alpha_hex | alpha_dec | alpha_norm% | RGBA
 | :--- | :--- | :--- | :--- | :--- | :---
-| `#00000061` | #000000 | 61 | `int('61', 16) =` 97 | `97/255 =` ~ 0.38 (38%) | `rgba(0, 0, 0, 0.38)`
+| `#00000061` | `#000000` | 61 | `int('61', 16)` = 97 | `97/255` = ~ 0.38 | `rgba(0, 0, 0, 0.38)`
+| `#000000DE` | `#000000` | DE |
 
 &nbsp;
 
