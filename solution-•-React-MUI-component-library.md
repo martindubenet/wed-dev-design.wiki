@@ -34,6 +34,7 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 ### Theme spacing syntaxe
 
 ```react
+<Box padding={2}>
 <Box sx={{ padding: '16px' }}>
 <Box sx={{ padding: theme.spacing(2) }}>
 <Box sx={{ paddingTop: 2 }}>
