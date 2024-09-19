@@ -31,15 +31,17 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 
 ## Dimensions in MUI
 
-### Theme spacing
+### Theme spacing syntaxe
 
 ```react
 <Box sx={{ padding: '16px' }}>
 <Box sx={{ padding: theme.spacing(2) }}>
+<Box sx={{ paddingTop: 2 }}>
+<Box sx={{ paddingTop: 2, boxShadow: `0 -1px 5px ${theme.palette.mode === 'light' ? '#0000001F' : '#00000080'}` }}>
 ```
 
 BY default the spacing calculation units are incremented by 8.
-
+```react
 | Absolute | Pixels
 | :---: | :---
 | 0.5 | 4px
