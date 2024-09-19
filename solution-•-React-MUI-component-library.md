@@ -29,7 +29,23 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 
 &nbsp;
 
-## MUI components details
+## Dimensions in MUI
+
+### Theme spacing
+
+```react
+<Box sx={{ padding: '16px' }}>
+<Box sx={{ padding: theme.spacing(2) }}>
+```
+
+BY default the spacing calculation units are incremented by 8.
+
+| Absolute | Pixels
+| :---: | :---
+| 0.5 | 4px
+| 1 | 8px
+| 2 | 16px
+| 3 | 24px
 
 ### [MUI Dialogs](https://mui.com/material-ui/react-dialog) `maxWidth` prop dimensions
 
