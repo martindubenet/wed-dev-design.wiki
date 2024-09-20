@@ -50,7 +50,10 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 <Box sx={{ padding: constConditionExample ? 0 : theme.spacing(2) }}>
 ```
 
-BY default the spacing calculation units are incremented by 8.
+By default...
+* `spacing` calculation units are incremented by 8,
+* `spacing` units are [_rem_](/martindubenet/wed-dev-design/wiki/css-•-Typography-and-fonts#rem-vs-em) values.
+
 ```react
 | Absolute | Pixels
 | :---: | :---
