@@ -31,14 +31,23 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 
 ## Dimensions in MUI
 
-### Theme spacing syntaxe
+### Code color syntaxe
+
+```react
+<typography color="error">
+<typography color={theme.primary.main}>
+<typography sx={{ textShadow: `0 -1px 5px ${theme.palette.mode === 'light' ? '#0000001F' : '#00000080'}` }}>
+<typography sx={{ backgroundColor: theme.elevation[1] }}
+```
+
+### Code spacing syntaxe
 
 ```react
 <Box padding={2}>
+<Box style={{ padding: theme.spacing(2) }}>
 <Box sx={{ padding: '16px' }}>
-<Box sx={{ padding: theme.spacing(2) }}>
-<Box sx={{ paddingTop: 2 }}>
-<Box sx={{ paddingTop: 2, boxShadow: `0 -1px 5px ${theme.palette.mode === 'light' ? '#0000001F' : '#00000080'}` }}>
+<Box sx={{ padding: 2 }}>
+<Box sx={{ padding: constConditionExample ? 0 : theme.spacing(2) }}>
 ```
 
 BY default the spacing calculation units are incremented by 8.
@@ -49,6 +58,33 @@ BY default the spacing calculation units are incremented by 8.
 | 1 | 8px
 | 2 | 16px
 | 3 | 24px
+
+### Icons
+
+#### MUI icons
+```react
+import Delete as DeleteIcon from '@mui/icons-material';
+export default function SvgMaterialIcons() {
+  return (
+    <DeleteIcon />
+    <IconButton onClick={onClose} titleAccess="Close">
+      <DeleteIcon />
+    </IconButton>
+  );
+}
+```
+
+#### Custom SVG icons `<SvgIcon>`
+
+1. Design your [**vectorial illutration** using the InkScape app](https://github.com/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-InkScape-for-SVG-and-vectorial-image-editing)
+1. Learn how to [code your illustration as an **SVG file**](/martindubenet/wed-dev-design/wiki/code-•-SVG-images)
+1. Learn how to [code your SVG file as an MUI **SvgIcon** component](https://mui.com/material-ui/icons/#svgicon)
+
+```react
+<SvgIcon htmlColor={theme.primary[400]} style={{ fontSize: theme.iconSize.medium }}>
+  <MyCustomIcon />
+</SvgIcon>
+```
 
 ### [MUI Dialogs](https://mui.com/material-ui/react-dialog) `maxWidth` prop dimensions
 
