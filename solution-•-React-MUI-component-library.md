@@ -51,17 +51,20 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 ```
 
 By default...
-* `spacing` calculation units are incremented by 8,
-* `spacing` units are [_rem_](/martindubenet/wed-dev-design/wiki/css-•-Typography-and-fonts#rem-vs-em) values.
+* `spacing` calculation units are incremented by 8. This is declared in CreateTheme.sx : <code>theme.spacing(2); // `${8 * 2}px` = '16px'</code>,
+* `spacing` units are [_rem_](/martindubenet/wed-dev-design/wiki/css-•-Typography-and-fonts#rem-vs-em) values based on the `<body>`'s font-size of `16px`.
 
-```react
-| Absolute | Pixels
-| :---: | :---
-| 0.5 | 4px
-| 1 | 8px
-| 2 | 16px
-| 3 | 24px
-```
+| spacing | rem | pixels
+| ---: | ---: | ---:
+| 0.5 | 0.25rem | 4px
+| 1 | 0.5rem | 8px
+| 2 | 1rem | 16px
+| 3 | 1.5rem | 24px
+| 4 | 2rem | 32px
+| 5 | 2.5rem | 40px
+| 6 | 3rem | 48px
+| 6 | 3rem | 48px
+
 
 ### Icons
 
@@ -85,7 +88,7 @@ export default function SvgMaterialIcons() {
 1. Learn how to [code your SVG file as an MUI **SvgIcon** component](https://mui.com/material-ui/icons/#svgicon)
 
 ```react
-<SvgIcon htmlColor={theme.primary[400]} style={{ fontSize: theme.iconSize.medium }}>
+<SvgIcon htmlColor={theme.primary[400]} fontSize="small">
   <MyCustomIcon />
 </SvgIcon>
 ```
