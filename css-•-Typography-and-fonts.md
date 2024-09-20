@@ -27,8 +27,8 @@ The value of `em` is relative to the width of the uppercase **M** character.
 
 ![1em](https://i.imgur.com/lpbXe8h.png)
 
-#### _em_ VS _rem_
-While the `em` size value is based on the latest defined `font-size` value inherited from his parent while the **`rem`** (_**R**elative_ `em`) is relative to the base font-size value assigned to the `<body>` of an HTML document.
+#### _rem_ VS _em_
+While the `em` size value is based on the latest defined `font-size` value inherited from his parent while the [**`rem`** (_**R**elative_ `em`)](https://www.sitepoint.com/understanding-and-using-rem-units-in-css/) is relative to the base font-size value assigned to the `<body>` of an HTML document.
 
 
 &nbsp;
