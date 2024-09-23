@@ -1,7 +1,6 @@
 # MUI for Figma
 
-* [Material UI for **Figma** (and MUI X)](https://www.figma.com/community/file/912837788133317724) design system,
-* [Component library for **React** API](/martindubenet/wed-dev-design/wiki/solution-•-React-MUI-component-library/)
+[Material UI for **Figma** (and MUI X)](https://www.figma.com/community/file/912837788133317724) design system &nbsp; | &nbsp; My wiki about [Component library for **React** API](/martindubenet/wed-dev-design/wiki/solution-•-React-MUI-component-library/)
 
 ### Recommendations from MUI
 1. Use « `Auto layout` » everywhere you can. This makes it very easy to design Responsive variants on a component or page layout.
