@@ -37,7 +37,6 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 <typography color="error">
 <typography color={theme.primary.main}>
 <typography sx={{ textShadow: `0 -1px 5px ${theme.palette.mode === 'light' ? '#0000001F' : '#00000080'}` }}>
-<typography sx={{ backgroundColor: theme.elevation[1] }}
 ```
 
 ### Code spacing syntaxe
@@ -52,6 +51,7 @@ By default...
 <Box sx={{ padding: '16px' }}>
 <Box sx={{ padding: 2 }}>
 <Box sx={{ padding: constConditionExample ? 0 : theme.spacing(2) }}>
+<Box sx={{ backgroundColor: theme.elevation[1] }}
 ```
 
 | spacing | rem | pixels
