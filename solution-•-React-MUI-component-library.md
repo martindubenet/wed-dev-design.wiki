@@ -2,10 +2,7 @@
 
 # React MUI (_Google Material UI_) component library
 
-* [**mui.com**](https://mui.com/)
-  * [All components](https://mui.com/material-ui/all-components/)
-
-My wiki about « [MUI design system _for **Figma**_](/martindubenet/wed-dev-design/wiki/solution-•-MUI-for-Figma-‐-Material-UI-design-system-for-React-components) ».
+[**mui.com**](https://mui.com/) — [All components](https://mui.com/material-ui/all-components/) &nbsp; | &nbsp; My wiki about « [MUI design system _for **Figma**_](/martindubenet/wed-dev-design/wiki/solution-•-MUI-for-Figma-‐-Material-UI-design-system-for-React-components) ».
 
 > Do not confuse with Google's [**Material.io**](https://material.io/). _Material.io_ as it's own design system « [Material 3 Design Kit _for **Figma**_](https://www.figma.com/community/file/1035203688168086460/material-3-design-kit) » that does not exist as a React component library like MUI does.
 
