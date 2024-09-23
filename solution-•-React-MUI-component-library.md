@@ -42,6 +42,10 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 
 ### Code spacing syntaxe
 
+By default...
+* `spacing` calculation units are incremented by **8** : <code>theme.spacing(2); // `${8 * 2}px` = '16px'</code>,
+* `spacing` units are [_rem_](/martindubenet/wed-dev-design/wiki/css-•-Typography-and-fonts#rem-vs-em) values based on the `<body>`'s font-size of `16px`.
+
 ```react
 <Box padding={2}>
 <Box style={{ padding: theme.spacing(2) }}>
@@ -49,10 +53,6 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 <Box sx={{ padding: 2 }}>
 <Box sx={{ padding: constConditionExample ? 0 : theme.spacing(2) }}>
 ```
-
-By default...
-* `spacing` calculation units are incremented by 8. This is declared in CreateTheme.sx : <code>theme.spacing(2); // `${8 * 2}px` = '16px'</code>,
-* `spacing` units are [_rem_](/martindubenet/wed-dev-design/wiki/css-•-Typography-and-fonts#rem-vs-em) values based on the `<body>`'s font-size of `16px`.
 
 | spacing | rem | pixels
 | ---: | ---: | ---:
@@ -63,7 +63,8 @@ By default...
 | 4 | 2rem | 32px
 | 5 | 2.5rem | 40px
 | 6 | 3rem | 48px
-| 6 | 3rem | 48px
+| 7 | 3.5rem | 56px
+| 7 | 3.5rem | 56px
 
 
 ### Icons
