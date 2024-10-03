@@ -134,9 +134,10 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | :---: | :---: | :---: | --- | --- | :---: |
 | 🎨 | `&#127912;` | 1f3a8 | Artist Palette Emoji / UI Mockups (Figma, Illustrator, etc) | Palette de couleurs d'artiste peintre | [fa](https://fontawesome.com/icons/palette?f=classic&s=solid)
 | 👤 | `&#128100;` | 1F464 | Anonymous avatar / Account circle user / Bust In Silhouette Emoji | Avatar anonyme / Compte d'utilisateur encerclé | [fa](https://fontawesome.com/icons/circle-user?f=classic&s=solid), [mui](https://fonts.google.com/icons?selected=Material%20Icons%3Aaccount_circle%3A)
-| ☾ | `&#9790;` | 263e | Last quarter of moon / Dark mode theme | Clair de lune / Thème sombre peu contrasté
-| 🌜 | `&#127772;` | 1F31C
-| ☀ | `&#9728;` | 2600 | Sunshine / Light mode theme | Soleil / Thème clair haut contrates
+| ☾ | `&#9790;` | 263e | Dark / Moon / Dark mode theme | Sombre / Thème sombre peu contrasté
+| 🌜 | `&#127772;` | 1F31C | Last quarter of moon |  Clair de lune
+| ☉ | `&#9737;` | 2609 | Light mode theme | Thème clair haut contrates
+| ☀ | `&#9728;` | 2600 | Sunshine / Day | Soleil / Jour
 | 🏠 | `&#127968;` | 1f3e0 | House building, Home, Homepage | Maison, Accueil | [fa](https://fontawesome.com/v5.15/icons/home?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-alt?style=solid), [fa](https://fontawesome.com/v5.15/icons/home-lg-alt?style=solid), [mui](https://fonts.google.com/icons?selected=Material%20Icons%3Ahome%3A)
 | ☰ | `&#9776;` | 2630 | Three lines menu, Hamburger, Burger menu, Navigation bars, Navicon | Icon de navigation principale | [fa](https://fontawesome.com/v5.15/icons/bars?style=solid)
 | ፧ | `` | 1367 | Contextual menu, Vertical Ellipsis, 3 dots, Ethiopic Question Mark | Menu contextuel, 3 points verticaux, Points de suspension verticaux
