@@ -101,6 +101,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 |  | `&#63743;` | f8ff | Apple or **macOS** logo | Logo du système d’exploitation de Apple | [fa](https://fontawesome.com/v5.15/icons/apple?style=brands)
 | 🐧 | `&#128039;` | 1F427 | Penguin / _An Emoji that kind of reminds us the **Linux** open sourced Operating System_ | Pingouin / _Un Emoji qui rappel légèrement le logo du système d’exploitation de Microsoft_ | [fa](https://fontawesome.com/v5.15/icons/linux?style=brands)
 | ❖ | `&#63743;` | 1fa9f | Crossed diamond / Figma component / _An icon that kind of looking like the **Windows OS** brand from Microsoft_ | Losange croisé / _Un icône qui rappel légèrement le logo du système d’exploitation de Microsoft_ | [fa](https://fontawesome.com/v5.15/icons/windows?style=brands)
+| 𐂷 | `&#65719;` | 100b7 | Linear B Ideograms / Git source code
 | ▭ | `&#9645;` | 25ad | White rectangle positionned in horizontal, landscape device orientation | Rectangle blanc positionné à horizontal (axe _x_) de type paysage.
 | ▯ | `&#9647;` | 25af | White rectangle positionned in vertical, portrait device orientation | Rectangle blanc positionné à la verticale (axe _y_) de type portrait.
 
