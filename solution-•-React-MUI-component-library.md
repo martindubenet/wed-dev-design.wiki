@@ -30,6 +30,17 @@ Pick your favorite design tool to enjoy and use Material UI components. Boost co
 * [MUI for Figma](https://mui.com/store/items/figma-react/) : A large UI kit with over 600 handcrafted MUI symbols for [Figma](/martindubenet/wed-dev-design/wiki/app-•-Figma).
 
 &nbsp;
+## Theme colors in MUI
+
+### Neutral greys
+
+Neutral `grey[]` color variables are used eveywhere in the native library to render UI components. But instead of hacking the cascade of color variables it is safer (for maintenance) to target those main component colors.
+
+| color var | use it for | code example
+| :--- | :--- | :---
+| divider | All the borders of the UI elements EXCEPT for the [(form) inputs components](https://mui.com/material-ui/all-components/#inputs) | `<Box sx={{ borderBottom: 1, borderColor: 'divider' }}><Tabs /></Box>`
+
+&nbsp;
 
 ## Dimensions in MUI
 
