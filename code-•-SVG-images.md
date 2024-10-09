@@ -71,7 +71,7 @@ Site's CSS
 svg[name="FileName"] {
   .foregroundShape {
     .fillColor {
-      fill: var(--primary);
+      fill: $theme-colors.primary;
     }
   }
 }
