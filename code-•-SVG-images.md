@@ -53,6 +53,36 @@ Use the [_**SVGOMG**_ webapp](https://jakearchibald.github.io/svgomg/) to clean 
 }
 ```
 
+### Set class within SVG
+CSS is supported both from within the SVG but also accessable from your project CSS files.
+SVG file
+```xml
+<svg name="FileName">
+  <style>.fillColor{ fill: currentcolor; }.fillColor.statusColor{ fill: var(statusColor); }</style>
+  <g class="foreground">
+    <path class="fillColor statusColor" d="…" />
+    <path class="fillColor" d="…" />
+  </g>
+  <g class="background">
+    <path class="fillColor" d="…" />
+  </g>
+</svg>
+```
+Site's CSS
+```scss
+svg.FileName {
+  .foreground {
+    fill: var(primary);
+  }
+}
+```
+Dynamic logic
+```js
+if STATUS === 'success' {
+  var(statusColor) = var(status-success)
+};
+```
+
 ### _USE SYMBOLs_ for inline SVG image within the DOM
 
 The best practice to integrate multiple SVG images into a site, especially if they are reused multiple times, is through the use of the `<symbol>` and `<use>` tags as described in this Mozilla documentation and that you can observe on the Google Business site (among others).
