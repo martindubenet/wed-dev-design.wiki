@@ -58,21 +58,21 @@ CSS is supported both from within the SVG but also accessable from your project 
 SVG file
 ```xml
 <svg name="FileName">
-  <style>.fillColor{ fill: currentcolor; }.fillColor.statusColor{ fill: var(--statusColor); }</style>
-  <g class="foreground">
-    <path class="fillColor statusColor" d="…" />
-    <path fill="currentcolor" d="…" />
+  <style>.fillColor{ fill: currentcolor; }.fillStatusColor{ fill: var(--statusColor); }</style>
+  <g class="foregroundShape">
+    <path class="fillStatusColor" d="…" />
+    <path class="fillColor" d="…" />
   </g>
-  <g>
-    <path fill="currentcolor" d="…" />
-  </g>
+  <path class="backgroundShape" d="…" />
 </svg>
 ```
 Site's CSS
 ```scss
 svg[name="FileName"] {
-  .foreground {
-    fill: var(--primary);
+  .foregroundShape {
+    .fillColor {
+      fill: var(--primary);
+    }
   }
 }
 ```
