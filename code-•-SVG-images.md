@@ -70,7 +70,7 @@ SVG file
 ```
 Site's CSS
 ```scss
-svg.FileName {
+svg[name="FileName"] {
   .foreground {
     fill: var(primary);
   }
