@@ -61,10 +61,10 @@ SVG file
   <style>.fillColor{ fill: currentcolor; }.fillColor.statusColor{ fill: var(--statusColor); }</style>
   <g class="foreground">
     <path class="fillColor statusColor" d="…" />
-    <path class="fillColor" d="…" />
+    <path fill="currentcolor" d="…" />
   </g>
-  <g class="background">
-    <path class="fillColor" d="…" />
+  <g>
+    <path fill="currentcolor" d="…" />
   </g>
 </svg>
 ```
