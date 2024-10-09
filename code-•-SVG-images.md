@@ -58,7 +58,7 @@ CSS is supported both from within the SVG but also accessable from your project 
 SVG file
 ```xml
 <svg name="FileName">
-  <style>.fillColor{ fill: currentcolor; }.fillColor.statusColor{ fill: var(statusColor); }</style>
+  <style>.fillColor{ fill: currentcolor; }.fillColor.statusColor{ fill: var(--statusColor); }</style>
   <g class="foreground">
     <path class="fillColor statusColor" d="…" />
     <path class="fillColor" d="…" />
@@ -72,14 +72,14 @@ Site's CSS
 ```scss
 svg[name="FileName"] {
   .foreground {
-    fill: var(primary);
+    fill: var(--primary);
   }
 }
 ```
 Dynamic logic
 ```js
 if STATUS === 'success' {
-  var(statusColor) = var(status-success)
+  var(--statusColor) = var(--status-success)
 };
 ```
 
