@@ -17,3 +17,4 @@
 1. [How to create, clean up, and optimize an SVG [ A beginners guide to SVG part 4 ]](https://www.youtube.com/watch?v=cWh0de8IhX4) ➦ Kevin Powell/Youtube (31:58)
 1. [Animation with GSAP - the basics [ A beginners guide to SVG part 5 ]](https://www.youtube.com/watch?v=4XJ8yS0zpa4) ➦ Kevin Powell/Youtube (50:59)
 1. [SVG wave animation - Two different ways](https://www.youtube.com/watch?v=5YGge0RaCx8) ➦ Kevin Powell/Youtube (24:05)
+1. [CSS fill](https://css-tricks.com/almanac/properties/f/fill/)
