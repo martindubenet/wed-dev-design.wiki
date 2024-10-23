@@ -5,19 +5,6 @@
 
 
 
-&nbsp;
-
-## _Schema_ for Search Engines
-
-* https://schema.org/
-
-### [Understand how structured data works](https://developers.google.com/search/docs/guides/intro-structured-data)
-
-Google’s, Bing’s and other bots looks for structured data that it finds on webpages to understand the content of that page, as well as to gather information about the web and the world in general.
-
-1. [Google Search Galleries](https://developers.google.com/search/docs/guides/search-gallery) for top search results.
-1. [Register your domain](https://search.google.com/search-console/welcome) on Google Search Console.
-
 
 
 &nbsp;
@@ -88,3 +75,18 @@ Most content is shared to Facebook as a URL, so it's important that you mark up 
 | `noreferrer` | Prevents the browser, when navigating to another page, to send this page address, or any other value, as referrer via the Referer: HTTP header. (In Firefox, before Firefox 37, this worked only in links found in pages. Links clicked in the UI, like "Open in a new tab" via the contextual menu, ignored this). | `<a>`, `<form>`, `<link>` |
 | `search` | Indicates that the hyperlink references a document whose interface is specially designed for searching in this document, or site, and its resources. | `<a>`, `<area>`, `< form>`, `<link>` |
 | `up` | Indicates that the page is part of a hierarchical structure and that the hyperlink leads to the higher level resource of that structure. | `<a>`, `<area>`, `<link>` |
+
+----
+
+&nbsp;
+
+## _Schema_ for Search Engines
+
+* https://schema.org/
+
+### [Understand how structured data works](https://developers.google.com/search/docs/guides/intro-structured-data)
+
+Google’s, Bing’s and other bots looks for structured data that it finds on webpages to understand the content of that page, as well as to gather information about the web and the world in general.
+
+1. [Google Search Galleries](https://developers.google.com/search/docs/guides/search-gallery) for top search results.
+1. [Register your domain](https://search.google.com/search-console/welcome) on Google Search Console.
