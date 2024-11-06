@@ -17,6 +17,8 @@ Starts by a pound character `#` followed by 6 alphanumeric characters.
 
 ### Transparent hexadecimal colors `#12345678`
 
+> Cheatsheet: [**_Hexadecimal color code for transparency_**](https://gist.github.com/lopspower/03fb1cc0ac9f32ef38f4#hexadecimal-color-code-for-transparency)
+
 These are 8 alphanumeric characters octodecimal color values.
 The last 2 alphanumric characters stands for alpha value on an hexadecimal color.
 
