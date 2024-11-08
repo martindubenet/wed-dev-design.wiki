@@ -47,7 +47,14 @@ Figma
 
 &nbsp;
 
-## How to navigate within a Figma file
+## How to navigate the Figma GUI
+
+* The 3 main area: **Left sidebar** is about navigating the file, page and its layers. **Right sidebar** is, depending of your active mode in the **bottom toolbar**, about either Inspection when in `Dev Mode` or `Design` if not.
+   > ![3 main area](https://i.ibb.co/5xBZDfj/Figma-UI3-guide-to-dev-mode-Overview-500x375.png)
+* Toggle Dev Mode from bottom toolbar
+   > ![Bottom toolbar](https://i.ibb.co/rs1JtBK/Figma-UI3-toolbar-Toggle-Dev-Mode.png)
+
+### How to navigate within a Figma file
 
 1. **From DOM to Component to Props**
    > ![From DOM to Component to Props](https://i.ibb.co/WVdBFVn/Navigate-Figma-file-4-1-App-UI-2024-Clicked-Component-and-Props.png)
