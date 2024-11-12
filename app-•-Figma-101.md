@@ -51,8 +51,8 @@ Figma
 
 ### The 3 main areas
 1. **Left sidebar** is about navigating the file, page and its layers.
-1. **Right sidebar** is, depending of your active mode in the **bottom toolbar**, about either Inspection when in `Dev Mode` or `Design` if not.
-1. **Bottom toolbar** to toggle between « _Design_ » or « _Dev Mode_ »
+1. **Bottom toolbar** from where you toggle between `Dev Mode` or `Design`.
+1. **Right sidebar** is, depending of your active mode in the **bottom toolbar**, about either **Inspection** when in `Dev Mode` or `Design` if not.
 
 > ![3 main area](https://i.ibb.co/5xBZDfj/Figma-UI3-guide-to-dev-mode-Overview-500x375.png)
 > ![Bottom toolbar](https://i.ibb.co/rs1JtBK/Figma-UI3-toolbar-Toggle-Dev-Mode.png)
