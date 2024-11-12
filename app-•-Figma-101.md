@@ -49,10 +49,13 @@ Figma
 
 ## How to navigate the Figma GUI
 
-* The 3 main area: **Left sidebar** is about navigating the file, page and its layers. **Right sidebar** is, depending of your active mode in the **bottom toolbar**, about either Inspection when in `Dev Mode` or `Design` if not.
-   > ![3 main area](https://i.ibb.co/5xBZDfj/Figma-UI3-guide-to-dev-mode-Overview-500x375.png)
-* Toggle Dev Mode from bottom toolbar
-   > ![Bottom toolbar](https://i.ibb.co/rs1JtBK/Figma-UI3-toolbar-Toggle-Dev-Mode.png)
+### The 3 main areas
+1. **Left sidebar** is about navigating the file, page and its layers.
+1. **Right sidebar** is, depending of your active mode in the **bottom toolbar**, about either Inspection when in `Dev Mode` or `Design` if not.
+1. **Bottom toolbar** to toggle between « _Design_ » or « _Dev Mode_ »
+
+> ![3 main area](https://i.ibb.co/5xBZDfj/Figma-UI3-guide-to-dev-mode-Overview-500x375.png)
+> ![Bottom toolbar](https://i.ibb.co/rs1JtBK/Figma-UI3-toolbar-Toggle-Dev-Mode.png)
 
 ### How to navigate within a Figma file
 
