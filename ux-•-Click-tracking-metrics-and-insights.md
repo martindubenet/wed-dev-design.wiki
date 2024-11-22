@@ -23,7 +23,7 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 
 > _**GTM**_ is not the same as _Google Analytics_, _GTM_ does not provides insights by itself. It is only a tunnel for _GA_ to get to your code base.
 
-### Analytics
+### Tools to gather metrics from your interfaces
 
 | Product | My review | Pros | Cons
 | :--- | :---: | :--- |  :---
