@@ -28,7 +28,7 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 | Product | My review | Pros | Cons
 | :--- | :---: | :--- |  :---
 | [**Google Analytics**](https://marketingplatform.google.com/about/analytics/) | ★★☆ | Powerfull. Google is always generous when you give it your datas. | If your webapp is depends on **sensitive datas** from your customers.
-| [**Pendi.io**](http://pendi.io/) | ★★★ | Free version is generous in features | Free version is limited in user accounts.
+| [**Pendo.io**](http://pendo.io/) | ★★★ | Free version is generous in features | Free version is limited in user accounts.
 | [**Heap.io**](https://www.heap.io/) | ? |
 | Amplitude.com
 
