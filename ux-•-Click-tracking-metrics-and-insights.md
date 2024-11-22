@@ -33,6 +33,12 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 | [**Amplitude.com**](https://amplitude.com/) | ?
 
 
+## Tutorials
+
+### UX Research
+1. [When to Use Which UX Research Method](https://www.youtube.com/watch?v=OtUWbsvCujM) 
+1. [UX Research Cheat Sheet](https://www.youtube.com/watch?v=7_sFVYfatXY)
+
 &nbsp;
 
 &nbsp;
