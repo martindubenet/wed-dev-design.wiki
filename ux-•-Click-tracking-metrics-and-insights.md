@@ -36,8 +36,11 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 ## Tutorials
 
 ### UX Research
-1. [When to Use Which UX Research Method](https://www.youtube.com/watch?v=OtUWbsvCujM) 
-1. [UX Research Cheat Sheet](https://www.youtube.com/watch?v=7_sFVYfatXY)
+
+1. [_When to Use Which UX Research Method_](https://www.youtube.com/watch?v=OtUWbsvCujM) — Youtube/NNgroup
+1. [_Creating a UX Research Plan_](https://www.youtube.com/watch?v=VKl8X16GoiY) — Youtube/2022 - Sarah Gibbsons, chief designer at NNgroup
+1. [_UX Research Cheat Sheet_](https://www.youtube.com/watch?v=7_sFVYfatXY) — Youtube/2020 - Sarah Gibbsons, chief designer at NNgroup
+1. Playlist [_The 10 Usability Heuristics_](https://www.youtube.com/playlist?list=PLJOFJ3Ok_iduObD_9dHwiYp804oZwpHze) — Youtube/NNgroup
 
 #### UX Reasearch Cheat Sheet
 > Source: [Susan Farrell - NNgroup](https://www.nngroup.com/articles/ux-research-cheat-sheet/) 2017 Feb. 12
@@ -52,14 +55,9 @@ Top UX Research Methods according to NNgroup’s article
 | **Test** | On-going strategic activities can help you get ahead of future problems. Be transparent about the good/bad news with your stakeholders and coworkers regarding how testing is going will help creating open discussions in your group. Common test methods: Qualitative usability testing (in-person or remote), Benchmark testing, Accessibility evaluation.
 | **Listen** | Listen throughout the research helps understanding new problems that have arisen and (re)direct future efforts. Common listening methods: Survey, Analytics review, Search-log analysis, Usability-bug review, Frequently-asked-questions (FAQ) review.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
 
 
 &nbsp;
 
 &nbsp;
 
-Top UX Research Methods according to [NNgroup’s article](https://www.nngroup.com/articles/ux-research-cheat-sheet/#toc-when-to-conduct-user-research-1)DiscoverIn addition to our stakeholders determining what future success metrics to look for, here are 5 methods to utilize to get to identify the issues:Field studyDiary studyUser interviewStakeholder interviewRequirements & constraints gatheringExploreUnderstand the problem and how you can satisfy the user is the goal at this point.Common methods to understand how your users are grouping content:Competitive analysisDesign reviewPersona buildingTask analysisJourney mappingPrototype feedback & testing (clickable or paper prototypes)Write user storiesCard sortingTestOn-going strategic activities can help you get ahead of future problems. Be transparent about the good/bad news with your stakeholders and coworkers regarding how testing is going will help creating open discussions in your group.Common test methods:Qualitative usability testing (in-person or remote)Benchmark testingAccessibility evaluationListenListen throughout the research helps understanding new problems that have arisen and (re)direct future efforts.Common listening methods:SurveyAnalytics reviewSearch-log analysisUsability-bug reviewFrequently-asked-questions (FAQ) review
