@@ -45,8 +45,7 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 #### UX Reasearch Cheat Sheet
 > Source: [Susan Farrell - NNgroup](https://www.nngroup.com/articles/ux-research-cheat-sheet/) 2017 Feb. 12
 
-Top UX Research Methods according to NNgroup’s article
-> Cheatsheet graphic: [UX activities in product and service design cycle](https://ibb.co/C1TcPKB)
+##### [UX activities in product and service design cycle](https://ibb.co/C1TcPKB)
 
 | Stages | Methods
 | :--- | :--- |
