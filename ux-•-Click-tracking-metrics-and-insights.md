@@ -50,7 +50,7 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 | Stages | Methods
 | :--- | :--- |
 | **Discover** | In addition to our stakeholders determining what future success metrics to look for, here are 5 methods to utilize to get to identify the issues: ✱ Field study ✱ Diary study ✱ User interview ✱ Stakeholder interview ✱ Requirements & constraints gathering.
-| **Explore** | Understand the problem and how you can satisfy the user is the goal at this point.<br/>Common methods to understand how your users are grouping content: ✱ Competitive analysis ✱ Design review ✱ Persona building ✱ Task analysis ✱ Journey mapping ✱ Prototype feedback & testing (clickable or paper prototypes) ✱ Write user storiesCard sorting.
+| **Explore** | Understand the problem and how you can satisfy the user is the goal at this point.<br/>Common methods to understand how your users are grouping content: ✱ Competitive analysis ✱ Design review ✱ Persona building ✱ Task analysis ✱ Journey mapping ✱ Prototype feedback & testing (clickable or paper prototypes) ✱ Write user stories ✱ Card sorting.
 | **Test** | On-going strategic activities can help you get ahead of future problems. Be transparent about the good/bad news with your stakeholders and coworkers regarding how testing is going will help creating open discussions in your group.<br/>✱ Qualitative usability testing (in-person or remote) ✱ Benchmark testing ✱ Accessibility evaluation.
 | **Listen** | Listen throughout the research helps understanding new problems that have arisen and (re)direct future efforts.<br/>✱ Survey ✱ Analytics review ✱ Search-log analysis ✱ Usability-bug review ✱ Frequently-asked-questions (FAQ) review.
 
