@@ -163,7 +163,7 @@ Figma
 
 * [**CREATE DESIGNS**](https://help.figma.com/hc/en-us/sections/4403912808599-Create-designs)
 
-### Toggle between Light and Dark palettes within Figma's layers
+### Toggle between Light and Dark palettes within Figma in _Design_ mode
 
 ![When in Design mode, click on the « Apply variable mode » icon located in the Right Sidebar](https://i.ibb.co/7N5m8jp/Figma-Design-Apply-variable-mode.gif)
 
