@@ -131,8 +131,7 @@ An open-source JavaScript module bundler based on (and requiring) the _Node_ app
 
 ### Project Management Lexicon
 
-#### MVP
-Minimum Viable Product
+**MVP** : _Minimum Viable Product_.
 
 
 ### Roles wording
