@@ -129,6 +129,11 @@ A web application or website that interacts with the user by dynamically rewriti
 An open-source JavaScript module bundler based on (and requiring) the _Node_ app. It is used to define rules, plugins, etc…, for a project allowing web developers to use a modular approach for their web application development.
 
 
+### Project Management Lexicon
+
+#### MVP
+Minimum Viable Product
+
 
 ### Roles wording
 
@@ -136,9 +141,9 @@ Common work flow examples
 
 > _See every arrows_ (➥) _below as nodes of communication where ideas and comments are exchange. The more you have, the better the end product gets._
 
-1. **Full design and development cycle**<br />Owner ➥ IA ➥ Analyst programmer ➥ UX ➥ Back-end dev ➥ Copywriter ➥ UI design ➥ Front-end dev ➥ Webmaster ➥ 📦
-1. **Development cycle** (_excluding design_)<br />Owner ➥ IA ➥ Analyst programmer ➥ UX ➥ Back-end dev ➥ Front-end dev ➥ Webmaster ➥ 📦
-1. **Design cycle** (_simplified development_)<br />Owner ➥ IA ➥ Copywriter ➥ UX ➥ Copywriter ➥ UI design ➥ Integrator ➥ Webmaster ➥ 📦
+1. **Full design and development cycle**<br />Owner ➥ InfoArch ➥ Analyst programmer ➥ UX ➥ Back-end dev ➥ Copywriter ➥ UI design ➥ Front-end dev ➥ Webmaster ➥ 📦
+1. **Development cycle** (_excluding design_)<br />Owner ➥ InfoArch ➥ Analyst programmer ➥ UX ➥ Back-end dev ➥ Front-end dev ➥ Webmaster ➥ 📦
+1. **Design cycle** (_simplified development_)<br />Owner ➥ InfoArch ➥ Copywriter ➥ UX ➥ Copywriter ➥ UI design ➥ Integrator ➥ Webmaster ➥ 📦
 1. **Small Wordpress** (_for comparaison purpose_)<br />Owner ➥ Theme designer ➥ Webmaster ➥ 📦
 
 #### Designer
@@ -154,7 +159,7 @@ A _web developer_ is mastering scripted languages for developing coded solutions
 * **Back-end developer** masters scripting languages for/from database that gets **executed on a server** (_back-end_). Languages like .Net, Java, PHP, Python or Perl among others.
 * **Front-end developer** is above all a «_developper_». As so he also masters scripting languages but the ones that **rendered by the servers** (_front-end_), frameworks like among others NodeJS/npm, Angular, React or VueJS, that executes on the users devices.
 
-#### Information Architect (_IA_)
+#### Information Architect (_InfoArch/IA_)
 An analytic person that first digest owner’s (customers and/or product owners) needs then goes through all contents to regroup them. From there they validate the value of those contents with **metrics📊** from Search Engin Specialists [(_SEO_) specialists⌝](https://en.wikipedia.org/wiki/Search_engine_optimization) and _UX Designers_. Usually, if the owner has not done it yet, they define **user personas** that helps the design team and copywriter to visualize their customers and their needs.
 
 #### Integrator (_web integrator_)
