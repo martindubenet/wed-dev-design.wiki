@@ -85,15 +85,17 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 
 | Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
+| 👆 | `&#128070;` | 1f446 | Up pointing index finger, Touch screen device, `{cursor : pointer}` | Index de la main pointant vers le haut, Appareil tactile | [fa](https://fontawesome.com/icons/hand-pointer?style=solid)
 | ⌨ | `&#9000;` | 2328 | Computer Keyboard device | Symbol du périphérique clavier informatique | [fa](https://fontawesome.com/icons/keyboard?style=solid)
 | 🖱 | `&#128433;` | 1f5b1 | Computer mouse device | Symbol du périphérique de souris informatique | [fa](https://fontawesome.com/v5.15/icons/mouse?style=solid)
+| 🗣 | `&#128483;` | 1f5e3 | Human voice, Speaking head | Voix humaine, Parler
 | 🕹 | `&#x1F579;` | 1f579 | Joystick, Video game | Manette de jeux vidéo, Télécommande
-| 👆 | `&#128070;` | 1f446 | Up pointing index finger, Touch screen device, `{cursor : pointer}` | Index de la main pointant vers le haut, Appareil tactile | [fa](https://fontawesome.com/icons/hand-pointer?style=solid)
 | 📱 | `&#128241;` | 1f4f1 | Phone device, Screen size `@media XS` | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid)
 | 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad, Screen size `@media MD` | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid)
 | 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device, Monitor, Screen size `@media XL` | Écran d'ordinateur personnel, Moniteur | [fa](https://fontawesome.com/v5.15/icons/desktop?style=solid), [fa](https://fontawesome.com/v5.15/icons/desktop-alt?style=solid)
 | 📺 | `&#128250;` | 1f4fa | TV, television | Télévision | [fa](https://fontawesome.com/v5.15/icons/tv-retro?style=solid), [fa](https://fontawesome.com/v5.15/icons/tv-alt?style=solid)
 | ⌚ | `&#8986;` | 231a | Wristwatch | Montre bracelet | [fa](https://fontawesome.com/icons/watch?style=solid)
+| 🖨 | `&#128424;` | 1f5a8 | Printer | Imprimante
 | 🗔 | `&#128468;` | 1f5d4 | Desktop browser window, ~_macOS_~ | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid)
 | [◳](https://www.fileformat.info/info/unicode/char/25f3/index.htm) | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, `target="_blank"` | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons/external&s=solid)
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid)
@@ -167,6 +169,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 🌐 | `&#127760;` | 1f310 | Globe with meridians, Language sign | Globe terrestre avec les méridiens, Symbole des langues | [fa](https://fontawesome.com/icons/globe?style=solid) |
 | 🎨 | `&#127912;` | 1f3a8 | Artist palette, Color option | Palette d'artiste, Choix de couleurs | [fa](https://fontawesome.com/icons/palette?style=solid) |
 | 🏢 | `&#127970;` | 1f3e2 | Office building, Working | Tour à bureaux, Bureau, Entreprise, Lieux de travail | [fa](https://fontawesome.com/icons/building?style=solid) |
+| 🏭 | `&#127981;` | 1f3ed | Factory, Manufacturer | Usine, Fabricant |
 | 🏴 | `&#127988;` | 1f3f4 | Waving flag | Drapeau au vent | [fa](https://fontawesome.com/icons/flag?style=solid) |
 | 🚩 | `&#x1f6a9;` | 1f6a9 | Pennant, Red flag, Problem to track, Need your attention | Fanion, Drapeau rouge, Problèmes à surveiller, Votre attention | [fa](https://fontawesome.com/icons/pennant?style=solid) |
 | 💳 | `&#128179;` | 1f4b3 | Credit card | Carte de crédit | [fa](https://fontawesome.com/icons/credit-card?style=solid) |
@@ -340,6 +343,20 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ♠ | `&spades;` | 2664 | Black Spade Suit | Piques _(jeux de cartes)_ | [fa](https://fontawesome.com/icons/Spade&c=shapes) |
 | ♣ | `&clubs;` | 2667 | Black Club Suit | Trèfles (jeux de cartes) |[fa](https://fontawesome.com/icons/Club&c=shapes) |
 
+
+## Transport
+
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| 🚧 | `&#128679;` | 1f3d7 | Construction sign | Construction routière, Travaux routiers, Cône orange
+| 🚗 | `&#128663;` | 1f697 | Automobile, Car | Voiture
+| 🏍 | `&#127949;` | 1f3cd | MOtorcycle | Motocyclette
+| 🚚 | `` | 1f69a | Delivery truck | Camion de livraison
+| 🚲 | `&#128690;` | 1f6b2 | Bicycle | Vélo à pédale
+| 🚳 | `&#128691;` | 1f6b3 | No bibcycle allowed | Vélo interdit
+| ✈ | `&#9992;` | 2708 | Airplane | Avion
+| 🛫 | `&#128747;` | 1f6eb | Airplane departure from airstrip | Départ d'avion d'une piste d'aviation
+| 🛬 | `&#128748;` | 1f6ec | Airplane arrival on airstrip | Arrivée d'avion sur une piste d'aviation
 
 
 &nbsp;
