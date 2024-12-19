@@ -93,6 +93,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 📱 | `&#128241;` | 1f4f1 | Phone device, Screen size `@media XS` | Appareil téléphone mobile | [fa](https://fontawesome.com/icons/mobile?style=solid)
 | 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad, Screen size `@media MD` | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid)
 | 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device, Monitor, Screen size `@media XL` | Écran d'ordinateur personnel, Moniteur | [fa](https://fontawesome.com/v5.15/icons/desktop?style=solid), [fa](https://fontawesome.com/v5.15/icons/desktop-alt?style=solid)
+| 🖵 | `&#128437;` | 1f5b5 | Computer screen | Écran d'ordinateur
 | 📺 | `&#128250;` | 1f4fa | TV, television | Télévision | [fa](https://fontawesome.com/v5.15/icons/tv-retro?style=solid), [fa](https://fontawesome.com/v5.15/icons/tv-alt?style=solid)
 | ⌚ | `&#8986;` | 231a | Wristwatch | Montre bracelet | [fa](https://fontawesome.com/icons/watch?style=solid)
 | 🖨 | `&#128424;` | 1f5a8 | Printer | Imprimante
