@@ -357,6 +357,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ✈ | `&#9992;` | 2708 | Airplane | Avion
 | 🛫 | `&#128747;` | 1f6eb | Airplane departure from airstrip | Départ d'avion d'une piste d'aviation
 | 🛬 | `&#128748;` | 1f6ec | Airplane arrival on airstrip | Arrivée d'avion sur une piste d'aviation
+| 🎫 | `&#127915;` | 1f3ab | Admission ticket | Billet d'accès
 
 
 &nbsp;
