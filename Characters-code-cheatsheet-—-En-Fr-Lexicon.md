@@ -351,7 +351,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 🚧 | `&#128679;` | 1f3d7 | Construction sign | Construction routière, Travaux routiers, Cône orange
 | 🚗 | `&#128663;` | 1f697 | Automobile, Car | Voiture
 | 🏍 | `&#127949;` | 1f3cd | MOtorcycle | Motocyclette
-| 🚚 | `` | 1f69a | Delivery truck | Camion de livraison
+| 🚚 | `&#128666;` | 1f69a | Delivery truck | Camion de livraison
 | 🚲 | `&#128690;` | 1f6b2 | Bicycle | Vélo à pédale
 | 🚳 | `&#128691;` | 1f6b3 | No bibcycle allowed | Vélo interdit
 | ✈ | `&#9992;` | 2708 | Airplane | Avion
