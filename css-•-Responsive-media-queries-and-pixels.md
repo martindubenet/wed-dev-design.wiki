@@ -107,7 +107,7 @@ To differenciate small laptops from large tablets (or laptops with touch screens
 
 > The [Window](https://developer.mozilla.org/en-US/docs/Web/API/Window) interface's matchMedia() method returns a new [MediaQueryList](https://developer.mozilla.org/en-US/docs/Web/API/MediaQueryList) object that can then be used to determine if the [document](https://developer.mozilla.org/en-US/docs/Web/API/Document) matches the [media query](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries) string, as well as to monitor the document to detect when it matches (or stops matching) that media query.
 >
-> — _MDN_
+> — _[MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/matchMedia)_
 
 #### Javascript example from [StackOverflow](https://stackoverflow.com/questions/21054126/how-to-detect-if-a-device-has-mouse-support)
 > ```
