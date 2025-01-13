@@ -97,6 +97,33 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 
 * JsFiddle demo: [_Get Bootstrap 4 Responsive Breakpoint on window resize_](https://jsfiddle.net/MartinDubeNet/3yhb9uzr/34/)
 
+&nbsp;
+
+## Device support
+
+To differenciate small laptops from large tablets (or laptops with touch screens) it makes sense to identify if the device has a **mouse device enabled** since this is the real features that differenciate the type of design to propose/support.
+
+### Window: `matchMedia()` JavaScript method
+
+> The [Window](https://developer.mozilla.org/en-US/docs/Web/API/Window) interface's matchMedia() method returns a new [MediaQueryList](https://developer.mozilla.org/en-US/docs/Web/API/MediaQueryList) object that can then be used to determine if the [document](https://developer.mozilla.org/en-US/docs/Web/API/Document) matches the [media query](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries) string, as well as to monitor the document to detect when it matches (or stops matching) that media query.
+>
+> — _MDN_
+
+#### Javascript example from [StackOverflow](https://stackoverflow.com/questions/21054126/how-to-detect-if-a-device-has-mouse-support)
+> ```
+> // JavaScript
+> if (matchMedia('(pointer:fine)').matches) {
+> // Device has a mouse
+> }
+>
+> // CSS
+> @media (pointer: fine) {
+>   /* Rules for devices with mouse here */
+> }
+> ```
+
+
+----
 
 ## References:
 
