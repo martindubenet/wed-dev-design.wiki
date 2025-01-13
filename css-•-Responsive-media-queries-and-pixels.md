@@ -101,6 +101,8 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 
 ## Device support
 
+For a public (marketing type) website relying on viewport dimensions is a good enough approach. But for (Saas) web applications with dense dashboard templates where customers always request more details per pixels, a good practice would be to add the possibility to toggle between (Phone/Tablet) touch devices VS mouse devices. The first requiring a **`48x48` pixels hitzone for fingers** where a smaller `20x20` pixels is good enough for mouse device users.
+
 To differenciate small laptops from large tablets (or laptops with touch screens) it makes sense to identify if the device has a **mouse device enabled** since this is the real features that differenciate the type of design to propose/support.
 
 ### Window: `matchMedia()` JavaScript method
