@@ -108,6 +108,7 @@ Figma
 | Create/Add **Auto-Layout** | <kbd>ꜛSHIFT</kbd>+<kbd>A</kbd> | - |
 | Toggle **Ruler** visibility 📏 | <kbd>ꜛSHIFT</kbd>+<kbd>R</kbd> | - | `Main menu`➥`View`➥`Rulers`
 | Toggle **Variables** dialog visibility | - | - | `Main menu`➥`View`➥`Panels`➥`Toggle variables`
+| [Toggle **Web inspector/Console** visibility](https://www.youtube.com/watch?v=HO4fb0n-LO0) within Figma via action | <kbd>Ctrl</kbd>+<kbd>K</kbd>➥`Console` | <kbd>⌘Command</kbd>+<kbd>K</kbd>➥`Console`
 
 &nbsp;
 
