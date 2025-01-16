@@ -108,7 +108,7 @@ Figma
 | Create/Add **Auto-Layout** | <kbd>ꜛSHIFT</kbd>+<kbd>A</kbd> | - |
 | Toggle **Ruler** visibility 📏 | <kbd>ꜛSHIFT</kbd>+<kbd>R</kbd> | - | `Main menu`➥`View`➥`Rulers`
 | Toggle **Variables** dialog visibility | - | - | `Main menu`➥`View`➥`Panels`➥`Toggle variables`
-| [Toggle **Web inspector/Console** visibility](https://www.youtube.com/watch?v=HO4fb0n-LO0) within Figma via action | <kbd>Ctrl</kbd>+<kbd>K</kbd>➥`Console` | <kbd>⌘Command</kbd>+<kbd>K</kbd>➥`Console`
+| [Toggle **Web inspector/Console** visibility](https://www.youtube.com/watch?v=HO4fb0n-LO0) within Figma via action | <kbd>Ctrl</kbd>+<kbd>K</kbd>➥`Console` | <kbd>⌘Command</kbd>+<kbd>K</kbd>➥`Console` | -
 
 &nbsp;
 
@@ -191,6 +191,18 @@ Figma
 1. Find the _Scape_ options in the right aside bar.
 
 
+&nbsp;
+
+## Tips and Tricks
+
+### Select multiple objects using JavaScript
+1. Open Figma's browser console: <kbd>Ctrl</kbd>+<kbd>K</kbd>➥`Console`
+1. In the « Console » tab, enter the following command lines:
+   > ```js
+   > figma.currentPage.selection = figma.currentPage.children.filter((node) => node.name.startsWith("Whatever Layer Name"))
+   > ```
+1. All the selections are highlited in the layers on the left.
+
 
 &nbsp;
 
@@ -200,6 +212,7 @@ Figma
 1. [**DesignCourse**](https://www.youtube.com/c/DesignCourse)
    1. [The UI/UX of Designing Effective Search Bars](https://www.youtube.com/watch?v=iLWaIx7tMnU)
 1. [From Figma to Tailwind CSS](https://youtu.be/6XIT2nXIbLU?si=TKNQ36jZflyWtZuc)
+1. [Solving Problems with JavaScript (_using console within Figma_)](https://www.youtube.com/watch?v=HO4fb0n-LO0)
 
 ### Figma's video tutorials
 
