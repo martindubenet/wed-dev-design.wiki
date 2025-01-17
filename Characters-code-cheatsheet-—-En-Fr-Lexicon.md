@@ -104,7 +104,8 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular)
 |  | `&#63743;` | f8ff | Apple or **macOS** logo | Logo du système d’exploitation de Apple | [fa](https://fontawesome.com/v5.15/icons/apple?style=brands)
 | 🐧 | `&#128039;` | 1F427 | Penguin / _An Emoji that kind of reminds us the **Linux** open sourced Operating System_ | Pingouin / _Un Emoji qui rappel légèrement le logo du système d’exploitation de Microsoft_ | [fa](https://fontawesome.com/v5.15/icons/linux?style=brands)
-| ❖ | `&#63743;` | 1fa9f | Crossed diamond / Figma component / _An icon that kind of looking like the **Windows OS** brand from Microsoft_ | Losange croisé / _Un icône qui rappel légèrement le logo du système d’exploitation de Microsoft_ | [fa](https://fontawesome.com/v5.15/icons/windows?style=brands)
+| ⊞ | `&#8862;` | Squared plus / _An icon that kind of looking like the **Windows OS** brand from Microsoft_ | Symbole d'addition dans un carré / _Un icône qui rappel légèrement le logo du système d’exploitation de Microsoft_
+| ❖ | `&#63743;` | 1fa9f | Crossed diamond / Figma component (<kbd>❖</kbd> _main_ VS <kbd>◇</kbd> _instance_) | Losange croisé | [fa](https://fontawesome.com/v5.15/icons/windows?style=brands)
 | 𐂷 | `&#65719;` | 100b7 | Linear B Ideograms / Git source code
 | ▭ | `&#9645;` | 25ad | White rectangle positionned in horizontal, landscape device orientation | Rectangle blanc positionné à horizontal (axe _x_) de type paysage.
 | ▯ | `&#9647;` | 25af | White rectangle positionned in vertical, portrait device orientation | Rectangle blanc positionné à la verticale (axe _y_) de type portrait.
@@ -258,7 +259,8 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ¦ | `&brvbar;` | 00a6 | Broken bar | Barre verticale discontinue, barre déjointe | [fa](https://fontawesome.com/icons/Line) |
 | – | `&ndash;` | 2013 | EN Dash (medium hyphen) | Trait d’union moyen | [fa](https://fontawesome.com/icons/Minus) |
 | — | `&mdash;` | 2014 | EM Dash (large hyphen) | Trait d’union large | [fa](https://fontawesome.com/icons/Minus) |
-| ⯁ | `&#11201;` | 2bc1 | Diamond, Lozenge, Rotated square, ~_macOS_~ | Losange, Carré retournée à 45° | [fa](https://fontawesome.com/icons/Diamond&c=shapes) |
+| ⯁ | `&#11201;` | 2bc1 | Black diamond, Lozenge, 45° Rotated black square, ~_macOS_~ | Losange plein, Carré noir retournée à 45° | [fa](https://fontawesome.com/icons/Diamond&c=shapes) |
+| ◇ | `&#9671;` | 25c7 | White diamond, Figma component instance | Losange vide
 | ◊ | `&loz;`| 25ca | Diamond, Lozenge | Losange | [fa](https://fontawesome.com/icons/Diamond&c=shapes) |
 | © | `&copy;` | 00a9 | Copyrights | Droits | [fa](https://fontawesome.com/icons/Copy&c=business) |
 | ® | `&reg;` | | Registered | _Enregistré_ | [fa](https://fontawesome.com/icons/Registered&c=business) |
