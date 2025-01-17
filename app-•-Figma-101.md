@@ -19,7 +19,7 @@
 1. **COMPONENT SET** : Two variation of a single component that differs based on his state. 
 1. **DESIGN FIILES** : Contains pages and/or frames.
 1. **FIGJAM BOARD** : Ideation environment where fast drawing is required for brainstorming and/or presentations.
-1. **FRAMES** : From main menu arrow, Frame is a designed element of a page or a file (_if no pages are used_).
+1. **LAYERS / FRAMES** : From main menu arrow, Frame is a **design node** in a page or a file (_if no pages are used_).
 1. **LAYOUT GRIDS** : From right sidebar, it gives us greater flexibility in implementing our designs since a pixel grid is precision and un-responsive.
 1. **PAGES** : Contains frames within a file. These are optional but useful in complexe mockups.
 1. **PRESENTATION** : When clicking the «_Play_» icon (located in the upper-right corner) opens a new tab to display the mockups in a «**_preview mode_**» where dimension are adjusted to **viewport dimensions** and **animated events** are clickable.
@@ -61,19 +61,12 @@ Figma
 
 #### From DOM to Component to Props
 > 1. Figma **file**,
-> 1. **Page** nomenclature according to a Sitemap convention,
-> 1. **Frame** name is also matching a Sitemap convention,
+> 1. **Page** artboard from a file,
+> 1. **Layer** also know as _frame_ or _node_,
 > 1. Component location **in the DOM**,
 > 1. Component details from the _**Design**_ view,
 > 1. List of available `Props` for this component from which you can edit the displayed text.
 > ![From DOM to Component to Props](https://i.ibb.co/WVdBFVn/Navigate-Figma-file-4-1-App-UI-2024-Clicked-Component-and-Props.png)
-
-#### Navigate from the Typography text string to Property value
-> 1. Click on the text string from the Artwork,
-> 1. From the _**Design**_ view, _Mouse Hover_ the bottom field of the _**Typography**_ block,
-> 1. Click on the tiny target icon button to « _Go to property_ » to edit this text string.
-> 1. Scroll up to Component’s details at the top of the _**Design**_ view. From there you can edit the text strings set as Component's `Props`.
-> ![From the Typography text string to Property value](https://i.ibb.co/bdT87mG/Navigate-Figma-file-4-1-App-UI-2024-Clicked-Typography.png)
 
 
 &nbsp;
@@ -100,6 +93,7 @@ Figma
 | Zoom out to view all frames | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | `Main menu`➥`View`➥`Zoom to fit`
 | Zoom in to the active element | <kbd>ꜛSHIFT</kbd>+<kbd>2</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>2</kbd> | `Main menu`➥`View`➥`Zoom to selection`
 | **Make a ❖ component** from the active selection | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>K</kbd> | - | `Main menu`➥`Object`➥`Create component`
+| ⮪ Select the parent layer above | <kbd>Ctrl</kbd>+<kbd>Enter⎆</kbd> | <kbd>⌘Command</kbd>+<kbd>Enter⎆</kbd>
 | ⇑ Bring selection **to Front** | <kbd>]</kbd> | - | `Main menu`➥`Object`➥`Bring to front`
 | ↑ Bring selection **Forward** | <kbd>Ctrl</kbd>+<kbd>]</kbd> | - | `Main menu`➥`Object`➥`Bring forward`
 | ↓ Send selection **Backward** | <kbd>Ctrl</kbd>+<kbd>[</kbd> | - | `Main menu`➥`Object`➥`Send backward`
