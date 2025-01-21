@@ -98,7 +98,7 @@ _MVC_ was first described way back in 1979, before the "www" era when there was 
 #### NodeJS
 An application designed to build JavaScript based scalable network applications. It can be executed locally on a developers workstation or remotly on a server via a task manager like _Jenkins_. It is the cornerstone of modern JavaScript libraries and frameworks.
 
-#### React
+#### ReactJS
 A free open-sourced JavaScript framework for building **user interfaces (UI)** components. It is maintained by Facebook and a community of individual developers and companies. React is only concerned with state management and rendering that state to the DOM, so creating React applications usually requires the use of additional libraries for routing, as well as certain client-side functionality.
 
 #### TailWind CSS†
