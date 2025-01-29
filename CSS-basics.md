@@ -220,7 +220,7 @@ Combine the two property above with the dimension related ones (`max-width` and 
 max-width: 100%;
 height: auto;
 aspect-ratio: 9 / 16;
-object-fit: contain;
+object-fit: cover;
 ```
 
 &nbsp;
