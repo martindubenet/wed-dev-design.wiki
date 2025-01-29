@@ -210,6 +210,21 @@ CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/comple
 
 &nbsp;
 
+## Image responsive
+
+* [`aspect-ratio`](https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio) : The aspect-ratio CSS property allows you to define the desired width-to-height ratio of an element's box.
+* [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) : Property to set how the content of a replaced element, such as an `<img>` or `<video>`, should be resized to fit its container.
+
+Combine the two property above with the dimension related ones (`max-width` and `height`) to make your images responsive without breaking their aspect ratio
+```css
+max-width: 100%;
+height: auto;
+aspect-ratio: 9 / 16;
+object-fit: contain;
+```
+
+&nbsp;
+
 ## Links
 
 `<a>` stands for HTML _Anchor_ tag.
