@@ -73,11 +73,22 @@ References:
    * «[_Let’s Talk About Speech CSS_](https://css-tricks.com/lets-talk-speech-css/)» - css-tricks.com
    * «[_Best Translation Tools For Your Website_](http://www.moreawesomeweb.com/demos/speech_translate.html)» - Henley Griffin
 
-## Modern [CSS comparaison functions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Functions) for responsive layouts
+&nbsp;
 
-1. [`min()`](https://developer.mozilla.org/en-US/docs/Web/CSS/min) : Calculates the smallest of a list of values.
-1. [`max()`](https://developer.mozilla.org/en-US/docs/Web/CSS/max) : Set the largest (most positive) value from a list of comma-separated expressions as the value of a CSS property value.
-1. [`clamp()`](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) : Calculates the central of a middle value within a range of values between a defined minimum bound and a maximum bound. The function takes three parameters: a `minimum` value, a `preferred` value, and a `maximum` allowed value.
+## Modern [CSS functions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Functions) available
+1. Transform functions
+   1. [`matrix()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/matrix) : Defines a homogeneous 2D transformation matrix. Its result is a _transform-function_ data type.
+   1.[`perspective()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/perspective) : Sets the distance between the user and the z=0 plane.
+   1. [`rotate()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/rotate) : Rotates an element around a fixed point on the 2D plane.
+   1. `scale()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/scale) : Scales an element up or down on the 2D plane.
+   1. [`skew()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/skewY) : Skews an element in the vertical direction.
+   1. [`translate()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate) : Translates an element on the 2D plane.
+1. Basic arithmetic
+   1. [`calc()`](https://developer.mozilla.org/en-US/docs/Web/CSS/calc) : Performs calculations when specifying CSS property values. It can be used with _length_, _frequency_, _angle_, _time_, _percentage_, _number_, _integer_, and _color-function_ types of values.
+1. Comparaison functions are useful for **responsive layouts**
+   1. [`min()`](https://developer.mozilla.org/en-US/docs/Web/CSS/min) : Calculates the smallest of a list of values.
+   1. [`max()`](https://developer.mozilla.org/en-US/docs/Web/CSS/max) : Set the largest (most positive) value from a list of comma-separated expressions as the value of a CSS property value.
+   1. [`clamp()`](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) : Calculates the central of a middle value within a range of values between a defined minimum bound and a maximum bound. The function takes three parameters: a `minimum` value, a `preferred` value, and a `maximum` allowed value.
 
 CSS comparaison functions examples:
 ```css
