@@ -78,7 +78,7 @@ References:
 ## Modern [CSS functions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Functions) available
 1. Transform functions
    1. [`matrix()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/matrix) : Defines a homogeneous 2D transformation matrix. Its result is a _transform-function_ data type.
-   1.[`perspective()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/perspective) : Sets the distance between the user and the z=0 plane.
+   1. [`perspective()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/perspective) : Sets the distance between the user and the z=0 plane.
    1. [`rotate()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/rotate) : Rotates an element around a fixed point on the 2D plane.
    1. `scale()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/scale) : Scales an element up or down on the 2D plane.
    1. [`skew()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/skewY) : Skews an element in the vertical direction.
