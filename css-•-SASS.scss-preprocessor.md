@@ -181,7 +181,12 @@ Using this declaration is highly recommended as it is a counter part of using th
 
 ### Color functions
 
-Converts hex color value to RGB.
+#### Apply transparency (alpha) to a color
+Use the [Color Change method](https://sass-lang.com/documentation/js-api/classes/sasscolor/#change) in wich attributes and values requires to be [seperated by space and comas](https://sass-lang.com/documentation/breaking-changes/color-4-api/#color-change-now-requires-a-space-for-cross-space-changes) since the Color 4 API release.
+
+> `color.change($thisColorVariable, $alpha: 10%)`
+
+#### Converts hex color value to RGB
 
 > _RGB values ~~`*,*,*`~~ **no more** requires to be seperated by comas_
 
