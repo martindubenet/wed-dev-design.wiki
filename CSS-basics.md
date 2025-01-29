@@ -73,6 +73,23 @@ References:
    * «[_Let’s Talk About Speech CSS_](https://css-tricks.com/lets-talk-speech-css/)» - css-tricks.com
    * «[_Best Translation Tools For Your Website_](http://www.moreawesomeweb.com/demos/speech_translate.html)» - Henley Griffin
 
+## Modern [CSS comparaison functions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Functions) for responsive layouts
+
+1. [`min()`](https://developer.mozilla.org/en-US/docs/Web/CSS/min) : Calculates the smallest of a list of values.
+1. [`max()`](https://developer.mozilla.org/en-US/docs/Web/CSS/max) : Set the largest (most positive) value from a list of comma-separated expressions as the value of a CSS property value.
+1. [`clamp()`](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) : Calculates the central of a middle value within a range of values between a defined minimum bound and a maximum bound. The function takes three parameters: a `minimum` value, a `preferred` value, and a `maximum` allowed value.
+
+CSS comparaison functions examples:
+```css
+/* Static values */
+width: min(50vw, 200px); 
+width: max(20vw, 400px);
+width: clamp(200px, 40%, 400px);
+
+/* Calculated values */
+width: clamp(min(10vw, 20rem), 300px, max(90vw, 55rem));
+```
+
 &nbsp;
 
 ## Backgrounds
