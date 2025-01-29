@@ -1,3 +1,16 @@
+## Viewport units for relative dimensions
+
+Because mobile phone browsers reserve some height for the GUI of their browser app, when setting the [viewport height unit](https://developer.mozilla.org/en-US/docs/Web/CSS/length#vh) value to 100% `{ vh: 100%; }` makes the element heigher then the actual viewport, displaying a scrollbar on the Y axes.
+
+To fix the issue, use instead the [**Dynamic Viewport Height** unit](https://dev.to/frehner/css-vh-dvh-lvh-svh-and-vw-units-27k4) (`dvh`).
+
+```css
+.example {
+  height: 100vh; /* as backup for legacy browsers */
+  height: 100dvh;
+}
+```
+
 ## Media queries
 
 ### CSS properties for responsive layout
