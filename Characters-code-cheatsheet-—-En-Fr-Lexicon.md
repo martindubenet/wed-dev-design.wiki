@@ -50,7 +50,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ↑ | `&uarr;` | 2191 | Arrow to Top, Top-pointing | Flèche vers le Haut | [fa](https://fontawesome.com/icons/arrow-up?f=classic) |
 | ↓ | `&darr;` | 2193 | Arrow to Bottom, Bottom-pointing | Flèche vers le Bas | [fa](https://fontawesome.com/icons/arrow-down?f=classic) |
 | ↥ | `&#8613;` | 21a5 | Upload, Arrow to top from bottom bar | Téléverser, Flèche vers le haut à partir de la base | [fa](https://fontawesome.com/icons/arrow-from-bottom?f=classic) |
-| ⭳ | `&#11123;` | 2b73 | Download, Arrow from top to bottom bar, ~_macOS_~ | Télécharger, Flèche vers la base à partir du haut | [fa](https://fontawesome.com/icons/arrow-to-bottom?f=classic) |
+| ⭳ | `&#11123;` | 2b73 | ⚠~iOS/macOS~<br />Download, Arrow from top to bottom bar. | Télécharger, Flèche vers la base à partir du haut | [fa](https://fontawesome.com/icons/arrow-to-bottom?f=classic) |
 | → | `&rarr;` | 2192 | Arrow to Right, Right-pointing | Flèche vers la Droite | [fa](https://fontawesome.com/icons/arrow-right?f=classic) |
 | ← | `&larr;` | 2190 | Arrow to Left, Left-pointing | Flèche vers la Gauche | [fa](https://fontawesome.com/icons/arrow-left?f=classic) |
 | ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | [fa](https://fontawesome.com/icons/arrow-alt-h?f=classic) |
@@ -62,7 +62,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | [fa](https://fontawesome.com/icons/redo?f=classic) |
 | ➥ | `&#10149;` | 27a5 | Heavy black curved down right arrow. Sub list | Grosse flèche grasse arrondie pointant en bas à droite. Sous liste ||
 | ➦ | `&#10150;` | 27a6 | Heavy black curved up right arrow | Grosse flèche grasse arrondie pointant en haut à droite ||
-| ⮞ | `&#11166;` | 2b9e | Black Rightward Equilateral Arrowhead | Pointe de flèche vers la droite
+| ⮞ | `&#11166;` | 2b9e | ⚠~iOS/macOS~<br />Black Rightward Equilateral Arrowhead | Pointe de flèche vers la droite
 | ⌝ | `&#8989;` | 231D | Redirecting to an **external link** / _Modifier Letter Right Arrowhead_ | Redirection vers un **lien externe** ||
 | ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur ||
 | ⇲ | | 21f2 | Arrow direction to bottom right corner | Flèche en direction du coin droit inférieur ||
