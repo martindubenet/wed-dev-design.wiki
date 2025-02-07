@@ -50,7 +50,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ↑ | `&uarr;` | 2191 | Arrow to Top, Top-pointing | Flèche vers le Haut | [fa](https://fontawesome.com/icons/arrow-up?f=classic) |
 | ↓ | `&darr;` | 2193 | Arrow to Bottom, Bottom-pointing | Flèche vers le Bas | [fa](https://fontawesome.com/icons/arrow-down?f=classic) |
 | ↥ | `&#8613;` | 21a5 | Upload, Arrow to top from bottom bar | Téléverser, Flèche vers le haut à partir de la base | [fa](https://fontawesome.com/icons/arrow-from-bottom?f=classic) |
-| ⭳ | `&#11123;` | 2b73 | ⚠~iOS~<br />Download, Arrow from top to bottom bar. | Télécharger, Flèche vers la base à partir du haut | [fa](https://fontawesome.com/icons/arrow-to-bottom?f=classic) |
+| ⭳ | `&#11123;` | 2b73 | <mark>⚠~iOS~</mark><br />Download, Arrow from top to bottom bar. | Télécharger, Flèche vers la base à partir du haut | [fa](https://fontawesome.com/icons/arrow-to-bottom?f=classic) |
 | → | `&rarr;` | 2192 | Arrow to Right, Right-pointing | Flèche vers la Droite | [fa](https://fontawesome.com/icons/arrow-right?f=classic) |
 | ← | `&larr;` | 2190 | Arrow to Left, Left-pointing | Flèche vers la Gauche | [fa](https://fontawesome.com/icons/arrow-left?f=classic) |
 | ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | [fa](https://fontawesome.com/icons/arrow-alt-h?f=classic) |
