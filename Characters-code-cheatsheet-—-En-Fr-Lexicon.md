@@ -50,7 +50,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ↑ | `&uarr;` | 2191 | Arrow to Top, Top-pointing | Flèche vers le Haut | [fa](https://fontawesome.com/icons/arrow-up?f=classic) |
 | ↓ | `&darr;` | 2193 | Arrow to Bottom, Bottom-pointing | Flèche vers le Bas | [fa](https://fontawesome.com/icons/arrow-down?f=classic) |
 | ↥ | `&#8613;` | 21a5 | Upload, Arrow to top from bottom bar | Téléverser, Flèche vers le haut à partir de la base | [fa](https://fontawesome.com/icons/arrow-from-bottom?f=classic) |
-| ⭳ | `&#11123;` | 2b73 | ⚠~iOS/macOS~<br />Download, Arrow from top to bottom bar. | Télécharger, Flèche vers la base à partir du haut | [fa](https://fontawesome.com/icons/arrow-to-bottom?f=classic) |
+| ⭳ | `&#11123;` | 2b73 | ⚠~iOS~<br />Download, Arrow from top to bottom bar. | Télécharger, Flèche vers la base à partir du haut | [fa](https://fontawesome.com/icons/arrow-to-bottom?f=classic) |
 | → | `&rarr;` | 2192 | Arrow to Right, Right-pointing | Flèche vers la Droite | [fa](https://fontawesome.com/icons/arrow-right?f=classic) |
 | ← | `&larr;` | 2190 | Arrow to Left, Left-pointing | Flèche vers la Gauche | [fa](https://fontawesome.com/icons/arrow-left?f=classic) |
 | ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | [fa](https://fontawesome.com/icons/arrow-alt-h?f=classic) |
@@ -60,9 +60,10 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ↵ | `&crarr;` | 21b5 | Return sign as illustrated in hidden caracters; Arrow with square corner leftwards; HTML break line icon | Symbole utilisé pour identifier un retour de ligne | |
 | ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente | [fa](https://fontawesome.com/icons/undo?f=classic) |
 | ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | [fa](https://fontawesome.com/icons/redo?f=classic) |
-| ⮞ | `&#11166;` | 2b9e | ⚠~iOS/macOS~<br />Black Rightward Equilateral Arrowhead | Pointe de flèche vers la droite
-| ➜ | `&#10140;` | 279c | Heavy Round-Tipped Rightwards Arrow
-| ➔ | `&#10132;` | 2794 | Heavy Wide-Headed Rightwards Arrow
+| ⮞ | `&#11166;` | 2b9e | ⚠~iOS~<br />Black Rightward Equilateral Arrowhead | Pointe de flèche vers la droite
+| ➜ | `&#10140;` | 279c | Heavy round-tipped rightwards arrow
+| ➔ | `&#10132;` | 2794 | Heavy wide-headed rightwards arrow
+| ⮩ | `&#11177;` | 2ba9 | Black curved downwards and rightwards arrow
 | ➥ | `&#10149;` | 27a5 | Heavy black curved down right arrow. Sub list | Grosse flèche grasse arrondie pointant en bas à droite. Sous liste ||
 | ➦ | `&#10150;` | 27a6 | Heavy black curved up right arrow | Grosse flèche grasse arrondie pointant en haut à droite ||
 | ⌝ | `&#8989;` | 231D | Redirecting to an **external link** / _Modifier Letter Right Arrowhead_ | Redirection vers un **lien externe** ||
@@ -97,11 +98,11 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 💻 | `&#128187;` | 1f4bb | Personnal computer (PC) device, Laptop, Notepad, Screen size `@media MD` | Ordinateur personnel, PC mobile | [fa](https://fontawesome.com/icons/laptop?style=solid)
 | 🖥 | `&#128421;` | 1f5a5 | Desktop personnal computer (PC) device, Monitor, Screen size `@media XL` | Écran d'ordinateur personnel, Moniteur | [fa](https://fontawesome.com/v5.15/icons/desktop?style=solid), [fa](https://fontawesome.com/v5.15/icons/desktop-alt?style=solid)
 | ⎚ | `&#9114;` | 239a | Clear computer screen | Écran propre d'ordinateur
-| 🖵 | `&#128437;` | 1f5b5 | Computer screen | Écran d'ordinateur
+| 🖵 | `&#128437;` | 1f5b5 | ⚠~iOS~<br />Computer screen | Écran d'ordinateur
 | 📺 | `&#128250;` | 1f4fa | TV, television | Télévision | [fa](https://fontawesome.com/v5.15/icons/tv-retro?style=solid), [fa](https://fontawesome.com/v5.15/icons/tv-alt?style=solid)
 | ⌚ | `&#8986;` | 231a | Wristwatch | Montre bracelet | [fa](https://fontawesome.com/icons/watch?style=solid)
 | 🖨 | `&#128424;` | 1f5a8 | Printer | Imprimante
-| 🗔 | `&#128468;` | 1f5d4 | Desktop browser window, ~_macOS_~ | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid)
+| 🗔 | `&#128468;` | 1f5d4 | ⚠~iOS~<br />Desktop browser window, ~_macOS_~ | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid)
 | [◳](https://www.fileformat.info/info/unicode/char/25f3/index.htm) | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, `target="_blank"` | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons/external&s=solid)
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid)
 | 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular)
@@ -168,7 +169,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ☁ | `&#9729;` | 2601 | Cloud upload/download, Server storage | Nuage, Sauvegarde sur le serveur, Téléchargement/Téléversement nuagique | [fa](https://fontawesome.com/icons/cloud-upload?style=solid) |
 | 🛆 | `&#128710;` | 1f6c6 | Triangle outlined shape, ~_macOS_~ | Triangle tracée, Attention | [fa](https://fontawesome.com/icons/triangle?style=solid) |
 | ⚠ | `&#9888;` | 26A0 | Warning triangle sign | Mise en garde, triangle, point d'exclamation | [fa](https://fontawesome.com/icons/exclamation-triangle?style=regular) |
-| 🛈 | `&#128712;` | 1f6c8 | Circled information sign, ~_macOS_~ | | [fa](https://fontawesome.com/icons/exclamation-circle?style=solid) |
+| 🛈 | `&#128712;` | 1f6c8 | ⚠~iOS~<br />Circled information sign, ~_macOS_~ | | [fa](https://fontawesome.com/icons/exclamation-circle?style=solid) |
 | 💡 | `&#128161;` | 1f4a1 | Electric light bulb on, Idea | Ampoule électrique alumée, Idée | [fa](https://fontawesome.com/icons/lightbulb-on?style=solid) |
 | ☹ | `&#9785;` | 2639 | Frowning face, Negative expression | Visage renfrogné, Expression négative | [fa](https://fontawesome.com/icons/frown?style=solid) |
 | ☺ | `&#9786;` | 263a | Smiling face, Positive expression | Visage sourrire, Expression positive | [fa](https://fontawesome.com/icons/smile?style=solid) |
@@ -262,7 +263,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ¦ | `&brvbar;` | 00a6 | Broken bar | Barre verticale discontinue, barre déjointe | [fa](https://fontawesome.com/icons/Line) |
 | – | `&ndash;` | 2013 | EN Dash (medium hyphen) | Trait d’union moyen | [fa](https://fontawesome.com/icons/Minus) |
 | — | `&mdash;` | 2014 | EM Dash (large hyphen) | Trait d’union large | [fa](https://fontawesome.com/icons/Minus) |
-| ⯁ | `&#11201;` | 2bc1 | Black diamond, Lozenge, 45° Rotated black square, ~_macOS_~ | Losange plein, Carré noir retournée à 45° | [fa](https://fontawesome.com/icons/Diamond&c=shapes) |
+| ⯁ | `&#11201;` | 2bc1 | ⚠~iOS~<br />Black diamond, Lozenge, 45° Rotated black square, ~_macOS_~ | Losange plein, Carré noir retournée à 45° | [fa](https://fontawesome.com/icons/Diamond&c=shapes) |
 | ◇ | `&#9671;` | 25c7 | White diamond, Figma component instance | Losange vide
 | ◊ | `&loz;`| 25ca | Diamond, Lozenge | Losange | [fa](https://fontawesome.com/icons/Diamond&c=shapes) |
 | © | `&copy;` | 00a9 | Copyrights | Droits | [fa](https://fontawesome.com/icons/Copy&c=business) |
