@@ -61,11 +61,10 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ↶ | `&#8630;` | 21b6| Undo, Counterclockwise semicircle arrow | Rotation anti-horaire vers l'arrière, Action précédente | [fa](https://fontawesome.com/icons/undo?f=classic) |
 | ↷ | `&#8631;` | 21b7 | Redo, Clockwise semicircle arrow | Rotation vers l'avant, Action suivante | [fa](https://fontawesome.com/icons/redo?f=classic) |
 | ⮞ | `&#11166;` | 2b9e | ⚠~iOS~<br />Black Rightward Equilateral Arrowhead | Pointe de flèche vers la droite
-| » | `&#187;` | 00bb | Right-pointing double angle quotation mark
-| ➜ | `&#10140;` | 279c | Heavy round-tipped rightwards arrow
-| ➔ | `&#10132;` | 2794 | Heavy wide-headed rightwards arrow
-| ⮩ | `&#11177;` | 2ba9 | Black curved downwards and rightwards arrow
-| ➥ | `&#10149;` | 27a5 | Heavy black curved down right arrow. Sub list | Grosse flèche grasse arrondie pointant en bas à droite. Sous liste ||
+| » | `&#187;` | 00bb | ✅iOS<br />Right-pointing double angle quotation mark
+| ➜ | `&#10140;` | 279c | ✅iOS<br />Heavy round-tipped rightwards arrow
+| ➔ | `&#10132;` | 2794 | ✅iOS<br />Heavy wide-headed rightwards arrow
+| ➥ | `&#10149;` | 27a5 | ✅iOS<br />Heavy black curved down right arrow. Sub list | Grosse flèche grasse arrondie pointant en bas à droite. Sous liste ||
 | ➦ | `&#10150;` | 27a6 | Heavy black curved up right arrow | Grosse flèche grasse arrondie pointant en haut à droite ||
 | ⌝ | `&#8989;` | 231D | Redirecting to an **external link** / _Modifier Letter Right Arrowhead_ | Redirection vers un **lien externe** ||
 | ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur ||
