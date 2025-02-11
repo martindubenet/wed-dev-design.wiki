@@ -186,6 +186,9 @@ Use the [Color Change method](https://sass-lang.com/documentation/js-api/classes
 
 ```scss
 color.change($thisColorVariable, $alpha: 10%)
+
+// The safest option is to use the `rgba()` method
+$thisColorVariable_alpha10: rgba($thisColorVariable, 10%);
 ```
 
 #### Converts hex color value to RGB
