@@ -51,6 +51,15 @@ While the `em` size value is based on the latest defined `font-size` value inher
 
 
 
+&nbsp;
+
+## Web fonts providers
+
+1. https://fonts.google.com/
+1. https://fontsource.org/
+
+
+
 
 &nbsp;
 
