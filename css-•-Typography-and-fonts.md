@@ -31,6 +31,17 @@ The value of `em` is relative to the width of the uppercase **M** character.
 While the `em` size value is based on the latest defined `font-size` value inherited from his parent while the [**`rem`** (_**R**elative_ `em`)](https://www.sitepoint.com/understanding-and-using-rem-units-in-css/) is relative to the base font-size value assigned to the `<body>` of an HTML document.
 
 
+
+
+&nbsp;
+
+## Web fonts providers
+
+1. https://fonts.google.com/
+1. https://fontsource.org/
+
+
+
 &nbsp;
 
 ## My font-families for web
@@ -49,14 +60,6 @@ While the `em` size value is based on the latest defined `font-size` value inher
 | Trebuchet MS* | 4 | 5 | 3 | Common but always great.
 | Verdana* | 5 | 1 | 5 | Created especially for Spreadsheet column/row readability
 
-
-
-&nbsp;
-
-## Web fonts providers
-
-1. https://fonts.google.com/
-1. https://fontsource.org/
 
 
 
