@@ -10,9 +10,9 @@
 
 [Keyboard Shortcuts Reference](https://code.visualstudio.com/docs/customization/keybindings#_keyboard-shortcuts-reference)
 
-1. Windows OS : <https://go.microsoft.com/fwlink/?linkid=832145>
+1. ⊞ Windows OS : <https://go.microsoft.com/fwlink/?linkid=832145>
 1.  macOS : <https://go.microsoft.com/fwlink/?linkid=832143>
-1. Linux OS : <https://go.microsoft.com/fwlink/?linkid=832144>
+1. 🐧 Linux OS : <https://go.microsoft.com/fwlink/?linkid=832144>
 
 > _Keys reference are all (**en-US**)_
 
