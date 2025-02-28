@@ -76,10 +76,18 @@ Figma
 
 ### Text messages within Figma
 
+In Figma's logic **each text comment is a thread**.
+
 1. From the Bottom Toolbar, click the bubble icon.
-   > ![Comment button](https://i.ibb.co/nMnzqLbm/Comments-from-Bottom-Toolbar-in-Figma.png)
-2. Choosing from the list of registered users will forward them your message by E-mail.
-3. In either case, adressed to a user or anonymous, the messages will be displayed as sticky positionned white bubbles CTA with the author's avatar.
+1. Click where you want to comment about. By default Figma should select the closer graphical element to apply your comment to.
+1. Choosing from the list of registered users will forward them your message by E-mail.
+1. In either case, adressed to a user or anonymous, the messages will be displayed as sticky positionned white bubbles CTA with the author's avatar.
+
+### Spotlight audio call meetings
+
+[Facilitate meetings with spotlight](https://help.figma.com/hc/en-us/articles/5025214483351-Facilitate-meetings-with-spotlight)
+
+> ![Launch a Spotlight meeting from Figma](https://i.ibb.co/KcQKwtnY/Figma-comments-Spotlight-audio-call-meetings.png)
 
 
 &nbsp;
