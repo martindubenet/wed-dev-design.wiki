@@ -91,11 +91,19 @@
 
 ### Stay with legacy settings
 
-Go to menu <kbd>Window<kbd> ➥ <kbd>Shapes</kbd> then click at the top right of the panel that opens and in the drop down menu choose ["Legacy Shapes and More"](https://community.adobe.com/t5/photoshop/where-s-the-old-shapes-gone-from-photoshop-arrows-icons-etc-now-we-have-boats-really/td-p/10717677?page=2)
+Since version 2020 the default stack of Shapes has been replaced by « `Boats`, `Flowers`, `Leaf Trees` and `Wild Animals` ». But the [**legacy shapes** are still availables](https://community.adobe.com/t5/photoshop/where-s-the-old-shapes-gone-from-photoshop-arrows-icons-etc-now-we-have-boats-really/td-p/10717677?page=2) from the application, they are just hidden by default.
 
-#### Bring back `Arrows` within my list of **Shapes**.
+Go to menu <kbd>Window</kbd> ➥ <kbd>Shapes</kbd> then click at the Top-Right <kbd>☰</kbd> burger-menu of the panel and, from the dropdown menu, choose **<kbd><mark>Legacy Shapes and More</mark></kbd>**
 
-Since version 2020 the default stack of Shapes has been replaced by « `Boats`, `Flowers`, `Leaf Trees` and `Wild Animals` ». To
+#### Where to find `Arrows` and `Web` shapes from my list of **Legacy Shapes and More**.
+1. Legacy Shapes and More ➥ All Legacy Default Shapes ➥ Legacy Default Shapes
+1. Legacy Shapes and More ➥ All Legacy Default Shapes ➥ Arrows
+1. Legacy Shapes and More ➥ All Legacy Default Shapes ➥ Web
+
+| Legacy Default Shapes | Arrows | Web
+| :---: | :---: | :---:
+| ![Legacy Default](https://i.ibb.co/gM9QxGND/Photoshop-2025-Shapes-Legacy-Shapes-and-More-All-Legacy-Default-Shapes-Legacy-Default-Shapes.png) | ![Arrows](https://i.ibb.co/YFXbFw2v/Photoshop-2025-Shapes-Legacy-Shapes-and-More-All-Legacy-Default-Shapes-Arrows.png) | ![Web](https://i.ibb.co/Y4bSPvTY/Photoshop-2025-Shapes-Legacy-Shapes-and-More-All-Legacy-Default-Shapes-Web.png)
+
 
 ### Disable layer selection on click
 
