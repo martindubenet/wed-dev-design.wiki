@@ -72,7 +72,7 @@ Figma
 
 ## How to communicate within Figma
 
-> ![Access comments](https://i.ibb.co/G4fggzMf/Figma-comments-Menu-500x263.gif)
+> ![Access comments](https://i.ibb.co/gZ0ZZGfb/Figma-comments-Menu-500x263.gif)
 
 ### Text messages within Figma
 
