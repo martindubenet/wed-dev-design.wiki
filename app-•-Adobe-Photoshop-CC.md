@@ -89,7 +89,7 @@
    * https://helpx.adobe.com/photoshop/kb/troubleshoot-scratch-disk-is-full.html
    * https://community.adobe.com/t5/photoshop-ecosystem-discussions/p-photoshop-won-t-open-because-scratch-disks-are-full/m-p/8284758/page/5
 
-### Stay with legacy settings
+### Bring back legacy shapes from Photoshop
 
 Since version 2020 the default stack of Shapes has been replaced by « `Boats`, `Flowers`, `Leaf Trees` and `Wild Animals` ». But the [**legacy shapes** are still availables](https://community.adobe.com/t5/photoshop/where-s-the-old-shapes-gone-from-photoshop-arrows-icons-etc-now-we-have-boats-really/td-p/10717677?page=2) from the application, they are just hidden by default.
 
