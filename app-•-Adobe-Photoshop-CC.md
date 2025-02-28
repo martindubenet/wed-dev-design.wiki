@@ -95,7 +95,7 @@ Since version 2020 the default stack of Shapes has been replaced by « `Boats`, 
 
 Go to menu <kbd>Window</kbd> ➥ <kbd>Shapes</kbd> then click at the Top-Right <kbd>☰</kbd> burger-menu of the panel and, from the dropdown menu, choose **<kbd><mark>Legacy Shapes and More</mark></kbd>**
 
-#### Where to find `Arrows` and `Web` shapes from my list of **Legacy Shapes and More**.
+#### 3 Useful legacy shapes :
 1. Legacy Shapes and More ➥ All Legacy Default Shapes ➥ Legacy Default Shapes
 1. Legacy Shapes and More ➥ All Legacy Default Shapes ➥ Arrows
 1. Legacy Shapes and More ➥ All Legacy Default Shapes ➥ Web
