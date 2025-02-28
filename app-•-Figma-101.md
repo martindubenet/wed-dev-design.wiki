@@ -73,7 +73,7 @@ Figma
 ## How to communicate within Figma
 
 1. From the Bottom Toolbar, click the bubble icon.
-   > ![Comment button](https://i.ibb.co/xSs790nW/Comments-from-Bottom-Toolbar-in-Figma.png)
+   > ![Comment button](https://i.ibb.co/nMnzqLbm/Comments-from-Bottom-Toolbar-in-Figma.png)
 
 &nbsp;
 
