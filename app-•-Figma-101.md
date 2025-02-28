@@ -72,8 +72,15 @@ Figma
 
 ## How to communicate within Figma
 
+> ![Access comments](https://i.ibb.co/G4fggzMf/Figma-comments-Menu-500x263.gif)
+
+### Text messages within Figma
+
 1. From the Bottom Toolbar, click the bubble icon.
    > ![Comment button](https://i.ibb.co/nMnzqLbm/Comments-from-Bottom-Toolbar-in-Figma.png)
+2. Choosing from the list of registered users will forward them your message by E-mail.
+3. In either case, adressed to a user or anonymous, the messages will be displayed as sticky positionned white bubbles CTA with the author's avatar.
+
 
 &nbsp;
 
