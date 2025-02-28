@@ -59,7 +59,7 @@ Figma
 > ![3 main area](https://i.ibb.co/5xBZDfj/Figma-UI3-guide-to-dev-mode-Overview-500x375.png)
 > ![Bottom toolbar](https://i.ibb.co/rs1JtBK/Figma-UI3-toolbar-Toggle-Dev-Mode.png)
 
-### How to navigate within a Figma file
+## How to navigate within a Figma file
 
 #### From DOM to Component to Props
 > 1. Figma **file**,
@@ -70,6 +70,10 @@ Figma
 > 1. List of available `Props` for this component from which you can edit the displayed text.
 > ![From DOM to Component to Props](https://i.ibb.co/WVdBFVn/Navigate-Figma-file-4-1-App-UI-2024-Clicked-Component-and-Props.png)
 
+## How to communicate within Figma
+
+1. From the Bottom Toolbar, click the bubble icon.
+   > ![Comment button](https://i.ibb.co/xSs790nW/Comments-from-Bottom-Toolbar-in-Figma.png)
 
 &nbsp;
 
