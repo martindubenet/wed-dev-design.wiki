@@ -83,7 +83,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ⮕ | `&#11157;` | 2b95 | Rightwards heavy black arrow | Grosse flèche pointant vers la droite ||
 | ⬇ | `&#11015;` | 2b07 | Downwards heavy black arrow | Grosse flèche pointant vers le bas ||
 | ⬅ | `&#11013;` | 2b05 | Leftwards heavy black arrow | Grosse flèche pointant vers la gauche ||
-| ⟳ | `` | 27f3 | Clockwise gapped circle arrow, Refresh page | Flèche circulaire dans le sens horaire, Rafraîchir la page
+| ⟳ | `&#10227;` | 27f3 | Clockwise gapped circle arrow, Refresh page | Flèche circulaire dans le sens horaire, Rafraîchir la page
 | 🗘 | `&#128472;` | 1f5d8 | 2 Clockwise Right and Left semicircle arrows, Synchronize | 2 Flèches dans le sens horaire, Synchronisation, synchroniser
 
 
