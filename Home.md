@@ -74,6 +74,16 @@ A framework developed by Google for building **user interfaces (UI)**.
 #### BEM
 A popular naming convention (_nomenclature_) for CSS class names.
 
+#### Cross browser support
+More important then the browser's public brand name, front-end developers cares about the **rendering engine** behind the brand. There is 3 major rendering engines out (from less to most popular):
+1. **[Gecko engine](https://firefox-source-docs.mozilla.org/overview/gecko.html)**, previously known as NetScape in the previous century, developed by Mozilla for their Firefox browser. It is loosing in popularity but stays important as it follows the W3C requirements to the letter (_compare to Google Chrome who is kind of bullying new rules as standards which reminds me of the Microsoft IE6 era_) and provides a very well featured Web Inspector for developers to work with.
+2. **Webkit engine**, an open source initiative used by Apple's Safari and it's mobile variant, 
+3. **Blink engine** branched from Webkit for **Chromium** for Google Chrome on all OS and «Google Chrome for Android» (CHA) which is quite heavy to test on non-Windows OS requiring [Android Studio](https://developer.android.com/studio) for Mac workstations.
+   * All Google **Chrome** browsers.
+   * Microsoft **Edge browsers** for (of course) Windows but also iOS and Android devices.
+
+> _Do not confuse these browser's rendering engines with **[BrowserStack](https://www.browserstack.com/pricing) is NOT a browser**, it is a licenced solution for testing on 20,000+ real devices_ (_as advertise on their website_)
+
 #### CSS (_Cascading Style Sheets_)
 A style sheet language used for describing the user interface (UI) of a document written in a markup language such as HTML. The CSS specifications are maintained by the World Wide Web Consortium (W3C).
 
