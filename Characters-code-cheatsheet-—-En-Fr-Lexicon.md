@@ -105,7 +105,9 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ⌚ | `&#8986;` | 231a | Wristwatch | Montre bracelet | [fa](https://fontawesome.com/icons/watch?style=solid)
 | 🖨 | `&#128424;` | 1f5a8 | Printer | Imprimante
 | 🗔 | `&#128468;` | 1f5d4 | <mark>⚠~iOS~</mark><br />Desktop browser window, ~_macOS_~ | Fenêtre de navigateur standard | [fa](https://fontawesome.com/icons/browser?style=solid)
-| [◳](https://www.fileformat.info/info/unicode/char/25f3/index.htm) | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, `target="_blank"` | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons/external&s=solid)
+| ◰ | `&#9712;` | 25f0 | White square with upper left quadrant, Figma section | Carré blanc à quartier supérieur gauche
+| ◳ | `&#9715;` | 25f3 | White square with upper right quadrant, Open external link in new window, `target="_blank"` | Ouvrir le lien externe dans une nouvelle fenêtre | [fa](https://fontawesome.com/icons/external&s=solid)
+| ❏ | `&#10063;` | 274f | Lower right drop-shadowed white square, Floating modal dialog window | Carré blanc à ombre projetée sous le coin inférieur droit, Fenêtre modale flotante
 | ⎙ | `&#9113;` | 2399 | Print, Printable, Printer | Imprimer, Imprimante, Imprimable | [fa](https://fontawesome.com/icons/print?style=solid)
 | 📰 | `&#128240;` | 1f4f0 | Printed newspaper front page | Page couverture de journal imprimé | [fa](https://fontawesome.com/icons/newspaper?style=regular)
 |  | `&#63743;` | f8ff | Apple or **macOS** logo | Logo du système d’exploitation de Apple | [fa](https://fontawesome.com/v5.15/icons/apple?style=brands)
