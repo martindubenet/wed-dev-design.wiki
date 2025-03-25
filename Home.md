@@ -23,7 +23,7 @@ Single quotes <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kb
 &#91;&nbsp; _Design wording_  &nbsp;&#93;&#91;&nbsp; [Front-end development](#front-end-development-lexicon)  &nbsp;&#93;&#91;&nbsp; [Roles wording](#roles-wording)  &nbsp;&#93;&#91;&nbsp; [Agile](#agile) &nbsp;&#93;
 
 
-### Design wording
+### Design keywords
 
 #### Atomic CSS
 A method of coding CSS that uses multiple inline generic CSS class as values to render the element within an HTML `style` attribute. This method offers a fast integration time and the best page download performance at the cost of maintenance since each element needs to be edited one-by-one when change requests comes in.
@@ -64,7 +64,7 @@ The acronym of «_**User Interface**_» which is the graphical aspect of a digit
 The acronym of «_**User Experience**_» which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_. It is the equivalence of [_Customer Experience_ (CX)⌝](https://en.wikipedia.org/wiki/Customer_experience) but for the internet context.
 
 
-### Front-end development lexicon
+### Front-end development keywords
 
 #### Angular
 A framework developed by Google for building **user interfaces (UI)**.
@@ -146,7 +146,7 @@ An open-source JavaScript module bundler based on (and requiring) the _Node_ app
 * **SaaS** : «_Software As A Service_» is a software licensing and delivery model in which software is licensed on a subscription basis and is centrally hosted. _SaaS_ is also known as _on-demand software_, _web-based software_, _web-hosted software_ or simply **_Webapp_**.
 
 
-### Roles wording
+### Roles and ressources wording
 
 Common work flow examples
 
