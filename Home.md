@@ -180,7 +180,7 @@ Person that translate UI mockups in HTML markup for the web browsers. They are W
 
 &nbsp;
 
-## Others documents and ressources
+## Other documents and ressources
 
 * http://1idweb.com/doc/cheatsheet/
 
