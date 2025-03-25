@@ -138,6 +138,9 @@ An open-source JavaScript module bundler based on (and requiring) the _Node_ app
 
 ### Project management keywords
 
+* **Agile** is a software development term that justifies reading [this wikipedia page](https://en.wikipedia.org/wiki/Agile_software_development)
+   * **Agile Kanban** : A popular [lean method⌝](https://en.wikipedia.org/wiki/Lean_software_development) used to implement agile and DevOps software development based on a [board view⌝](https://www.atlassian.com/agile/kanban/boards). Work is **pulled as capacity permits**, rather than work being pushed into the process when requested (like _Scrum_). This makes this method more appropriate in a make-over project where a new UX or logic is implemented in an already existing application resulting in an unstable solution during the development process.
+   * **Agile Scrum** : A lightweight, iterative and incremental method for developing, delivering, and sustaining complex products. It is designed to break a small team’s work into goals that can be completed within **time-boxed iterations**, called «_Sprints_», no longer than one month and most commonly two weeks where developers democratically assign **poker points** to each task based on its complexity and their own personnal ability to tackle it. Refer to the official [_Glossary of Scrum Terms_ available on Scrum.org⌝](https://www.scrum.org/resources/scrum-glossary) for more info.
 * **Microservice** : A microservices architecture splits an application into a series of independently deployable services that communicate through APIs.
 * **MVP** : Acronym for «_Minimum Viable Product_».
 * **SaaS** : «_Software As A Service_» is a software licensing and delivery model in which software is licensed on a subscription basis and is centrally hosted. _SaaS_ is also known as _on-demand software_, _web-based software_, _web-hosted software_ or simply **_Webapp_**.
@@ -173,15 +176,6 @@ An analytic person that first digest owner’s (customers and/or product owners)
 #### Integrator (_web integrator_)
 Person that translate UI mockups in HTML markup for the web browsers. They are W3C accessibility ([_WCAG_ ⌝](https://www.w3.org/WAI/standards-guidelines/wcag/)) and organic SEO specialist. They master HTML, CSS/Sass for responsive layout accros different devices screens, SVG image coding, and use JavaScript for UI (jQuery) but rely on a Front-end devs to set-up JavaScript frameworks for them to use in a solution. Their JavaScript lines do NOT pass by unitary testing as long as it does not put the solution stability on jeopardy.
 
-
-
-### Agile
-
-#### Kanban
-A popular [lean method⌝](https://en.wikipedia.org/wiki/Lean_software_development) used to implement agile and DevOps software development based on a [board view⌝](https://www.atlassian.com/agile/kanban/boards). Work is **pulled as capacity permits**, rather than work being pushed into the process when requested (like _Scrum_). This makes this method more appropriate in a make-over project where a new UX or logic is implemented in an already existing application resulting in an unstable solution during the development process.
-
-#### Scrum
-A lightweight, iterative and incremental method for developing, delivering, and sustaining complex products. It is designed to break a small team’s work into goals that can be completed within **time-boxed iterations**, called «_Sprints_», no longer than one month and most commonly two weeks where developers democratically assign **poker points** to each task based on its complexity and their own personnal ability to tackle it. Refer to the official [_Glossary of Scrum Terms_ available on Scrum.org⌝](https://www.scrum.org/resources/scrum-glossary) for more info.
 
 
 &nbsp;
