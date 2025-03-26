@@ -1,32 +1,17 @@
 ### Check your Windows version
 
-1. [Windows logo key] + [R],
-1. type **winver**,
-1. Select **OK**
+1. <kbd>[⊞ Windows logo key]+[R]</kbd>,
+1. type « `winver` »,
+1. Select <kbd>[OK]</kbd>
 
-### Enable Linux subsystem on Windows 10
 
-> ### [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)<br>
-> 1. Start **PowerShell as administrator**<br>
-> 1. Copy/Paste this in it `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
+&nbsp;
 
-#### Other features from Linux within Windows 
+# Tips and Tricks
 
-1. [How to Enable the Linux Bash Shell in Windows 10](https://www.laptopmag.com/articles/use-bash-shell-windows-10) !! obsolete !!
+&nbsp;
 
-#### My git repositories
-
-````
-cd c: && cd /c/wamp64/www/
-````
-
-### Access « _Environment Variables_ »
-
-1. From Windows Start menu, launch « CMD ».
-2. Type the command line « `sysdm.cpl` » then press enter.
-3. A modal window will pop-up.
-4. Click on the tab « **Advance System Setting** ».
-5. Click on the button « _Environment Variables_ » (_Variables d'environnement_).
+## Setting for commun users
 
 ### Add Apps to run at Start-up
 
@@ -55,10 +40,6 @@ If you don't see the « _Open file location_ », try the follwing methods:
 #### Step 3 : Create a Shortcut then _Drag&Drop_
 
 _Drag&Drop_ it in your opened **Startup** repository.
-
-<p>&nbsp;</p>
-
-# Advance Settings
 
 ### Enable _Super Admin_ access rights
 
@@ -101,20 +82,56 @@ Windows native application « _**Snipping Tool**_ » (« _Outils de capture d'é
 
 ⚠ It won't capture your microphone's audio unless you enable it in your app's _Settings_.
 
+### Rename multiple files from within Windows Explorer
+
+1. Select the files to rename,
+1. Press <mark><kbd>[F2]</kbd></mark> : _This will edit one of the selected items_,
+1. Set the new name to apply then click <kbd>[Enter]</kbd>,
+1. All the files will get renamed with an added number `(#)` at the end to prevent confilicts.
 
 
-<p>&nbsp;</p>
 
-## Win10 issues
+&nbsp;
 
-* [Update drivers in Windows 10](https://support.microsoft.com/en-us/help/4028443/windows-10-update-drivers)
+## Settings for Developers
 
-## Win11
+#### Enable Linux subsystem on Windows 10
 
-* [Toggle hidden files visibility](https://pureinfotech.com/show-hidden-files-windows-11-file-explorer/)
+> ##### [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)<br>
+> 1. Start **PowerShell as administrator**<br>
+> 1. Copy/Paste this in it `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
+
+##### Other features from Linux within Windows 
+
+1. [How to Enable the Linux Bash Shell in Windows 10](https://www.laptopmag.com/articles/use-bash-shell-windows-10) !! obsolete !!
+
+##### My git repositories
+
+````
+cd c: && cd /c/wamp64/www/
+````
+
+#### Access « _Environment Variables_ »
+
+1. From Windows Start menu, launch « CMD ».
+2. Type the command line « `sysdm.cpl` » then press enter.
+3. A modal window will pop-up.
+4. Click on the tab « **Advance System Setting** ».
+5. Click on the button « _Environment Variables_ » (_Variables d'environnement_).
 
 
-<p>&nbsp;</p>
+
+&nbsp;
+
+# Other Windows related informations
+
+## Stability issues
+
+* [Update drivers in **Windows 10**](https://support.microsoft.com/en-us/help/4028443/windows-10-update-drivers)
+* [Toggle hidden files visibility in **Windows 11**](https://pureinfotech.com/show-hidden-files-windows-11-file-explorer/)
+
+
+&nbsp;
 
 ## Microsoft Store
 
