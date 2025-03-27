@@ -354,6 +354,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ♥ | `&hearts;` | 2661 | Black Heart Suit | Coeurs _(jeux de cartes)_ | [fa](https://fontawesome.com/icons/Heart&c=shapes) |
 | ♠ | `&spades;` | 2664 | Black Spade Suit | Piques _(jeux de cartes)_ | [fa](https://fontawesome.com/icons/Spade&c=shapes) |
 | ♣ | `&clubs;` | 2667 | Black Club Suit | Trèfles (jeux de cartes) |[fa](https://fontawesome.com/icons/Club&c=shapes) |
+| ⬔ | `&#11028;` | 2b14 | Square with upper-right diagonal half black, Image ration symbol
 
 
 ## Transport
