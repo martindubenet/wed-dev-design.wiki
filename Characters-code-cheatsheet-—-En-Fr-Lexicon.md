@@ -30,7 +30,8 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ☐ | `&#9744;` | 2610 | Square, Empty square, input type="Checkbox" Unchecked | Carré vide, Option non cochée | [fa](https://fontawesome.com/icons/square?f=classic) |
 | ☒ | `&#9746;` | 2612 | X marked square, Selected | Case côchée, Option cochée sélectionnée | [fa](https://fontawesome.com/icons/times-square?f=classic) |
 | × | `&times;` | 00d7 | Times, `state=False`, Error state sign | _X_, Symbole d’erreur à la validation
-| ⊗ | `&otimes;` | 2297 | Circled times, close round sign | _X_ encerclé, Signe de fermeture rond, Option refusée | [fa](https://fontawesome.com/icons/times-circle?f=classic) |
+| ⊗ | `&otimes;` | 2297 | Circled times | _X_ encerclé, Option refusée | [fa](https://fontawesome.com/icons/times-circle?f=classic) |
+| ⮿ | `&#11199;` | 2bbf | Circled Bold X, Close round sign, Close window | Signe de fermeture rond, Ferme la fenêtre
 | ⊙ | `&#8857;` | 2299 | Circled dot | Point encerclé, Option non sélectionnée | [fa](https://fontawesome.com/icons/circle&c=audio-video&s=regular?f=classic) |
 | ⦿ | `&#10687;` | 29bf | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée | [fa](https://fontawesome.com/icons/dot-circle?f=classic) |
 | ⌾ | `&#9022;` | 233e | Circle JOT, Unselected radio button, functional symbol | Boulet vide encerclé, Option non-sélectionnée ||
