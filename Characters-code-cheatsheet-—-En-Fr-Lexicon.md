@@ -81,10 +81,10 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ◂ | `&#9666;` | 25c2 | Carret to Left, Black Left-pointing small triangle | Pointe vers la gauche | [fa](https://fontawesome.com/icons/caret-left?f=classic) |
 | 🠮 | -- | 1f82e | Rightwards Triangle-Headed Arrow with Heavy Shaft | Grosse flèche triangulaire pointant vers la Droite
 | 🠬 | -- | 1f82c | Leftwards Triangle-Headed Arrow with Heavy Shaft | Grosse flèche triangulaire pointant vers la Gauche
-| ⬆ | `&#11014;` | 2b06 | Upwards heavy black arrow emoji | Grosse flèche pointant vers le haut ||
-| ⬇ | `&#11015;` | 2b07 | Downwards heavy black arrow emoji | Grosse flèche pointant vers le bas ||
-| ⬅ | `&#11013;` | 2b05 | Leftwards heavy black arrow emoji | Grosse flèche pointant vers la gauche ||
-| ➡ | `&#11157;` | 27a1 | Rightwards heavy black arrow | Grosse flèche pointant vers la droite ||
+| ⬆ | `&#11014;` | 2b06 | Upwards heavy black arrow, Keyboard emoji | Grosse flèche pointant vers le haut ||
+| ⬇ | `&#11015;` | 2b07 | Downwards heavy black arrow, Keyboard emoji | Grosse flèche pointant vers le bas ||
+| ⬅ | `&#11013;` | 2b05 | Leftwards heavy black arrow, Keyboard emoji | Grosse flèche pointant vers la gauche ||
+| ➡ | `&#11157;` | 27a1 | Rightwards heavy black arrow, Keyboard emoji | Grosse flèche pointant vers la droite ||
 | ⟳ | `&#10227;` | 27f3 | Clockwise gapped circle arrow, Refresh page | Flèche circulaire dans le sens horaire, Rafraîchir la page
 | 🗘 | `&#128472;` | 1f5d8 | 2 Clockwise right and left semicircle arrows, Synchronize | 2 Flèches gauche et droite en demie-cercle dans le sens horaire, Synchronisation, synchroniser
 
