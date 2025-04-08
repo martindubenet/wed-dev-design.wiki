@@ -135,8 +135,8 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ⏎ | `&#9166;` | 23CE | <kbd>Shift</kbd>+<kbd>Return</kbd> keys, `<br>`, Soft paragraph _Return_ symbol | Touches <kbd>Maj</kbd>+<kbd>Entrée</kbd>, Symbole de « _Retour de ligne mou_ » sur les claviers ||
 | ⎆ | `&#9094;` | 2386 | Enter symbol, Signin and/or Login icon, <kbd>Return</kbd> Official « _Enter_ key » / « _Computer Return_ » key symbol on keyboard | Touche <kbd>Entrée</kbd> « _Retour_ » sur un clavier informatique, Icone de connexion  | [fa](https://fontawesome.com/icons/sign-in?style=solid)
 | ␡ | `&#127;` | 007F | Official « _Delete_ » from [basic latin unicode](https://old.unicode-table.com/en/blocks/basic-latin/) character | Caractère « _Supprimer_ » officiel du language [unicode _basic latin_](https://old.unicode-table.com/en/blocks/basic-latin/) ||
-| ⌦ | `&#8998;` | 2326 | « _Delete_ key » Erase to the Right | Touche « _Supprimer_ » vers la droite ||
-| ⌫ | `&#9003;` | 232b | « _Backspace_ key », Erase to the Left | Touche « _Supprimer_ vers la gauche » ou « _Retour arrière_ » sur un clavier informatique, Effacer vers la gauche ||
+| ⌦ | `&#8998;` | 2326 | « _Delete_ key » Erase forward to the Right | Touche « _Supprimer_ » vers la droite ||
+| ⌫ | `&#9003;` | 232b | « _Backspace_ key », Erase backward to the Left | Touche « _Supprimer_ vers la gauche » ou « _Retour arrière_ » sur un clavier informatique, Effacer vers la gauche ||
 | ⌧ | `&#8999;` | 2327 | Erase action, Delete rectangular button | Action de supprimer, Bouton supprimer de forme rectangulaire, Effacer ||
 | ⌘ | `&#8984;` | 2318 | « _Command_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboards | Touche « Commande » sur un clavier informatique de Apple ||
 | ⌥ | `&#8997;` | 2325 | Official « _Option_ key » symbol on [macOS](https://github.com/martindubenet/wed-dev/wiki/workstation-setup-%E2%80%A2-macOS) keyboard | Touche « _Option_ » sur un clavier informatique de Apple ||
