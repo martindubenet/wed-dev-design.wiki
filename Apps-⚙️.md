@@ -94,7 +94,7 @@
 1. [Agent Ransack](https://www.mythicsoft.com/agentransack/) : Search within files on your PC.
 1. [Ant Renamer](http://www.antp.be/software/renamer) : Batch renaming files.
 1. [System Color Picker](https://www.microsoft.com/store/productId/9PDNCSSK83F1) : Floating color picker with magnafier.
-1. [Greenshot](http://getgreenshot.org/) : Screenshot capture and edit tool.
+1. [Greenshot](http://getgreenshot.org/) : Screenshot capture and edit tool. -OR- [Screenshot HD](https://apps.microsoft.com/detail/9P22WHGTQLG5?hl=en-us&gl=CA).
 1. [Pure Text](https://www.microsoft.com/en-ca/p/puretext/9pkjv6319qtl?ocid=badge&rtc=1&activetab=pivot:overviewtab) : Clean text formating from clipboard copied text contents.
 
 ### Linux stuff on Windows
