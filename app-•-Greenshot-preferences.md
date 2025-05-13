@@ -1,8 +1,11 @@
 Greenshot is a light-weight screenshot software tool for Windows.
 
-# Get Greenshot
+> Since Greenshot has important Ui sizing `issues on 4K monitors` now prefer using **PickPic**.
 
-* http://getgreenshot.org/downloads/
+# Download
+
+1. Greenshot : http://getgreenshot.org/downloads/
+2. (or) PickPic : https://picpick.app/en/download/
 
 # Preferences
 
