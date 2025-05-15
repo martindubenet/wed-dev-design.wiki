@@ -55,6 +55,11 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 | **Listen** | _Listen throughout the research helps understanding new problems that have arisen and (re)direct future efforts._<br/>✱ Survey ✱ Analytics review ✱ Search-log analysis ✱ Usability-bug review ✱ Frequently-asked-questions (FAQ) review.
 
 
+## Lexicon
+
+* **MAU :** Monthly Active Users.
+* **Net Promoter Score (_NPS_) :** A common metric used in customer experience programs. Your NPS score is measured with a single-question survey and reported with a number ranging from -100 to +100, where a higher score is desirable.
+
 
 &nbsp;
 
