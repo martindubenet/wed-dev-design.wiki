@@ -122,6 +122,7 @@ background-clip: text;
 color: transparent;
 ```
 
+
 ### Attached background
 
 The [background attachment⌝](https://developer.mozilla.org/en-US/docs/Web/CSS/background-attachment), if `fixed`, is 
@@ -133,6 +134,14 @@ This sets the **relative to the viewport**. Even if an element has a scrolling m
 background-image: url(image.jpg);
 background-attachment: fixed;
 ```
+
+### [Sizing the background](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size#values)
+#### `background-size: auto`
+Scales the background image in the corresponding direction such that its intrinsic proportions are maintained.
+#### `background-size: contains`
+Scales the image as large as possible within its container without cropping or stretching the image.
+#### `background-size: cover`
+Scales the image (while preserving its ratio) to the smallest possible size to fill the container (that is: both its height and width completely cover the container), leaving no empty space.
 
 &nbsp;
 
