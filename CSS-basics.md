@@ -156,6 +156,17 @@ The clip-path CSS property creates a clipping region that sets what part of an e
 
 &nbsp;
 
+## Filter property
+
+```css
+.visual }
+  background: url(image.png) center center;
+  filter: blur(2px);
+}
+```
+
+&nbsp;
+
 ## Font shorthand
 
 `font-size` and `font-family` are the minimum requirement for the shorthand to work, otherwise it'll just be a syntax error and do nothing.
