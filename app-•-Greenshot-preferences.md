@@ -24,7 +24,7 @@ Launch Greenshot app. From the main toolbar, go to "_Edit_" then select "_Prefer
 
 * Storage location : `C:\Users\**USERNAME**\Downloads\_Screenshots`
 * Filename pattern : 
-   * my default: `${YYYY}${MM}${DD}_${hh}h${mm} - ${title} - ${ss}`
+   * my default: `${YYYY}-${MM}-${DD}_${hh}h${mm} - ${title} - ${ss}`
    * duplicate macOS: `Screen Shot ${YYYY}-${MM}-${DD} at ${hh}.${mm}.${ss} - ${title}`
 
 ### 4th tab « _Destination_ »
