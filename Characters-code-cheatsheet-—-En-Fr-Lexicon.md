@@ -65,7 +65,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | » | `&#187;` | 00bb | Right-pointing double angle quotation mark
 | ➜ | `&#10140;` | 279c | Heavy round-tipped rightwards arrow
 | ➔ | `&#10132;` | 2794 | Heavy wide-headed rightwards arrow
-| ➥ | `&#10149;` | 27a5 | Heavy black curved down right arrow. Sub list | Grosse flèche grasse arrondie pointant en bas à droite. Sous liste ||
+| ➥ | `&#10149;` | 27a5 | Heavy black curved down right arrow. Sub list. Subdirectory. | Grosse flèche grasse arrondie pointant en bas à droite. Sous liste. Sous-répertoire. ||
 | ➦ | `&#10150;` | 27a6 | Heavy black curved up right arrow | Grosse flèche grasse arrondie pointant en haut à droite ||
 | ⌝ | `&#8989;` | 231D | Redirecting to an **external link** / _Modifier Letter Right Arrowhead_ | Redirection vers un **lien externe** ||
 | ⇱ | | 21f1 | Arrow direction to top Left corner | Flèche en direction du coin gauche supérieur ||
