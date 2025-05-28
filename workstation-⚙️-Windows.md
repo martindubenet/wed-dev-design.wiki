@@ -72,15 +72,22 @@ _Drag&Drop_ it in your opened **Startup** repository.
 1. ❌ Uncheck _**Hide extensions for known file types**_
 1. ✅ Check _**Expand to open folder**_
 
-### Manage de _Sleep Modes_
+### _Sleep Modes_ management
 
-* _System Settings_ ➥ _Define power buttons and define password protection_ ➥ When I close the lid : **Sleep**.
+* ⚙ _System Settings_ ➥ _Define power buttons and define password protection_ ➥ When I close the lid : **Sleep**.
 
-### Capture screenshuts and screencast
+### Screenshuts and screencast capture
 
 Windows native application « _**Snipping Tool**_ » (« _Outils de capture d'écran_ » en français) is perfect for vidéo snapshots. 
 
 ⚠ It won't capture your microphone's audio unless you enable it in your app's _Settings_.
+
+### Split fullscreen mode for multitasking
+
+1. ⚙ _System Settings_ ➥ _System_ ➥ _Multi-tasking_ : Switch it Enable.
+2. Either mouse hover the Full/Minimize toggle icon in the application top bartool to select your desired view. Or grab & drag an application window to the side of the viewport,
+3. Choose the second application the fill the gap,
+4. Position the cursor of the mouse on the two apps divider to adjust the width.
 
 ### Rename multiple files from within Windows Explorer
 
