@@ -112,19 +112,21 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 
 &nbsp;
 
-## Device support
+## Design for Device
 
-### Get if mouse device is available using `matchMedia()` JavaScript method
+### Is mouse device available?
 
 For a public (marketing type) website relying on viewport dimensions is a good enough approach. But for (Saas) web applications with dense dashboard templates where customers always request more details per pixels, a good practice would be to add the possibility to toggle between (Phone/Tablet) touch devices VS mouse devices. The first requiring a **`48x48` pixels hitzone for fingers** where a smaller `20x20` pixels is good enough for mouse device users.
 
 To differenciate small laptops from large tablets (or laptops with touch screens) it makes sense to identify if the device has a **mouse device enabled** since this is the real features that differenciate the type of design to propose/support.
 
+See Javascript example based on `matchMedia()` in this [StackOverflow post](https://stackoverflow.com/questions/21054126/how-to-detect-if-a-device-has-mouse-support).
+
+#### The `matchMedia()` JavaScript method
+
 > The [Window](https://developer.mozilla.org/en-US/docs/Web/API/Window) interface's matchMedia() method returns a new [MediaQueryList](https://developer.mozilla.org/en-US/docs/Web/API/MediaQueryList) object that can then be used to determine if the [document](https://developer.mozilla.org/en-US/docs/Web/API/Document) matches the [media query](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries) string, as well as to monitor the document to detect when it matches (or stops matching) that media query.
 >
 > — _[MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/matchMedia)_
-
-See Javascript example in this [StackOverflow post](https://stackoverflow.com/questions/21054126/how-to-detect-if-a-device-has-mouse-support).
 
 Gemini 2.5 Flash prompt:
 > « _Generate the javascript code te get confirmation that the user of my website page as a mouse device available based on `(matchMedia('(pointer:fine)').matches)`_ »
@@ -208,7 +210,7 @@ Gemini 2.5 Flash code:
 > handlePointerChange(mediaQuery);
 > ```
 
-### Get the device orientation
+### Device orientation?
 
 Gemini 2.5 Flash prompt:
 > « _Generate the javascript code of a function that set `deviceOrientation` as either Landscape, Portrait or Square values based on the comparaison of `window.innerWidth` and `window.innerHeight`_ »
