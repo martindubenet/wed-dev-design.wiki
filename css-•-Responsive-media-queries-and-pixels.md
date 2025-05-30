@@ -118,7 +118,7 @@ For a public (marketing type) website relying on viewport dimensions is a good e
 
 To differenciate small laptops from large tablets (or laptops with touch screens) it makes sense to identify if the device has a **mouse device enabled** since this is the real features that differenciate the type of design to propose/support.
 
-### Window: `matchMedia()` JavaScript method
+### Get if mouse device is available using `matchMedia()` JavaScript method
 
 > The [Window](https://developer.mozilla.org/en-US/docs/Web/API/Window) interface's matchMedia() method returns a new [MediaQueryList](https://developer.mozilla.org/en-US/docs/Web/API/MediaQueryList) object that can then be used to determine if the [document](https://developer.mozilla.org/en-US/docs/Web/API/Document) matches the [media query](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries) string, as well as to monitor the document to detect when it matches (or stops matching) that media query.
 >
@@ -137,6 +137,71 @@ To differenciate small laptops from large tablets (or laptops with touch screens
 > }
 > ```
 
+### Get the device orientation
+
+Gemeni 2.5 prumpt:
+> « _Generate the javascript code of a function that set `deviceOrientation` as either Landscape, Portrait or Square values based on the comparaison of `window.innerWidth` and window.innerHeight`_ »
+
+Gemeni 2.5 code:
+> ```js
+> /**
+>  * Determines the device orientation (Landscape, Portrait, or Square) based on window dimensions.
+>  *
+>  * @returns {string} The orientation: 'Landscape', 'Portrait', or 'Square'.
+> */
+> function getDeviceOrientation() {
+>   const width = window.innerWidth;
+>   const height = window.innerHeight;
+> 
+>   if (width > height) {
+>     return 'Landscape';
+>   } else if (height > width) {
+>     return 'Portrait';
+>   } else {
+>     // width === height
+>     return 'Square';
+>   }
+> }
+> 
+> // --- Examples of usage: ---
+> 
+> // Get the current orientation
+> let currentOrientation = getDeviceOrientation();
+> console.log("Current Device Orientation:", currentOrientation);
+> 
+> // You can also listen for changes in orientation (e.g., when the user rotates their device or resizes the browser window)
+> window.addEventListener('resize', () => {
+>   const newOrientation = getDeviceOrientation();
+>   if (newOrientation !== currentOrientation) {
+>     console.log("Device Orientation Changed to:", newOrientation);
+>     currentOrientation = newOrientation; // Update the current orientation
+>   }
+> });
+> 
+> // Another example: Use it to apply specific CSS classes or logic
+> function applyOrientationSpecificStyles() {
+>   const orientation = getDeviceOrientation();
+>   const body = document.body;
+> 
+>   // Remove any previously set orientation classes
+>   body.classList.remove('orientation-landscape', 'orientation-portrait', 'orientation-square');
+> 
+>   // Add the new orientation class
+>   if (orientation === 'Landscape') {
+>     body.classList.add('orientation-landscape');
+>   } else if (orientation === 'Portrait') {
+>     body.classList.add('orientation-portrait');
+>   } else {
+>     body.classList.add('orientation-square');
+>   }
+> 
+>   console.log("Applied style for orientation:", orientation);
+> }
+> 
+> // Call it initially and on resize
+> applyOrientationSpecificStyles();
+> window.addEventListener('resize', applyOrientationSpecificStyles);
+> ```
 
 ----
 
