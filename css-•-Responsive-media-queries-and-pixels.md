@@ -128,10 +128,10 @@ See Javascript example based on `matchMedia()` in this [StackOverflow post](http
 >
 > — _[MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/matchMedia)_
 
-Gemini 2.5 Flash prompt:
+##### Gemini 2.5 Flash prompt:
 > « _Generate the javascript code te get confirmation that the user of my website page as a mouse device available based on `(matchMedia('(pointer:fine)').matches)`_ »
 
-Gemini 2.5 Flash code:
+##### Gemini 2.5 Flash code:
 > ```js
 > /**
 >  * Checks if the user's primary input device is a "fine" pointer,
@@ -212,10 +212,14 @@ Gemini 2.5 Flash code:
 
 ### Device orientation?
 
-Gemini 2.5 Flash prompt:
+Modern SaaS applications are based on modular components that can be trought within different slots of different templates. Not all components requires a to be adapted accross all breakpoints. Of course using CSS container queries is THE best practice but in real life we don't always have the time required to (re)design on component from scratch based on `@container` instead of `@media` queries based on viewport dimensions like we do since years.
+
+So knowing the orientation of a device to style it is a good solution for fixing CSS issues. And, since it is not often that a computer screen is vertically installed, this is also a hint that the user is on a mobile device.
+
+##### Gemini 2.5 Flash prompt:
 > « _Generate the javascript code of a function that set `deviceOrientation` as either Landscape, Portrait or Square values based on the comparaison of `window.innerWidth` and `window.innerHeight`_ »
 
-Gemini 2.5 Flash code:
+##### Gemini 2.5 Flash code:
 > ```js
 > /**
 >  * Determines the device orientation (Landscape, Portrait, or Square) based on window dimensions.
