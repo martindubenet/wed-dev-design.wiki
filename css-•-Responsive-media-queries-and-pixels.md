@@ -140,7 +140,7 @@ To differenciate small laptops from large tablets (or laptops with touch screens
 ### Get the device orientation
 
 Gemeni 2.5 prumpt:
-> « _Generate the javascript code of a function that set `deviceOrientation` as either Landscape, Portrait or Square values based on the comparaison of `window.innerWidth` and window.innerHeight`_ »
+> « _Generate the javascript code of a function that set `deviceOrientation` as either Landscape, Portrait or Square values based on the comparaison of `window.innerWidth` and `window.innerHeight`_ »
 
 Gemeni 2.5 code:
 > ```js
