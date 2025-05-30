@@ -114,35 +114,106 @@ As of the this [Screen Resolutions Market Share](https://www.w3counter.com/globa
 
 ## Device support
 
+### Get if mouse device is available using `matchMedia()` JavaScript method
+
 For a public (marketing type) website relying on viewport dimensions is a good enough approach. But for (Saas) web applications with dense dashboard templates where customers always request more details per pixels, a good practice would be to add the possibility to toggle between (Phone/Tablet) touch devices VS mouse devices. The first requiring a **`48x48` pixels hitzone for fingers** where a smaller `20x20` pixels is good enough for mouse device users.
 
 To differenciate small laptops from large tablets (or laptops with touch screens) it makes sense to identify if the device has a **mouse device enabled** since this is the real features that differenciate the type of design to propose/support.
-
-### Get if mouse device is available using `matchMedia()` JavaScript method
 
 > The [Window](https://developer.mozilla.org/en-US/docs/Web/API/Window) interface's matchMedia() method returns a new [MediaQueryList](https://developer.mozilla.org/en-US/docs/Web/API/MediaQueryList) object that can then be used to determine if the [document](https://developer.mozilla.org/en-US/docs/Web/API/Document) matches the [media query](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries) string, as well as to monitor the document to detect when it matches (or stops matching) that media query.
 >
 > — _[MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/matchMedia)_
 
-#### Javascript example from [StackOverflow](https://stackoverflow.com/questions/21054126/how-to-detect-if-a-device-has-mouse-support)
-> ```
-> // JavaScript
-> if (matchMedia('(pointer:fine)').matches) {
-> // Device has a mouse
+See Javascript example in this [StackOverflow post](https://stackoverflow.com/questions/21054126/how-to-detect-if-a-device-has-mouse-support).
+
+Gemini 2.5 Flash prompt:
+> « _Generate the javascript code te get confirmation that the user of my website page as a mouse device available based on `(matchMedia('(pointer:fine)').matches)`_ »
+
+Gemini 2.5 Flash code:
+> ```js
+> /**
+>  * Checks if the user's primary input device is a "fine" pointer,
+>  * which typically indicates the presence of a mouse or similar high-precision device.
+>  *
+>  * @returns {boolean} True if a fine pointer is detected, false otherwise.
+>  */
+> function hasMouseDevice() {
+>   // The 'pointer: fine' media query evaluates to true if the primary input mechanism
+>   // of the user is accurate enough to target a small area, like a mouse.
+>   // 'pointer: coarse' would typically indicate touchscreens.
+>   // 'pointer: none' would indicate no pointing device.
+>   return window.matchMedia('(pointer:fine)').matches;
 > }
->
-> // CSS
-> @media (pointer: fine) {
->   /* Rules for devices with mouse here */
+> 
+> // --- Examples of usage: ---
+> 
+> // 1. On page load:
+> if (hasMouseDevice()) {
+>   console.log("Mouse device detected: Yes, a fine pointer is available.");
+>   // You might add a class to the body for CSS adjustments
+>   document.body.classList.add('has-mouse');
+> } else {
+>   console.log("Mouse device detected: No, or a coarse/no pointer is available.");
+>   document.body.classList.add('no-mouse');
 > }
+> 
+> // 2. You can also use it to conditionally enable/disable features:
+> function enableMouseSpecificFeatures() {
+>   if (hasMouseDevice()) {
+>     console.log("Enabling features for mouse users (e.g., hover effects, complex drag-and-drop).");
+>     // Example: Add hover effects (if not handled purely by CSS)
+>     const hoverElements = document.querySelectorAll('.hover-effect');
+>     hoverElements.forEach(el => {
+>       el.addEventListener('mouseenter', () => {
+>         el.style.backgroundColor = 'lightblue';
+>       });
+>       el.addEventListener('mouseleave', () => {
+>         el.style.backgroundColor = '';
+>       });
+>     });
+>   } else {
+>     console.log("Disabling/adjusting features for touch/keyboard users.");
+>     // Example: Provide alternative interaction for touch
+>     const clickableElements = document.querySelectorAll('.clickable');
+>     clickableElements.forEach(el => {
+>       el.addEventListener('click', () => {
+>         alert("This element was clicked!");
+>       });
+>     });
+>   }
+> }
+> 
+> // Call this function when the DOM is ready
+> document.addEventListener('DOMContentLoaded', enableMouseSpecificFeatures);
+> 
+> // 3. Listening for potential changes (less common for 'pointer:fine', but possible if input devices change)
+> // While 'pointer:fine' is generally static for a session, you can technically listen for changes.
+> // This is more relevant for dynamic device changes (e.g., connecting a mouse to a tablet).
+> const mediaQuery = window.matchMedia('(pointer:fine)');
+> 
+> function handlePointerChange(e) {
+>   if (e.matches) {
+>     console.log("Pointer changed to fine (mouse detected).");
+>     // Re-enable mouse-specific features or adjust UI
+>   } else {
+>     console.log("Pointer changed to coarse or none (mouse no longer primary).");
+>     // Disable mouse-specific features or adjust UI
+>   }
+> }
+> 
+> // Add the listener
+> mediaQuery.addEventListener('change', handlePointerChange);
+> 
+> // Initial check for the listener
+> handlePointerChange(mediaQuery);
 > ```
 
 ### Get the device orientation
 
-Gemeni 2.5 prompt:
+Gemini 2.5 Flash prompt:
 > « _Generate the javascript code of a function that set `deviceOrientation` as either Landscape, Portrait or Square values based on the comparaison of `window.innerWidth` and `window.innerHeight`_ »
 
-Gemeni 2.5 code:
+Gemini 2.5 Flash code:
 > ```js
 > /**
 >  * Determines the device orientation (Landscape, Portrait, or Square) based on window dimensions.
