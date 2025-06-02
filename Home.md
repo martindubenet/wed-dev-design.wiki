@@ -13,7 +13,7 @@ Single quotes <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kb
 | type | space rule | cases | _an example_
 | :--- | :--- | :--- | :---
 | **chamelCase** | No white spaces | **First letter is lowercase**, the following words starts by uppercases. | `anExample`
-| **PascalCase** | No white spaces | All words starts with **uppercases**, including the first letter. Commonly used for server side file names. | `AnExample`
+| **PascalCase** | No white spaces | All words starts with **uppercases**, including the first letter.<br />_Standard nomenclature for server side file names._ | `AnExample`
 | **kebab-case** | White spaces are replaced by **hyphens** (`-`) | All lowercases.<br />_Standard nomenclature for (CSS) class names and (SEO) metas._ | `an-example`
 | **snake_case** | White spaces are replaced by **underscores** (`_`) | All lowercases.<br />_Not recommanded in URLs and SEO metas because search engine bots concatenate words separated by underscores._ | `an_example`
 
