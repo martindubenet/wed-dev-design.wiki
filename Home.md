@@ -14,8 +14,8 @@ Single quotes <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kb
 | :--- | :--- | :--- | :---
 | **chamelCase** | No white spaces | **First letter is lowercase**, the following words starts by uppercases. | `anExample`
 | **PascalCase** | No white spaces | All words starts with **uppercases**, including the first letter. Commonly used for server side file names. | `AnExample`
-| **kebab-case** | White spaces are replaced by **hyphens** (`-`) | All lowercases. Standard nomenclature for CSS class names. | `an-example`
-| **snake_case** | White spaces are replaced by **underscores** (`_`) | All lowercases. | `an_example`
+| **kebab-case** | White spaces are replaced by **hyphens** (`-`) | All lowercases.<br />_Standard nomenclature for (CSS) class names and (SEO) metas._ | `an-example`
+| **snake_case** | White spaces are replaced by **underscores** (`_`) | All lowercases.<br />_Not recommanded for SEO metas because search engine bots concatenate words separated by underscores._ | `an_example`
 
 &nbsp;
 
