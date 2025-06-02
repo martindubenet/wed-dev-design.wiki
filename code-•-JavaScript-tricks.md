@@ -69,6 +69,26 @@ Create the DIV element dynamically to work around GTM
 </script>
 ```
 
+### Print text strings in different formats
+
+#### From PascalCase to kebab-case
+> Gemini 2.5 Flash
+> ```js
+> function pascalToKebabCase(pascalCaseString: string): string {
+>   if (!pascalCaseString) {
+>     return '';
+>   }
+>   return pascalCaseString
+>     .replace(/([a-z0-9]|(?=[A-Z]))([A-Z])/g, '$1-$2')
+>     .toLowerCase();
+> }
+> 
+> // Usage examples :
+> console.log(pascalToKebabCase('HelloWorld'));         // "hello-world"
+> console.log(pascalToKebabCase(''));                   // ""
+> console.log(pascalToKebabCase('Solo'));               // "solo"
+> ```
+
 
 &nbsp;
 
