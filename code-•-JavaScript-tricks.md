@@ -72,6 +72,8 @@ Create the DIV element dynamically to work around GTM
 ### Print text strings in different formats
 
 #### From PascalCase to kebab-case
+Useful to convert a copy/pasted ReactJS file name as variable complient to CSS `className` in the DOM.
+
 > Gemini 2.5 Flash
 > ```js
 > function pascalToKebabCase(pascalCaseString: string): string {
