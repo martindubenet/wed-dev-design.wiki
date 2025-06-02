@@ -76,7 +76,7 @@ Useful to convert a copy/pasted ReactJS file name as variable complient to CSS `
 
 > Gemini 2.5 Flash
 > ```js
-> function pascalCaseToClassName(pascalCaseString: string): string {
+> function pascalToKebabCase(pascalCaseString: string): string {
 >   if (!pascalCaseString) {
 >     return '';
 >   }
@@ -86,9 +86,9 @@ Useful to convert a copy/pasted ReactJS file name as variable complient to CSS `
 > }
 > 
 > // Usage
-> console.log(pascalCaseToClassName('LoremIpsum'));  // "lorem-ipsum"
-> console.log(pascalCaseToClassName(''));            // ""
-> console.log(pascalCaseToClassName('Example'));     // "example"
+> console.log(pascalToKebabCase('LoremIpsum'));  // "lorem-ipsum"
+> console.log(pascalToKebabCase(''));            // ""
+> console.log(pascalToKebabCase('Example'));     // "example"
 > ```
 
 
