@@ -55,6 +55,14 @@
 1. [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code) : FREE source code editor from Microsoft.
 1. [Webstorm](/smartdub/wed-dev/wiki/app-•-Jetbrains-Webstorm) : 120$/year (USD) source code editor from jetBrains.
 
+
+## Communicating with colleagues
+
+1. [**Slack.com**](https://slack.com) by Salesforce.
+1. [**Teams**](https://teams.microsoft.com/) by Microsoft.
+   * [Turn on and use «_Annotation_» while sharing your screen in Microsoft Teams](https://support.microsoft.com/en-us/office/use-annotation-while-sharing-your-screen-in-microsoft-teams-876ba527-7112-437e-b410-5aec7363c473). _Annotation_ is kind of a plugin powered by [_Microsoft Whiteboard_](https://whiteboard.microsoft.com) within _Teams_.
+1. [_Comments_ within **Figma**](https://help.figma.com/hc/en-us/articles/360039825314-Guide-to-comments-in-Figma)
+
 ----
 <p>&nbsp;</p>
 
