@@ -190,7 +190,9 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ♻ | `&#9851;` | 267b | Recycle, Recycling | Recyclage, Recycler | [fa](https://fontawesome.com/icons/recycle?style=solid) |
 | 🗑 | `&#128465;` | 1f5d1 | Waste basket, Delete | Corbeil à déchet, Supprimer | [fa](https://fontawesome.com/icons/trash-alt?style=solid) |
 | ♿ | `&#9855;` | 267f | Wheelchair, Handicapped, Disabled, Person with a disability | Chaise roulante, Handicapée, Personne ayant une déficience | [fa](https://fontawesome.com/icons/wheelchair?style=solid) |
-| 👁 | `&#128065;` | 1f441 | Eye, View | Oeil (œil), Vue | [fa](https://fontawesome.com/icons/eye?style=solid) |
+| 👁 | `&#128065;` | 1f441 | Eye, View | Oeil (œil), Vue | [fa](https://fontawesome.com/icons/eye?style=solid) | [mui](https://fonts.google.com/icons?selected=Material+Icons:visibility:&icon.color=%23757575&icon.query=eye+&icon.size=24)
+| 👁️‍🗨️ | — | 1f5e8 | Eye in left side speech bubble on platforms, Inspection, Code review, PR (git pull request, github=`:eye_speech_bubble:`) | Oeil (œil) dans une bulle de dialogue, Inspection, Revue de code 
+| 🗨 | `&#128488;` | 1f5e8 | Left side speech bubble | Bulle de text commentaire | [mui](https://fonts.google.com/icons?selected=Material+Icons:mode_comment:&icon.color=%23757575&icon.query=comment&icon.size=24)
 | 💣 | `&#128163;` | 1f4a3 | Bomb | Bombe | [fa](https://fontawesome.com/icons/bomb?style=solid) |
 | ⚡ | `&#9889;` | 26a1 | Electricity icon, High voltage sign, Bolt | Électricité, Haut voltage | [fa](https://fontawesome.com/icons/bolt?style=solid) |
 | ⌁ | `&#8961;` | 2301 | Official Electricity symbol on architectural plans | Symbole officiel d'électricité sur les plans architecturaux ||
