@@ -313,7 +313,8 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | { | `&lbrace;`| 007b | Left curly bracket, Opening brace | Accolade gauche d’ouverture | |
 | } | `&rbrace;` | 007d | Right curly bracket, Closing brace | Accolade droite de fermeture | |
 | < | `&lt;` | 003c | Left HTML bracket opening | Chevron gauche d’ouverture du code HTML | |
-| > | `&gt;` | 003e | Right HTML code bracket closing | Chevron droite de fermeture du code HTML | |
+| > | `&gt;` | 003e | Right HTML code bracket closing, Right chevron | Chevron droite de fermeture du code HTML | |
+| ⌵ | `&#9013;` | 2335 | Countersink symbol, Toggle opened directory, Downward chevron | Creuser, Vue de répertoire ouvert, Chevron vers le bas
 
 
 ## Mathematical characters
