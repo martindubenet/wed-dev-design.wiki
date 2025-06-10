@@ -53,7 +53,7 @@ Figma
 
 ### The 3 main areas
 
-> ![3 main areas](https://i.ibb.co/F44r6JGW/Figma-GUI-2025-3-main-areas-612x394.png)
+> ![Figma GUI 2025](https://i.ibb.co/Nn2gFTYz/Figma-GUI-2025.png)
 
 1. **Left sidebar** is about navigating the file, page and its layers.
 1. **Right sidebar** is, depending of your active mode in the **bottom toolbar**, about either **Inspection** when in `Dev Mode` or `Design` if not.
