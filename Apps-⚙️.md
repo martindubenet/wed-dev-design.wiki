@@ -14,6 +14,7 @@
 | :--- | :--- | :---
 | [Apple Safari](https://www.apple.com/ca/safari/) | Webkit | iOS, iPadOS, macOS
 | [Brave](https://brave.com/) | Chromium | Android, iOS/macOS, Linux, Windows
+| Chromium browser | Chromium | Linux (Ubunto) [_Debugging Chromium on Linux_](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/linux/debugging.md)
 | ~~Arc~~ [Dia](https://www.diabrowser.com/) | Chromium | BETA MacOS
 | [Google Chrome](/martindubenet/wed-dev-design/wiki/browser-app-•-Google-Chrome), [Chrome Canary](https://www.google.com/chrome/canary/) | Chromium | Android, iOS/macOS, Windows
 | [Opera](https://www.opera.com/) | Chromium
