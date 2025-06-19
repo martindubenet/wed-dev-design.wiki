@@ -18,7 +18,7 @@
 | [Google Chrome](/martindubenet/wed-dev-design/wiki/browser-app-•-Google-Chrome), [Chrome Canary](https://www.google.com/chrome/canary/) | Chromium | Android, iOS/macOS, Windows
 | [Opera](https://www.opera.com/) | Chromium
 | [Microsoft Edge](/martindubenet/wed-dev-design/wiki/browser-app-•-Microsoft-Edge) | Chromium | Android, iOS/macOS, Windows
-| [Mozilla Firefox](/martindubenet/wed-dev-design/wiki/browser-app-•-Mozilla-Firefox) | Gecko | Android, iOS, Linux, macOS, Windows
+| [Mozilla Firefox](/martindubenet/wed-dev-design/wiki/browser-app-•-Mozilla-Firefox) | Gecko | Android, iOS/macOS, Linux, Windows
 | [Zen](https://zen-browser.app/) | Gecko
 
 ## Front-end development
