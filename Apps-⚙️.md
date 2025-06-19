@@ -6,6 +6,21 @@
 
 > _**[Focus To-Do: Pomodoro](https://www.focustodo.cn)**_ is a very useful, full featured and multi platform task tracking application developped by « _Super Element_ ». Available on [Microsoft Store](https://www.microsoft.com/store/productId/9N8GPB2TK8GB), [iOS App Store](https://apps.apple.com/us/app/focus-to-do-focus-timer-tasks/id966057213) and many [other OS and devices](https://www.focustodo.cn/#products).
 
+## Browsers
+
+> [2025 news regarding browsers](https://open.spotify.com/episode/1kPiBD3VWjpnMk3zPccbYb?si=30693e9ce0c34a2e) (Spotify podcast by Syntax)
+
+| Browser | Rendering engine | OS
+| :--- | :--- | :---
+| [Apple Safari](https://www.apple.com/ca/safari/) | Webkit | iOS, iPadOS, macOS
+| [Brave](https://brave.com/) | Chromium | Android, iOS/macOS, Linux, Windows
+| ~~Arc~~ [Dia](https://www.diabrowser.com/) | Chromium | BETA MacOS
+| [Google Chrome](/martindubenet/wed-dev-design/wiki/browser-app-•-Google-Chrome), [Chrome Canary](https://www.google.com/chrome/canary/) | Chromium | Android, iOS/macOS, Windows
+| [Opera](https://www.opera.com/) | Chromium
+| [Microsoft Edge](/martindubenet/wed-dev-design/wiki/browser-app-•-Microsoft-Edge) | Chromium | Android, iOS/macOS, Windows
+| [Mozilla Firefox](/martindubenet/wed-dev-design/wiki/browser-app-•-Mozilla-Firefox) | Gecko | Android, iOS, Linux, macOS, Windows
+| [Zen](https://zen-browser.app/) | Gecko
+
 ## Front-end development
 
 1. [NodeJS](/martindubenet/wed-dev/wiki/app-•-NodeJS---npm)
