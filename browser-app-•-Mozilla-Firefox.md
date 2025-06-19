@@ -1,3 +1,13 @@
+## Tips and tricks
+
+Enable the hability to save website as a Firefox stand-alone application window
+1. In the navbar enter `about:config`,
+1. Then in the viewport's input field (not the navbar this time), enter `browser.ssb.enabled`,
+1. You should now see a row showing the supported (boolean) options. Just click on the square toggle button to switch from **false** to **true**,
+1. Ounce this done, when on a webpage and focussing the cursor in the navbar, you should now see a **3 dots (hellips) call-to-action** 
+
+[Reference](https://www.thurrott.com/cloud/web-browsers/mozilla-firefox/246039/tip-use-firefox-for-web-apps)
+
 ## Addons
 
 * [AInspector Sidebar](https://addons.mozilla.org/en-US/firefox/addon/ainspector-sidebar/)
