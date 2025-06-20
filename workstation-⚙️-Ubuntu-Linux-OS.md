@@ -7,10 +7,15 @@
 
 # Local hosted development
 
+We have two common
 
 &nbsp;
 
 ## Apache server
+
+| Start | End
+| :--- | :---
+| Terminal `systemctl status apache2` | <kbd>Ctrl</kbd>+<kbd>C</kbd>
 
 1. Open **Terminal**
    > <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd>
