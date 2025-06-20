@@ -7,7 +7,7 @@
 
 # Local hosted development
 
-We have two common
+We have two common server; Either the classic **Apache** or **Nginx**. The later is more performant allowing to handle many concurrent connections.
 
 &nbsp;
 
@@ -48,9 +48,33 @@ When working in `/var/www/html`, you may encounter permission issues. It's commo
 
 &nbsp;
 
-## Nginx web server
+### Nginx web server
 
 Nginx (pronounced "engine-x") is a high-performance web server that's often preferred for its efficiency and ability to handle many concurrent connections.
+
+## Install PHP
+
+`sudo apt install php libapache2-mod-php php-cli php-mysql php-mbstring php-xml php-gd php-curl`
+
+Typical PHP extensions for development included in the above command line:
+
+* `php` : The core PHP interpreter.
+libapache2-mod-php: The Apache module for PHP.
+* `php-cli` : PHP Command Line Interface, useful for running PHP scripts from the terminal.
+* `php-mysql` : Enables PHP to connect to MySQL/MariaDB databases (essential for many web applications).
+* `php-mbstring` : Provides multi-byte string functions (often required by frameworks).
+* `php-xml` : Enables XML parsing capabilities.
+* `php-gd` : For image manipulation (e.g., generating thumbnails).
+* `php-curl` : For making HTTP requests from PHP.
+
+### Enable PHP Module (_if not enabled automatically_)
+
+The `libapache2-mod-php` package usually enables the PHP module automatically. However, if for some reason it's not, you can manually enable it and the dir module (which helps Apache serve `index.php` files correctly) :
+
+1. `sudo a2enmod php`
+1. `sudo a2enmod dir`
+
+
 
 &nbsp;
 
