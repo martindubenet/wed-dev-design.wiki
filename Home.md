@@ -126,11 +126,17 @@ A JavaScript framework developed Evan You in 2013 after he experienced coding wi
 #### Vuetify
 Vuetify is a _Vue.js_ open-source framework, supported by the Vue community, that helps to create beautiful and responsive user interfaces. It includes a wide variety of customizable and reusable components based on (Google) Material Design System for building modern web and mobile applications.
 
-#### Sass
+#### Sass (SCSS)
 A preprocessor scripting language for style sheets that requires to be compiled into CSS files to be interpreted by the web browsers.
+
+#### SaaS
+« _Software as a Service_ » is a way of delivering software over the internet. This makes it easy to use, update, and scale according to your needs
 
 #### Single-Page Application (_SPA_)
 A web application or website that interacts with the user by dynamically rewriting parts of the current page with new data from the web server whithout the user noticing a reload of the entire page. The goal is faster transitions that make a better user experience (UX) by feeling faster therefore more natural.
+
+#### User Insights
+Metrics gathered from user interaction
 
 #### Webpack
 An open-source JavaScript module bundler based on (and requiring) the _Node_ app. It is used to define rules, plugins, etc…, for a project allowing web developers to use a modular approach for their web application development.
