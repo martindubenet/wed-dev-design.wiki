@@ -5,8 +5,13 @@
 
 # Tips and Tricks
 
-* Go to Download directory
-   > `cd ~/Downloads`
+## Terminal frequent commands
+
+* Change Directory to 
+   * User root
+      > `cd ~/`
+   * _Downloads_
+      > `cd ~/Downloads`
 
 &nbsp;
 
