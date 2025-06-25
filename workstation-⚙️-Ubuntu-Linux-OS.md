@@ -1,12 +1,9 @@
-### Check your Ubuntu version
+## 💡 Ubuntu/Linux tips & tricks
 
+### Terminal frequent commands
 
-&nbsp;
-
-# Tips and Tricks
-
-## Terminal frequent commands
-
+* Check your Ubuntu version
+   > `lsb_release -a`
 * Change Directory to 
    * User root
       > `cd ~/`
@@ -15,13 +12,13 @@
 
 &nbsp;
 
-# Local hosted development
+## Local hosted development
 
 We have two common server; Either the classic **Apache** or **Nginx**. The later is more performant allowing to handle many concurrent connections.
 
 &nbsp;
 
-## Apache server
+### Apache server
 
 | Start | End
 | :--- | :---
@@ -44,25 +41,25 @@ We have two common server; Either the classic **Apache** or **Nginx**. The later
    > http://localhost or http://127.0.0.1
 1. You should see the **_Apache Ubuntu Default Page_**, which confirms that your local server is running.
 
-## Set your local root directory
+### Set your local root directory
 
 The default web root directory for Apache on Ubuntu is `/var/www/html`. This is where you'll place your website files.
 
 * Change Directory to your local root
    > `cd /var/www/html`
 
-### Permissions
+#### Permissions
 
 When working in `/var/www/html`, you may encounter permission issues. It's common to change the ownership of this directory to your user to avoid using `sudo` for every file operation. For example, to change ownership to your user (replace your_username with your actual username in the following command line):
 > `sudo chown -R your_username:your_username /var/www/html`
 
-&nbsp;
-
-### Nginx web server
+#### Nginx web server
 
 Nginx (pronounced "engine-x") is a high-performance web server that's often preferred for its efficiency and ability to handle many concurrent connections.
 
-## Install PHP
+&nbsp;
+
+### Install PHP
 
 `sudo apt install php libapache2-mod-php php-cli php-mysql php-mbstring php-xml php-gd php-curl`
 
@@ -77,7 +74,7 @@ libapache2-mod-php: The Apache module for PHP.
 * `php-gd` : For image manipulation (e.g., generating thumbnails).
 * `php-curl` : For making HTTP requests from PHP.
 
-### Enable PHP Module (_if not enabled automatically_)
+#### Enable PHP Module (_if not enabled automatically_)
 
 The `libapache2-mod-php` package usually enables the PHP module automatically. However, if for some reason it's not, you can manually enable it and the dir module (which helps Apache serve `index.php` files correctly) :
 
