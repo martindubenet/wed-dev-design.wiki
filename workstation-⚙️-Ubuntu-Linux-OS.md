@@ -1,7 +1,12 @@
 ### Check your Ubuntu version
 
 
+&nbsp;
 
+# Tips and Tricks
+
+* Go to Download directory
+   > `cd ~/Downloads`
 
 &nbsp;
 
