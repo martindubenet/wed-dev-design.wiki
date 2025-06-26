@@ -2,6 +2,8 @@
 
 > _The following grid contains common English North American terms and their translation to French-Canadian accronyms equivalence._
 
+&nbsp;
+
 ## Operational Performance Management
 
 | en-CA | English Description | fr-CA
@@ -16,6 +18,9 @@
 | Production Line | The addition a many units (machines) that generates a product at the end of the process. | Chaîne de production
 | Tolerance | Parameters to be respected to define the minimum quality of a manufactured product. | Tolérance
 
+
+&nbsp;
+
 ## Production status
 
 | en-CA | English Description | fr-CA
@@ -25,3 +30,10 @@
 | Rate gain | The output rate is good or over expectations. | Gain de cadence
 | Rate loss | The output rate is below acceptable criterias. | Baisse de cadence
 | Uptime | The opposite of _downtime_ meaning the asset is running without ever defining at what rate it is running. | Temps de disponibilité
+
+
+
+
+&nbsp;
+
+&nbsp;
