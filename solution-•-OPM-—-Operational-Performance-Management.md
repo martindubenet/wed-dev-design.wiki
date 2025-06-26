@@ -10,6 +10,7 @@
 | :--- | :--- | :---
 | Batch | Production quantified in volume rather than in units. | Production en volume plutôt qu'en unités
 | Event | Something recorded on a time line. | Évenement
+| Gantt | Gantt chart is a visual project management tool that displays a project's timeline, tasks, and their dependencies. It uses a horizontal bar chart format to show the start and end dates of each task, allowing for a clear overview of the project schedule and progress. | Diagramme de Gantt
 | Justification | Reason given to justify something that happened in the past. | Justification
 | KPI | Key Performance Indicator | ICP, Indicateurs Clés de Performance
 | OEE | Overall Equipment Effectiveness. | TRG, Taux de Rendement Global
