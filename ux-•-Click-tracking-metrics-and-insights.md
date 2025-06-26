@@ -57,14 +57,17 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 
 ## Lexicon
 
+* **Attrition :** Customer attrition rate measures customer loss as a percentage of the total customer base. It's calculated by taking the number of lost customers in a specific time period and dividing it by the total number of customers at the beginning of the period.
+* **Churn Rate**  is a KPI used to measure customer attrition.
+   > _You can calculate churn rate by dividing the number of customers lost during the given time period by the number of customers at the beginning of the given time period, then multiplying that figure by 100 to get a percentage. Sum the churn rates: Add up all the churn rates you've calculated for each period._
 * **Core Events** signifies a visitor's meaningful engagement with your app. This could range from actions like following or sharing, to viewing vital pages, or completing significant workflows with actions like saving or publishing. Using these features demonstrates that visitors are realizing the value of your app, increasing the likelihood of their return and continued usage.
    > _To distinguish your Core Events from the rest of the data, start by identifying what you believe to be your Core Events. Validate these assumptions by ensuring that engagement with these Core Events leads to above-average retention by using the Account Retention by Usage widget. Additionally, monitor user interactions with these Core Events using the Time to First Use widget._
-* **PES :** _Product Engagement Score_ is a metric that provides a singular view into how users are interacting with a product. It is a composite score, made up of three elements:
+* **PES :** « _Product Engagement Score_ » is a metric that provides a singular view into how users are interacting with a product. It is a composite score, made up of three elements:
    1. **Adoption** measures the average number of Core Events, or key features in your product, used by active visitors or accounts. The average number of [Core Events](https://www.pendo.io/pendo-blog/less-is-more-why-you-should-be-focusing-on-your-products-ten-core-features/) adopted across all active Visitors or Accounts.
-   1. **Stickiness :** The average of the percentage of weekly active users who return daily (DAU/WAU), or the percentage of monthly active users who return daily (DAU/MAU) or weekly (WAU/MAU).
-   1. **Growth :** The sum of new and recovered Accounts or Visitors divided by dropped Accounts or Visitors (also known as the [Quick Ratio](https://www.insightsquared.com/blog/quick-ratio-crucial-saas-metric/)).
-* **MAU :** Monthly Active Users.
-* **Net Promoter Score (_NPS_) :** A common metric used in customer experience programs. Your NPS score is measured with a single-question survey and reported with a number ranging from -100 to +100, where a higher score is desirable.
+   1. **Stickiness** is the average of the percentage of weekly active users who return daily (DAU/WAU), or the percentage of monthly active users who return daily (DAU/MAU) or weekly (WAU/MAU).
+   1. **Growth** is the sum of new and recovered Accounts or Visitors divided by dropped Accounts or Visitors (also known as the [Quick Ratio](https://www.insightsquared.com/blog/quick-ratio-crucial-saas-metric/)).
+* **MAU :** « _Monthly Active Users_ ».
+* **NPS :** « _Net Promoter Score_ » is a common metric used in customer experience programs. Your NPS score is measured with a single-question survey and reported with a number ranging from -100 to +100, where a higher score is desirable.
 
 
 &nbsp;
