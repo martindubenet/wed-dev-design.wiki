@@ -57,7 +57,10 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 
 ## Lexicon
 
-* **PES :** Product Engagement Score.
+* **PES :** _Product Engagement Score_ is a metric that provides a singular view into how users are interacting with a product. It is a composite score, made up of three elements:
+   * **Adoption :** The average number of [Core Events](https://www.pendo.io/pendo-blog/less-is-more-why-you-should-be-focusing-on-your-products-ten-core-features/) adopted across all active Visitors or Accounts.
+   * **Stickiness :** The average of the percentage of weekly active users who return daily (DAU/WAU), or the percentage of monthly active users who return daily (DAU/MAU) or weekly (WAU/MAU).
+   * **Growth :** The sum of new and recovered Accounts or Visitors divided by dropped Accounts or Visitors (also known as the [Quick Ratio](https://www.insightsquared.com/blog/quick-ratio-crucial-saas-metric/)).
 * **MAU :** Monthly Active Users.
 * **Net Promoter Score (_NPS_) :** A common metric used in customer experience programs. Your NPS score is measured with a single-question survey and reported with a number ranging from -100 to +100, where a higher score is desirable.
 
