@@ -57,9 +57,10 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 
 ## Lexicon
 
-* **Attrition :** Customer attrition rate measures customer loss as a percentage of the total customer base. It's calculated by taking the number of lost customers in a specific time period and dividing it by the total number of customers at the beginning of the period.
+* **Attrition :** Customer attrition rate measures customer loss as a percentage of the total customer base.
+   > _Calculate customer attrition rate by taking the number of lost customers in a specific time period and dividing it by the total number of customers at the beginning of the period._
 * **Churn Rate**  is a KPI used to measure customer attrition.
-   > _You can calculate churn rate by dividing the number of customers lost during the given time period by the number of customers at the beginning of the given time period, then multiplying that figure by 100 to get a percentage. Sum the churn rates: Add up all the churn rates you've calculated for each period._
+   > _Calculate churn rate by dividing the number of customers lost during the given time period by the number of customers at the beginning of the given time period, then multiplying that figure by 100 to get a percentage. Sum the churn rates: Add up all the churn rates you've calculated for each period._
 * **Core Events** signifies a visitor's meaningful engagement with your app. This could range from actions like following or sharing, to viewing vital pages, or completing significant workflows with actions like saving or publishing. Using these features demonstrates that visitors are realizing the value of your app, increasing the likelihood of their return and continued usage.
    > _To distinguish your Core Events from the rest of the data, start by identifying what you believe to be your Core Events. Validate these assumptions by ensuring that engagement with these Core Events leads to above-average retention by using the Account Retention by Usage widget. Additionally, monitor user interactions with these Core Events using the Time to First Use widget._
 * **PES :** « _Product Engagement Score_ » is a metric that provides a singular view into how users are interacting with a product. It is a composite score, made up of three elements:
