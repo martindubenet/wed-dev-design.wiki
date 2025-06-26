@@ -57,7 +57,7 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 
 ## Lexicon
 
-* **PIS :** Production Ingagement Score.
+* **PES :** Product Engagement Score.
 * **MAU :** Monthly Active Users.
 * **Net Promoter Score (_NPS_) :** A common metric used in customer experience programs. Your NPS score is measured with a single-question survey and reported with a number ranging from -100 to +100, where a higher score is desirable.
 
