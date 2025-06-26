@@ -11,7 +11,7 @@
 | Justification | Reason given to justify something that happened in the past. | Justification
 | OEE | Overall Equipment Effectiveness. | TRG, Taux de Rendement Global
 | Output | Production output. | Volume de production
-| QA | Quality assurance department | Assurance Qualité
+| QA | Quality assurance. | Assurance Qualité
 | Production Line | The addition a many units (machines) that generates a product at the end of the process. | Chaîne de production
 | Tolerance | Parameters to be respected to define the minimum quality of a manufactured product. | Tolérance
 
