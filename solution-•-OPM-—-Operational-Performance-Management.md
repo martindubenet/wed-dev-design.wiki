@@ -9,6 +9,7 @@
 | Batch | Production quantified in volume rather than in units. | Production en volume plutôt qu'en unités
 | Event | Something recorded on a time line. | Évenement
 | Justification | Reason given to justify something that happened in the past. | Justification
+| KPI | Key Performance Indicator | ICP, Indicateurs Clés de Performance
 | OEE | Overall Equipment Effectiveness. | TRG, Taux de Rendement Global
 | Output | Production output. | Volume de production
 | QA | Quality assurance. | Assurance Qualité
