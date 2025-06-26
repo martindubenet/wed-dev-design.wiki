@@ -12,6 +12,7 @@
 | OEE | Overall Equipment Effectiveness. | TRG, Taux de Rendement Global
 | Output | Production output. | Volume de production
 | Production Line | The addition a many units (machines) that generates a product at the end of the process. | Chaîne de production
+| Tolerance | Parameters to be respected to define the minimum quality of a manufactured product. | Tolérance
 
 ## Production status
 
