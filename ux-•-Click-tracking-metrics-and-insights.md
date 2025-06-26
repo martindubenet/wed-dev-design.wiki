@@ -57,7 +57,7 @@ _GTM_ is an API that allows you to inject Scripts within you web solution. It pr
 
 ## Lexicon
 
-* **Attrition :** Customer attrition rate measures customer loss as a percentage of the total customer base.
+* **Attrition Rate :** Customer attrition rate measures customer loss as a percentage of the total customer base.
    > _Calculate customer attrition rate by taking the number of lost customers in a specific time period and dividing it by the total number of customers at the beginning of the period._
 * **Churn Rate**  is a KPI used to measure customer attrition.
    > _Calculate churn rate by dividing the number of customers lost during the given time period by the number of customers at the beginning of the given time period, then multiplying that figure by 100 to get a percentage. Sum the churn rates: Add up all the churn rates you've calculated for each period._
