@@ -10,6 +10,8 @@
    * _Downloads_
       > `cd ~/Downloads`
 
+> For more command lines: [code • Terminal command lines (CLI)](/martindubenet/wed-dev-design/wiki/code-•-Terminal-command-lines-(CLI))
+
 &nbsp;
 
 ## Local hosted development
