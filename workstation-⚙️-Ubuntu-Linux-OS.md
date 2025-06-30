@@ -9,14 +9,25 @@
       > `cd ~/`
    * _Downloads_
       > `cd ~/Downloads`
+   * Projects
+      > `cd ~/Projects/1idweb/martindube.net/doc/cv`
 
 > For more command lines: [code • Terminal command lines (CLI)](/martindubenet/wed-dev-design/wiki/code-•-Terminal-command-lines-(CLI))
 
 &nbsp;
 
+## Ubuntu package managements
+
+In command lines starting with `sudo apt`, `apt` is the package manager for Ubunto OS while `curl` allowes allows you to download data from the web.
+
+Required development dependencies:
+1. **curl** via apt : `sudo apt install curl -y`
+1. **NVM** via curl : `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash`
+
 ## Local hosted development
 
 We have two common server; Either the classic **Apache** or **Nginx**. The later is more performant allowing to handle many concurrent connections.
+
 
 &nbsp;
 
