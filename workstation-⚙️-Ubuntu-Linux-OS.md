@@ -84,6 +84,25 @@ The `libapache2-mod-php` package usually enables the PHP module automatically. H
 1. `sudo a2enmod dir`
 
 
+&nbsp;
+
+# MyPage for Github
+
+## Local setup
+1. Install **NodeJS** and **nps**, globally,
+1. install **yarn** globally,
+1. install **VueJS** globally,
+1. install **Vuetify**
+
+```bash
+cd MyPage
+yarn serve
+```
+
+### Clear your `node_modules/` dependencies
+1. `rm -rf node_modules yarn.lock`
+1. `yarn cache clean`
+1. `yarn install`
 
 &nbsp;
 
