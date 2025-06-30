@@ -23,6 +23,10 @@ In command lines starting with `sudo apt`, `apt` is the package manager for Ubun
 Required development dependencies:
 1. **curl** via apt : `sudo apt install curl -y`
 1. **NVM** via curl : `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash`
+1. **NodeJS** and **npm** via NVM : `nvm install --lts`
+   > Make `--lts` your default node version:
+   >    * `nvm use --lts`
+   >    * `nvm alias default lts`
 
 ## Local hosted development
 
@@ -99,16 +103,12 @@ The `libapache2-mod-php` package usually enables the PHP module automatically. H
 
 # MyPage for Github
 
-## Local setup
-1. Install **NodeJS** and **nps**, globally,
-1. install **yarn** globally,
-1. install **VueJS** globally,
-1. install **Vuetify**
+## Local setup using ViteJS
+1. `yarn create vite MyPage --template vue`
+1. `cd MyPage`
+1. `yarn`
+1. Run local server: `yarn dev`
 
-```bash
-cd MyPage
-yarn serve
-```
 
 ### Clear your `node_modules/` dependencies
 1. `rm -rf node_modules yarn.lock`
