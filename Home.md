@@ -101,6 +101,9 @@ The only scripted language that can be executed on a user’s device. It is univ
 #### jQuery
 Created in 2006, obsolete since ~ 2020, jQuery is a small and feature-rich library that simplify JavaScript coding learning curve. Victim of its success with junior developers it has fallen out of favor with industry professionals. Since [ECMAScript 2015⌝](https://www.w3schools.com/js/js_es6.asp) is supported by modern browsers jQuery usage faded out. Even if jQuery by itself is not obstructive if loaded in a project (as long as it is not used) this library should now be avoided as much as possible for performance concerns.
 
+#### JSON
+_JavaScript Object Notation_ (JSON) is an open standard file format and data interchange format that uses human-readable text to store and transmit data objects consisting of name–value pairs and arrays (or other serializable values). It is a system that used standard browser capabilities and provided an abstraction layer for Web developers to create stateful Web applications by holding two Hypertext Transfer Protocol (HTTP) connections open and recycling them before standard browser time-outs if no further data were exchanged.
+
 #### MVC†
 The acronym of «_**Modal Viewer Controller**_». This model or “_pattern_” is commonly used by developers for coding modern user interfaces. It provides the fundamental pieces for designing a program and/or a web application using object-oriented programming, since the different models, views, and controllers can be treated as objects and reused within an application. 
 _MVC_ was first described way back in 1979, before the "www" era when there was no concept of web applications. The architecture used today for web applications is an adaptation of the original pattern.
