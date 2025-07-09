@@ -117,6 +117,7 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
     "editor.renderControlCharacters": true,
     "editor.renderIndentGuides": true,
     "editor.suggest.preview": true,
+    "editor.tabCompletion": "onlySnippets",
     "editor.tabSize": 4,
     "editor.renderWhitespace": "boundary",
     "editor.wordWrap": "on",
