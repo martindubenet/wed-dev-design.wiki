@@ -743,8 +743,11 @@ a:not([class]) {
 
 #### Flex display
 ```css
-.d-flex, d-grid {
+.d-grid, .d-flex {
   gap: var(--gap, 1rem);
+}
+.d-grid {
+  display: grid;
 }
 .d-flex {
   display: flex;
@@ -753,14 +756,6 @@ a:not([class]) {
   display: flex;
   align-items: center;
   text-align: center;
-}
-```
-
-#### Grid display
-
-```css
-.d-grid {
-  display: grid;
 }
 ```
 
