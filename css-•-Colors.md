@@ -2,6 +2,7 @@
 
 1. [HWB](https://en.wikipedia.org/wiki/HWB_color_model) stands for « _Hue, Whiteness &amp; Blackness_ »,
 1. [HSL](https://en.wikipedia.org/wiki/HSL_and_HSV) stands for « _Hue, Saturation &amp; Lightness_ » also refered to as **HSV** (_Hue, Saturation &amp; Value_) or **HSB** (_Hue, Saturation &amp; Brightness_),
+1. [OKLCH](https://css-tricks.com/almanac/functions/o/oklch/) is a CSS color function that stands for « _**OK**Lab_ color space _**L**ightness  **C**hroma  **H**ue_ ». See this great Figma webapp for [_OKLCH color palette generator_](https://gloss-modern-smile.figma.site/)
 1. [RGB](https://en.wikipedia.org/wiki/RGB_color_model) stands for « _Red, Green &amp; Blue_ ».
 
 > _RGB values `,` **no more** requires to be seperated by comas :_ ~~`rgb(*,*,*)`~~ = `rgb(* * *)`
