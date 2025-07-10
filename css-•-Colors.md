@@ -1,15 +1,15 @@
-## Color models editable via CSS
+## Main CSS color functions
 
-1. [HWB](https://en.wikipedia.org/wiki/HWB_color_model) stands for « _Hue, Whiteness &amp; Blackness_ »,
-1. [HSL](https://en.wikipedia.org/wiki/HSL_and_HSV) stands for « _Hue, Saturation &amp; Lightness_ » also refered to as **HSV** (_Hue, Saturation &amp; Value_) or **HSB** (_Hue, Saturation &amp; Brightness_),
-1. [OKLCH](https://css-tricks.com/almanac/functions/o/oklch/) is a CSS color function that stands for « _**OK**Lab_ color space _**L**ightness  **C**hroma  **H**ue_ ». See this great Figma webapp for [_OKLCH color palette generator_](https://gloss-modern-smile.figma.site/)
-1. [RGB](https://en.wikipedia.org/wiki/RGB_color_model) stands for « _Red, Green &amp; Blue_ ».
+1. [hwb()](https://en.wikipedia.org/wiki/HWB_color_model) stands for « _Hue, Whiteness &amp; Blackness_ »,
+1. [hsl()](https://en.wikipedia.org/wiki/HSL_and_HSV) stands for « _Hue, Saturation &amp; Lightness_ » also refered to as **HSV** (_Hue, Saturation &amp; Value_) or **HSB** (_Hue, Saturation &amp; Brightness_),
+1. [oklch()](https://css-tricks.com/almanac/functions/o/oklch/) is a CSS color function that stands for « _**OK**Lab_ color space _**L**ightness  **C**hroma  **H**ue_ ». See this great Figma webapp for [_OKLCH color palette generator_](https://gloss-modern-smile.figma.site/)
+1. [rgb()](https://en.wikipedia.org/wiki/RGB_color_model) stands for « _Red, Green &amp; Blue_ ».
 
-> _RGB values `,` **no more** requires to be seperated by comas :_ ~~`rgb(*,*,*)`~~ = `rgb(* * *)`
-
-> _The know **CMYK** (Cyan, Majenta, Yellow &amp; Black) model refers to four ink colors required in [color (printing) process](https://en.wikipedia.org/wiki/CMYK_color_model). This model is more limited then RGB therefor irrelevant to use in CSS for `@media=screen`._
-
-> _Visit my «[Sass Colors](/martindubenet/wed-dev-design/wiki/css-%E2%80%A2-SASS.scss-preprocessor/_edit#colors)» documentation to know how to use **Sass native functions** to edit your color `$variables` via Sass `color.$parameters()`._
+> **Notes**
+> * RGB values `,` **no more** requires to be seperated by comas : ~~`rgb(*,*,*)`~~ = `rgb(* * *)`
+> * The «**a**» in `rgba()`, `hsla()`, etc. stands for _Alpha_ which is a transparency value expressed in % percent.
+> * The know **CMYK** (Cyan, Majenta, Yellow &amp; Black) model refers to four ink colors required in [color (printing) process](https://en.wikipedia.org/wiki/CMYK_color_model). This model is more limited then RGB therefor irrelevant to use in CSS for `@media=screen`.
+> * Visit my «[Sass Colors](/martindubenet/wed-dev-design/wiki/css-%E2%80%A2-SASS.scss-preprocessor/_edit#colors)» documentation to know how to use **Sass native functions** to edit your color `$variables` via Sass `color.$parameters()`.
 
 
 ## Hexadecimal colors `#123456`
