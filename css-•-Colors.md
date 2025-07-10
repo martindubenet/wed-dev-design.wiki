@@ -2,7 +2,7 @@
 
 1. [hwb()](https://en.wikipedia.org/wiki/HWB_color_model) stands for « _Hue, Whiteness &amp; Blackness_ »,
 1. [hsl()](https://en.wikipedia.org/wiki/HSL_and_HSV) stands for « _Hue, Saturation &amp; Lightness_ » also refered to as **HSV** (_Hue, Saturation &amp; Value_) or **HSB** (_Hue, Saturation &amp; Brightness_),
-1. [oklch()](https://css-tricks.com/almanac/functions/o/oklch/) is a CSS color function that stands for « _**OK**Lab_ color space _**L**ightness  **C**hroma  **H**ue_ ». See this great Figma webapp for [_OKLCH color palette generator_](https://gloss-modern-smile.figma.site/)
+1. [oklch()](https://css-tricks.com/almanac/functions/o/oklch/) is a CSS color function that stands for « _**OK**Lab_ color space _**L**ightness  **C**hroma  **H**ue_ ».
 1. [rgb()](https://en.wikipedia.org/wiki/RGB_color_model) stands for « _Red, Green &amp; Blue_ ».
 
 > **Notes**
@@ -141,6 +141,7 @@ This value takes the computed value of the property from its parent element. ([D
 
 ## Online tools
 
+* [OKLCH color palette generator](https://gloss-modern-smile.figma.site/)
 * [Sass color parameter](https://sass-lang.com/documentation/modules/color)
 * [Color Converter](https://www.w3schools.com/colors/colors_converter.asp) — w3schools.com
 * [Color Keywords (_Names VS HEX_)](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#color_keywords) — MDN
