@@ -116,6 +116,7 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
     "editor.quickSuggestions": true,
     "editor.renderControlCharacters": true,
     "editor.renderIndentGuides": true,
+    "editor.semanticHighlighting.enabled": true,
     "editor.suggest.preview": true,
     "editor.tabCompletion": "onlySnippets",
     "editor.tabSize": 4,
@@ -126,6 +127,11 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
     "emmet.excludeLanguages": [
         "markdown"
     ],
+    "emmet.includeLanguages": {
+        "twig": "html",
+        "vue": "html",
+        "vue-html": "html"
+    },
     "emmet.showSuggestionsAsSnippets": true,
     "emmet.triggerExpansionOnTab": true,
     "explorer.confirmDragAndDrop": true,
@@ -134,6 +140,7 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
     "git.autofetch": true,
     "git.fetchOnPull": true,
     "html.format.wrapLineLength": 4,
+    "svgPreview.autoOpen": false,
     "window.zoomLevel": 1,
     "workbench.colorTheme": "Visual Studio Dark",
     "workbench.preferredDarkColorTheme": "Default Dark+",
