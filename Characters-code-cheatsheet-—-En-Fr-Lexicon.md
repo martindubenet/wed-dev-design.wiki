@@ -36,6 +36,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ⦿ | `&#10687;` | 29bf | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée | [fa](https://fontawesome.com/icons/dot-circle?f=classic) |
 | ⌾ | `&#9022;` | 233e | Circle JOT, Unselected radio button, functional symbol | Boulet vide encerclé, Option non-sélectionnée ||
 | ⌽ | `&#9021;` | 233d | Circled vertical bar, Reverse functional symbol |  
+| ◌ | `&#9676;` | 25cc | Dotted Circle, Geometric Shapes, Emptyness | Cercle pointillé, Absence de cercle
 |  ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé | [fa](https://fontawesome.com/icons/empty-set?f=classic) |
 | 🚫 | `&#128683;` | 1f6ab | No entry sign | Interdiction d’entrée | [fa](https://fontawesome.com/icons/empty-set?f=classic) |
 | ⛔ | `&#9940;` | 26d4 | No entry, Do not enter, No trespassing | Interdiction d'entrée, Ne pas entrer, Passage interdit ||
