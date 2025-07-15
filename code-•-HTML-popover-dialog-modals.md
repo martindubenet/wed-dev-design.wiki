@@ -12,6 +12,11 @@ Popover is an **HTML attribute** that can be **applied on different Ui (aria) el
 > ```
 > Read more about [Popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API).
 
+Real life usage :
+* [Popover positionning](https://mdn.github.io/dom-examples/popover-api/popover-positioning/) is ideal for displaying **Alert Message** or [**Help** or **🛈 Info**](https://mdn.github.io/dom-examples/popover-api/toggle-help-ui/) in a corner of the viewport.
+* [Nested popovers](https://mdn.github.io/dom-examples/popover-api/nested-popovers/) is ideal for **Navigation Menu**.
+* [Popover hints](https://mdn.github.io/dom-examples/popover-api/popover-hint/) is ideal pour **Tootltips**.
+
 
 &nbsp;
 
