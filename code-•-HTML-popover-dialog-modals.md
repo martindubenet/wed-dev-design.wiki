@@ -24,10 +24,10 @@ Real life usage :
 The `<dialog>` is an HTML element that is a type of `popover` with the design particularity of always been **centered position** to the viewport and **isolating interaction** to the inner dialog contents. Any click event out of the dialog is closing it.
 > ```html
 > <button type="button" role="button" aria-haspopup="dialog" popovertarget="DialogExample">Show dialog<button>
-> <dialog id="DialogExample" class="modal" popover>
+> <dialog id="DialogExample" class="modal" aria-modal="true" popover>
 >  <header>
 >    <h1>Dialog title</h1>
->    <button autofocus >Close ⮿</button>
+>    <button type="button" role="button" aria-label="Close this window" autofocus>&otimes;</button>
 >  </header>
 >  <p>Lorem ipsum paragraph</p>
 > </dialog>
