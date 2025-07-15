@@ -107,15 +107,21 @@ width: clamp(min(10vw, 20rem), 300px, max(90vw, 55rem));
 > Some examples below are based on this [1hr Youtube tutorial](https://youtu.be/oXSFwix7eR8?si=jP70OwMnPCtJxy1G) published in November 2024 about this [Github project](https://github.com/google/io-connect-2024-ui-workshop/tree/main)
 
 ### Dialog modals
-The `<dialog>` is an HTML element that relies globally on `popover` functionality with the design particularity of always been **centered position** to the viewport and **isolating interaction** to the inner dialog contents. Any click event out of the dialog is closing it.
+The `<dialog>` is an HTML element that is a type of `popover` with the design particularity of always been **centered position** to the viewport and **isolating interaction** to the inner dialog contents. Any click event out of the dialog is closing it.
 > ```html
-> <button type="button" popovertarget="lightbox">Open lightbox<button>
-> <figure id="lightbox" class="modal" popover></figure>
+> <button type="button" role="button" aria-haspopup="dialog" popovertarget="DialogExample">Show dialog<button>
+> <dialog id="DialogExample" class="modal" popover>
+>  <header>
+>    <h1>Dialog title</h1>
+>    <button autofocus >Close ⮿</button>
+>  </header>
+>  <p>Lorem ipsum paragraph</p>
+> </dialog>
 > ```
-> Read more about [Creating a modal dialog](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog#creating_a_modal_dialog)
+> Read more about [_Clarifying the relationship between Popovers and Dialogs_](https://css-tricks.com/clarifying-the-relationship-between-popovers-and-dialogs/) or technical reference about [_Creating a modal dialog_](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog#creating_a_modal_dialog).
 
 ### Popover modals
-Popover is an **HTML attribute** that can be **applied on any HTML element**. It relies on some reserved HTML properties and CSS pseudo-classes to style it.
+Popover is an **HTML attribute** that can be **applied on different Ui (aria) elements** such as _menu_, _listbox_, _tree_, _grid_, and _dialog_. It relies on some reserved HTML properties and CSS pseudo-classes to style it.
 > ```html
 > <button type="button" popovertarget="lightbox">Open lightbox<button>
 > <figure id="lightbox" class="modal" popover></figure>
