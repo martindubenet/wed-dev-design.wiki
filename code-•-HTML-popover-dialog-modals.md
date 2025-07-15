@@ -7,7 +7,7 @@ Popover is an **HTML attribute** (`popover`, `popovertarget` and optionally `pop
 > <figure id="lightbox" class="modal" popover></figure>
 > ```
 > ```css
-> popover::backdrop { /* the shadow layer behind the popover modal */ }
+> ::backdrop { /* the shadow layer behind the popover modal */ }
 > :popover-open { /* style popover content when in active mode */ }
 > ```
 > Read more about [Popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API).
