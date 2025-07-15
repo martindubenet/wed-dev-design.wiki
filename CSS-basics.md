@@ -104,19 +104,27 @@ width: clamp(min(10vw, 20rem), 300px, max(90vw, 55rem));
 &nbsp;
 
 ## Modern CSS for modular HTML
-> Based on this [1hr Youtube tutorial](https://youtu.be/oXSFwix7eR8?si=jP70OwMnPCtJxy1G) published in November 2024 about this [Github project](https://github.com/google/io-connect-2024-ui-workshop/tree/main)
+> Some examples below are based on this [1hr Youtube tutorial](https://youtu.be/oXSFwix7eR8?si=jP70OwMnPCtJxy1G) published in November 2024 about this [Github project](https://github.com/google/io-connect-2024-ui-workshop/tree/main)
 
-### Popover
+### Dialog modals
+The `<dialog>` is an HTML element that relies globally on `popover` functionality with the design particularity of always been **centered position** to the viewport and **isolating interaction** to the inner dialog contents. Any click event out of the dialog is closing it.
+> ```html
+> <button type="button" popovertarget="lightbox">Open lightbox<button>
+> <figure id="lightbox" class="modal" popover></figure>
+> ```
+> Read more about [Creating a modal dialog](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog#creating_a_modal_dialog)
 
-[Popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API) relies on some HTML, CSS and JS reserved properties, pseudo-classes names. 
-```html
-<button popovertarget="lightbox">Open lightbox<button>
-<figure id="lightbox" class="modal" popover></figure>
-```
-```css
-popover::backdrop { /* the shadow layer behind the popover modal */ }
-:popover-open { /* style popover content when in active mode */ }
-```
+### Popover modals
+Popover is an **HTML attribute** that can be **applied on any HTML element**. It relies on some reserved HTML properties and CSS pseudo-classes to style it.
+> ```html
+> <button type="button" popovertarget="lightbox">Open lightbox<button>
+> <figure id="lightbox" class="modal" popover></figure>
+> ```
+> ```css
+> popover::backdrop { /* the shadow layer behind the popover modal */ }
+> :popover-open { /* style popover content when in active mode */ }
+> ```
+> Read more about [Popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API).
 
 Best usage of popovers:
 * [Popover positionning](https://mdn.github.io/dom-examples/popover-api/popover-positioning/) is ideal for displaying **Alert Message** or [**Help** or **🛈 Info**](https://mdn.github.io/dom-examples/popover-api/toggle-help-ui/) in a corner of the viewport.
