@@ -103,6 +103,28 @@ width: clamp(min(10vw, 20rem), 300px, max(90vw, 55rem));
 
 &nbsp;
 
+## Modern CSS for modular HTML
+> Based on this [1hr Youtube tutorial](https://youtu.be/oXSFwix7eR8?si=jP70OwMnPCtJxy1G) published in November 2024 about this [Github project](https://github.com/google/io-connect-2024-ui-workshop/tree/main)
+
+### Popover
+
+[Popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API) relies on some HTML, CSS and JS reserved properties, pseudo-classes names. 
+```html
+<button popovertarget="lightbox">Open lightbox<button>
+<figure id="lightbox" class="modal" popover></figure>
+```
+```css
+popover::backdrop { /* the shadow layer behind the popover modal */ }
+:popover-open { /* style popover content when in active mode */ }
+```
+
+Best usage of popovers:
+* [Popover positionning](https://mdn.github.io/dom-examples/popover-api/popover-positioning/) is ideal for displaying **Alert Message** or [**Help** or **🛈 Info**](https://mdn.github.io/dom-examples/popover-api/toggle-help-ui/) in a corner of the viewport.
+* [Nested popovers](https://mdn.github.io/dom-examples/popover-api/nested-popovers/) is ideal for **Navigation Menu**.
+* [Popover hints](https://mdn.github.io/dom-examples/popover-api/popover-hint/) is ideal pour **Tootltips**
+
+&nbsp;
+
 ## Backgrounds
 
 ### Clipped background
