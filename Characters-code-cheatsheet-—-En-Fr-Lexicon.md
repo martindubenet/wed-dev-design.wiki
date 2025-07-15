@@ -35,7 +35,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ⮿ | `&#11199;` | 2bbf | Circled Bold X, Close round sign, Close window | Signe de fermeture rond, Ferme la fenêtre
 | ⊙ | `&#8857;` | 2299 | Circled dot | Point encerclé, Option non sélectionnée | [fa](https://fontawesome.com/icons/circle&c=audio-video&s=regular?f=classic)
 | ⦿ | `&#10687;` | 29bf | Circled bullet, Selected radio button | Boulet encerclé, Option sélectionnée | [fa](https://fontawesome.com/icons/dot-circle?f=classic)
-| ⌾ | `&#9022;` | 233e | Circle JOT, Unselected radio button, functional symbol | Boulet vide encerclé, Option non-sélectionnée ||
+| ⦾ | `&#10686;` | 29bd | Circled white bullet, Circle JOT, Unselected radio button, functional symbol | Boulet vide encerclé, Option non-sélectionnée ||
 | ⌽ | `&#9021;` | 233d | Circled vertical bar, Reverse functional symbol |  
 |  ⃠  | `&#8416;` | 20e0 | Combining enclosing circle backslash | Backslash encerclé | [fa](https://fontawesome.com/icons/empty-set?f=classic)
 | 🚫 | `&#128683;` | 1f6ab | No entry sign | Interdiction d’entrée | [fa](https://fontawesome.com/icons/empty-set?f=classic)
