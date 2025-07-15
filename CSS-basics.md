@@ -101,10 +101,6 @@ width: clamp(200px, 40%, 400px);
 width: clamp(min(10vw, 20rem), 300px, max(90vw, 55rem));
 ```
 
-Best usage of popovers:
-* [Popover positionning](https://mdn.github.io/dom-examples/popover-api/popover-positioning/) is ideal for displaying **Alert Message** or [**Help** or **🛈 Info**](https://mdn.github.io/dom-examples/popover-api/toggle-help-ui/) in a corner of the viewport.
-* [Nested popovers](https://mdn.github.io/dom-examples/popover-api/nested-popovers/) is ideal for **Navigation Menu**.
-* [Popover hints](https://mdn.github.io/dom-examples/popover-api/popover-hint/) is ideal pour **Tootltips**
 
 &nbsp;
 
