@@ -46,6 +46,6 @@ The purpose is to restore the focus on selected radio buttons (boolean fields) t
 <input type="text" inputmode="numeric" pattern="[0-9]+" />
 ```
 * `type="text"` : Only Google Chrome browser provide a UX benefit for the `type="number"`.
-* `inputmode="numeric"`: This enable the mobile OS numeric keyboards.
+* `inputmode="numeric"` : This enable the mobile OS numeric keyboards.
 * `pattern="[0-9]+"` : The [`pattern` attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/pattern) is supported on input types of [text](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/text), [tel](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/tel), [email](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/email), [url](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/url), [password](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/password), and [search](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/search). The value `"[0-9]+"` is a regex that limits input patterns to numeric values FOR ALL BROWSERS (inluding Firefox).
 * Then add a **JavaScript validation function** to prevent users from filling-in any other type of characters then numbers.
