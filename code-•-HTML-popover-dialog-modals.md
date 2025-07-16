@@ -1,5 +1,5 @@
 ## Popover modals
-Popover is an **HTML attribute** (`popover`, `popovertarget` and optionally `popovertargetaction` on form controls) that can be **applied on different Ui (aria) elements** such as _menu_, _listbox_, _tree_, _grid_, and _dialog_. It relies on some reserved HTML properties and CSS pseudo-classes to style it.
+Popover is an **HTML attribute** (`popover`, `popovertarget` and optionally [`popovertargetaction`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/popoverTargetAction) on a form [`<input type="button">`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/button)) that can be **applied on different Ui (aria) elements** such as _menu_, _listbox_, _tree_, _grid_, and _dialog_. It relies on some reserved HTML properties and CSS pseudo-classes to style it.
 
 > _Some examples below are based on this_ [1hr Youtube tutorial](https://youtu.be/oXSFwix7eR8?si=jP70OwMnPCtJxy1G) _about **modern CSS** published in November 2024 about this_ [Github project](https://github.com/google/io-connect-2024-ui-workshop/tree/main).
 > ```html
