@@ -22,6 +22,7 @@ Do **NOT use tabindex** (_in regular websites_). This is confusing with the natu
 
 If you really need it here is a Google Dev tutorial about [_controlling focus with `tabindex` attribute_<br>![teaser](https://i.ytimg.com/vi/Pe0Ce1WtnUM/hqdefault.jpg)](https://youtu.be/Pe0Ce1WtnUM)
 
+
 &nbsp;
 
 ## Field navigation UX
@@ -36,3 +37,15 @@ If you really need it here is a Google Dev tutorial about [_controlling focus wi
 
 The purpose is to restore the focus on selected radio buttons (boolean fields) to give an efficient UX for tab navigation users. This [proposed “_roving tabindex_” custom technic from this Google Dev tutorial](https://www.youtube.com/watch?v=uCIC2LNt0bk) listen to **click event** to toggle the `tabindex` attribute values from `"-1"` to `"0"` on his custom defined HTML `<radio-group>` (_list_) and `<radio-button>` (_items_) elements.
 
+
+&nbsp;
+
+## Numeric inputs
+
+```html
+<input type="text" inputmode="numeric" pattern="[0-9]+" />
+```
+* `type="text"` : Only Google Chrome browser provide a UX benefit for the `type="number"`.
+* `inputmode="numeric"`: This enable the mobile OS numeric keyboards.
+* `pattern="[0-9]+"` : The [`pattern` attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/pattern) is supported on input types of [text](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/text), [tel](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/tel), [email](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/email), [url](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/url), [password](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/password), and [search](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/search). The value `"[0-9]+"` is a regex that limits input patterns to numeric values FOR ALL BROWSERS (inluding Firefox).
+* Then add a **JavaScript validation function** to prevent users from filling-in any other type of characters then numbers.
