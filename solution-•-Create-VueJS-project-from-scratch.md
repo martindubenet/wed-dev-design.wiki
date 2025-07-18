@@ -37,3 +37,18 @@ Install dependencies
 ```
 yarn
 ```
+
+## Tailwind CSS
+
+Install Tailwind
+```
+yarn add -D tailwindcss postcss autoprefixer
+```
+Initialize it
+```
+yarn tailwind:init
+``
+
+> _If the initializing command line above generates an error in Terminal, try copy/pasting this line `"tailwind:init": "tailwindcss init -p"` within the `scripts` of your **package.json** file._
+
+
