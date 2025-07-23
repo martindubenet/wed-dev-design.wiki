@@ -22,6 +22,8 @@
 | [Mozilla Firefox](/martindubenet/wed-dev-design/wiki/browser-app-•-Mozilla-Firefox) | Gecko | Android, iOS/macOS, Linux, Windows
 | [Zen](https://zen-browser.app/) | Gecko
 
+> [Playwright.dev](https://playwright.dev/) : End-to-end testing for modern web apps on any modern browsers.
+
 ## Front-end development
 
 1. [NodeJS](/martindubenet/wed-dev/wiki/app-•-NodeJS---npm)
