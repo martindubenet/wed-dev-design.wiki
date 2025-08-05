@@ -133,7 +133,7 @@ html {
 ```
 
 ### Transition
-> Use [EasingWizard.com](https://easingwizard.com/) to select your prefered custom **easing function** parameters.
+> Use [EasingWizard.com](https://easingwizard.com/) to select your prefered custom **easing function** value for the [`animation-timing-function` property](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function).
 
 ```
 .selector {
