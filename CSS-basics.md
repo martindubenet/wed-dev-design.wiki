@@ -133,11 +133,20 @@ html {
 ```
 
 ### Transition
+> Use [EasingWizard.com](https://easingwizard.com/) to select your prefered easing function.
+
+```
+.selector {
+  /* property-name | duration | easing function | delay */
+  transition: opacity 1s ease-in-out 0.5s;
+}
+```
+Example
 ```css
 .accordion-content {
   interpolate-size: allow-keywords;
   block-size: 0;
-  transition: height 300ms;
+  transition: height 2000ms 500ms;
 
   &.opened {
     block-size: auto;
