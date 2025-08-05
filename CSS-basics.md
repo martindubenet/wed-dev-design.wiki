@@ -75,6 +75,18 @@ References:
 
 &nbsp;
 
+## At support (_for progressive enhancement_)
+The `@supports` allow progressive enhancement on specified CSS declarations that depend on a browser's support for CSS features.
+```css
+@supports (property: value) {
+  .selector {
+    property: value;
+  }
+}
+```
+
+&nbsp;
+
 ## Modern [CSS functions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Functions) available
 1. Transform functions
    1. [`matrix()`](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/matrix) : Defines a homogeneous 2D transformation matrix. Its result is a _transform-function_ data type.
@@ -99,6 +111,38 @@ width: clamp(200px, 40%, 400px);
 
 /* Calculated values */
 width: clamp(min(10vw, 20rem), 300px, max(90vw, 55rem));
+```
+
+
+&nbsp;
+
+## Animations
+
+### Interpolating from keywords
+The generic value `allow-keywords`, safe to use at the root of any new project, is a progressive enhancement that allow us to resize from values that are words like `none` (or `0`) to `block`.
+```css
+html {
+  interpolate-size: allow-keywords;
+}
+.accordion-content {
+  block-size: 0;
+  &.opened {
+    block-size: auto;
+  }
+}
+```
+
+### Transition
+```css
+.accordion-content {
+  interpolate-size: allow-keywords;
+  block-size: 0;
+  transition: height 300ms;
+
+  &.opened {
+    block-size: auto;
+  }
+}
 ```
 
 
@@ -143,6 +187,21 @@ Scales the background image in the corresponding direction such that its intrins
 Scales the image as large as possible within its container without cropping or stretching the image.
 #### `background-size: cover`
 Scales the image (while preserving its ratio) to the smallest possible size to fill the container (that is: both its height and width completely cover the container), leaving no empty space.
+
+
+&nbsp;
+
+## Block-size
+The `block-size` defines the dimension of an element's block relative to the `writing-mode`. With default value `horizontal-tb` is declared on the later, the `block-size` will then define the `height`. The opposite dimension is manage via `inline-size`.
+```css
+.accordion-content {
+  block-size: 0;
+  &.opened {
+    block-size: auto;
+  }
+}
+```
+
 
 &nbsp;
 
