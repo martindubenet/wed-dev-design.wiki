@@ -133,7 +133,7 @@ html {
 ```
 
 ### Transition
-> Use [EasingWizard.com](https://easingwizard.com/) to select your prefered easing function.
+> Use [EasingWizard.com](https://easingwizard.com/) to select your prefered custom **easing function** parameters.
 
 ```
 .selector {
