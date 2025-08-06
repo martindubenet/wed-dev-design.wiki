@@ -1,4 +1,4 @@
-&#91;&nbsp; [Vue.js coding](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-coding)  &nbsp;&#93;&#91;&nbsp; [Vuetify templates](/martindubenet/wed-dev-design/wiki/solution-•-Vuetify-templates)  &nbsp;&#93;&#91;&nbsp; _Vue.js setup for Vuetify_  &nbsp;&#93;&#91;&nbsp; [Vue headless CMS site](/martindubenet/wed-dev-design/wiki/solution-•-Vue-headless-CMS-site)  &nbsp;&#93;&#91;&nbsp; [Vue Tailwind json](martindubenet/wed-dev-design/wiki/solution-•-Vue-Tailwind-and-json-content) &nbsp;&#93;
+&#91;&nbsp; [Vue.js coding](/martindubenet/wed-dev-design/wiki/solution-•-VueJS-coding)  &nbsp;&#93;&#91;&nbsp; [Vuetify templates](/martindubenet/wed-dev-design/wiki/solution-•-Vuetify-templates)  &nbsp;&#93;&#91;&nbsp; _Vue.js setup for Vuetify_  &nbsp;&#93;&#91;&nbsp; [Vue headless CMS site](/martindubenet/wed-dev-design/wiki/solution-•-Vue-headless-CMS-site)  &nbsp;&#93;&#91;&nbsp; [Vue Tailwind json](/martindubenet/wed-dev-design/wiki/solution-•-Vue-Tailwind-and-json-content) &nbsp;&#93;
 
 # Vue.js setup for Vuetify
 
