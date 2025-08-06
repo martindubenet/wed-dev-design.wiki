@@ -11,7 +11,7 @@ Minimal setup with markdown files compiled as a static website. The simplicity o
 | Feature | [VuePress.vuejs.org](https://vuepress.vuejs.org/) (v2) | [VitePress.dev](https://vitepress.dev/) (v1)
 | :--- | :-- | :--- 
 | GitHub | [vuepress](https://github.com/vuepress/core) | [vitepress](https://github.com/vuejs/vitepress/)
-| Releases | [vuepress](https://github.com/vuejs/vuepress/releases/) | [vitepress](https://github.com/vuejs/vitepress/releases/)
+| Releases | [v1](https://github.com/vuejs/vuepress/releases/) / [v2](https://github.com/vuepress/core/blob/main/CHANGELOG.md) | [vitepress](https://github.com/vuejs/vitepress/releases/)
 | Guide | [Starter](https://v2.vuepress.vuejs.org/guide/getting-started.html) | [Vite Starter](https://vitepress.dev/guide/getting-started)
 | Multi languages (i18n) | [Config](https://v2.vuepress.vuejs.org/guide/i18n.html) | [Config](https://vitepress.dev/guide/i18n)
 | Vuetify support | v2 | ?
