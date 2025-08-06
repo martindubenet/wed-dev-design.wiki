@@ -103,7 +103,7 @@ The `libapache2-mod-php` package usually enables the PHP module automatically. H
 
 # MyPage for Github
 
-> Go to [Vue + Tailwind solution](/martindubenet/wed-dev-design/wiki/solution-•-Vue-Tailwind-and-json-content-for-Github-page)
+> Go to [Vue + Tailwind solution](/martindubenet/wed-dev-design/wiki/solution-•-Vue-Tailwind-and-json-content)
 
 &nbsp;
 
