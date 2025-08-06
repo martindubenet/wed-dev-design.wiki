@@ -8,10 +8,10 @@ Minimal setup with markdown files compiled as a static website. The simplicity o
 
 **VuePress v2** (refered as _next_) is the latest iteration of Vue's headless CMS maintained by its community. **VitePress** is gonna stay focus on performance and maintained by Vue developers.
 
-| Feature | [VuePress.vuejs.org](https://vuepress.vuejs.org/) (v2) | [VitePress.dev](https://vitepress.dev/) (v1)
+| Feature | [VuePress.vuejs.org](https://vuepress.vuejs.org/) | [VitePress.dev](https://vitepress.dev/)
 | :--- | :-- | :--- 
 | GitHub | [vuepress](https://github.com/vuepress/core) | [vitepress](https://github.com/vuejs/vitepress/)
-| Releases | [v1](https://github.com/vuejs/vuepress/releases/) / [v2](https://github.com/vuepress/core/blob/main/CHANGELOG.md) | [vitepress](https://github.com/vuejs/vitepress/releases/)
+| Releases | [v1](https://github.com/vuejs/vuepress/releases/) / [v2](https://github.com/vuepress/core/blob/main/CHANGELOG.md) | [v1](https://github.com/vuejs/vitepress/releases/)
 | Guide | [Starter](https://v2.vuepress.vuejs.org/guide/getting-started.html) | [Vite Starter](https://vitepress.dev/guide/getting-started)
 | Multi languages (i18n) | [Config](https://v2.vuepress.vuejs.org/guide/i18n.html) | [Config](https://vitepress.dev/guide/i18n)
 | Vuetify support | v2 | ?
