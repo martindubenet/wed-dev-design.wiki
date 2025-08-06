@@ -8,7 +8,7 @@ Minimal setup with markdown files compiled as a static website. The simplicity o
 
 **VuePress v2** (refered as _next_) is the latest iteration of Vue's headless CMS maintained by its community. **VitePress** is gonna stay focus on performance and maintained by Vue developers.
 
-| Feature | [VuePress](https://vuepress.vuejs.org/) (v2) | [VitePress.dev](https://vitepress.dev/) (v1)
+| Feature | [VuePress.vuejs.org](https://vuepress.vuejs.org/) (v2) | [VitePress.dev](https://vitepress.dev/) (v1)
 | :--- | :-- | :--- 
 | GitHub | [vuepress](https://github.com/vuepress/core) | [vitepress](https://github.com/vuejs/vitepress/)
 | Releases | [vuepress](https://github.com/vuejs/vuepress/releases/) | [vitepress](https://github.com/vuejs/vitepress/releases/)
