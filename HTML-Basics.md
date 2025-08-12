@@ -12,7 +12,7 @@
 ### Anchors and scroll-to UX
 
 #### URL fragment text directives
-More then a simple anchor in the page, text directive « `#:~:text=` » add support for specifying a text snippet in the URL fragment. When navigating to a URL with such a fragment, the user agent can quickly emphasise and/or bring it to the user’s attention.
+More then a simple anchor in the page, text directive « `#:~:text=` », proposed by [W3C since 2023](https://wicg.github.io/scroll-to-text-fragment/), add support for specifying a text snippet in the URL fragment. When navigating to a URL with such a fragment, the user agent can quickly emphasise and/or bring it to the user’s attention.
 
 > In this example clicking this URL will (1) redirect to, (2) scroll down to and (3) highlight the text string « _Six Sigma ideas_ » in the page : https://en.wikipedia.org/wiki/Six_Sigma#:~:text=Six%20Sigma%20ideas
 
