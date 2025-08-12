@@ -154,6 +154,8 @@ An open-source JavaScript module bundler based on (and requiring) the _Node_ app
 * **MVP** : Acronym for «_Minimum Viable Product_».
 * **SaaS** : «_Software As A Service_» is a software licensing and delivery model in which software is licensed on a subscription basis and is centrally hosted. _SaaS_ is also known as _on-demand software_, _web-based software_, _web-hosted software_ or simply **_Webapp_**.
 
+#### MVP (_Minimum Viable Product_)
+A rudimentary version of a product with just enough features to be usable by early customers, in order to test its market viability and collect feedback.
 
 ### Roles and ressources wording
 
