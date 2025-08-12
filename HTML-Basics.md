@@ -9,7 +9,14 @@
 ### Use available ARIA attributes for your hooks
 * `aria-pressed="true/false"` for a toggle switch,
 
-### Valid anchors and controllers without an `href` attribute
+### Anchors and scroll-to UX
+
+#### URL fragment text directives
+More then a simple anchor in the page, text directive « `#:~:text=` » add support for specifying a text snippet in the URL fragment. When navigating to a URL with such a fragment, the user agent can quickly emphasise and/or bring it to the user’s attention.
+
+> In this example clicking this URL will (1) redirect to, (2) scroll down to and (3) highlight the text string « _Six Sigma ideas_ » in the page : https://en.wikipedia.org/wiki/Six_Sigma#:~:text=Six%20Sigma%20ideas
+
+#### Valid anchors and controllers without an `href` attribute
 
 Instead of polluting the HTML with **invalid _HREF_ attribute** values like `href="#"` or `href="javascript:…"` in order to show a pointer cursor, since **this is a styling issue**, you should use a [W3 valid HTML markup](https://www.w3.org/TR/wai-aria-practices-1.1/examples/button/button.html#rps_label):
 
