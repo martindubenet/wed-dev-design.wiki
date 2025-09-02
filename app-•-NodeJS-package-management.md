@@ -52,17 +52,17 @@ npm -v
 * _To update to latest [npm](https://www.npmjs.com/get-npm) version :_ `npm install npm@latest -g`<br>
 * _To launch NPM in a project :_ `npm init`
 
-> « _Best package management system for javascript_ », « _Open-source_ » and « _Great community_ » are the key factors why developers consider **npm**;<br>Whereas « _Most powerful bundler_ », « _Built-in dev server with livereload_ » and « _Can handle all types of assets_ » are the primary reasons why **Webpack** is favored.
+### npm VS yarn
+* _NPM_ keeps track of all the packages and their versions and allows the developer to easily update or remove these dependencies.
+   > « _Best package management system for javascript_ », « _Open-source_ » and « _Great community_ » are the key factors why developers consider **npm**.
+* _Yarn_ is a superset of _NPM_
+   > _It **solves many problems that _npm_ has**._
+* _Webpack_
+   > « _Most powerful bundler_ », « _Built-in dev server with livereload_ » and « _Can handle all types of assets_ » are the primary reasons why **Webpack** is favored.
+* _NPM_ vs _Webpack_: https://stackshare.io/stackups/npm-vs-webpack
 
-1. _NPM_ keeps track of all the packages and their versions and allows the developer to easily update or remove these dependencies.
-1. Yarn is a superset of _NPM_ that solves many problems the later has.
-1. [NPM vs Webpack](https://stackshare.io/stackups/npm-vs-webpack)
 
-
-
-&nbsp;
-
-## Start a project
+### Start a project via npm
 
 This example is for a new Wordpress Theme
 
