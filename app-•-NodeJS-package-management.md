@@ -86,7 +86,9 @@ Get an overview of your packages
 npm audit
 ```
 
-# Common installation issues
+&nbsp;
+
+## Common installation issues
 
 ### Getting an ERROR !?
 
