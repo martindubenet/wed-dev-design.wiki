@@ -11,7 +11,7 @@ node -v
 npm -v
 ```
 
-### Start fresh
+### Start fresh: Reset your node modules!
 
 | _Step by step_ | npm | yarn
 | :--- | :--- | :---
