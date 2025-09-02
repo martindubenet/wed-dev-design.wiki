@@ -13,10 +13,7 @@
 1. Run local server: `yarn dev`
 
 
-#### Clear your `node_modules/` dependencies
-1. `rm -rf node_modules yarn.lock`
-1. `yarn cache clean`
-1. `yarn install`
+3 easy steps to start fresh by [resetting your node_modules](/martindubenet/wed-dev-design/wiki/app-•-NodeJS-package-management#start-fresh-reset-your-node-modules)
 
 &nbsp;
 
