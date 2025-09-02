@@ -74,9 +74,7 @@ This example is for a new Wordpress Theme
 > _Note: At the 2nd command line above, the «_`-y`_» stands for «answer yes to all questions»_
 
 
-&nbsp;
-
-## Maintenance of your dependencies
+### Maintenance of your dependencies
 
 List which package depend on a specific package
 ```
@@ -87,6 +85,8 @@ Get an overview of your packages
 ```
 npm audit
 ```
+
+# Common installation issues
 
 ### Getting an ERROR !?
 
@@ -117,7 +117,7 @@ If you get the following message from npm it simply means that you are missing `
 | file | generated&nbsp;by | edit | description
 | :--- | :---: | :---: | :--
 | <pre>[package.json](https://docs.npmjs.com/cli/v6/configuring-npm/package-json)</pre> | `npm init` | manually | <p>The main file for npm to install `npm_modules` and execute npm scripts.</p><p>Commands like `npm install` and the dependency sections in the `package.json` use a package name specifier. This can be many different things that all refer to a «`package`». Examples include a package name, git url, tarball, or local directory. These will generally be referred to as «[package-spec](https://docs.npmjs.com/cli/v8/using-npm/package-spec)» in the help output for the npm commands that use this package name specifier.</p>
-| <pre>[package-lock.json](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks)</pre> | `npm install` | **auto-generated** | <p>_NPM_ generates this child file based on what is configure in the parent `package.json` file.</p><p>_NPM_ [highly recommend to commit the generated package lock](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks#using-locked-packages) to (git) source control, so **do NOT** list this file in ~`.gitignore`~.</p><p>**Note:**<br>If a `package-lock.json` file already exist in the project the `npm install` command will read this file instead of the original `package.jon`. So make sure to **delete both** `node_mudules/` repository AND `package-lock` file if you are shaking the tree to clean-up your project from deprecated dependencies.</p>
+| <pre>[package-lock.json](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks)</pre> | `npm install`<br/>`yarn install` | **auto-generated** | <p>_NPM_ generates this child file based on what is configure in the parent `package.json` file.</p><p>_NPM_ [highly recommend to commit the generated package lock](https://docs.npmjs.com/cli/v6/configuring-npm/package-locks#using-locked-packages) to (git) source control, so **do NOT** list this file in ~`.gitignore`~.</p><p>**Note:**<br>If a `package-lock.json` file already exist in the project the `npm install` command will read this file instead of the original `package.jon`. So make sure to **delete both** `node_mudules/` repository AND `package-lock` file if you are shaking the tree to clean-up your project from deprecated dependencies.</p>
 
 ### Parameters
 
