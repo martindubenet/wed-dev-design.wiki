@@ -2,41 +2,31 @@
 
 NodeJS includs _NPM_ but these are two different applications. _NPM_ is known to be the best **package management system for javascript** but it is not the only option for doing so. **Yarn**, **Webpack** are the latest trends.
 
-### Check your version
-```bash
+## Download and install Node
+Latest (LTS) version : [NodeJS.org ➥ Download](https://nodejs.org/en/download/)
+
+### First check what you have
+```zsh
 node -v
 npm -v
 ```
 
-### Download and install
-
-* Latest (LTS) version :
-   * Windows : [NodeJS.org ➥ Download](https://nodejs.org/en/download/)
-   *  macOS _via [Homebrew](https://github.com/martindubenet/wed-dev-design/wiki/workstation-%E2%9A%99%EF%B8%8F-macOS-%EF%A3%BF#3-homebrew)_ : `brew install node`
-* Legacy versions via [**nvm** app](https://github.com/nvm-sh/nvm#installing-and-updating) : `nvm use 14`
-
-> _You can also rely on_ « **nvm** » _(Node Version Manager) to [switch to different versions of node (and npm)](https://github.com/nvm-sh/nvm#intro) for specific repositories on your workstation._
-
 ### Start fresh
-1. Clear NPM cache
-   > ```zsh
-   > npm cache clean --force
-   > ```
-1. Delete contents
-   > ```zsh
-   > rm -rf node_modules package-lock.json
-   > ```
-1. Re-install
-   > ```zsh
-   > npm install
-   > ```
+
+| _Step by step_ | npm | yarn
+| :--- | :--- | :---
+| **#1** Delete modules | `rm -rf node_modules package-lock.json` | `rm -rf node_modules yarn.lock`
+| **#2** Clear cache | `npm cache clean --force` | `yarn cache clean`
+| **#3** Re-install modules | `npm install` | `yarn install`
 
 
-### Multiple Node Version (NVM)
+&nbsp;
 
-* https://nvm.sh/
+## NVM (_Node Version Manager_) alternative
 
-_NVM_ allows you to quickly install and use different versions of node via the command line. Use command line « `nvm ls-remote` » to list all the versions of NodeJs available to install.
+* https://nvm.sh
+
+« **nvm** » is the common alternative to quickly install and use different versions of node via CLI. It allow developers to [switch to different versions of node (and npm)](https://github.com/nvm-sh/nvm#intro) for specific repositories on your workstation using command line « `nvm ls-remote` » to list all the versions of NodeJs available to install.
 
 #### [Usage](https://github.com/nvm-sh/nvm/blob/master/README.md#usage)
 ```zsh
