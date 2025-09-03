@@ -4,7 +4,9 @@ The logic behind the _Github Page_ service is for publishing news regarding your
 
 But nothing stops you from hacking this logic and using the repository to publish a (free hosted) website online.
 
-## How
+&nbsp;
+
+## A simple Markdown blog
 
 1. Create your repository
 1. Go to the _**Setting**_ then from the sidebar menu, click on the _**Pages**_.
