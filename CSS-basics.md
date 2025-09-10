@@ -480,14 +480,14 @@ Display an HTML [_Description List_](https://developer.mozilla.org/en-US/docs/We
 > }
 > /* Reset base margins on DT and DD */
 > dl.data-list-grid {
->   dt+dd,
->   dd+dt { 
->     margin-top:0;
->   }
->   dd {
->     margin-bottom:0;
->     margin-left:0;
->   }
+>     dt+dd,
+>     dd+dt { 
+>         margin-top:0;
+>     }
+>     dd {
+>         margin-bottom:0;
+>         margin-left:0;
+>     }
 > }
 > ```
 > ```html
@@ -502,7 +502,7 @@ Display an HTML [_Description List_](https://developer.mozilla.org/en-US/docs/We
 #### Inline data list
 > ```css
 > dl.data-inline-list {
->   width: 100%;
+>     width: 100%;
 > }
 > .data-inline-list > dt,
 > .data-inline-list > dd {
