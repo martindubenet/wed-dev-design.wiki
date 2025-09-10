@@ -466,6 +466,8 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 
 Display an HTML [_Description List_](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl) (`<dl>`) as a simple two columns data-grid with the _Key label_ (`<dt>`) on the Left and its matching _Value details_ (`<dd>`) on the Right.
 
+> View [demo on CodePen](https://codepen.io/martindubenet/pen/NPGVPLb)
+
 #### Data list grid
 > ```css
 > .data-list-grid {
