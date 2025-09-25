@@ -379,6 +379,12 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 🛬 | `&#128748;` | 1f6ec | Airplane arrival on airstrip | Arrivée d'avion sur une piste d'aviation
 | 🎫 | `&#127915;` | 1f3ab | Admission ticket | Billet d'accès
 
+## Emoji
+
+| Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
+| :---: | :---: | :---: | --- | --- | :---: |
+| 🤷 | `&#129335;` | 1f937 | Person shrugging | Personne haussant les épaules, « _Aucune idée!_ », « _J'sais pas moé!_ »
+
 
 &nbsp;
 
