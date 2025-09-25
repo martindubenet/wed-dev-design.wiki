@@ -384,6 +384,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | Sign | HTML | HEX | English contexts | Contextes français | Glyphicons |
 | :---: | :---: | :---: | --- | --- | :---: |
 | 🤷 | `&#129335;` | 1f937 | Person shrugging | Personne haussant les épaules, « _Aucune idée!_ », « _J'sais pas moé!_ »
+| 🤔 | `&#129300;` | 1f914 | Thinking face | Visage qui pense, « _Je réfléchis_ »
 
 
 &nbsp;
