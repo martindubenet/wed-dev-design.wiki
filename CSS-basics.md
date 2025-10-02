@@ -116,6 +116,25 @@ width: clamp(min(10vw, 20rem), 300px, max(90vw, 55rem));
 
 &nbsp;
 
+## Align child contents
+Since 2024 we can apply the [`align-content` property](https://developer.mozilla.org/en-US/docs/Web/CSS/align-content) to **ANY `block` level** parent container, regardless of `flex` or `grid`, to align its childrens.
+```css
+.parent {
+  align-content: center;
+  align-content: end;
+  align-content: start;
+
+  /* If display: flex */
+  align-content: flex-end;
+  align-content: flex-start;
+
+  /* Reset to default */
+  align-content: normal;
+}
+```
+
+&nbsp;
+
 ## Animations
 
 ### Interpolating from keywords
