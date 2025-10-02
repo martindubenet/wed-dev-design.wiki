@@ -46,6 +46,12 @@ button[aria-pressed="false"] {
 }
 ```
 
+### Content editable attribute
+If `contenteditable="true"` is declared, the browser modifies its widget to allow editing. A 2nd `true` value, `plaintext-only` is available if you want to strip any formatting on the pasted text contents.
+```html
+<div contenteditable="plaintext-only">…</div>
+```
+
 ### Clickable « Mail to » and telephone links
 
 #### `tel:`
