@@ -20,7 +20,7 @@ Single quotes <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kb
 &nbsp;
 
 ## Lexicon
-&#91;&nbsp; _Design wording_  &nbsp;&#93;&#91;&nbsp; [Front-end development](#front-end-development-keywords) &nbsp;&#93;&#91;&nbsp; [Project management](#project-management-keywords)  &nbsp;&#93;&#91;&nbsp; [Roles wording](##roles-and-ressources-wording)  &nbsp;&#93;
+&#91;&nbsp; _Design wording_  &nbsp;&#93;&#91;&nbsp; [Front-end development](#front-end-development-keywords) &nbsp;&#93;&#91;&nbsp; [Project management](#project-management-keywords)  &nbsp;&#93;&#91;&nbsp; [Roles wording](#roles-and-ressources-wording)  &nbsp;&#93;
 
 
 ### Design keywords
