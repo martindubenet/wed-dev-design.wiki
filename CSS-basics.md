@@ -372,6 +372,14 @@ This cheatsheet is based on « [**_Specifics on CSS Specificity_**](https://css-
 
 ![graph](https://i.imgur.com/GNy321z.png)
 
+&nbsp;
+
+## Hellips (3 dots)
+Truncating text that overflows a container.
+> ```css
+> text-overflow: ellipsis;
+> ```
+
 
 &nbsp;
 
