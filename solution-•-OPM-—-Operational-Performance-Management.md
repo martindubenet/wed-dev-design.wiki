@@ -14,6 +14,7 @@
 | Gantt | Gantt chart is a visual project management tool that displays a project's timeline, tasks, and their dependencies. It uses a horizontal bar chart format to show the start and end dates of each task, allowing for a clear overview of the project schedule and progress. | Diagramme de Gantt
 | Justification | Reason given to justify something that happened in the past. | Justification
 | KPI | Key Performance Indicator | ICP, Indicateurs Clés de Performance
+| MTBF | Mean Time Between Failures | TMBF, [Temps moyen de bon fonctionnement](https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8365397/temps-moyen-entre-defaillances)
 | OEE | Overall Equipment Effectiveness. | TRG, Taux de Rendement Global
 | Output | Production output. | Volume de production
 | QA | Quality assurance. | Assurance Qualité
