@@ -490,7 +490,7 @@ The [pointer-events](https://www.w3schools.com/cssref/css3_pr_pointer-events.asp
 ```
 
 ### Copy protection
-The [`user-select`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/user-select) property is a rudimentary method to protect our copyrights by making the DOM contents more difficult to copy/paste for a user that does not use browser’s web-inspector.
+The [`user-select`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/user-select) property is a rudimentary method to protect our copyrights by making the DOM contents more difficult to copy/paste for a user unfamiliar with browser’s web-inspector. This is **NOT preventing access to your content** for bots and hackers, it is just less easy for the general public to copy it.
 ```css
 .unselectable { 
     user-select: none;
