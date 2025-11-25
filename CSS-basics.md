@@ -349,6 +349,25 @@ object-fit: cover;
 > }
 > ```
 
+### Anchor scroll to target ids
+
+The `scroll-behavior` property sets the scrolling behavior between a nav anchor and its target in the DOM. [See an example](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-behavior#examples)
+
+> ```css
+> .scrollable-content {
+>   overflow-y: scroll;
+>   scroll-behavior: smooth; /* the scrolling behavior between anchor and targets is smooth */
+> }
+> ```
+
+The pseudo-class `:target` allow us to apply style on the element of the DOM with an `id` property that match the anchor `<a href="#id">`.
+
+> ```css
+> .scrollable-content article:target {
+>   background-color: yellow; /* apply this style ONLY to the matching id */
+> }
+> ```
+
 &nbsp;
 
 ## Prefered Color Scheme
@@ -817,6 +836,9 @@ a:not([href], [disabled], .disabled) {
 }
 a:not([class]) {
   text-decoration-skip-ink: auto;
+}
+*:target {
+  scroll-behavior: smooth; /* the scrolling animation from anchor targets (`#`) to its id is smooth */
 }
 
 /* Anything disabled should not be clickable */
