@@ -52,7 +52,7 @@ import {
 
 ### Scroll to in React
 
-> [Scroll To An Element On Click In React](https://medium.com/@taraparakj75/scroll-to-an-element-on-click-in-react-2be0fdd21129#2c56) using `Element.Scrollintoview()` method.
+> [Scroll To An Element On Click In React](https://medium.com/@taraparakj75/scroll-to-an-element-on-click-in-react-2be0fdd21129#2c56) using `Element.Scrollintoview()` HTML method in the DOM.
 
 
 &nbsp;
