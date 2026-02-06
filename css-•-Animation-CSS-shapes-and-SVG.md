@@ -10,6 +10,7 @@
 1. [Animating with Clip-Path](https://css-tricks.com/animating-with-clip-path/) ➦ css-tricks.com
 1. [Fun ways to animate CSS gradients](https://www.youtube.com/watch?v=f3mwKLXpOLk)  ➦ Kevin Powell/Youtube (13:59)
 1. [Animated card with HTML & CSS](https://www.youtube.com/watch?v=YmyqlM13JUU) ➦ Kevin Powell/Youtube (1:08:50)
+1. CSS border animation : [Youtube tutorial](https://www.youtube.com/watch?v=XeOtvhjjHWY) and [GitHub code](https://github.com/CSSnippets/Glowing-Border-Animation-Card)
 
 ## SVGs
 
