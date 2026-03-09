@@ -63,8 +63,8 @@ By default...
 ```react
 <Box padding={2}>
 <Box style={{ padding: theme.spacing(2) }}>
-<Box sx={{ padding: '16px' }}>
 <Box sx={{ padding: 2 }}>
+<Box sx={{ padding: '16px' }}>
 <Box sx={{ padding: constConditionExample ? 0 : theme.spacing(2) }}>
 <Box sx={{ backgroundColor: theme.elevation[1] }}
 ```
