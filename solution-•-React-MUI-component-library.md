@@ -126,7 +126,7 @@ Instead, it is safer to create a custom set of variables in `themes/BaseThemeOpt
 | `lg` | `1200` | `760`
 | `xl` | `1536` | `1000`
 | `xxl` | `1920` | `1300`
-| `false` | `100%`
+| `false` | `100%` | `100%`
 
 > Notes
 > 1. Inner gutters (`padding`) value is usually `spacing(4)` (32px) all around by default.
