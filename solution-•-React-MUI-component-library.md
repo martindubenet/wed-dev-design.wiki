@@ -110,10 +110,12 @@ export default function SvgMaterialIcons() {
 ```
 
 ### Dealing with `max-width` for responsive containers
-The usual usage of the following code is for designing responsive modal windows and columns that will adjust their width when viewed within small mobile device viewports.
-[MUI Dialogs](https://mui.com/material-ui/react-dialog) `maxWidth` prop dimensions
+The expected usage of the following code is for designing responsive modal windows and columns that will adjust their width when viewed within small mobile device viewports.
 
+#### Breakpoints VS Containers
+In the documentation MUI propose to use breakpoints values on `maxWidth` prop for setting width on [Dialogs](https://mui.com/material-ui/react-dialog) but this is not what breakpoints are design for and on the long term can endup on a nightmare to maintain.
 
+Instead, it is safer to create a custom set of variables in `themes/BaseThemeOptions.ts`. Refer to the existing `breakpoints` syntaxe and fill my proposed values if you don't where to start from.
 
 | Variables | `breakpoints` values | `containersWidth` values
 | :--- | :--- | :---
@@ -126,6 +128,9 @@ The usual usage of the following code is for designing responsive modal windows 
 | `xxl` | `1920` | `1300`
 | `false` | `100%` | —
 
+> Notes
+> 1. Inner gutters (`padding`) value is usually `spacing(4)` (32px) all around by default.
+> 1. Nomenclature to use in your components: `maxWidth: theme.containersWidth.values.sm`
 
 
 &nbsp;
