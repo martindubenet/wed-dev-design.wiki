@@ -109,18 +109,22 @@ export default function SvgMaterialIcons() {
 </SvgIcon>
 ```
 
-### [MUI Dialogs](https://mui.com/material-ui/react-dialog) `maxWidth` prop dimensions
+### Dealing with `max-width` for responsive containers
+The usual usage of the following code is for designing responsive modal windows and columns that will adjust their width when viewed within small mobile device viewports.
+[MUI Dialogs](https://mui.com/material-ui/react-dialog) `maxWidth` prop dimensions
 
-> Gutters (`margin`) value is always `32px` all around.
 
-| Vars | Max-width dimensions
-| :--- | :---
-| `false` | `100%`
-| `xs` | `444px`
-| `sm` | `600px`
-| `md` | `900px`
-| `lg` | `1200px`
-| `xl` | `1536px`
+
+| Variables | `breakpoints` values | `containersWidth` values
+| :--- | :--- | :---
+| `xxs` | — | `250`
+| `xs` | `444` | `360`
+| `sm` | `600` | `480`
+| `md` | `900` | `600`
+| `lg` | `1200` | `760`
+| `xl` | `1536` | `1000`
+| `xxl` | `1920` | `1300`
+| `false` | `100%` | —
 
 
 
