@@ -47,10 +47,12 @@ Neutral `grey[]` color variables are used eveywhere in the native library to ren
 ### Code color syntaxe
 
 ```react
-<typography color="error">
-<typography color={theme.primary.main}>
+<typography color="textPrimary">
+<typography color={theme.palette.text.primary}>
+// ⚠ Note
 <typography sx={{ textShadow: `0 -1px 5px ${theme.palette.mode === 'light' ? '#0000001F' : '#00000080'}` }}>
 ```
+> ⚠ Note: It is not recommanded to use #hex color values for theming in your component but it is supported. The best practice is to declare color variables in `themes/Light.ts` and `themes/Dark.ts`.
 
 ### Code spacing syntaxe
 
