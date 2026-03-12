@@ -223,6 +223,16 @@ In Figma's logic **each text comment is a thread**.
    > ```
 1. All the selections are highlited in the layers on the left.
 
+### Triangles in Design mode
+
+When using the `🛆` « _**Polygon**_ » option from the _**Bottom toolbar**_ to create a simple triangle, the tool makes it hard to get a perfect « half square shape truncated on the 45 degree angle ». Use these 
+
+> ![alt](https://i.ibb.co/CsJyKx5b/Figma-Design-mode-Polygon-3x-side-1732x1000-45-degree.png)
+> 1. Angle: `45` (_or whaterver angle you need_),
+> 1. Width: `1732`,
+> 1. Height: `1000`,
+> 1. Toggle the button « _**Aspect ration**_ » to `Lock`.
+
 
 &nbsp;
 
