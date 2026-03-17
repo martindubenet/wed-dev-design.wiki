@@ -41,6 +41,10 @@
 
 ## Design tools
 
+> Since Canva baught it, [Affinity](https://www.affinity.studio/en) is now a free unified application supported on both **MacOS**, **Windows** and soon on **iPadOS**.<br />
+> One single application now contains the 3 previous solutions, _Vector_, _Photo_ and _Design_ plus the _Canva Ai_.
+> ![Affinity 2026 GUI](https://i.ibb.co/fdQt6wRz/Affinity-2026gui.gif)
+
 1. Options for a **live interactive mockup** system:
    1. $ [Figma app](https://www.figma.com/downloads/) : Figma is a webapp for fast design interactive UI mockups. But it is also available as standalone app on your station allowing better notifications throughout the OS.
    1. $$ [Affinity Designer](https://affinity.serif.com/en-us/designer/desktop/) standalone application (multi OS app) for designing UI mockups.
