@@ -1,7 +1,7 @@
 
 ## Atomic Design System
 
-« _Atomic Design_ » is about coming up with a consistent taxonomy, finding a grouping principle for an intrinsic elements based on the different extrinsic types of dependencies. This term was first documented as a [book by Brad Frost](https://atomicdesign.bradfrost.com/chapter-2/).
+« _Atomic Design_ » is about coming up with a consistent taxonomy, finding a grouping principle for an intrinsic elements based on the different extrinsic types of dependencies. This term was first documented as a [book by Brad Frost](https://atomicdesign.bradfrost.com/chapter-2/) back in 2013.
 
 &nbsp;
 
