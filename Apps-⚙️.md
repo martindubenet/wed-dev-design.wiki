@@ -42,7 +42,7 @@
 
 ## Design tools
 
-> Since Canva baught it, [Affinity](https://www.affinity.studio/en) is now a free unified application supported on both **MacOS**, **Windows** and soon on **iPadOS**.<br />
+> Since Canva baught it, [Affinity](/martindubenet/wed-dev-design/wiki/app-•-Canva-Affinity) is now a free unified application supported on both **MacOS**, **Windows** and soon on **iPadOS**.<br />
 > One single application now contains the 3 previous solutions, _Vector_, _Photo_ and _Design_ plus the _Canva Ai_.
 > ![Affinity 2026 GUI](https://i.ibb.co/fdQt6wRz/Affinity-2026gui.gif)
 
