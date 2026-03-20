@@ -37,6 +37,7 @@
     1. [Java](https://www.java.com/en/download/manual.jsp)<br>(_On **macOS** you should [install Java via Homebrew](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS#4-use-homebrew-to-install-these-globally)_)
 1. [BrowserSync](https://www.browsersync.io/)
     1. Use a plugin for Microsoft [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code).
+1. [Google Antigravity](https://antigravity.google/)
 
 
 ## Design tools
@@ -52,6 +53,7 @@
    1. $$$$ [Axure](https://www.axure.com/) for a wopping 5000 $/year licence.
 1. [FontBase](https://fontba.se/) : Multi OS free font manager app.
 1. [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
+1. [Google Stitch](https://stitch.withgoogle.com/) : _Vide design_ of user interface (UI) via Ai agent.
 1. [Pencil](http://pencil.evolus.vn/) : Multi OS open-source GUI prototyping tool for ALL platforms.
 1. [SkyFonts](https://www.fonts.com/web-fonts/google) : To sync and manage Google Fonts on my work station.
 1. [InkScape](/martindubenet/wed-dev/wiki/app-•-InkScape) : Vertorial drawing app. Great for SVG files.
