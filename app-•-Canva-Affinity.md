@@ -1,6 +1,8 @@
 # Canva Affinity
 
-Since Canva baught it, [Affinity](https://www.affinity.studio/en) is now a free unified application supported on both MacOS, Windows and soon on iPadOS.
+* https://www.affinity.studio/en
+
+Since Canva baught it, _Affinity_ is now a free unified application supported on both MacOS, Windows and soon on iPadOS.
 
 One single application now contains the 3 previous solutions plus the Canva Ai.
 
