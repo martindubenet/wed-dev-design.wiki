@@ -144,8 +144,8 @@ In Figma's logic **each text comment is a thread**.
 
 ### Plugins
 
-* [Batch Styler](https://www.figma.com/community/plugin/818203235789864127) : Change multiple text and color styles at once.
 * [GitHub](https://www.figma.com/community/plugin/1220512233196109878/github) : Links files from **GitHub Enterprise Server** (_required_), issues, and pull requests to Figma component and designs.
+* [isometric](https://www.figma.com/community/plugin/741184519069077841/isometric) : Allows to create isometric layers without manually having to set them up.
 * [**MUI** (_Material Design Component Figma Library For React_)](https://www.figma.com/community/file/1062292530585891793/mui-material-design-component-figma-library-for-react?searchSessionId=ltd38vuc-mhqhmidnne) (~~$~~ _free_)
 * [MUI **Connect**](https://www.figma.com/community/plugin/1336346114713490235/connect) : Exports complete Material UI themes directly from the Material UI Design Kit to code.
 * [**Font Awesome Official Icon Component**](https://www.figma.com/community/file/994237671938398148), by 
@@ -154,6 +154,7 @@ In Figma's logic **each text comment is a thread**.
 * [**Material Design Icons**](https://www.figma.com/community/plugin/740272380439725040), by [icons8](https://icons8.com/).
 * [**Material Theme Builder**](https://www.figma.com/community/plugin/1034969338659738588), by [Material Design](https://www.figma.com/@materialdesign) (~~$~~ _free_) : Built to assist in exploring the possibilities of dynamic color, harmonizing brand colors, and providing a type scale
    * [**Material Theme Switcher**](https://www.figma.com/community/plugin/1197529767444553259), by ThingOS, helps you to switch seamlessly between _Light_ and _Dark_ mode themes of your design library.
+* [QR Code Generator](https://www.figma.com/community/plugin/735650288109030027/qr-code-generator)
 * [**Streamline Icons, Illustrations, Elements, Emoji**](https://www.figma.com/community/plugin/852192486284901337), by Streamline.
 * [**Table**](https://www.figma.com/community/widget/1027585818512741999) or [**Table Creator**](https://www.figma.com/community/plugin/885838970710285271/Table-Creator), both by Gavin McFarland (~~$~~ _free_) : Helps with creating HTML data-table templates.
 
