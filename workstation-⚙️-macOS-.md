@@ -137,7 +137,7 @@ networkQuality -s
    * « **Canadian English** » = [_Apple Magic Keyboard en-US (with touch id)_](https://www.apple.com/ca/shop/product/MK2C3LL/A/magic-keyboard-with-touch-id-and-numeric-keypad-for-mac-models-with-apple-silicon-us-english)
    * « **Canadian French - CSA** » = [_Apple Magic Keyboard fr-CA_](https://www.apple.com/ca/shop/product/MQ052C/A/magic-keyboard-with-numeric-keypad-french-canadian)
    * « **Canadian French — PC** » = [_Logitech K800 (French Canadian Layout)_](https://www.google.com/search?q=Logitech+wireless+illuminated+K800+french+canadian+keyboard+layout&newwindow=1&client=safari&rls=en)
-* Keyboard ➥ Input sources ➥ <kbd>Edit</kbd> ➥ <kbd>Check</kbd>`✅ Show Input menu in menu bar`.<br />![Apple Magic Keyboard fr-CA on MacOS - Canadian CSA vs CA](https://i.imgur.com/Czo6l4Y.png)
+* Keyboard ➥ Text sources ➥ Input sources ➥ <kbd>Edit</kbd> ➥ <kbd>Toggle</kbd>`✅ Show input menu in menu bar`.<br />![Apple Magic Keyboard fr-CA on MacOS - Canadian CSA vs CA](https://i.imgur.com/Czo6l4Y.png)
 
 ### Open With
 
@@ -191,20 +191,20 @@ In macOS the naming convention cascade:
 
 > _In Mac wording, keyboard key's language layout refers to keyboard [**input sources**](#keyboard-languages-in-menu-bar)._
 
-* System Preferences ➥ **Keyboard** ➥ Shortcuts : At the bottom, <kbd>Check</kbd>`✅ Use keyboard navigation to move focus between controls`
-* System Preferences ➥ **Keyboard** ➥ Shortcuts ➥ Input Sources  : 
+* System Settings ➥ **Keyboard** ➥ Shortcuts : At the bottom, <kbd>Check</kbd>`✅ Use keyboard navigation to move focus between controls`
+* System Settings ➥ **Keyboard** ➥ Shortcuts ➥ Input Sources  : 
    * <kbd>Check</kbd>`✅ Select the previous input source`,
    * <kbd>Check</kbd>`✅ Select next source in Input menu`,
-* System Preferences ➥ **Mouse** : <kbd>Check</kbd>`✅ Scroll direction: Natural`.
-* System Preferences ➥ **Trackpad** ➥ Scroll & Zoom : <kbd>Uncheck</kbd>`⬜ Scroll direction: Natural`.
+* System Settings ➥ **Mouse** : <kbd>Check</kbd>`✅ Scroll direction: Natural`.
+* System Settings ➥ **Trackpad** ➥ Scroll & Zoom : <kbd>Uncheck</kbd>`⬜ Scroll direction: Natural`.
 
-### System preferences
+### System Settings
 
-* System Preferences ➥ General ➥ **Sharing** ➥ Computer name : `{{💻Computer name}}` (_used in Finder’s sidebar_).
-* System Preferences ➥ General ➥ **Sharing** ➥ Local hostname ➥ Click **<kbd>[Edit]</kbd>** : `{{⎆Local hostname}}`.
-* System Preferences ➥ General ➥ **Language & Region** ➥ Preferred languages : (1st) **English (Canada) _Primary_** then (2nd) **French (Canada) CSA**.
-* System Preferences ➥ **Users & Groups** ➥ <kbd>Unlock</kbd>`👆🔓` ➥ Guest User : <kbd>Check</kbd>`✅ Allow guests to log in to this computer`.
-* System Preferences ➥ **Internet Accounts** ➥ _Set your iCloud, Apple Game Center, Microsoft Exchange and/or Gmail accounts_.
+* System Settings ➥ General ➥ **About** ➥ Computer name : `{{💻Computer name}}` (_used in Finder’s sidebar_).
+* System Settings ➥ General ➥ **Sharing** ➥ Local hostname ➥ Click **<kbd>[Edit]</kbd>** : `{{⎆Local hostname}}`.
+* System Settings ➥ General ➥ **Language & Region** ➥ Preferred languages : (1st) **English (Canada) _Primary_** then (2nd) **French (Canada) CSA**.
+* System Settings ➥ **Users & Groups** ➥ <kbd>Unlock</kbd>`👆🔓` ➥ Guest User : <kbd>Check</kbd>`✅ Allow guests to log in to this computer`.
+* System Settings ➥ **Internet Accounts** ➥ _Set your iCloud, Apple Game Center, Microsoft Exchange and/or Gmail accounts_.
 
 
 ### Finder preferences
