@@ -452,7 +452,7 @@ Here is my [list of « **_Useful workstation tools_** »](/martindubenet/wed-dev
 * [Spark](https://sparkmailapp.com/) **$** : Mail reader that includes TEAM CHATS associated with a "by email" silos.
 * **Markdown note taker** :
    * [Obsidian](https://obsidian.md/) on both macOs and [iOS devices](https://apps.apple.com/ca/app/obsidian-connected-notes/id1557175442?l=fr).
-   * [MarkText] free via [Homebrew on macOS](https://github.com/marktext/marktext?tab=readme-ov-file#download-and-installation).
+   * **MarkText** macOS free version [updated for Apple Silicon by Peter Thomson via github branch](github.com/peterjthomson/marktext).
    * [Tot](https://tot.rocks/) **$** on iOS, Free on macOS : Cloud note taking micro-app accross all Apple devices and support Markdown`.md` format.
 
 ### Mac system overview :
