@@ -2,8 +2,9 @@
 
 NodeJS includs _NPM_ but these are two different applications. _NPM_ is known to be the best **package management system for javascript** but it is not the only option for doing so. **Yarn**, **Webpack** are the latest trends.
 
-## Download and install Node
-Latest (LTS) version : [NodeJS.org ➥ Download](https://nodejs.org/en/download/)
+## Download and install
+1. NodeJS and nvm latest (LTS) versions : [NodeJS.org ➥ Download](https://nodejs.org/en/download/)
+1. Yarn : `npm install --global yarn`
 
 ### First check what you have
 ```zsh
