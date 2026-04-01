@@ -112,7 +112,7 @@ Using git config file we can [set Visual Studio Code (VSCode) as the default too
 &nbsp;
 
 ## SSH key
-> _Read my document regarding [setting up my SSH key](/martindubenet/wed-dev/wiki/setup-•-SSH-key)._
+> _Read my document regarding [setting up my SSH key](/martindubenet/wed-dev-design/wiki/setup-•-SSH-key-via-CLI-in-Terminal)._
 
 
 
