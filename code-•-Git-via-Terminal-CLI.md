@@ -4,6 +4,10 @@
 
 > #### CLI
 > _**C**ommand **L**ine **I**nterface_, refers to the Linux Terminal application on macOS.
+> #### Github CLI
+> An addon for Terminal to allow usage of SSO to authenticate at login from within Terminal command line.
+> 1. Install via Homebrew: `brew install gh`,
+> 1. Then set it up via the command line `gh auth setup-git` ([more instructions](https://cli.github.com/manual/gh_auth_setup-git))
 > #### Bash
 > Depending on the OS the «**_Git Bash_**» term refers to one of the applications included by default with the [_**GitForWindows**_ installer](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Git#git-for-windows-mingw-w64), or the optional «**Bash shell**» for Linux Terminal used on macOS that was **privously** the default shell before macOS Terminals. Since macOS Catalina the [default shell is now **Zsh**](/martindubenet/wed-dev-design/wiki/setup-%E2%80%A2-Terminal-shell#zsh-vs-bash).
 
