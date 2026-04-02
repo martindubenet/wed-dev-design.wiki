@@ -5,7 +5,7 @@
 > #### CLI
 > _**C**ommand **L**ine **I**nterface_, refers to the Linux Terminal application on macOS.
 > #### Github CLI
-> An addon for Terminal to allow usage of SSO to authenticate at login from within Terminal command line.
+> An addon for Terminal to allow usage of the SSO used to **authenticate at Github.com** login but from within Terminal command lines.
 > 1. Install via Homebrew: `brew install gh`,
 > 1. Then set it up via the command line `gh auth setup-git` ([more instructions](https://cli.github.com/manual/gh_auth_setup-git))
 > #### Bash
