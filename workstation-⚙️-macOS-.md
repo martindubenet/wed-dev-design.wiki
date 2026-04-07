@@ -38,11 +38,11 @@
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>5</kbd> : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>6</kbd> : Captures the MacBook Pro _Touch Bar_.
 
-### Screenshuts and Screenrecordings
+### Screenshots and Screenrecordings
 
 > _Try [Shottr](https://shottr.cc/) free app with incorporated features like ruler, pixelate area, remote saves, etc._
 
-By default the screenshuts are saved within `~/Documents/Screenshots/` _as_ `Screen Shot YYYY-MM-DD at HH.MM.SEC.png`. [How to change where screenshots are saved on macOS](https://www.macrumors.com/how-to/change-screenshots-folder/)
+By default the screenshots are saved within `~/Documents/Screenshots/` _as_ `Screen Shot YYYY-MM-DD at HH.MM.SEC.png`. [How to change where screenshots are saved on macOS](https://www.macrumors.com/how-to/change-screenshots-folder/)
 
 Native screen recordings (or _**screencasts**_) are saved within the (hidden by default) «_User's Library_» under `~/Library/ScreenRecordings/`. **Keep an eye on this folder size** because it gets huge very fast.
 
