@@ -42,7 +42,12 @@
 
 > _Try [Shottr](https://shottr.cc/) free app with incorporated features like ruler, pixelate area, remote saves, etc._
 
-By default the screenshots are saved within `~/Documents/Screenshots/` _as_ `Screen Shot YYYY-MM-DD at HH.MM.SEC.png`. [How to change where screenshots are saved on macOS](https://www.macrumors.com/how-to/change-screenshots-folder/)
+By default the screenshots are saved within `~/Documents/Screenshots/` _as_ `Screenshot YYYY-MM-DD at HH.MM.SEC.png`.
+
+> If you want to reformat the screenshot file names you have the option of :
+> 1. Edit only the prefix « `Screenshot` » without changing the formating of the date and time string « `YYYY-MM-DD at HH.MM.SEC` » that comes after.
+> 1. Setup a custom local automated script `screenshot-rename`. See [instructions by Claude.ai here](#)
+> 1. MacRumors post [_How to change where screenshots are saved on macOS_](https://www.macrumors.com/how-to/change-screenshots-folder/)
 
 Native screen recordings (or _**screencasts**_) are saved within the (hidden by default) «_User's Library_» under `~/Library/ScreenRecordings/`. **Keep an eye on this folder size** because it gets huge very fast.
 
