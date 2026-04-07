@@ -45,7 +45,7 @@
 By default the screenshots are saved within `~/Documents/Screenshots/` _as_ `Screenshot YYYY-MM-DD at HH.MM.SEC.png`.
 
 > If you want to reformat the screenshot file names you have the option of :
-> 1. Edit only the prefix « `Screenshot` » without changing the formating of the date and time string « `YYYY-MM-DD at HH.MM.SEC` » that comes after.
+> 1. Edit only the prefix « `Screenshot` » without changing the formating of the date and time string « `YYYY-MM-DD at HH.MM.SEC` » that comes after by this command line in Terminal: `defaults write com.apple.screencapture name "" && killall SystemUIServer`.
 > 1. Setup a custom local automated script `screenshot-rename`. See [instructions by Claude.ai here](#)
 > 1. MacRumors post [_How to change where screenshots are saved on macOS_](https://www.macrumors.com/how-to/change-screenshots-folder/)
 
