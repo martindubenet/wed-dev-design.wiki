@@ -138,7 +138,7 @@ networkQuality -s
 
 ### Keyboard languages toggle in _Menu bar_
 
-![Keyboard text input menu in macOS menu bar](https://i.ibb.co/JwDQxRf5/mac-OS26-Keyboard-text-input-menu-in-mac-OS-menu-bar-700px.png)
+![Keyboard text input menu in macOS menu bar](https://i.ibb.co/fVkpW3jV/mac-OS26-Keyboard-text-input-menu-in-mac-OS-menu-bar-700x204.png)
 
 1. Keyboard ➥ Text input ➥ <kbd>Edit</kbd> to access the « **_All Input Sources_** » modal window,
 1. Click **[+]** button located in the Bottom-Left and add your desired languages and select the input source type for each:
