@@ -140,7 +140,8 @@ networkQuality -s
 
 ![Keyboard text input menu in macOS menu bar](https://i.ibb.co/xdwVCyX/mac-OS26-settings-Keyboard-text-input-menu-in-mac-OS-menu-bar-700x204.png)
 
-1. Keyboard ➥ Text input ➥ <kbd>Edit</kbd> to access the « **_All Input Sources_** » modal window,
+System Settings ➥ **Keyboard** ➥ Text input ➥ Input sources ➥ <kbd>Edit</kbd> to access the « **_All Input Sources_** » modal window,
+
 1. Click **[+]** button located in the Bottom-Left and add your desired languages and select the input source type for each:
    * « **Canadian English** » = [_Apple Magic Keyboard en-US (with touch id)_](https://www.apple.com/ca/shop/product/MK2C3LL/A/magic-keyboard-with-touch-id-and-numeric-keypad-for-mac-models-with-apple-silicon-us-english)
    * « **Canadian French - CSA** » = [_Apple Magic Keyboard fr-CA_](https://www.apple.com/ca/shop/product/MQ052C/A/magic-keyboard-with-numeric-keypad-french-canadian)
