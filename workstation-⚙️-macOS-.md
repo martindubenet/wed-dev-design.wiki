@@ -136,13 +136,20 @@ This Terminal command will run the download speed test first and then check your
 networkQuality -s
 ```
 
-### Keyboard languages in _Menu bar_
+### Keyboard languages toggle in _Menu bar_
 
-* Keyboard ➥ Input Sources ➥ [➕]
+![Keyboard text input menu in macOS menu bar](https://i.ibb.co/JwDQxRf5/mac-OS26-Keyboard-text-input-menu-in-mac-OS-menu-bar-700px.png)
+
+1. Keyboard ➥ Text input ➥ <kbd>Edit</kbd> to access the « **_All Input Sources_** » modal window,
+1. Click **[+]** button located in the Bottom-Left and add your desired languages and select the input source type for each:
    * « **Canadian English** » = [_Apple Magic Keyboard en-US (with touch id)_](https://www.apple.com/ca/shop/product/MK2C3LL/A/magic-keyboard-with-touch-id-and-numeric-keypad-for-mac-models-with-apple-silicon-us-english)
    * « **Canadian French - CSA** » = [_Apple Magic Keyboard fr-CA_](https://www.apple.com/ca/shop/product/MQ052C/A/magic-keyboard-with-numeric-keypad-french-canadian)
    * « **Canadian French — PC** » = [_Logitech K800 (French Canadian Layout)_](https://www.google.com/search?q=Logitech+wireless+illuminated+K800+french+canadian+keyboard+layout&newwindow=1&client=safari&rls=en)
-* Keyboard ➥ Text sources ➥ Input sources ➥ <kbd>Edit</kbd> ➥ <kbd>Toggle</kbd>`✅ Show input menu in menu bar`.<br />![Apple Magic Keyboard fr-CA on MacOS - Canadian CSA vs CA](https://i.imgur.com/Czo6l4Y.png)
+1. In the main area of the modal window, toggle the following options:
+   * `switch_✅ Show input menu in menu bar`,
+   * `switch_✅ Use smart quotes and dashes`,
+      * For double quotes: <kbd>« abc »</kbd>
+      * For single quotes: <kbd>'abc'</kbd>
 
 ### Open With
 
@@ -447,7 +454,6 @@ Here is my [list of « **_Useful workstation tools_** »](/martindubenet/wed-dev
 1. [Alfred](https://www.alfredapp.com/)
 1. [Audacity](https://www.audacityteam.org/) with the [_FFmpeg_ plugin](https://support.audacityteam.org/basics/installing-ffmpeg) (install via Terminal: `brew install ffmpeg`)
 1. [Magnet](https://magnet.crowdcafe.com/)
-1. [Paste Plain Text](https://apps.apple.com/ca/app/paste-plain-text/id1407015686?mt=12) : Pasting clipboard copied text as plain text, available right from the top menu bar.
 1. [PDFpen](https://pdfpen.com/pdfpen/) **$** : _(available within [SetApp](https://setapp.com/) package)_.
 1. [Skitch](https://apps.apple.com/au/app/skitch-snap-mark-up-share/id425955336) : A companion app for **Evernote**. Better then the native _Preview_ app for screenshots. Available on [iOS devices](https://apps.apple.com/ca/app/skitch-prendre-une-photo-marquage-envoyer/id490505997?l=fr).
 
