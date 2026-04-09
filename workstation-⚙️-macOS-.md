@@ -4,7 +4,7 @@
 ### [Fast shortcuts](https://support.apple.com/en-us/HT201236)
 
 1. **Clear copied text**
-   * After copying an element click on theis 4 keys combination <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>V</kbd> to clear the styling format from what is in your clipboard BEFORE pasting it. If you find this too much, scroll down to see how to create your own « _App Shortcut_ » for the command `Paste and Match Style`.
+   * After copying an element click on theis 4 keys combination <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>V</kbd> to clear the styling format from what is in your clipboard BEFORE pasting it as **plain text**. If you find this too much, scroll down to see how to create your own « _App Shortcut_ » for the command `Paste and Match Style`.
 1. **Safari**
    * <kbd>⌘Command</kbd>+<kbd>L</kbd> : Set focus in address bar.
 1. **Search**
