@@ -3,6 +3,8 @@
 
 ### [Fast shortcuts](https://support.apple.com/en-us/HT201236)
 
+1. **Clear copied text**
+   * After copying an element click on theis 4 keys combination <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>V</kbd> to clear the styling format from what is in your clipboard BEFORE pasting it. If you find this too much, scroll down to see how to create your own « _App Shortcut_ » for the command `Paste and Match Style`.
 1. **Safari**
    * <kbd>⌘Command</kbd>+<kbd>L</kbd> : Set focus in address bar.
 1. **Search**
@@ -147,8 +149,8 @@ System Settings ➥ **Keyboard** ➥ Text input ➥ Input sources ➥ <kbd>Edit<
    * « **Canadian French - CSA** » = [_Apple Magic Keyboard fr-CA_](https://www.apple.com/ca/shop/product/MQ052C/A/magic-keyboard-with-numeric-keypad-french-canadian)
    * « **Canadian French — PC** » = [_Logitech K800 (French Canadian Layout)_](https://www.google.com/search?q=Logitech+wireless+illuminated+K800+french+canadian+keyboard+layout&newwindow=1&client=safari&rls=en)
 1. In the main area of the modal window, toggle the following options:
-   * `switch_✅ Show input menu in menu bar`,
-   * `switch_✅ Use smart quotes and dashes`,
+   * <kbd>Switch</kbd>`✅ Show input menu in menu bar`,
+   * <kbd>Switch</kbd>`✅ Use smart quotes and dashes`,
       * For double quotes: <kbd>« abc »</kbd>
       * For single quotes: <kbd>'abc'</kbd>
 
@@ -204,9 +206,18 @@ In macOS the naming convention cascade:
 
 > _In Mac wording, keyboard key's language layout refers to keyboard [**input sources**](#keyboard-languages-in-menu-bar)._
 
+* System Settings ➥ **Keyboard** ➥ Keyboard navigation <kbd>Switch ✅</kbd>
+* System Settings ➥ **Keyboard** ➥ Keyboard navigation ➥ [Keyboard Shortcuts…]
+   1. Scroll down to select <kbd>App Shortcuts</kbd> from the list,
+   1. Click the [+] button. This will open a new modal,
+   1. Fill the input field « _**Menu title**_ » with this **EXACT** syntaxe : `Paste and Match Style`
+   1. Focus in the field « _**Keyboard shortcut**_ » and type your desired chain of characters. On my fr-CA keyboard I choosed <kbd>⌘Command</kbd>+<kbd>Ù</kbd>,
+   1. Click [Done] to close this modal,
+   1. Toggle open the tree-view [▼] « All Applications » to see validate that it contains your new shortcut.
+
 * System Settings ➥ **Keyboard** ➥ Shortcuts : At the bottom, <kbd>Check</kbd>`✅ Use keyboard navigation to move focus between controls`
 * System Settings ➥ **Keyboard** ➥ Shortcuts ➥ Input Sources  : 
-   * <kbd>Check</kbd>`✅ Select the previous input source`,
+   * <kbd>Switch</kbd>`✅ Select the previous input source`,
    * <kbd>Check</kbd>`✅ Select next source in Input menu`,
 * System Settings ➥ **Mouse** : <kbd>Check</kbd>`✅ Scroll direction: Natural`.
 * System Settings ➥ **Trackpad** ➥ Scroll & Zoom : <kbd>Uncheck</kbd>`⬜ Scroll direction: Natural`.
