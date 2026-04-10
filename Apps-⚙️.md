@@ -27,9 +27,8 @@
 ## Front-end development
 
 1. [NodeJS](/martindubenet/wed-dev/wiki/app-•-NodeJS---npm)
-1. [Cygwin](https://cygwin.com/install.html)
 1. [Git](https://git-scm.com/) and follow [Git set-up](/martindubenet/wed-dev-design/wiki/app-•-Git) instructions.
-1. [Webpack](https://www.npmjs.com/package/webpack) or the older [GulpJS](https://www.npmjs.com/package/gulp)
+1. [ViteJS](https://vite.dev/), [Webpack](https://www.npmjs.com/package/webpack) or the obsolete [GulpJS](https://www.npmjs.com/package/gulp) for older projects.
 1. Depending on the project:
     1. [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/en/) for PHP & MySQL on localhost.
     1. [Python](https://www.python.org/download)
@@ -54,7 +53,6 @@
 1. [FontBase](https://fontba.se/) : Multi OS <mark>~~$~~ free</mark> font manager app.
 1. [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
 1. [Google Stitch](https://stitch.withgoogle.com/) : _Vide design_ of user interface (UI) via Ai agent.
-1. [Pencil](http://pencil.evolus.vn/) : Multi OS open-source GUI prototyping tool for ALL platforms.
 1. [SkyFonts](https://www.fonts.com/web-fonts/google) : To sync and manage Google Fonts on my work station.
 1. [InkScape](/martindubenet/wed-dev/wiki/app-•-InkScape) : Vertorial drawing app. Great for SVG files.
 1. [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS <mark>~~$~~ free</mark> app.
@@ -78,7 +76,7 @@
 
 1. Claude Code
 1. [LingvaNex](https://lingvanex.com/products/) : <mark>~~$~~ Free</mark> translation application for all OS.
-1. [Typora.io](https://typora.io) : Markdown`.md` file editor <mark>~~$~~ free</mark> for all OS (Windows, Linux & _BETA MacOS_).
+1. [Typora.io](https://typora.io) : ($15) Markdown`.md` file editor for all OS (Windows, Linux & MacOS).
 1. [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
 1. [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code) : <mark>~~$~~ free</mark> source code editor from Microsoft.
 1. [Webstorm](/smartdub/wed-dev/wiki/app-•-Jetbrains-Webstorm) : 120$/year (USD) source code editor from jetBrains.
@@ -141,7 +139,7 @@
    1.  Optionals emulator
        1. [cmder](http://cmder.net/)
        1. [Git for Windows](https://gitforwindows.org/)
-1. [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) : This Windows Subsystem for Linux lets developers run Linux environments (including most command-line tools, utilities, and applications) directly on Windows, unmodified, without the overhead of a virtual machine.
+1. [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) : This WSL lets developers run Linux environments (including most command-line tools, utilities, and applications) directly on Windows, unmodified, without the overhead of a virtual machine. Replaces the obsolete [Cygwin](https://cygwin.com/install.html).
 1. [WinPython](https://winpython.github.io/) : Running Python on Windows OS (7, 8 and 10)
 1. [Wox launcher](/Wox-launcher/Wox) : Fast task launcher for Windows
 
