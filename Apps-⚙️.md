@@ -71,6 +71,9 @@
 
 > _Miro webapps_ [tutorials on Youtube](https://www.youtube.com/watch?v=7L1-0DOGHDY).
 
+## Audio editing
+1. [Audacity](https://www.audacityteam.org/download/) : <mark>~~$~~ Free</mark> open source audio editor with a GUI like iMovie allowing multi-track editing and can export as `.mp3` but also `.wav`, AAC `.m4a` or high defenition `.flac`  files.
+
 ## Content edition/integration
 
 1. Claude Code
