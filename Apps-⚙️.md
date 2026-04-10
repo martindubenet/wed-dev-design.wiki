@@ -1,5 +1,7 @@
 [Bitwarden](https://bitwarden.com/download/) password manager.
 
+
+
 <p>&nbsp;</p>
 
 # Useful workstation tools
@@ -31,12 +33,13 @@
 1. [ViteJS](https://vite.dev/), [Webpack](https://www.npmjs.com/package/webpack) or the obsolete [GulpJS](https://www.npmjs.com/package/gulp) for older projects.
 1. Depending on the project:
     1. [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/en/) for PHP & MySQL on localhost.
+    1. [Docker Desktop](https://www.docker.com/products/docker-desktop/) a localhost multi-stack server that is more modern then the above MAMP/WAMP solutions.
+    1. [Ray](https://myray.app/) for PHP debugging on local host.
     1. [Python](https://www.python.org/download)
     1. [Ruby](https://www.ruby-lang.org/en/downloads/)
     1. [Java](https://www.java.com/en/download/manual.jsp)<br>(_On **macOS** you should [install Java via Homebrew](/martindubenet/wed-dev-design/wiki/workstation-⚙%EF%B8%8F-macOS#4-use-homebrew-to-install-these-globally)_)
 1. [BrowserSync](https://www.browsersync.io/)
     1. Use a plugin for Microsoft [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code).
-1. [Google Antigravity](https://antigravity.google/)
 
 
 ## Design tools
@@ -47,7 +50,6 @@
 
 1. Options for a **live interactive mockup** system:
    1. $ [Figma app](https://www.figma.com/downloads/) : Figma is a webapp for fast design interactive UI mockups. But it is also available as standalone app on your station allowing better notifications throughout the OS.
-   1. $$$ [~~Adobe Experience Design~~ (_XD_)](/martindubenet/wed-dev/wiki/app-%E2%80%A2-Adobe-XD) included in Adobe CC. <mark>⚠ NOW OBSOLETE</mark>
    1. $$$$ [Axure](https://www.axure.com/) for a wopping 5000 $/year licence.
 1. [Affinity](https://affinity.serif.com/en-us/designer/desktop/) <mark>~~$~~ free</mark> standalone application (multi OS app) in which the <kbd>Layout</kbd> is for designing UI mockups.
 1. [FontBase](https://fontba.se/) : Multi OS <mark>~~$~~ free</mark> font manager app.
@@ -75,11 +77,14 @@
 ## Content edition/integration
 
 1. Claude Code
-1. [LingvaNex](https://lingvanex.com/products/) : <mark>~~$~~ Free</mark> translation application for all OS.
 1. [Typora.io](https://typora.io) : ($15) Markdown`.md` file editor for all OS (Windows, Linux & MacOS).
-1. [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
 1. [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code) : <mark>~~$~~ free</mark> source code editor from Microsoft.
 1. [Webstorm](/smartdub/wed-dev/wiki/app-•-Jetbrains-Webstorm) : 120$/year (USD) source code editor from jetBrains.
+
+### Text translation
+
+1. [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
+1. [DeepL](https://www.deepl.com/) : ($10,50) Translation SaaS application for all OS.
 
 
 ## Communicating with colleagues
@@ -88,6 +93,8 @@
 1. [**Teams**](https://teams.microsoft.com/) by Microsoft.
    * [Turn on and use «_Annotation_» while sharing your screen in Microsoft Teams](https://support.microsoft.com/en-us/office/use-annotation-while-sharing-your-screen-in-microsoft-teams-876ba527-7112-437e-b410-5aec7363c473). _Annotation_ is kind of a plugin powered by [_Microsoft Whiteboard_](https://whiteboard.microsoft.com) within _Teams_.
 1. [_Comments_ within **Figma**](https://help.figma.com/hc/en-us/articles/360039825314-Guide-to-comments-in-Figma)
+
+
 
 ----
 <p>&nbsp;</p>
@@ -102,9 +109,11 @@
 
 1. $$ [Sketch App](https://www.sketchapp.com/) was the leader standalone applications on the market for designing UI mockups until Figma took the crown. The price is less an issue then the fact that it is code for Apple Cacao and will never expand on other OS.
 
-### Content editing/integration on macOS
+### Front-end development on macOS
 
-1. [Paste Plain Text](https://apps.apple.com/us/app/paste-plain-text/id1407015686?mt=12)
+1. [Warp Terminal](https://www.warp.dev/) is a modern solution for command lines with integrated AI. It replaces iTerm2.
+
+
 
 <p>&nbsp;</p>
 
@@ -118,8 +127,6 @@
 
 ### Design tools on Windows
 
-1. [NexusFont](http://www.xiles.net/) : Font manager.
-1. [Pencil](http://pencil.evolus.vn/) : <mark>~~$~~ Free</mark> open sourced wireframing app (for Windows).
 1. [System Color Picker](https://www.microsoft.com/en-ca/p/system-color-picker/9pdncssk83f1) : Stand alone color picker.
 
 ### Content edition/integration on Windows
