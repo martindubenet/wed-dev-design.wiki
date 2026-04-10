@@ -42,22 +42,22 @@
 
 ## Design tools
 
-> Since Canva baught it, [Affinity](/martindubenet/wed-dev-design/wiki/app-•-Canva-Affinity) is now a free unified application supported on both **MacOS**, **Windows** and soon on **iPadOS**.<br />
-> One single application now contains the 3 previous solutions, _Vector_, _Photo_ and _Design_ plus the _Canva Ai_.
+> Since Canva baught it, [Affinity](/martindubenet/wed-dev-design/wiki/app-•-Canva-Affinity) is now a <mark>~~$~~ free</mark> unified application supported on both **MacOS**, **Windows** and soon on **iPadOS**.<br />
+> One single application now contains the 3 previous solutions, <kbd>Vector</kbd>, <kbd>Photo</kbd> and <kbd>Layout</kbd> plus the <kbd>Canva Ai</kbd>.
 > ![Affinity 2026 GUI](https://i.ibb.co/fdQt6wRz/Affinity-2026gui.gif)
 
 1. Options for a **live interactive mockup** system:
    1. $ [Figma app](https://www.figma.com/downloads/) : Figma is a webapp for fast design interactive UI mockups. But it is also available as standalone app on your station allowing better notifications throughout the OS.
-   1. $$ [Affinity Designer](https://affinity.serif.com/en-us/designer/desktop/) standalone application (multi OS app) for designing UI mockups.
-   1. $$$ [Adobe Experience Design (_XD_)](/martindubenet/wed-dev/wiki/app-%E2%80%A2-Adobe-XD) included in Adobe CC.
+   1. $$$ [~~Adobe Experience Design~~ (_XD_)](/martindubenet/wed-dev/wiki/app-%E2%80%A2-Adobe-XD) included in Adobe CC. <mark>⚠ NOW OBSOLETE</mark>
    1. $$$$ [Axure](https://www.axure.com/) for a wopping 5000 $/year licence.
-1. [FontBase](https://fontba.se/) : Multi OS free font manager app.
+1. [Affinity](https://affinity.serif.com/en-us/designer/desktop/) <mark>~~$~~ free</mark> standalone application (multi OS app) in which the <kbd>Layout</kbd> is for designing UI mockups.
+1. [FontBase](https://fontba.se/) : Multi OS <mark>~~$~~ free</mark> font manager app.
 1. [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
 1. [Google Stitch](https://stitch.withgoogle.com/) : _Vide design_ of user interface (UI) via Ai agent.
 1. [Pencil](http://pencil.evolus.vn/) : Multi OS open-source GUI prototyping tool for ALL platforms.
 1. [SkyFonts](https://www.fonts.com/web-fonts/google) : To sync and manage Google Fonts on my work station.
 1. [InkScape](/martindubenet/wed-dev/wiki/app-•-InkScape) : Vertorial drawing app. Great for SVG files.
-1. [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS free app.
+1. [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS <mark>~~$~~ free</mark> app.
 1. [Color Declination Picker](https://codepen.io/martindubenet/full/ZZLMMa) : Online open-sourced Webapp from [_Mozilla Developer Network_](https://developer.mozilla.org/fr/docs/Web/CSS/Couleurs_CSS/S%C3%A9lecteur_de_couleurs)
 
 > _If you need to Uninstall Adobe CC app on Windows you will need the official [official Adobe CC Uninstaller](https://helpx.adobe.com/creative-cloud/help/uninstall-creative-cloud-desktop-app.html)_
@@ -73,10 +73,11 @@
 
 ## Content edition/integration
 
-1. [LingvaNex](https://lingvanex.com/products/) : Free translation application for all OS.
-1. [Typora.io](https://typora.io) : Markdown`.md` file editor FREE for all OS (Windows, Linux & _BETA MacOS_).
+1. Claude Code
+1. [LingvaNex](https://lingvanex.com/products/) : <mark>~~$~~ Free</mark> translation application for all OS.
+1. [Typora.io](https://typora.io) : Markdown`.md` file editor <mark>~~$~~ free</mark> for all OS (Windows, Linux & _BETA MacOS_).
 1. [PoEdit](https://poedit.net/) : Translation editor for `.po` files.
-1. [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code) : FREE source code editor from Microsoft.
+1. [Visual Studio Code](/smartdub/wed-dev/wiki/app-•-Visual-Studio-Code) : <mark>~~$~~ free</mark> source code editor from Microsoft.
 1. [Webstorm](/smartdub/wed-dev/wiki/app-•-Jetbrains-Webstorm) : 120$/year (USD) source code editor from jetBrains.
 
 
@@ -98,7 +99,7 @@
 
 ### Design tools on macOS 
 
-1. [Sketch App](https://www.sketchapp.com/) is the leader standalone applications on the market for designing UI mockups.
+1. $$ [Sketch App](https://www.sketchapp.com/) was the leader standalone applications on the market for designing UI mockups until Figma took the crown. The price is less an issue then the fact that it is code for Apple Cacao and will never expand on other OS.
 
 ### Content editing/integration on macOS
 
@@ -111,13 +112,13 @@
 ### OS system tools
 
 1. [windirstat (_Windows Directory Statistics_)](https://windirstat.net/) : A disk usage statistics viewer and cleanup tool for various versions of Windows OS.
-1. [Windows Defender Antivirus](https://www.microsoft.com/en-ca/windows/comprehensive-security) : Previously known as _Windows Security Essentials_ for older OS then Win10, this is on of the best (free and clean, without spam) antivirus available out there since at least the mid 20tens.
+1. [Windows Defender Antivirus](https://www.microsoft.com/en-ca/windows/comprehensive-security) : Previously known as _Windows Security Essentials_ for older OS then Win10, this is on of the best (<mark>~~$~~ free</mark> and clean, without spam) antivirus available out there since at least the mid 20tens.
 1. [WinMerge](http://winmerge.org/) : Compare and merge ANY files, regardless of their origins.
 
 ### Design tools on Windows
 
 1. [NexusFont](http://www.xiles.net/) : Font manager.
-1. [Pencil](http://pencil.evolus.vn/) : Free open sourced wireframing app (for Windows).
+1. [Pencil](http://pencil.evolus.vn/) : <mark>~~$~~ Free</mark> open sourced wireframing app (for Windows).
 1. [System Color Picker](https://www.microsoft.com/en-ca/p/system-color-picker/9pdncssk83f1) : Stand alone color picker.
 
 ### Content edition/integration on Windows
