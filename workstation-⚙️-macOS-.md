@@ -154,6 +154,10 @@ System Settings ➥ **Keyboard** ➥ Text input ➥ Input sources ➥ <kbd>Edit<
       * For double quotes: <kbd>« abc »</kbd>
       * For single quotes: <kbd>'abc'</kbd>
 
+#### Toggle between (text) input sources
+* <kbd>⌃Ctrl</kbd>+<kbd>Space</kbd> : Select the previous text source,
+* <kbd>⌃Ctrl</kbd>+<kbd>⌘Command</kbd>+<kbd>Space</kbd> : Select the next in input menu.
+
 ### Open With
 
 Useful tutorial about how to [_open anything in **VS Code** using a MacOS **Quick Action**_](https://www.jimbobbennett.io/open-anything-in-vs-code-using-a-macos-quick-action/).
