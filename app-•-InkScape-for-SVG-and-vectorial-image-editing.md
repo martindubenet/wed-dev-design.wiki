@@ -1,6 +1,6 @@
 # Inkscape
 
-http://www.inkscape.org/
+https://www.inkscape.org/
 
 Inkscape natively supports opening or importing many different formats, such as SVG, SVGZ (gzipped SVG), PDF, EPS, and AI (Adobe Illustrator) formats. And, as of version 0.91, Inkscape can import CDR (CorelDraw) and VSD (Visio) natively.
 
