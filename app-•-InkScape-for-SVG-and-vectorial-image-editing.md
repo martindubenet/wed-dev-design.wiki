@@ -2,27 +2,38 @@
 
 http://www.inkscape.org/
 
-> _Inkscape natively supports opening or importing many different formats, such as SVG, SVGZ (gzipped SVG), PDF, EPS, and AI (Adobe Illustrator) formats. And, as of version 0.91, Inkscape can import CDR (CorelDraw) and VSD (Visio) natively._
+Inkscape natively supports opening or importing many different formats, such as SVG, SVGZ (gzipped SVG), PDF, EPS, and AI (Adobe Illustrator) formats. And, as of version 0.91, Inkscape can import CDR (CorelDraw) and VSD (Visio) natively.
 
-## Warning!
+> ### <mark>⚠ Warning!</mark>
+> 1. #### InkScape does NOT export as EPS
+>    Contrary to what the app’s « _Save As EPS_ » option let you believe InkScape does NOT export as real PostScript. Instead it generates a compressed bitmap as a flatten layer that is saved with the extension «<kbd>.eps</kbd>» which is kinda dum if you ask me.<br/>
+>    [If you want to EXPORT AS EPS follow this tutorial](https://blog.linuxgrrl.com/2013/08/12/how-to-produce-vector-eps-with-cmyk-color-using-free-software/).
+>    _This will require you to install the [Scribus app](https://www.scribus.net/downloads/)._
+> 1. #### Install fonts for ALL users
+>    On Windows PC, InkScape requires that new fonts (from **Google Fonts** or others) needs to be _INSTALL FOR ALL USERS_. |
+>    ![Install Google Fonts for all users is required by InkScape](https://i.imgur.com/kRgePxw.png) |
 
-| On Windows PC, InkScape requires that new fonts (from **Google Fonts** or others) needs to be _INSTALL FOR ALL USERS_. |
-| --- |
-| ![Install Google Fonts for all users is required by InkScape](https://i.imgur.com/kRgePxw.png) |
+&nbsp;
 
-### InkScape does NOT export as EPS
+## Preferences
 
-Contrary to what the app’s « _Save As EPS_ » option let you believe InkScape does NOT export as real PostScript. Instead it generates a compressed bitmap as a flatten layer that is saved with the extension «<kbd>.eps</kbd>» which is kinda dum if you ask me.
+* Interface
+   * Theming
+      * Font scale: `110%` (on 4K screens)
+   * Toolbars
+      * icon size: `125%` (on 4K screens)
+      * Snap controls bar: `🔘 Advanced`
+   * Color Selector
+      * Visible color pickers: ✅ `HSL`, `RGB`, `CMYK`, `OKHSL`.
+* Spellcheck : ✅ Ignore words in ALL CAPITALS.
 
-> [If you want to EXPORT AS EPS follow this tutorial](https://blog.linuxgrrl.com/2013/08/12/how-to-produce-vector-eps-with-cmyk-color-using-free-software/).
-> _This will require you to install the [Scribus app](https://www.scribus.net/downloads/)._
-
+&nbsp;
 
 ## Required plugin
 
 ### [SVGO-inkscape](/juanfran/svgo-inkscape)
 
-> The default Inkscape SVG files require a lot of inkscape metadata for edition purposes since SVG is the default file extension at inkscape. Using SVGO we can remove a lot of redundant and useless information such as editor metadata, comments, hidden elements, default or non-optimal values and other stuff that can be safely removed or converted without affecting SVG rendering result.
+The default Inkscape SVG files require a lot of inkscape metadata for edition purposes since SVG is the default file extension at inkscape. Using SVGO we can remove a lot of redundant and useless information such as editor metadata, comments, hidden elements, default or non-optimal values and other stuff that can be safely removed or converted without affecting SVG rendering result.
 
 #### [SVGO](/svg/svgo) 
 
