@@ -379,6 +379,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 🚚 | `&#128666;` | 1f69a | Delivery truck | Camion de livraison
 | 🚲 | `&#128690;` | 1f6b2 | Bicycle | Vélo à pédale
 | 🚳 | `&#128691;` | 1f6b3 | No bibcycle allowed | Vélo interdit
+| 📍 | `&#128205;` | 1f4cd | Round pin point on maps | Punaise de géo-localisation
 | ✈ | `&#9992;` | 2708 | Airplane | Avion
 | 🛫 | `&#128747;` | 1f6eb | Airplane departure from airstrip | Départ d'avion d'une piste d'aviation
 | 🛬 | `&#128748;` | 1f6ec | Airplane arrival on airstrip | Arrivée d'avion sur une piste d'aviation
