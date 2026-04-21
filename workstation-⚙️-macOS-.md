@@ -160,7 +160,7 @@ System Settings ➥ **Keyboard** ➥ Text input ➥ Input sources ➥ <kbd>Edit<
 
 ### Open With
 
-Useful tutorial about how to [_open anything in **VS Code** using a MacOS **Quick Action**_](https://www.jimbobbennett.io/open-anything-in-vs-code-using-a-macos-quick-action/).
+Useful tutorial about how to [_open anything in **VS Code** using a MacOS **Quick Action**_](https://jimbobbennett.dev/blogs/open-anything-in-vs-code-using-a-macos-quick-action/).
 
 
 ### Volumes
