@@ -159,8 +159,31 @@ System Settings ➥ **Keyboard** ➥ Text input ➥ Input sources ➥ <kbd>Edit<
 * <kbd>⌃Ctrl</kbd>+<kbd>⌘Command</kbd>+<kbd>Space</kbd> : Select the next in input menu.
 
 ### Open With
+Add your own custom _Quick Action_ to the Finder contextual menu via the **Automator** app to open a folder **within VS Code's Explorer window**.
 
-Useful tutorial about how to [_open anything in **VS Code** using a MacOS **Quick Action** via the **Automator** app_](https://jimbobbennett.dev/blogs/open-anything-in-vs-code-using-a-macos-quick-action/).
+> <mark>Important:</mark> Make sure that you have setup the `code` command line (to enable VS Code command from Terminal) BEFORE starting these steps.
+
+1. In **Terminal**, enter this line to validate where your VS Code is installed: `which code`.
+1. Launch Automator,
+1. Create a new Quick Action,
+1. Choose the __****Quick Action****__ type of document,
+1. From the LEFT section,
+   1. From the list click « __****Run Shell Script****__ » (Library ➥ Utilities ➥ Run Shell Script)
+   1. For the option « __Pass input__ » select `as argument`,
+   1. Copy/Paste this script `/usr/local/bin/code "$*"` (__This contains the path you got from step 1__)
+1. From the TOP section,
+   1. For the field « __Workflow receives current__ » select `files or folders`,
+   1. For the field « __in__ » select `Finder.app`,
+   1. Choose an icon and it's color.
+1. If you don't see a SAVE button click <kbd>⌘Command</kbd>+<kbd>S</kbd>,
+1. Save as `Open in VS Code`
+   > The name you gives here is what will be displayed in the contextual menu.
+
+> The above instructions are a mix from this <mark>outdated</mark> tutorial about how to [_open anything in **VS Code** using a MacOS **Quick Action** via the **Automator** app_](https://jimbobbennett.dev/blogs/open-anything-in-vs-code-using-a-macos-quick-action/) and Claude.ai discussion to fix my VS Code preference with these two lines for `settings.json`:
+> ```
+>    // "window.newWindowProfile": "Default",
+>    "window.openFoldersInNewWindow": "on"
+> ```
 
 
 ### Volumes
