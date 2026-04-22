@@ -3,43 +3,43 @@
 
 ### [Fast shortcuts](https://support.apple.com/en-us/HT201236)
 
-1. **Clear copied text**
-   * After copying an element click on theis 4 keys combination <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>V</kbd> to clear the styling format from what is in your clipboard BEFORE pasting it as **plain text**. If you find this too much, scroll down to see how to create your own « _App Shortcut_ » for the command `Paste and Match Style`.
-1. **Safari**
-   * <kbd>⌘Command</kbd>+<kbd>L</kbd> : Set focus in address bar.
-1. **Search**
-   * <kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens **Spot light** (_floating window_) to search on macOS.
-   * <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens the Search field within **Finder** window.
-1. **Color picker**
-   1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>C</kbd> : Copy color values as text. _More about **Digital Color Meter** native app is available on [support.apple.com](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
-1. **Text inputs**
-   * _Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar) using one of those two options:<br>(request to [enable shortcut](#peripherals) in Keyboard settings)_
+#### Clear copied text
+* After copying an element click on theis 4 keys combination <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>V</kbd> to clear the styling format from what is in your clipboard BEFORE pasting it as **plain text**. If you find this too much, scroll down to see how to create your own « _App Shortcut_ » for the command `Paste and Match Style`.
+#### Safari
+* <kbd>⌘Command</kbd>+<kbd>L</kbd> : Set focus in address bar.
+#### Search
+1. <kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens **Spot light** (_floating window_) to search on macOS.
+1. <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens the Search field within **Finder** window.
+#### Color picker
+* <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>C</kbd> : Copy color values as text. _More about **Digital Color Meter** native app is available on [support.apple.com](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
+#### Text inputs
+1. _Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar) using one of those two options:<br>(request to [enable shortcut](#peripherals) in Keyboard settings)_
       * <kbd>fn⬆</kbd> (_when NOT within a text editor_),
       * If within a text editor ⮕ <kbd>⌃Ctrl</kbd>+<kbd>⌥Option</kbd>+<kbd>Spacebar</kbd>
-   * Emoticons 🎭👉 <kbd>⌃Ctrl</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd>
-1. **Toggle view**
-   * <kbd>fn⬆</kbd>+<kbd>F11</kbd> : Toggle from the actual view to **Desktop** and back.
-   * <kbd>⌘Command</kbd>+<kbd>↦Tab</kbd> : Navigate through open apps.
-   * <kbd>⌘Command</kbd>+<kbd>h</kbd> : Hide the active window.
-1. **Finder**
-   * _**Focus on an image**_ + <kbd>Spacebar</kbd> : Opens preview while you keep the key down.
-   * <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Focus on the Search field within **Finder** window.
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
-   * <kbd>⌘Command</kbd>+<kbd>J</kbd> : Show View Options
-      * <kbd>Check</kbd>`✅ Calculate all sizes` : Displays _FOLDER SIZE_ in Finder’s **Sizes** columns
-      * <kbd>Check</kbd>`✅ Show Library folder` : Turns _Library_ visible in the list.
-1. **Notifications**
-   * Click on the date and time to toggle the _Notifications_ window.
-   * Scroll down the _Notifications_ window and click on Edit Widgets to customize the view to your needs.
-1. **Mail**
-   * [Annotate email attachments](https://support.apple.com/en-ca/guide/mail/mlhl98889a61/mac).
-1. **Screenshot on Mac**
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>3</kbd> : Captures the entire screen.
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd> : Captures a portion of the screen.
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd>+<kbd>Spacebar</kbd> : Captures the active window (or menu).
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>5</kbd> : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
-   * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>6</kbd> : Captures the MacBook Pro _Touch Bar_.
+1. Emoticons 🎭👉 <kbd>⌃Ctrl</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd>
+#### Toggle view
+1. <kbd>fn⬆</kbd>+<kbd>F11</kbd> : Toggle from the actual view to **Desktop** and back.
+1. <kbd>⌘Command</kbd>+<kbd>↦Tab</kbd> : Navigate through open apps.
+1. <kbd>⌘Command</kbd>+<kbd>h</kbd> : Hide the active window.
+#### Finder
+1. _**Focus on an image**_ + <kbd>Spacebar</kbd> : Opens preview while you keep the key down.
+1. <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Focus on the Search field within **Finder** window.
+1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
+1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
+1. <kbd>⌘Command</kbd>+<kbd>J</kbd> : Show View Options
+   * <kbd>Check</kbd>`✅ Calculate all sizes` : Displays _FOLDER SIZE_ in Finder’s **Sizes** columns
+   * <kbd>Check</kbd>`✅ Show Library folder` : Turns _Library_ visible in the list.
+#### Notifications
+1. Click on the date and time to toggle the _Notifications_ window.
+1. Scroll down the _Notifications_ window and click on Edit Widgets to customize the view to your needs.
+#### Mail
+* [Annotate email attachments](https://support.apple.com/en-ca/guide/mail/mlhl98889a61/mac).
+#### Screenshot on Mac**
+1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>3</kbd> : Captures the entire screen.
+1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd> : Captures a portion of the screen.
+1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd>+<kbd>Spacebar</kbd> : Captures the active window (or menu).
+1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>5</kbd> : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
+1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>6</kbd> : Captures the MacBook Pro _Touch Bar_.
 
 ### Screenshots and Screenrecordings
 
