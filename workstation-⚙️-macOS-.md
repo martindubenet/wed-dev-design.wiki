@@ -22,6 +22,7 @@
    * <kbd>⌘Command</kbd>+<kbd>↦Tab</kbd> : Navigate through open apps.
    * <kbd>⌘Command</kbd>+<kbd>h</kbd> : Hide the active window.
 1. **Finder**
+   * _**Focus on an image**_ + <kbd>Spacebar</kbd> : Opens preview while you keep the key down.
    * <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Focus on the Search field within **Finder** window.
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
    * <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
