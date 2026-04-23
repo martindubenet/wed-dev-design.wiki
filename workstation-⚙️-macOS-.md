@@ -45,7 +45,7 @@
 
 #### iPad as an addiotional display
 
-You can use iPad as an aditional touch screen display for you macOS workstation.
+You can use iPad as an aditional touch screen display for you macOS workstation. Up to iPadOS 26 and macOS 26 this was possible via the ~~Sidecar~~ option (Settings/Display/Sidecar) but this option is now obsolete replace by a different settings.
 
 * Youtube tutorial: https://youtu.be/1cJcJNk7vIQ?si=PJDeW-oq-p8ohz2_
 
