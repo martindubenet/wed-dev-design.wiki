@@ -34,14 +34,22 @@
 1. Scroll down the _Notifications_ window and click on Edit Widgets to customize the view to your needs.
 #### Mail
 * [Annotate email attachments](https://support.apple.com/en-ca/guide/mail/mlhl98889a61/mac).
-#### Screenshot on Mac**
+#### Screenshot on Mac
 1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>3</kbd> : Captures the entire screen.
 1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd> : Captures a portion of the screen.
 1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd>+<kbd>Spacebar</kbd> : Captures the active window (or menu).
 1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>5</kbd> : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
 1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>6</kbd> : Captures the MacBook Pro _Touch Bar_.
 
-### Screenshots and Screenrecordings
+### Displays
+
+#### iPad as an addiotional display
+
+You can use iPad as an aditional touch screen display for you macOS workstation.
+
+* Youtube tutorial: https://youtu.be/1cJcJNk7vIQ?si=PJDeW-oq-p8ohz2_
+
+#### Screenshots and Screenrecordings
 
 > _Try [Shottr](https://shottr.cc/) free app with incorporated features like ruler, pixelate area, remote saves, etc._
 
@@ -54,7 +62,7 @@ By default the screenshots are saved within `~/Documents/Screenshots/` _as_ `Scr
 
 Native screen recordings (or _**screencasts**_) are saved within the (hidden by default) «_User's Library_» under `~/Library/ScreenRecordings/`. **Keep an eye on this folder size** because it gets huge very fast.
 
-#### iMovie default projects repository
+##### iMovie default projects repository
 * `~/Movies/iMovie Library.imovielibrary/*`
 
 
