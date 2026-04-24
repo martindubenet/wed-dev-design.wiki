@@ -115,7 +115,7 @@ In Figma's logic **each text comment is a thread**.
 | Toggle to **Design** mode in the right _Aside Sidebar_ | <kbd>Alt</kbd>+<kbd>8</kbd> | <kbd>⌥Option</kbd>+<kbd>8</kbd> | `Main menu`➥`View`➥`Panels`➥`Open design panel`
 | Toggle to **Prototype** mode in the right _Aside Sidebar_ | <kbd>Alt</kbd>+<kbd>9</kbd> | <kbd>⌥Option</kbd>+<kbd>9</kbd> | `Main menu`➥`View`➥`Panels`➥`Open prototype panel`
 | Toggle vector view | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | `Main menu`➥`View`➥`Outlines`➥`Show outlines`
-| Toggle 👁 visibility | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>H</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>H</kbd> | `Main menu`➥`Object`➥`Show/Hide Selection`
+| Toggle 👁 visibility | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>H</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>H</kbd> | `Main menu`➥`Object`➥`Show/Hide Selection` (Fold/Unfold)
 | Zoom reset (100%) | <kbd>Ctrl</kbd>+<kbd>0</kbd> | <kbd>⌘Command</kbd>+<kbd>0</kbd> | `Main menu`➥`View`➥`Zoom to 100%`
 | Zoom out to view all frames | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | `Main menu`➥`View`➥`Zoom to fit`
 | Zoom in to the active element | <kbd>ꜛSHIFT</kbd>+<kbd>2</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>2</kbd> | `Main menu`➥`View`➥`Zoom to selection`
