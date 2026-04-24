@@ -112,9 +112,9 @@ In Figma's logic **each text comment is a thread**.
 | Open the **Ressources** dialog window from which you can search of navigate within a list of available _`Components`_, _`Plugins`_ or _`Widgets`_ items via tabs | <kbd>ꜛSHIFT</kbd>+<kbd>i</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>i</kbd> |
 | Open the **Libraries** dialog window from where you can review _**Updates**_ | <kbd>Alt</kbd>+<kbd>3</kbd> | <kbd>⌥Option</kbd>+<kbd>3</kbd> | ~`Main menu`➥`View`➥`Panels`➥`Libraries`~
 | **Collapse layers** (toggle) | <kbd>Alt</kbd>+<kbd>L</kbd> | <kbd>⌥Option</kbd>+<kbd>L</kbd> | `Main menu`➥`Object`➥`Collapse layers` (Fold/Unfold)
-| Switch right _Aside Sidebar_ to **Design Mode** | <kbd>Alt</kbd>+<kbd>8</kbd> | <kbd>⌥Option</kbd>+<kbd>8</kbd> | `Main menu`➥`View`➥`Panels`➥`Open design panel`
-| Switch right _Aside Sidebar_ to **Prototype** | <kbd>Alt</kbd>+<kbd>9</kbd> | <kbd>⌥Option</kbd>+<kbd>9</kbd> | `Main menu`➥`View`➥`Panels`➥`Open prototype panel`
-| Vector view (toggle) | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | `Main menu`➥`View`➥`Outlines`➥`Show outlines`
+| 🍥 Switch right _Aside Sidebar_ to **Design Mode** | <kbd>Alt</kbd>+<kbd>8</kbd> | <kbd>⌥Option</kbd>+<kbd>8</kbd> | `Main menu`➥`View`➥`Panels`➥`Open design panel`
+| ▶ Switch right _Aside Sidebar_ to **Prototype** | <kbd>Alt</kbd>+<kbd>9</kbd> | <kbd>⌥Option</kbd>+<kbd>9</kbd> | `Main menu`➥`View`➥`Panels`➥`Open prototype panel`
+| ⊕ Vector view (toggle) | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>O</kbd> | `Main menu`➥`View`➥`Outlines`➥`Show outlines`
 | 👁 Toggle selection visibility | <kbd>Ctrl</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>H</kbd> | <kbd>⌘Command</kbd>+<kbd>ꜛSHIFT</kbd>+<kbd>H</kbd> | `Main menu`➥`Object`➥`Show/Hide Selection`
 | 🔍 Zoom reset (100%) | <kbd>Ctrl</kbd>+<kbd>0</kbd> | <kbd>⌘Command</kbd>+<kbd>0</kbd> | `Main menu`➥`View`➥`Zoom to 100%`
 | 🔍 Zoom out to view all frames | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | <kbd>ꜛSHIFT</kbd>+<kbd>1</kbd> | `Main menu`➥`View`➥`Zoom to fit`
