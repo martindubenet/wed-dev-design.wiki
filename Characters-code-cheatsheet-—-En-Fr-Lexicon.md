@@ -207,7 +207,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | 𝍍 | `&#119629;` | 1d34d | Tetragram for hardness, Coding terminal, CLI | Suite de quatre caractères pour illustrer la dureté (!?) | [fa](https://fontawesome.com/v5.15/icons/terminal?style=solid)
 | 📋 | `&#128203;` | 1f4cb | Clipboard, List, ToDo | Liste, Tâche | [fa](https://fontawesome.com/v5.15/icons/clipboard?style=solid), [fa](https://fontawesome.com/v5.15/icons/clipboard-list-check?style=solid), [fa](https://fontawesome.com/v5.15/icons/ballot-check?style=solid)
 | 🗑 | `&#128465;` | 1f5d1 | Wastebasket, Trash can, Garbage | Poubelle, Corbeille, Ordure | [fa](https://fontawesome.com/v5.15/icons/trash-alt?style=solid)
-| ∢ | `` | 2222 | Spherical Angle, Vector view, Isometric view | 
+| ∢ | `&#8738;` | 2222 | Spherical Angle, Vector view, Isometric view | Vue isométrique
 
 
 ## Ui Rating
