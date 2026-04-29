@@ -47,9 +47,12 @@
 
 You can use iPad as an aditional touch screen display for you macOS workstation. Up to iPadOS 26 and macOS 26 this was possible via the ~~Sidecar~~ option (Settings/Display/Sidecar) but this option is now obsolete, replaced by a different method:
 
+1. Connect both your macOS computer and your iPad via a compatible USB cable.
 1. Go to <kbd>System Settings</kbd> ➥ <kbd>Displays</kbd>.
-1. Click on the Plus button <kbd>+ ▼</kbd> in the bottom-Right corner of the modal.
+1. Click on the _**Plus**_ button <kbd>+ ▼</kbd> in the bottom-Right corner of the modal.
 1. Select your iPad.
+1. Your iPad should now appear on top of the modal as one of the displays.
+1. Click the <kbd>Arrange</kbd> button next to the _**Plus**_ button you clicked previously.
 
 * Read more: [_Use your iPad as a second display for your Mac_](https://support.apple.com/en-om/guide/mac-help/mchlf3c6f7ae/mac) on Mac User Guide.
 
