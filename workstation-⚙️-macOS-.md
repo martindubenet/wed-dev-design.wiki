@@ -43,11 +43,15 @@
 
 ### Displays
 
-#### iPad as an addiotional display
+#### iPad as an additional display
 
-You can use iPad as an aditional touch screen display for you macOS workstation. Up to iPadOS 26 and macOS 26 this was possible via the ~~Sidecar~~ option (Settings/Display/Sidecar) but this option is now obsolete replace by a different settings.
+You can use iPad as an aditional touch screen display for you macOS workstation. Up to iPadOS 26 and macOS 26 this was possible via the ~~Sidecar~~ option (Settings/Display/Sidecar) but this option is now obsolete, replaced by a different method:
 
-* Youtube tutorial: https://youtu.be/1cJcJNk7vIQ?si=PJDeW-oq-p8ohz2_
+1. Go to <kbd>System Settings</kbd> ➥ <kbd>Displays</kbd>.
+1. Click on the Plus button <kbd>+ ▼</kbd> in the bottom-Right corner of the modal.
+1. Select your iPad.
+
+* Read more: [_Use your iPad as a second display for your Mac_](https://support.apple.com/en-om/guide/mac-help/mchlf3c6f7ae/mac) on Mac User Guide.
 
 #### Screenshots and Screenrecordings
 
@@ -433,7 +437,7 @@ To [update to lastest version of **Xcode Command Line Tools**](https://stackover
    > ```zsh
    > sudo rm -rf /Library/Developer/CommandLineTools
    > ```
-1. Go to <kbd>System Settings</kbd> > <kbd>Software Update</kbd>. Under the <kbd>Updates Available</kbd> section you should see« _Command Line Tools for Xcode_ »
+1. Go to <kbd>System Settings</kbd> ➥ <kbd>Software Update</kbd>. Under the <kbd>Updates Available</kbd> section you should see« _Command Line Tools for Xcode_ »
    > Click the button « **Update Now** ».
 1. Return to the Terminal and type this command
    > ```zsh
