@@ -70,7 +70,10 @@ Linux terminal ( macOS) users can run _VS Code_ from the terminal. This is ve
 
 ![shell command](https://code.visualstudio.com/assets/docs/setup/mac/shell-command.png)
 
+User CLI to launch VS Code in a preset local repository
 
+1. Edit your (hidden) shell file : `~/.zshrc`,
+1. Add an alias to use in your CLI (Terminal) app : `alias vsc99='code ~/Projects/Example99'`
 
 &nbsp;
 
