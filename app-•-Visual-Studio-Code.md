@@ -146,8 +146,6 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
     "workbench.editorAssociations": {
         "*.svg": "default"
     },
-    "workbench.preferredDarkColorTheme": "Nu Disco Dark",
-    "workbench.preferredLightColorTheme": "Nu Disco Dark",
     "workbench.startupEditor": "newUntitledFile",
     "workbench.tree.indent": 30,
     "[css]": {
@@ -218,7 +216,8 @@ The following setup, recommanded for WORKSPACE SETTINGS of a Wordpress Theme dev
 ```bash
 {
     "workbench.colorTheme": "Nu Disco Dark",
-    "workbench.startupEditor": "none",
+    "workbench.preferredDarkColorTheme": "Nu Disco Dark",
+    "workbench.preferredLightColorTheme": "Nu Disco Dark",
 }
 ```
 
