@@ -146,7 +146,8 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
     "workbench.editorAssociations": {
         "*.svg": "default"
     },
-    "workbench.preferredDarkColorTheme": "Default Dark+",
+    "workbench.preferredDarkColorTheme": "Nu Disco Dark",
+    "workbench.preferredLightColorTheme": "Nu Disco Dark",
     "workbench.startupEditor": "newUntitledFile",
     "workbench.tree.indent": 30,
     "[css]": {
