@@ -143,6 +143,9 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
     "svgPreview.autoOpen": false,
     "window.zoomLevel": 1,
     "workbench.colorTheme": "Visual Studio Dark",
+    "workbench.editorAssociations": {
+        "*.svg": "default"
+    },
     "workbench.preferredDarkColorTheme": "Default Dark+",
     "workbench.startupEditor": "newUntitledFile",
     "workbench.tree.indent": 30,
