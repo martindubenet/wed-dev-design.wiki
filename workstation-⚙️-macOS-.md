@@ -268,6 +268,7 @@ In macOS the naming convention cascade:
 ### System Settings
 
 * System Settings ➥ General ➥ **About** ➥ Computer name : `{{💻Computer name}}` (_used in Finder’s sidebar_).
+* System Settings ➥ General ➥ **Date & Time** ➥ `24-hour time ✅`.
 * System Settings ➥ General ➥ **Sharing** ➥ Local hostname ➥ Click **<kbd>[Edit]</kbd>** : `{{⎆Local hostname}}`.
 * System Settings ➥ General ➥ **Language & Region** ➥ Preferred languages : (1st) **English (Canada) _Primary_** then (2nd) **French (Canada) CSA**.
 * System Settings ➥ **Users & Groups** ➥ <kbd>Unlock</kbd>`👆🔓` ➥ Guest User : <kbd>Check</kbd>`✅ Allow guests to log in to this computer`.
