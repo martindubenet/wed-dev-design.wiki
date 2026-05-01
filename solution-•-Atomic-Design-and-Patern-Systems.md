@@ -5,7 +5,7 @@
 
 &nbsp;
 
-![Atomic Design concept](https://i.imgur.com/XpjrcaG.png)
+![Atomic Design concept](https://i.ibb.co/DfZ2ypFC/Atomic-design-systems.png)
 
 &nbsp;
 
@@ -20,9 +20,9 @@
 | **Templates** | Layout of common site block or pages based on a purpose | Site `<header>`, `<footer>` and common `<main>` contents  — Index of articles (list) pages — Detailed article pages — Media player pages — Search results pages — Interactive form pages |
 | **Pages** | A unique page that as it’s own mockup or specifications | Homepage — Contact us — 404 Error — Legal terms of usage and/or privacy statements |
 
-### Maintenance of design systems
+### Responsabilities of design systems maintenance
 
-![Atomic design system components responsibility](https://i.imgur.com/xQjplkX.png)
+![Atomic design system components responsibility](https://i.ibb.co/Kx4z0bv6/Atomic-design-systems-responsabilities.png)
 
 Once a mockup is developed, tested and on live on production servers, coming from a design system or not, the designers should not be allowed to do design request on an existing (web) product without a proper request to do so.
 
