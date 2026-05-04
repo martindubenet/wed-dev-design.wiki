@@ -249,7 +249,7 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | :---: | :---: | :---: | --- | --- | :---: |
 | ` ` | `&nbsp;` | 0020 | Space, Empty space, [White space](https://en.wikipedia.org/wiki/Whitespace_character), `%20` in URLs | Espacement, espace blanc | |
 | , | `&comma;` | 002c | Comma | Virgule
-| * | `&ast;` | 002a | Asterisk, Star | Astérisque | [fa](https://fontawesome.com/icons/Asterisk) |
+| * | `&ast;` | 002a | Asterisk, Star | Astérisque (_Astérix_) | [fa](https://fontawesome.com/icons/Asterisk) |
 | ✱ | `&#10033;` | 2731 | Heavy asterisk, Star | Astérisque gras | [fa](https://fontawesome.com/icons/Asterisk) |
 | ⋮ | `&#8942;` | 22ee | Vertical ellipsis (three dots), Menu | Trois points verticaux, Navigation | [fa](https://fontawesome.com/icons/ellipsis-v?style=solid) |
 | … | `&hellip;` | 2026 | Horizontal ellipsis (three dots) | Trois points horizontaux, Points de suspension | [fa](https://fontawesome.com/icons/Ellipsis) |
