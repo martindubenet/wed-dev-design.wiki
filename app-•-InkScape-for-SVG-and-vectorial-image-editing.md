@@ -15,6 +15,15 @@ Inkscape natively supports opening or importing many different formats, such as 
 
 &nbsp;
 
+## Tips & Tricks
+
+### Set viewport dimensions
+
+> Menu ➥ Edit ➥ Document properties ➥ Display ➥ Viewbox
+> ![Viewport](https://i.ibb.co/7N1vBc9z/Ink-Scape-Document-properties-Display-Viewbox-750x510.png)
+
+&nbsp;
+
 ## Preferences
 
 * Interface
