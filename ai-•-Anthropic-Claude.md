@@ -1,0 +1,14 @@
+# Claude.ai knowledges for power users
+
+
+## Agent skills
+
+> Source: « [_**What are skills**_](https://www.youtube.com/watch?v=bjdBVZa66oU) » _free Youtube tutorial_.
+
+Skils are Markdown files located on your local Claude application (hidden) repository on  macOS.
+
+| Product | Repository | Author
+| :--- | :--- | :---
+| Claude.ai | `/mnt/skills/example.md` | Anthropic only
+| Claude Code (CLI) | `~/.claude/skills/example.md` | User
+| Claude Design | [claude.com/skills](https://claude.com/skills) | Anthropic & Community
