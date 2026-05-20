@@ -9,6 +9,9 @@ Skils are Markdown files located on your local Claude application (hidden) repos
 
 | Product | Repository | Author
 | :--- | :--- | :---
-| Claude.ai | `/mnt/skills/example.md` | Anthropic only
-| Claude Code (CLI) | `~/.claude/skills/example.md` | User
+| Claude.ai | `/mnt/skills/*.md` | Anthropic only
+| Claude Code (CLI) | `~/.claude/skills/*.md` | User
 | Claude Design | [claude.com/skills](https://claude.com/skills) | Anthropic & Community
+
+## Creating artefacts
+ToDo...
