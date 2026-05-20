@@ -1,4 +1,6 @@
-# Claude.ai knowledges for power users
+# Claude.ai
+
+Knowledges for power users
 
 
 ## Agent skills
