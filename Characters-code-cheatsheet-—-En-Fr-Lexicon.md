@@ -57,9 +57,9 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ⭳ | `&#11123;` | 2b73 | <mark>⚠~iOS~</mark><br />Download, Arrow from top to bottom bar. | Télécharger, Flèche vers la base à partir du haut | [fa](https://fontawesome.com/icons/arrow-to-bottom?f=classic) |
 | → | `&rarr;` | 2192 | Arrow to Right, Right-pointing | Flèche vers la Droite | [fa](https://fontawesome.com/icons/arrow-right?f=classic) |
 | ← | `&larr;` | 2190 | Arrow to Left, Left-pointing | Flèche vers la Gauche | [fa](https://fontawesome.com/icons/arrow-left?f=classic) |
-| ↔ | `&harr;` | 2194 | Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche vers la Gauche et la Droite | [fa](https://fontawesome.com/icons/arrow-alt-h?f=classic) |
-| ↕ | - | 2195 | Top Bottom bidirectional arrow | Flèche vers le Haut et le Bas | [fa.1](https://fontawesome.com/icons/Arrow-alt-v&c=arrows) [fa.2](https://fontawesome.com/icons/sort?f=classic) |
-| ⇵ | `&#8693;` | 21f5 | Downwards Arrow Leftwards combined with Downwards Arrow, « Sorting by » action symbol | Flèche vers le bas combinée à flèche vers le haut, Symbole de l'action de « trier par ordre de »
+| ↔ | `&harr;` | 2194 | Bidirectional arrow, Left Right bidirectional arrow. Logical symbols representing _"if and only if"_ statement | Flèche bidirectionnelle, Flèche vers la Gauche et la Droite | [fa](https://fontawesome.com/icons/arrow-alt-h?f=classic) |
+| ↕ | - | 2195 | Bidirectional arrow, Top Bottom bidirectional arrow | Flèche bidirectionnelle, Flèche vers le Haut et le Bas | [fa.1](https://fontawesome.com/icons/Arrow-alt-v&c=arrows) [fa.2](https://fontawesome.com/icons/sort?f=classic) |
+| ⇵ | `&#8693;` | 21f5 | Bidirectional double arrows, Downwards arrow leftwards combined with downwards arrow, « Sorting by » action symbol | Double flèches bidirectionnelles, Flèche vers le bas combinée à flèche vers le haut, Symbole de l'action de « trier par ordre de »
 | ↳ | `&#8627;` | 21b3 | Useful sign to illustrate a child-to-parent (sub-list) relation in plane text document | Symbole utile pour illustré le lien de parenté d'une sous-liste dans un document texte | |
 | ↴ | `&#8628;` | 21b4 | Rightwards down arrow | À droite en bas | [fa](https://fontawesome.com/icons/level-down?f=classic) |
 | ↵ | `&crarr;` | 21b5 | Return sign as illustrated in hidden caracters; Arrow with square corner leftwards; HTML break line icon | Symbole utilisé pour identifier un retour de ligne | |
