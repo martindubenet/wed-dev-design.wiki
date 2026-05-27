@@ -58,7 +58,11 @@ The acronym of «_**User Interface**_» which is the graphical aspect of a digit
 The acronym of «_**User Experience**_» which is the global aspect that the end client perceive when using a (digital, virtual or real) product. This discipline encompasses the _UI_. It is the equivalence of [_Customer Experience_ (CX)⌝](https://en.wikipedia.org/wiki/Customer_experience) but for the internet context.
 
 
-### Front-end development keywords [<kbd title="Scroll back to top">↥</kbd>](#lexicon)
+
+&nbsp;
+
+[<kbd title="Scroll back to top">[↥]</kbd>](#lexicon)
+### Front-end development keywords
 
 #### Angular
 A framework developed by Google for building **user interfaces (UI)**.
@@ -139,7 +143,11 @@ Metrics gathered from user interaction
 An open-source JavaScript module bundler based on (and requiring) the _Node_ app. It is used to define rules, plugins, etc…, for a project allowing web developers to use a modular approach for their web application development.
 
 
-### Project management keywords [<kbd title="Scroll back to top">↥</kbd>](#lexicon)
+
+&nbsp;
+
+[<kbd title="Scroll back to top">[↥]</kbd>](#lexicon)
+### Project management keywords 
 
 * **Agile** is a software development term that justifies reading [this wikipedia page](https://en.wikipedia.org/wiki/Agile_software_development)
    * **Agile Kanban** : A popular [lean method⌝](https://en.wikipedia.org/wiki/Lean_software_development) used to implement agile and DevOps software development based on a [board view⌝](https://www.atlassian.com/agile/kanban/boards). Work is **pulled as capacity permits**, rather than work being pushed into the process when requested (like _Scrum_). This makes this method more appropriate in a make-over project where a new UX or logic is implemented in an already existing application resulting in an unstable solution during the development process.
@@ -151,7 +159,12 @@ An open-source JavaScript module bundler based on (and requiring) the _Node_ app
 #### MVP (_Minimum Viable Product_)
 A rudimentary version of a product with just enough features to be usable by early customers, in order to test its market viability and collect feedback.
 
-### Roles and ressources wording [<kbd title="Scroll back to top">↥</kbd>](#lexicon)
+
+
+&nbsp;
+
+[<kbd title="Scroll back to top">[↥]</kbd>](#lexicon)
+### Roles and ressources wording
 
 Common work flow examples
 
@@ -194,7 +207,8 @@ Person that translate UI mockups in HTML markup for the web browsers. They are W
 
 &nbsp;
 
-## Other documents and ressources [<kbd title="Scroll back to top">↥</kbd>](#lexicon)
+[<kbd title="Scroll back to top">[↥]</kbd>](#lexicon)
+## Other documents and ressources
 
 * http://1idweb.com/doc/cheatsheet/
 
