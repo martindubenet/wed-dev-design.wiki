@@ -1,12 +1,14 @@
 # ![wiki tab](https://i.imgur.com/kZQieDi.png) _Web Dev &amp; Design_
 > ![autoportrait](http://martindube.net/autoportrait__95x150.png)<br>
 > _Welcome to my shared personnal notes. Navigate the **sidebar menu** to find all my precious documents. Search for keywords._
-
-&nbsp;
-
-#### Common quote characters and other punctuations
-
-Single quotes <kbd title="Mathematical single quote for coding">'</kbd> _vs_ <kbd title="Latin « apostrophe » character">’</kbd> &nbsp;<span title="M Dash character">—</span>&nbsp; or double quotes <kbd title="Mathematical double quotes for coding">"…"</kbd> _vs_ <kbd title="English double quotes punctuation">“…”</kbd> _vs_ <kbd title="French and Spanish double quotes punctuation">« … »</kbd>.<br />Also my external link icon <kbd title="Top right quin corner character">⌝</kbd> and icon for navigating to sub-contents <kbd title="Arrow">➥ ➜</kbd>. View more on my complete «&nbsp;[Encoded Characters Cheatsheet](/martindubenet/wed-dev/wiki/Characters-code-cheatsheet-—-En-Fr-Lexicon)&nbsp;» or get my « [_Lorem ipsum_ strings](/martindubenet/contents/wiki/LOREM-IPSUM-%E2%80%A2-Byte-counted-strings) ».<br />Figma related icons: <kbd title="Figma component icon">❖ ◇ ◰</kbd>. My QA icon: <kbd title="QA, Review">👁️‍🗨️ #</kbd>
+> 
+> #### My set of commonly used quote characters and other punctuations
+> * **Single** mathematical quote <kbd title="Mathematical single quote for coding">'</kbd> for coding _<span title="M Dash character">—</span>VS<span title="M Dash character">—</span>_ Literal quote <kbd title="Literal « apostrophe » character">’</kbd>.
+> * **Double** mathematical quotes <kbd title="Mathematical double quotes for coding">"…"</kbd> _<span title="M Dash character">—</span>VS<span title="M Dash character">—</span>_ Literal doubles <kbd title="English double quotes punctuation">“…”</kbd> _<span title="M Dash character">—</span>VS<span title="M Dash character">—</span>_ Double latin quotes <kbd title="French and Spanish double quotes punctuation">« … »</kbd>.<br/>
+(_Note that French &amp; Spanish requires spaces within quotes_)
+> * Radom symbols for navigating to sub-contents <kbd title="Arrow">➥ ➜</kbd>, Figma stuff <kbd title="Figma component icon">❖ ◇ ◰</kbd> and my QA symbols <kbd title="QA, Review">👁️‍🗨️ #</kbd>.
+>
+> _View more on my complete «&nbsp;[Encoded Characters Cheatsheet](/martindubenet/wed-dev/wiki/Characters-code-cheatsheet-—-En-Fr-Lexicon)&nbsp;» or get my «&nbsp;[Lorem ipsum strings](/martindubenet/contents/wiki/LOREM-IPSUM-%E2%80%A2-Byte-counted-strings)&nbsp;»._
 
 #### Typographical convention for coding
 
