@@ -168,12 +168,46 @@ A rudimentary version of a product with just enough features to be usable by ear
 
 Common work flow examples
 
-> _See every arrows_ (➥) _below as nodes of communication where ideas and comments are exchange. The more you have, the better the end product gets._
+See every arrows <kbd>➥</kbd> below as nodes of communication where ideas and comments are exchange. The more you have, the better the end product gets.
 
-1. **Full design and development cycle**<br />Owner ➥ Info.Arch. ➥ Analyst programmer ➥ UX ➥ Back-end dev ➥ Copywriter ➥ UI design ➥ Front-end dev ➥ Webmaster ➥ 📦
-1. **Development cycle** (_excluding design_)<br />Owner ➥ Info.Arch. ➥ Analyst programmer ➥ UX ➥ Back-end dev ➥ Front-end dev ➥ Webmaster ➥ 📦
-1. **Design cycle** (_simplified development_)<br />Owner ➥ Info.Arch. ➥ Copywriter ➥ UX ➥ Copywriter ➥ UI design ➥ Integrator ➥ Webmaster ➥ 📦
-1. **Small Wordpress** (_for comparaison purpose_)<br />Owner ➥ Theme designer ➥ Webmaster ➥ 📦
+1. Full design and development cycle
+   > (1)&nbsp;Owner 
+➥&nbsp;(2)&nbsp;Info.Arch. 
+➥&nbsp;(3)&nbsp;Analyst programmer 
+➥&nbsp;(4)&nbsp;UX 
+➥&nbsp;(5)&nbsp;Back-end dev 
+➥&nbsp;(6)&nbsp;Copywriter 
+➥&nbsp;(7)&nbsp;UI design 
+➥&nbsp;(8)&nbsp;Front-end dev 
+➥&nbsp;(9)&nbsp;Webmaster 
+➥&nbsp;(10)&nbsp;📦
+1. Development cycle
+   > _Excluding design_<br/>
+   > (1)&nbsp;Owner 
+➥&nbsp;(2)&nbsp;Info.Arch. 
+➥&nbsp;(3)&nbsp;Analyst programmer 
+➥&nbsp;(4)&nbsp;UX 
+➥&nbsp;(5)&nbsp;Back-end dev 
+➥&nbsp;(6)&nbsp;Front-end dev
+➥&nbsp;(7)&nbsp;Webmaster 
+➥&nbsp;(8)&nbsp;📦
+1. Design cycle
+   > _Simplified development_<br/>
+   > (1)&nbsp;Owner 
+➥&nbsp;(2)&nbsp;Info.Arch. 
+➥&nbsp;(3)&nbsp;Copywriter 
+➥&nbsp;(4)&nbsp;UX 
+➥&nbsp;(5)&nbsp;Copywriter 
+➥&nbsp;(6)&nbsp;UI design 
+➥&nbsp;(7)&nbsp;Integrator 
+➥&nbsp;(8)&nbsp;Webmaster 
+➥&nbsp;(9)&nbsp;📦
+1. Small business Wordpress
+   > _For comparaison purpose_<br/> 
+   > (1)&nbsp;Owner 
+➥&nbsp;(2)&nbsp;Theme designer 
+➥&nbsp;(3)&nbsp;Webmaster 
+➥&nbsp;(4)&nbsp;📦
 
 #### Designer
 A creative role mastering visual communications to better render contents to users. With the ability to capture and digest people’s desires and style trends, they tends to be sociable individuals.
