@@ -2,7 +2,7 @@
 > ![autoportrait](http://martindube.net/autoportrait__95x150.png)<br>
 > _Welcome to my shared personnal notes. Navigate the **sidebar menu** to find all my precious documents. Search for keywords._
 > 
-> #### My set of commonly used quote characters and other punctuations
+> #### My set of commonly used quote punctuations and other symbols
 > * **Single** mathematical quote <kbd title="Mathematical single quote for coding">'</kbd> for coding _<span title="M Dash character">—</span>VS<span title="M Dash character">—</span>_ Literal quote <kbd title="Literal « apostrophe » character">’</kbd>.
 > * **Double** mathematical quotes <kbd title="Mathematical double quotes for coding">"…"</kbd> _<span title="M Dash character">—</span>VS<span title="M Dash character">—</span>_ Literal doubles <kbd title="English double quotes punctuation">“…”</kbd> _<span title="M Dash character">—</span>VS<span title="M Dash character">—</span>_ Double latin quotes <kbd title="French and Spanish double quotes punctuation">« … »</kbd>.<br/>
 (_Note that French &amp; Spanish requires spaces within quotes_)
