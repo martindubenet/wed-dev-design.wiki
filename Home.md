@@ -9,7 +9,7 @@
 (_Note that French &amp; Spanish requires spaces within quotes_)
 > * Radom symbols for navigating to sub-contents <kbd title="Arrow">➥ ➜</kbd>, Figma stuff <kbd title="Figma component icon">❖ ◇ ◰</kbd> and my QA symbols <kbd title="QA, Review">👁️‍🗨️ #</kbd>.
 >
-> _View more on my complete «&nbsp;[Encoded Characters Cheatsheet](/martindubenet/wed-dev/wiki/Characters-code-cheatsheet-—-En-Fr-Lexicon)&nbsp;» or get my «&nbsp;[Lorem ipsum strings](/martindubenet/contents/wiki/LOREM-IPSUM-%E2%80%A2-Byte-counted-strings)&nbsp;»._
+> _View more on my complete «&nbsp;[Encoded Characters Cheatsheet](/martindubenet/wed-dev/wiki/Characters-code-cheatsheet-—-En-Fr-Lexicon)&nbsp;» or get my «&nbsp;[Lorem ipsum strings](/martindubenet/contents/wiki/LOREM-IPSUM-%E2%80%A2-Byte-counted-strings)&nbsp;» for fast copy/pasting._
 
 &nbsp;
 
