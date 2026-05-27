@@ -11,15 +11,6 @@
 >
 > _View more on my complete «&nbsp;[Encoded Characters Cheatsheet](/martindubenet/wed-dev/wiki/Characters-code-cheatsheet-—-En-Fr-Lexicon)&nbsp;» or get my «&nbsp;[Lorem ipsum strings](/martindubenet/contents/wiki/LOREM-IPSUM-%E2%80%A2-Byte-counted-strings)&nbsp;»._
 
-#### Typographical convention for coding
-
-| type | space rule | cases | _an example_
-| :--- | :--- | :--- | :---
-| **chamelCase** | No white spaces | **First letter is lowercase**, the following words starts by uppercases. | `anExample`
-| **PascalCase** | No white spaces | All words starts with **uppercases**, including the first letter.<br />_Standard nomenclature for server side file names._ | `AnExample`
-| **kebab-case** | White spaces are replaced by **hyphens** (`-`) | All lowercases.<br />_Standard nomenclature for (CSS) class names and (SEO) metas._ | `an-example`
-| **snake_case** | White spaces are replaced by **underscores** (`_`) | All lowercases.<br />_Not recommanded in URLs and SEO metas because search engine bots concatenate words separated by underscores._ | `an_example`
-
 &nbsp;
 
 ## Lexicon
@@ -189,6 +180,15 @@ An analytic person that first digest owner’s (customers and/or product owners)
 
 #### Integrator (_web integrator_)
 Person that translate UI mockups in HTML markup for the web browsers. They are W3C accessibility ([_WCAG_ ⌝](https://www.w3.org/WAI/standards-guidelines/wcag/)) and organic SEO specialist. They master HTML, CSS/Sass for responsive layout accros different devices screens, SVG image coding, and use JavaScript for UI (jQuery) but rely on a Front-end devs to set-up JavaScript frameworks for them to use in a solution. Their JavaScript lines do NOT pass by unitary testing as long as it does not put the solution stability on jeopardy.
+
+#### Typographical convention for coding
+
+| type | space rule | cases | _an example_
+| :--- | :--- | :--- | :---
+| **chamelCase** | No white spaces | **First letter is lowercase**, the following words starts by uppercases. | `anExample`
+| **PascalCase** | No white spaces | All words starts with **uppercases**, including the first letter.<br />_Standard nomenclature for server side file names._ | `AnExample`
+| **kebab-case** | White spaces are replaced by **hyphens** (`-`) | All lowercases.<br />_Standard nomenclature for (CSS) class names and (SEO) metas._ | `an-example`
+| **snake_case** | White spaces are replaced by **underscores** (`_`) | All lowercases.<br />_Not recommanded in URLs and SEO metas because search engine bots concatenate words separated by underscores._ | `an_example`
 
 
 
