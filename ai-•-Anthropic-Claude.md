@@ -4,9 +4,9 @@ Knowledges for power users
 
 &nbsp;
 
-## Tips &amps; Tricks
+## Tips & Tricks
 
-### Local application shortcuts
+### Keyboard shortcuts for local application
 
 | Action | Windows key(s) |  MacOS key(s)
 | :--- | :--- | :--- 
