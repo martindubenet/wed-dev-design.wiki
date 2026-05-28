@@ -2,6 +2,17 @@
 
 Knowledges for power users
 
+&nbsp;
+
+## Tips &amps; Tricks
+
+### Local application shortcuts
+
+| Action | Windows key(s) |  MacOS key(s)
+| :--- | :--- | :--- 
+| Popup widget | ? | 2x <kbd>⌥Option</kbd> fast clicks
+
+&nbsp;
 
 ## Agent skills
 
