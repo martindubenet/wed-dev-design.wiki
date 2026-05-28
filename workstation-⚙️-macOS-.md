@@ -131,6 +131,29 @@ Native screen recordings (or _**screencasts**_) are saved within the (hidden by 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
 
+### [Automator app](https://support.apple.com/en-ca/guide/automator/welcome/mac)
+
+#### Create custom actions for shortcuts
+
+1. Create a new _Quick Action_:
+   1. Open _**Automator**_,
+   1. Click «_**New Document**_», choose «⚙️ _**Quick Action**_».
+   1. In the top-right section select those options:
+      * _Workflow receives current:_ `✅ no input`,
+      * _In:_ `✅ any application`.
+   1. In the top-left section « _Actions_ », search for `Launch Application`.
+   1. Grab this action and **Drag+Drop** it within the grey « _Workflow_ » section on the right-center.
+   1. From the main menu do <kbd>File</kbd>➥<kbd>Save</kbd> and name it « _Open …_ ».
+1. Set the Shortcut:
+   1. From the « ⚙️ _System Settings_ » window, go to <kbd>Keyboard</kbd>➥<kbd>Keyboard Navigation</kbd> and make sure the switch is set to `enable`.
+   1. From there click on the button <kbd>[Keyboard Shortcuts…]</kbd> » to open the modal window.
+   1. From the left navigation list, click on «_**Services**_»
+   1. From the right section, find the directory 📁 <kbd>[>] General</kbd> and toggle it open,
+   1. You should see your created _Quick Action_ listed there: <kbd>📁 General ➥ « Open … »</kbd>
+   1. Select the line of your action and click on the right, within the grey area <kbd>none</kbd>,
+   1. On your keyboard, type your shortcut keys as you would do it. It should then be visible within that same grey area.
+   1. Type the button «_**Done**_».
+
 
 ### Access write issue in Terminal
 
