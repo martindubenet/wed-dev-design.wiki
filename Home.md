@@ -180,7 +180,7 @@ See every arrows <kbd>➥</kbd> below as nodes of communication where ideas and 
 ➥&nbsp;(7)&nbsp;UI design 
 ➥&nbsp;(8)&nbsp;Front-end dev 
 ➥&nbsp;(9)&nbsp;Webmaster 
-➥&nbsp;(10)&nbsp;📦
+➥&nbsp;(10)&nbsp;🟢.www
 1. Development cycle
    > _Excluding design_<br/>
    > (1)&nbsp;Owner 
@@ -190,7 +190,7 @@ See every arrows <kbd>➥</kbd> below as nodes of communication where ideas and 
 ➥&nbsp;(5)&nbsp;Back-end dev 
 ➥&nbsp;(6)&nbsp;Front-end dev
 ➥&nbsp;(7)&nbsp;Webmaster 
-➥&nbsp;(8)&nbsp;📦
+➥&nbsp;(8)&nbsp;🟢.www
 1. Design cycle
    > _Simplified development_<br/>
    > (1)&nbsp;Owner 
@@ -201,13 +201,13 @@ See every arrows <kbd>➥</kbd> below as nodes of communication where ideas and 
 ➥&nbsp;(6)&nbsp;UI design 
 ➥&nbsp;(7)&nbsp;Integrator 
 ➥&nbsp;(8)&nbsp;Webmaster 
-➥&nbsp;(9)&nbsp;📦
+➥&nbsp;(9)&nbsp;🟢.www
 1. Small business Wordpress
    > _For comparaison purpose_<br/> 
    > (1)&nbsp;Owner 
 ➥&nbsp;(2)&nbsp;Theme designer 
 ➥&nbsp;(3)&nbsp;Webmaster 
-➥&nbsp;(4)&nbsp;📦
+➥&nbsp;(4)&nbsp;🟢.www
 
 #### Designer
 A creative role mastering visual communications to better render contents to users. With the ability to capture and digest people’s desires and style trends, they tends to be sociable individuals.
