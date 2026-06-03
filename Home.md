@@ -80,7 +80,7 @@ More important then the browser's public brand name, front-end developers cares 
    * All Google **Chrome** browsers.
    * Microsoft **Edge browsers** for (of course) Windows but also iOS and Android devices.
 
-> _Do not confuse these browser's rendering engines with **[BrowserStack](https://www.browserstack.com/pricing) is NOT a browser**, it is a licenced solution for testing on 20,000+ real devices_ (_as advertise on their website_)
+> _Do not confuse these browser's with **[BrowserStack](https://www.browserstack.com/pricing). The later is NOT a browser**. It is a licenced solution for testing on 20,000+ real devices_ (_as advertise on their website_).
 
 #### CSS (_Cascading Style Sheets_)
 A style sheet language used for describing the user interface (UI) of a document written in a markup language such as HTML. The CSS specifications are maintained by the World Wide Web Consortium (W3C).
