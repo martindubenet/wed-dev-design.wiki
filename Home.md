@@ -229,7 +229,7 @@ An analytic person that first digest owner’s (customers and/or product owners)
 #### Integrator (_web integrator_)
 Person that translate UI mockups in HTML markup for the web browsers. They are W3C accessibility ([_WCAG_ ⌝](https://www.w3.org/WAI/standards-guidelines/wcag/)) and organic SEO specialist. They master HTML, CSS/Sass for responsive layout accros different devices screens, SVG image coding, and use JavaScript for UI (jQuery) but rely on a Front-end devs to set-up JavaScript frameworks for them to use in a solution. Their JavaScript lines do NOT pass by unitary testing as long as it does not put the solution stability on jeopardy.
 
-#### Typographical convention for coding
+### Typographical convention for coding
 
 | type | space rule | cases | _an example_
 | :--- | :--- | :--- | :---
