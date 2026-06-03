@@ -213,15 +213,15 @@ See every arrows <kbd>➥</kbd> below as nodes of communication where ideas and 
 #### Designer
 A creative role mastering visual communications to better render contents to users. With the ability to capture and digest people’s desires and style trends, they tends to be sociable individuals.
 
-* **UX designer** is an ergonomic and/or cognitive science specialist that layouts how a user is expected to navigate within an entire web site or application. After validating with front-end dev team lead they usually render grayed out mockups with specifications and requirements for developpers. They tends to be rational cartesian minded designers.
-* **UI designer** is a graphic designer for the web. They know design trends and use them to render layouts that are pleasent for the users. They create mood-boards, icons, SVG images, decide the proper fonts and apply color themes and graphical styles to images.
+* **UX Designer** is an ergonomic and/or cognitive science specialist that layouts how a user is expected to navigate within an entire web site or application. After validating with front-end dev team lead they usually render grayed out mockups with specifications and requirements for developpers. They tends to be rational cartesian minded designers.
+* **UI Designer** is a graphic designer for the web. They know design trends and use them to render layouts that are pleasent for the users. They create mood-boards, icons, SVG images, decide the proper fonts and apply color themes and graphical styles to images.
 * **Animation designer**, or **Motion designer**, is a niche that sites between UX and UI. They used to be about [Flash ActionScript⌝](https://fr.wikipedia.org/wiki/ActionScript) specialists but since mobiles devices killed that technologie their expertise evolved to ecmascript (JavaScript) for rendering animated SVG images across all devices and browsers
 
 #### Developer
 A _web developer_ is mastering scripted languages for developing coded solutions and managing datas issues. All developper’s scripts are subject to unitary testing for solution stability. Algorithms been the backbone of all scripts, _web developers_ tends to be cartesian minded people.
 
-* **Back-end developer** masters scripting languages for/from database that gets **executed on a server** (_back-end_). Languages like .Net, Java, PHP, Python or Perl among others.
-* **Front-end developer** is above all a «_developper_». As so he also masters scripting languages but the ones that **rendered by the servers** (_front-end_), frameworks like among others NodeJS/npm, Angular, React or VueJS, that executes on the users devices.
+* **Back-end Developer** masters scripting languages for/from database that gets **executed on a server** (_back-end_). Languages like .Net, Java, PHP, Python or Perl among others.
+* **Front-end Developer** is above all a «_developper_». As so he also masters scripting languages but the ones that **rendered by the servers** (_front-end_), frameworks like among others NodeJS/npm, Angular, React or VueJS, that executes on the users devices.
 
 #### Information Architect (_Info.Arch./IA_)
 An analytic person that first digest owner’s (customers and/or product owners) needs then goes through all contents to regroup them. From there they validate the value of those contents with **metrics📊** from Search Engin Specialists [(_SEO_) specialists⌝](https://en.wikipedia.org/wiki/Search_engine_optimization) and _UX Designers_. Usually, if the owner has not done it yet, they define **user personas** that helps the design team and copywriter to visualize their customers and their needs.
