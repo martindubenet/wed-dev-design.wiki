@@ -172,40 +172,41 @@ See every arrows <kbd>➥</kbd> below as nodes of communication where ideas and 
 
 1. Full design and development cycle
    > (1)&nbsp;Owner 
-➥&nbsp;(2)&nbsp;Info.Arch. 
-➥&nbsp;(3)&nbsp;Analyst programmer 
-➥&nbsp;(4)&nbsp;UX 
-➥&nbsp;(5)&nbsp;Back-end dev 
-➥&nbsp;(6)&nbsp;Copywriter 
-➥&nbsp;(7)&nbsp;UI design 
-➥&nbsp;(8)&nbsp;Front-end dev 
-➥&nbsp;(9)&nbsp;Webmaster 
-➥&nbsp;(10)&nbsp;🟢.www
+➥&nbsp;(2)&nbsp;User Insights Analytics  
+➥&nbsp;(3)&nbsp;Information Architect 
+➥&nbsp;(4)&nbsp;Analyst-Programmer
+➥&nbsp;(5)&nbsp;UX 
+➥&nbsp;(6)&nbsp;Back-end dev 
+➥&nbsp;(7)&nbsp;Copywriter 
+➥&nbsp;(8)&nbsp;UI design 
+➥&nbsp;(9)&nbsp;Front-end dev 
+➥&nbsp;(10)&nbsp;Webmaster 
+➥&nbsp;(11)&nbsp;🟢.www
 1. Development cycle
    > _Excluding design_<br/>
    > (1)&nbsp;Owner 
-➥&nbsp;(2)&nbsp;Info.Arch. 
-➥&nbsp;(3)&nbsp;Analyst programmer 
+➥&nbsp;(2)&nbsp;Information Architect  
+➥&nbsp;(3)&nbsp;Analyst-Programmer 
 ➥&nbsp;(4)&nbsp;UX 
-➥&nbsp;(5)&nbsp;Back-end dev 
-➥&nbsp;(6)&nbsp;Front-end dev
+➥&nbsp;(5)&nbsp;Back-end Developer 
+➥&nbsp;(6)&nbsp;Front-end Developer
 ➥&nbsp;(7)&nbsp;Webmaster 
 ➥&nbsp;(8)&nbsp;🟢.www
 1. Design cycle
    > _Simplified development_<br/>
    > (1)&nbsp;Owner 
-➥&nbsp;(2)&nbsp;Info.Arch. 
+➥&nbsp;(2)&nbsp;Information Architect 
 ➥&nbsp;(3)&nbsp;Copywriter 
 ➥&nbsp;(4)&nbsp;UX 
 ➥&nbsp;(5)&nbsp;Copywriter 
-➥&nbsp;(6)&nbsp;UI design 
+➥&nbsp;(6)&nbsp;UI Designer 
 ➥&nbsp;(7)&nbsp;Integrator 
 ➥&nbsp;(8)&nbsp;Webmaster 
 ➥&nbsp;(9)&nbsp;🟢.www
 1. Small business Wordpress
    > _For comparaison purpose_<br/> 
    > (1)&nbsp;Owner 
-➥&nbsp;(2)&nbsp;Theme designer 
+➥&nbsp;(2)&nbsp;Theme Designer 
 ➥&nbsp;(3)&nbsp;Webmaster 
 ➥&nbsp;(4)&nbsp;🟢.www
 
