@@ -20,7 +20,7 @@
 ### Design keywords
 
 #### Atomic CSS
-A method of coding CSS that uses multiple inline generic CSS class as values to render the element within an HTML `style` attribute. This method offers a fast integration time and the best page download performance at the cost of maintenance since each element needs to be edited one-by-one when change requests comes in.
+This CSS application method uses several highly specific **CSS utility classes**, where each class name modifies a single style property and value. It offers rapid integration and optimal page load performance, but requires more complex maintenance. Unlike classic CSS, where a class name refers to a graphic element encoded in a centralized file, here each element styled by a "utility class" must be modified individually with each style change request, necessitating excellent communication between the designer and the developer regarding what needs to be changed.
 
 #### Atomic Design
 This design system consist of (1) _Atoms_, (2) _Molecules_, (3) _Organisms_, (4) _Templates_ and (5) _Pages_ concurrently working together to create effective interface design systems. †Atomic design is not a linear process, but rather a mental model to help us think of our UIs (_User Interfaces_) as both a cohesive whole and a collection of parts at the same time.
