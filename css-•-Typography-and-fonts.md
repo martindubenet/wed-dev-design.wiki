@@ -53,14 +53,16 @@ While the `em` size value is based on the latest defined `font-size` value inher
 | Name/Link | Readybility | Letters | Spreadsheets | Comment
 | :--- | :---: | :---: | :---: | :---
 | Arial* | 5 | 4 | 5 | Common but always great.
-| Consolas (OS Windows) | 5 | 3 | 5 | Perfect for digits
+| Consolas (OS Windows) | 5 | 3 | 5 | Perfect for digits and `<code>`.
 | [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans) | 4 | 4 | 4
 | [Inter](https://fonts.google.com/specimen/Inter) | 5 | 5 | 5 | Gemini: _The "Inter" font is one of the most popular and widely used fonts in Google Font's catalog._
+| [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | 4 | 2 | 5 | Perfect for digits and `<code>`.
 | [Lexend](https://fonts.google.com/specimen/Lexend) | 5 | 5 | 5 | Proven UX
-| [Outfit](https://fonts.google.com/specimen/Outfit) |
-| [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) |
-| [Roboto](https://fonts.google.com/specimen/Roboto) | 5 | 5 | 4 | Burned. Used everywhere since MATERIAL librairy exist.
-| [Sora](https://fonts.google.com/specimen/Sora) |
+| [Noto Sans](https://fonts.google.com/specimen/Noto+Sans) | 4 | 5 | 4 | Great reading. Good for body `<p>`.
+| [Outfit](https://fonts.google.com/specimen/Outfit) | 5 | 5 | 5 | Airy line-height. Rounded shapes. Elegant whit a `font-weight: 300` for body `<p>`.
+| [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) | 5 | 3 | 5 | Bulky line-height. Rouded shape.
+| [Roboto](https://fonts.google.com/specimen/Roboto) | 5 | 5 | 4 | _**⚠Burned!**_ Used everywhere since MATERIAL librairy exist.
+| [Space Mono](https://fonts.google.com/specimen/Space+Mono) | 5 | 4 | 5 | Airy rounded shapes. Great for digits and `<code>`.
 | Trebuchet MS* | 4 | 5 | 3 | Common but always great.
 | Verdana* | 5 | 1 | 5 | Created especially for Spreadsheet column/row readability
 
