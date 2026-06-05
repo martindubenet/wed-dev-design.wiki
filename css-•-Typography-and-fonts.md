@@ -54,6 +54,7 @@ While the `em` size value is based on the latest defined `font-size` value inher
 | :--- | :---: | :---: | :---: | :---
 | Arial* | 5 | 4 | 5 | Common but always great.
 | Consolas (OS Windows) | 5 | 3 | 5 | Perfect for digits and `<code>`.
+| [Fraunces](https://fonts.google.com/specimen/Fraunces) | 4 | 5 | 2 | New-York style serif. Good heading `<h*>`.
 | [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans) | 4 | 4 | 4
 | [Inter](https://fonts.google.com/specimen/Inter) | 5 | 5 | 5 | Gemini: _The "Inter" font is one of the most popular and widely used fonts in Google Font's catalog._
 | [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | 4 | 2 | 5 | Perfect for digits and `<code>`.
