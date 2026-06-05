@@ -57,6 +57,8 @@ While the `em` size value is based on the latest defined `font-size` value inher
 | https://fonts.google.com/specimen/IBM+Plex+Sans | 4 | 4 | 4
 | https://fonts.google.com/specimen/Inter | 5 | 5 | 5 | Gemini: _The "Inter" font is one of the most popular and widely used fonts in Google Font's catalog._
 | https://fonts.google.com/specimen/Lexend | 5 | 5 | 5 | Proven UX
+| https://fonts.google.com/specimen/Outfit |
+| https://fonts.google.com/specimen/Plus+Jakarta+Sans |
 | https://fonts.google.com/specimen/Roboto | 5 | 5 | 4 | Burned. Used everywhere since MATERIAL librairy exist.
 | Trebuchet MS* | 4 | 5 | 3 | Common but always great.
 | Verdana* | 5 | 1 | 5 | Created especially for Spreadsheet column/row readability
