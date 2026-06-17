@@ -17,10 +17,15 @@ Inkscape natively supports opening or importing many different formats, such as 
 
 ## Tips & Tricks
 
+### Enable Snap to Grid
+
+Click the shoe-horse magnet [🧲⚡] icon located in the Right area of the top control bar.
+
 ### Set viewport dimensions
 
 > Menu ➥ Edit ➥ Document properties ➥ Display ➥ Viewbox
 > ![Viewport](https://i.ibb.co/7N1vBc9z/Ink-Scape-Document-properties-Display-Viewbox-750x510.png)
+
 
 &nbsp;
 
