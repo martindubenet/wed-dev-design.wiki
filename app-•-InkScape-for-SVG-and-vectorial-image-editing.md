@@ -26,6 +26,9 @@ Inkscape natively supports opening or importing many different formats, such as 
 
 ## Preferences
 
+* Tools
+   * Text Tool
+      * Font Sample : `ÀgçQÉèGPQqoO01234679$\?.;/()`
 * Interface
    * Theming
       * Font scale: `110%` (on 4K screens)
@@ -33,8 +36,12 @@ Inkscape natively supports opening or importing many different formats, such as 
       * icon size: `125%` (on 4K screens)
       * Snap controls bar: `🔘 Advanced`
    * Color Selector
-      * Visible color pickers: ✅ `HSL`, `RGB`, `CMYK`, `OKHSL`.
-* Spellcheck : ✅ Ignore words in ALL CAPITALS.
+      * Visible color pickers: ✅ `RGB`, `CMYK`, `OKHSL`.
+   * Grids
+      * Line color when zooming out : `🔘 Major grid line color`
+      * Default grid settings
+         * Rectangular Grid : `✅ Show dots instead of lines`
+* Spellcheck : `✅ Ignore words in ALL CAPITALS`
 
 &nbsp;
 
