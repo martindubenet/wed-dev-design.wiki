@@ -13,7 +13,8 @@ Click the shoe-horse magnet <kbd>🧲</kbd> icon located in the Right area of th
 
 ### Set viewport dimensions
 
-> <kbd>Menu</kbd> ➥ <kbd>Edit</kbd> : <kbd>Document properties</kbd> ➥ <kbd>Display</kbd> ➥ <kbd>Viewbox</kbd><br/>
+> <kbd>Menu</kbd> ➥ <kbd>Edit</kbd> : <kbd>Document properties</kbd> ➥ <kbd>Display</kbd> ➥ <kbd>Viewbox</kbd>
+>
 > ![Viewport](https://i.ibb.co/7N1vBc9z/Ink-Scape-Document-properties-Display-Viewbox-750x510.png)
 
 
@@ -22,7 +23,8 @@ Click the shoe-horse magnet <kbd>🧲</kbd> icon located in the Right area of th
    > [If you want to EXPORT AS EPS follow this tutorial](https://blog.linuxgrrl.com/2013/08/12/how-to-produce-vector-eps-with-cmyk-color-using-free-software/).
    > _This will require you to install the [Scribus app](https://www.scribus.net/downloads/)._
 1. ### <mark>⚠ Warning!</mark> Install fonts for ALL users
-   > On Windows PC, InkScape requires that new fonts (from **Google Fonts** or others) needs to be install using the <kbd>Install for all users</kbd> option from the right-clicked contextual menu.<br/>
+   > On Windows PC, InkScape requires that new fonts (from **Google Fonts** or others) needs to be install using the <kbd>Install for all users</kbd> option from the right-clicked contextual menu.
+   >
    > ![Install Google Fonts for all users is required by InkScape](https://i.imgur.com/kRgePxw.png)
 
 &nbsp;
