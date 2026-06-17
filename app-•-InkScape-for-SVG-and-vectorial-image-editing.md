@@ -4,16 +4,6 @@ https://www.inkscape.org/
 
 Inkscape natively supports opening or importing many different formats, such as SVG, SVGZ (gzipped SVG), PDF, EPS, and AI (Adobe Illustrator) formats. And, as of version 0.91, Inkscape can import CDR (CorelDraw) and VSD (Visio) natively.
 
-> ### <mark>⚠ Warning!</mark>
-> 1. #### InkScape does NOT export as EPS
->    Contrary to what the app’s « _Save As EPS_ » option let you believe InkScape does NOT export as real PostScript. Instead it generates a compressed bitmap as a flatten layer that is saved with the extension «<kbd>.eps</kbd>» which is kinda dum if you ask me.<br/>
->    [If you want to EXPORT AS EPS follow this tutorial](https://blog.linuxgrrl.com/2013/08/12/how-to-produce-vector-eps-with-cmyk-color-using-free-software/).
->    _This will require you to install the [Scribus app](https://www.scribus.net/downloads/)._
-> 1. #### Install fonts for ALL users
->    On Windows PC, InkScape requires that new fonts (from **Google Fonts** or others) needs to be _INSTALL FOR ALL USERS_. |
->    ![Install Google Fonts for all users is required by InkScape](https://i.imgur.com/kRgePxw.png) |
-
-&nbsp;
 
 ## Tips & Tricks
 
@@ -23,9 +13,17 @@ Click the shoe-horse magnet <kbd>🧲</kbd> icon located in the Right area of th
 
 ### Set viewport dimensions
 
-> Menu ➥ Edit ➥ Document properties ➥ Display ➥ Viewbox
+> <kbd>Menu</kbd> ➥ <kbd>Edit</kbd> : <kbd>Document properties</kbd> ➥ <kbd>Display</kbd> ➥ <kbd>Viewbox</kbd><br/>
 > ![Viewport](https://i.ibb.co/7N1vBc9z/Ink-Scape-Document-properties-Display-Viewbox-750x510.png)
 
+
+1. ### <mark>⚠ Warning!</mark> InkScape does NOT export as EPS
+   >    Contrary to what the app’s « _Save As EPS_ » option let you believe InkScape does NOT export as real PostScript. Instead it generates a compressed bitmap as a flatten layer that is saved with the extension «<kbd>.eps</kbd>» which is kinda dum if you ask me.<br/>
+   >    [If you want to EXPORT AS EPS follow this tutorial](https://blog.linuxgrrl.com/2013/08/12/how-to-produce-vector-eps-with-cmyk-color-using-free-software/).
+   >    _This will require you to install the [Scribus app](https://www.scribus.net/downloads/)._
+1. ### <mark>⚠ Warning!</mark> Install fonts for ALL users
+   >    On Windows PC, InkScape requires that new fonts (from **Google Fonts** or others) needs to be _INSTALL FOR ALL USERS_.
+   >    ![Install Google Fonts for all users is required by InkScape](https://i.imgur.com/kRgePxw.png)
 
 &nbsp;
 
