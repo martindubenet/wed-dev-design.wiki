@@ -19,7 +19,7 @@ Inkscape natively supports opening or importing many different formats, such as 
 
 ### Enable Snap to Grid
 
-Click the shoe-horse magnet [🧲⚡] icon located in the Right area of the top control bar.
+Click the shoe-horse magnet <kbd>🧲</kbd> icon located in the Right area of the top control bar.
 
 ### Set viewport dimensions
 
@@ -39,14 +39,14 @@ Click the shoe-horse magnet [🧲⚡] icon located in the Right area of the top 
       * Font scale: `110%` (on 4K screens)
    * Toolbars
       * icon size: `125%` (on 4K screens)
-      * Snap controls bar: `🔘 Advanced`
+      * Snap controls bar: <kbd>🔘 Advanced</kbd>
    * Color Selector
-      * Visible color pickers: ✅ `RGB`, `CMYK`, `OKHSL`.
+      * Visible color pickers: ✅ <kbd>RGB</kbd>, <kbd>CMYK</kbd>, <kbd>OKHSL</kbd>.
    * Grids
-      * Line color when zooming out : `🔘 Major grid line color`
+      * Line color when zooming out : <kbd>🔘 Major grid line color</kbd>
       * Default grid settings
-         * Rectangular Grid : `✅ Show dots instead of lines`
-* Spellcheck : `✅ Ignore words in ALL CAPITALS`
+         * Rectangular Grid : <kbd>✅ Show dots instead of lines</kbd>
+* Spellcheck : <kbd>✅ Ignore words in ALL CAPITALS</kbd>
 
 &nbsp;
 
