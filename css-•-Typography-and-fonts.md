@@ -9,7 +9,7 @@ body {
 
 ## Typography lexicon
 
-![Typography vertical spacing](https://i.imgur.com/fKtQerF.png)
+![4x Technical typography spacing references](https://i.ibb.co/vCJbXWD2/Typography-spacing-lexicon.png)
 
 | Reference | CSS property | English printing terms | French printing terms
 | :---: | :--- | :--- | :---
@@ -21,6 +21,8 @@ body {
 || `text-align: left/right`<br>`flex-direction: flex-start/flex-end`<br>`justify-content: flex-start/flex-end` | Left or Right justified. | Justifié à gauche ou à droite.
 
 [![Thumbnail](https://img.youtube.com/vi/XD1y4Lf8DwE/0.jpg)](https://www.youtube.com/watch?v=XD1y4Lf8DwE)
+
+
 
 ### What is **em** !?
 The value of `em` is relative to the width of the uppercase **M** character.
