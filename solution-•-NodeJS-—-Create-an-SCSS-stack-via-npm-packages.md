@@ -31,7 +31,7 @@ It only covers the most common items, and tries to guess sensible defaults.
 1. [autoprefixer](https://www.npmjs.com/package/autoprefixer) to add prefixes where needed.
 1. [browser-sync](https://www.npmjs.com/package/browser-sync)
 1. [clean-css](https://www.npmjs.com/package/clean-css) to create minified versions.
-1. [node-sass](https://www.npmjs.com/package/node-sass) to compile scss/Sass to css.
+1. [sass](https://www.npmjs.com/package/sass) (_Dart Sass_) to compile scss/Sass to css.
 1. [postcss](https://www.npmjs.com/package/postcss) to actually use autoprefixer.
 1. [stylelint](https://www.npmjs.com/package/stylelint) to check the code for mistakes.
 
