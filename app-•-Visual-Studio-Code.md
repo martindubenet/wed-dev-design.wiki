@@ -107,53 +107,61 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
 
 ```
 // USER SETTINGS
-    "css.lint.ieHack": "warning",
-    "editor.autoClosingBrackets": "always",
-    "editor.codeLens": false,
-    "editor.colorDecorators": true,
-    "editor.fontSize": 16,
-    "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.insertSpaces": false, // false =tabs, true =spaces
-    "editor.parameterHints.enabled": true,
-    "editor.quickSuggestions": true,
-    "editor.renderControlCharacters": true,
-    "editor.renderIndentGuides": true,
-    "editor.semanticHighlighting.enabled": true,
-    "editor.suggest.preview": true,
-    "editor.tabCompletion": "onlySnippets",
-    "editor.tabSize": 4,
-    "editor.renderWhitespace": "boundary",
-    "editor.wordWrap": "on",
-    "editor.wordWrapColumn": 40,
-    "editor.wrappingIndent": "deepIndent",
-    "emmet.excludeLanguages": [
-        "markdown"
-    ],
-    "emmet.includeLanguages": {
-        "twig": "html",
-        "vue": "html",
-        "vue-html": "html"
+  "css.lint.ieHack": "warning",
+  "editor.autoClosingBrackets": "always",
+  "editor.codeLens": false,
+  "editor.colorDecorators": true,
+  "editor.fontSize": 16,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.insertSpaces": false, // false =tabs, true =spaces
+  "editor.parameterHints.enabled": true,
+  "editor.quickSuggestions": true,
+  "editor.renderControlCharacters": true,
+  "editor.renderIndentGuides": true,
+  "editor.semanticHighlighting.enabled": true,
+  "editor.suggest.preview": true,
+  "editor.tabCompletion": "onlySnippets",
+  "editor.tabSize": 2,
+  "editor.renderWhitespace": "boundary",
+  "editor.wordWrap": "on",
+  "editor.wordWrapColumn": 40,
+  "editor.wrappingIndent": "deepIndent",
+  "emmet.excludeLanguages": [
+    "markdown"
+  ],
+  "emmet.includeLanguages": {
+    "twig": "html",
+    "vue": "html",
+    "vue-html": "html"
+  },
+  "emmet.showSuggestionsAsSnippets": true,
+  "emmet.triggerExpansionOnTab": true,
+  "explorer.confirmDragAndDrop": true,
+  "files.defaultLanguage": "activeEditorLanguage",
+  "files.saveConflictResolution": "askUser",
+  "git.autofetch": true,
+  "git.fetchOnPull": true,
+  "html.format.wrapLineLength": 4,
+  "html.autoClosingTags": true,
+  "js/ts.autoClosingTags": true,
+  "svgPreview.autoOpen": false,
+  "window.zoomLevel": 1,
+  "workbench.colorTheme": "Visual Studio Dark",
+  "workbench.editorAssociations": {
+    "*.svg": "default"
+  },
+  "workbench.startupEditor": "newUntitledFile",
+  "workbench.tree.indent": 30,
+  "[css]": {
+    "editor.codeLens": false
+  },
+  "[json]": {
+    "editor.quickSuggestions": {
+      "strings": true
     },
-    "emmet.showSuggestionsAsSnippets": true,
-    "emmet.triggerExpansionOnTab": true,
-    "explorer.confirmDragAndDrop": true,
-    "files.defaultLanguage": "activeEditorLanguage",
-    "files.saveConflictResolution": "askUser",
-    "git.autofetch": true,
-    "git.fetchOnPull": true,
-    "html.format.wrapLineLength": 4,
-    "svgPreview.autoOpen": false,
-    "window.zoomLevel": 1,
-    "workbench.colorTheme": "Visual Studio Dark",
-    "workbench.editorAssociations": {
-        "*.svg": "default"
-    },
-    "workbench.startupEditor": "newUntitledFile",
-    "workbench.tree.indent": 30,
-    "[css]": {
-        "editor.codeLens": false
-    },
+    "editor.suggest.insertMode": "replace"
+  },
 }
 ```
 
