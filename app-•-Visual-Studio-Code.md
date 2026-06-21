@@ -111,9 +111,10 @@ It is useful to refer to the [**VS Code default `settings.json`**](https://code.
   "editor.autoClosingBrackets": "always",
   "editor.codeLens": false,
   "editor.colorDecorators": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.fontSize": 16,
   "editor.formatOnSave": true,
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.hover.delay": 1500,
   "editor.insertSpaces": false, // false =tabs, true =spaces
   "editor.parameterHints.enabled": true,
   "editor.quickSuggestions": true,
