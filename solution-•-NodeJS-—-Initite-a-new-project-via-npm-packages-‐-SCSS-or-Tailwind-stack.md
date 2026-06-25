@@ -244,4 +244,4 @@ Then start using Tailwind utility classes directly in your markup:
 
 # Other useful package
 
-1. [Microsoft Clarury](https://www.npmjs.com/package/@microsoft/clarity) for tracking your site's user insights.
+1. [Microsoft Clarity](https://www.npmjs.com/package/@microsoft/clarity) for tracking your site's user insights.
