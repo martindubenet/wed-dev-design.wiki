@@ -241,3 +241,7 @@ Then start using Tailwind utility classes directly in your markup:
 ```html
 <h1 class="text-3xl font-bold text-brand underline">Hello world!</h1>
 ```
+
+## Other useful package
+
+1. [Microsoft Clarury](https://www.npmjs.com/package/@microsoft/clarity) for tracking your site's user insights.
