@@ -29,7 +29,7 @@ Multiple color schemes indicates that the first scheme is preferred by the docum
 
 &nbsp;
 
-## Declare [light-dark()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/light-dark) style differences
+## Declare each [light-dark()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/light-dark) style differences
 ```css
 body {
   color: light-dark(#333b3c, #efefec);
