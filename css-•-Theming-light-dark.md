@@ -6,7 +6,7 @@ Requirements:
 
 &nbsp;
 
-## Meta [color-name](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/color-scheme)
+## Meta [name="color-scheme"](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/color-scheme)
 
 Multiple color schemes indicates that the first scheme is preferred by the document, but that the second scheme is acceptable if the user prefers it.
 ```html
