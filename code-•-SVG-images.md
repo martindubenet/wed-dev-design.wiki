@@ -57,7 +57,7 @@ Use the [_**SVGOMG**_ webapp](https://jakearchibald.github.io/svgomg/) to clean 
 CSS is supported both from within the SVG but also accessable from your project CSS files.
 SVG file
 ```xml
-<svg name="FileName">
+<svg name="FileName" role="img" aria-label="ImgAltDescription">
   <style>.fillColor{ fill: currentcolor; }.fillStatusColor{ fill: var(--statusColor); }</style>
   <g class="foregroundShape">
     <path class="fillStatusColor" d="…" />
