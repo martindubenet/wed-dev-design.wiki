@@ -612,7 +612,8 @@ q {
     content: '\201d';
   }
   &:lang(es),
-  &:lang(fr) {
+  &:lang(fr),
+  &:lang(pt) {
     &:before {
       content: '\00ab\0020';
     }
