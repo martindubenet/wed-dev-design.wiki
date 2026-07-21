@@ -12,6 +12,17 @@
 
 &nbsp;
 
+## Best practices
+
+### New AVIF file format
+
+Do « <kbd>File</kbd> ➥ <kbd>Save a copy</kbd> » as « **`.avif`** » file format instead of the old PNG24 or Jpeg via « <kbd>Save for Web</kbd> » who is now kinda depricated.
+
+Do not forget to check the option `✅ Embed Color Profile: sRGB IEC61966-2.1` to reduce problems related to encoding this file format.
+
+
+&nbsp;
+
 ## Plugins
 
 ### Dealing with the WebPShop (`*.webp`) file format
