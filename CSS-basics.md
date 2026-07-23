@@ -333,7 +333,7 @@ CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/comple
     object-fit: cover;
     object-position: center;
 }
-video[poster],
+video, video[poster],
 .teaser--video {
     width: 100%;
     aspect-ratio: 9 / 16;
