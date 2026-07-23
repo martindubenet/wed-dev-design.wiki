@@ -318,17 +318,30 @@ CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/comple
 
 &nbsp;
 
-## Image responsive
+## Responsive image &amps aspect ratio
 
-* [`aspect-ratio`](https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio) : The aspect-ratio CSS property allows you to define the desired width-to-height ratio of an element's box.
-* [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) : Property to set how the content of a replaced element, such as an `<img>` or `<video>`, should be resized to fit its container.
+* [`aspect-ratio: X / Y`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/aspect-ratio) : The aspect-ratio CSS property allows you to define the desired width-to-height ratio of an element's box.
+* [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) : Property to set how the content of a replaced element, such as an `<img>` or `<video>`, should be resized to fit its container. Resulting in a cropped image without distortions.
+* [`object-position`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-position) : specifies the alignment of the selected _replaced element_'s contents within the element's box.
 
 Combine the two property above with the dimension related ones (`max-width` and `height`) to make your images responsive without breaking their aspect ratio
 ```css
-max-width: 100%;
-height: auto;
-aspect-ratio: 9 / 16;
-object-fit: cover;
+video[poster] {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    object-position: center;
+}
+```
+### Square ratio
+
+```css
+img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
+}
 ```
 
 &nbsp;
@@ -484,16 +497,6 @@ To generate a `<br>` effect within a `content` string you need :
 .selector:after {
     content: 'First row \A second row';
     white-space: pre;
-}
-```
-
-### Image [aspect ratio](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/aspect-ratio)
-
-```css
-img {
-    aspect-ratio: 1 / 1;      /* square ratio */
-    object-fit: cover;        /* crops the image without distortion */
-    object-position: center; 
 }
 ```
 
