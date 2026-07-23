@@ -487,6 +487,16 @@ To generate a `<br>` effect within a `content` string you need :
 }
 ```
 
+### Image [aspect ratio](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/aspect-ratio)
+
+```css
+img {
+    aspect-ratio: 1 / 1;      /* square ratio */
+    object-fit: cover;        /* crops the image without distortion */
+    object-position: center; 
+}
+```
+
 #### No wrap
 
 ```css
