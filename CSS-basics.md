@@ -321,23 +321,22 @@ CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/comple
 ## Responsive image & aspect ratio
 
 * [`aspect-ratio: X / Y`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/aspect-ratio) : The aspect-ratio CSS property allows you to define the desired width-to-height ratio of an element's box.
-* [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) : Property to set how the content of a replaced element, such as an `<img>` or `<video>`, should be resized to fit its container. Resulting in a cropped image without distortions.
+* [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) : Property to set how the content of a replaced element, such as an `<img>` or `<video>`, should be resized to fit its container. The [`cover`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit#cover) value results in a cropped image, hidding the overflow, without distortions.
 * [`object-position`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-position) : specifies the alignment of the selected _replaced element_'s contents within the element's box.
 
-Combine the two property above with the dimension related ones (`max-width` and `height`) to make your images responsive without breaking their aspect ratio
+> _Before we relied on `max-width` and `height:auto` but since the property above are supported by all modern browsers only declaring `width:100%` does the job._
+
 ```css
-video[poster] {
+.teaser {
     width: 100%;
-    aspect-ratio: 9 / 16;
+    aspect-ratio: 1 / 1; /* forced square ratio */
     object-fit: cover;
     object-position: center;
 }
-```
-Forced square ratio
-```css
-img {
+video[poster],
+.teaser--video {
     width: 100%;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 9 / 16;
     object-fit: cover;
     object-position: center;
 }
