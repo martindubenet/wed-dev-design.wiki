@@ -318,7 +318,7 @@ CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/comple
 
 &nbsp;
 
-## Responsive image &amps aspect ratio
+## Responsive image & aspect ratio
 
 * [`aspect-ratio: X / Y`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/aspect-ratio) : The aspect-ratio CSS property allows you to define the desired width-to-height ratio of an element's box.
 * [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) : Property to set how the content of a replaced element, such as an `<img>` or `<video>`, should be resized to fit its container. Resulting in a cropped image without distortions.
