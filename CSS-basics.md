@@ -333,8 +333,7 @@ video[poster] {
     object-position: center;
 }
 ```
-### Square ratio
-
+Forced square ratio
 ```css
 img {
     width: 100%;
