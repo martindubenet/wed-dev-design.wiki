@@ -327,6 +327,9 @@ CSS-Tricks [_Complete Guide to Grid_](https://css-tricks.com/snippets/css/comple
 > _Before we relied on `max-width` and `height:auto` but since the property above are supported by all modern browsers only declaring `width:100%` does the job._
 
 ```css
+svg {
+  aspect-ratio: auto; /* by default you don't want ratio to change based on responsive contexts */
+}
 .teaser {
     width: 100%;
     aspect-ratio: 1 / 1; /* forced square ratio */
