@@ -4,14 +4,14 @@
 ### [Fast shortcuts](https://support.apple.com/en-us/HT201236)
 
 #### Clear copied text
-* After copying an element click on theis 4 keys combination <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>V</kbd> to clear the styling format from what is in your clipboard BEFORE pasting it as **plain text**. If you find this too much, scroll down to see how to create your own « _App Shortcut_ » for the command `Paste and Match Style`.
+* After copying an element click on theis 4 keys combination <kbd>↑SHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>V</kbd> to clear the styling format from what is in your clipboard BEFORE pasting it as **plain text**. If you find this too much, scroll down to see how to create your own « _App Shortcut_ » for the command `Paste and Match Style`.
 #### Safari
 * <kbd>⌘Command</kbd>+<kbd>L</kbd> : Set focus in address bar.
 #### Search
 1. <kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens **Spot light** (_floating window_) to search on macOS.
 1. <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Opens the Search field within **Finder** window.
 #### Color picker
-* <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>C</kbd> : Copy color values as text. _More about the (macOS native) utility app **Digital Color Meter** is available on Apple's support page [_Digital Color Meter User Guide_](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
+* <kbd>↑SHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>C</kbd> : Copy color values as text. _More about the (macOS native) utility app **Digital Color Meter** is available on Apple's support page [_Digital Color Meter User Guide_](https://support.apple.com/en-ca/guide/digital-color-meter/welcome/mac)_.
 #### Text inputs
 1. _Toggle keyboard’s [input sources languages](#keyboard-languages-in-menu-bar) using one of those two options:<br>(request to [enable shortcut](#peripherals) in Keyboard settings)_
       * <kbd>fn⬆</kbd> (_when NOT within a text editor_),
@@ -24,8 +24,8 @@
 #### Finder
 1. _**Focus on an image**_ + <kbd>Spacebar</kbd> : Opens preview while you keep the key down.
 1. <kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>Spacebar</kbd> : Focus on the Search field within **Finder** window.
-1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
-1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
+1. <kbd>↑SHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>.</kbd> : Toggle system’s _HIDDEN FILES_ visibility.
+1. <kbd>↑SHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>g</kbd> : Opens the « _GO TO FOLDER_ » window.
 1. <kbd>⌘Command</kbd>+<kbd>J</kbd> : Show View Options
    * <kbd>Check</kbd>`✅ Calculate all sizes` : Displays _FOLDER SIZE_ in Finder’s **Sizes** columns
    * <kbd>Check</kbd>`✅ Show Library folder` : Turns _Library_ visible in the list.
@@ -35,11 +35,11 @@
 #### Mail
 * [Annotate email attachments](https://support.apple.com/en-ca/guide/mail/mlhl98889a61/mac).
 #### Screenshot on Mac
-1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>3</kbd> : Captures the entire screen.
-1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd> : Captures a portion of the screen.
-1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd>+<kbd>Spacebar</kbd> : Captures the active window (or menu).
-1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>5</kbd> : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
-1. <kbd>ꜛSHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>6</kbd> : Captures the MacBook Pro _Touch Bar_.
+1. <kbd>↑SHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>3</kbd> : Captures the entire screen.
+1. <kbd>↑SHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd> : Captures a portion of the screen.
+1. <kbd>↑SHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>4</kbd>+<kbd>Spacebar</kbd> : Captures the active window (or menu).
+1. <kbd>↑SHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>5</kbd> : [Take pictures or screencast using the _Screenshot_ app](https://support.apple.com/en-ca/guide/mac-help/mh26782/mac).
+1. <kbd>↑SHIFT</kbd>+<kbd>⌘Command</kbd>+<kbd>6</kbd> : Captures the MacBook Pro _Touch Bar_.
 
 ### Displays
 
@@ -90,23 +90,23 @@ Native screen recordings (or _**screencasts**_) are saved within the (hidden by 
 |:---|:---:|:---
 | <kbd>⌥Option</kbd>+<kbd>7</kbd> | `¶` | Paragraph character
 | <kbd>⌥Option</kbd>+<kbd>8</kbd> | `•` | Bullet character (unordered list icon)
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>8</kbd> | `˚` | Degree character
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>=</kbd> | `≠` | NOT equal
+| <kbd>↑SHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>8</kbd> | `˚` | Degree character
+| <kbd>↑SHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>=</kbd> | `≠` | NOT equal
 | <kbd>⌥Option</kbd>+<kbd>Q</kbd> | `œ` | French character
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>Q</kbd> | `Œ` | Uppercase french character
+| <kbd>↑SHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>Q</kbd> | `Œ` | Uppercase french character
 | <kbd>⌥Option</kbd>+<kbd>E</kbd> | `´` | French acute accent symbol.<br>Do not confuse with “right single quotation mark” (`’`)<br>(fr: _Symbole d’accent aigu_)
 | <kbd>⌥Option</kbd>+<kbd>I</kbd> | `ˆ` | French circumflex accent
 | <kbd>⌥Option</kbd>+<kbd>[</kbd> | `“` | Left curly opening double quotes
 | <kbd>⌥Option</kbd>+<kbd>]</kbd> | `‘` | Left curly opening single quote
 | <kbd>⌥Option</kbd>+<kbd>&#92;</kbd> | `«` | Opening french citation quotation mark<br>(fr: _Guillemet d’ouverture de citation_)
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>&#92;</kbd> | `»` | Closing french citation quotation mark<br>(fr: _Guillemet de fermeture de citation_)
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>K</kbd> | `` | Mac OS icon
+| <kbd>↑SHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>&#92;</kbd> | `»` | Closing french citation quotation mark<br>(fr: _Guillemet de fermeture de citation_)
+| <kbd>↑SHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>K</kbd> | `` | Mac OS icon
 | <kbd>⌥Option</kbd>+<kbd>G</kbd> | `©` | Compyrights character
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>G</kbd> | `˝` | Right double quotes
+| <kbd>↑SHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>G</kbd> | `˝` | Right double quotes
 | <kbd>⌥Option</kbd>+<kbd>;</kbd> | `…` | Hellips
 | <kbd>⌥Option</kbd>+<kbd>&#47;</kbd> | `÷` | Division
 | <kbd>⌥Option</kbd>+<kbd>C</kbd> | `ç` | French character
-| <kbd>ꜛSHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>C</kbd> | `Ç` | Uppercase french character
+| <kbd>↑SHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>C</kbd> | `Ç` | Uppercase french character
 
 
 
