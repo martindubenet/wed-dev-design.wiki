@@ -1,7 +1,9 @@
 ## 💡 Mac tips & tricks
 
 
-### [Fast shortcuts](https://support.apple.com/en-us/HT201236)
+### Fast shortcuts
+
+> [Mac keyboard shorcuts](https://support.apple.com/en-us/HT201236) ➥ _**Option-Shift-Command-V:** Paste and Match Style: Apply the style of the surrounding content to the item pasted within that content._
 
 #### Clear copied text
 * After copying an element click on theis 4 keys combination <kbd>↑SHIFT</kbd>+<kbd>⌥Option</kbd>+<kbd>⌘Command</kbd>+<kbd>V</kbd> to clear the styling format from what is in your clipboard BEFORE pasting it as **plain text**. If you find this too much, scroll down to see how to create your own « _App Shortcut_ » for the command `Paste and Match Style`.
