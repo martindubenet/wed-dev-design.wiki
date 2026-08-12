@@ -63,21 +63,27 @@ DOM
 
 Complexe SVG file
 ```xml
-<svg xmlns="http://www.w3.org/2000/svg" class="svg-img" name="FileName" role="img" aria-label="{{imgAltDescription}}">
-  <style>.fillColor{ fill: currentcolor; }.fillStatusColor{ fill: var(--statusColor); }</style>
-  <g class="foregroundShape">
-    <path class="fillStatusColor" d="…" />
-    <path class="fillColor" d="…" />
+<svg xmlns="http://www.w3.org/2000/svg" class="svg-img" role="img" aria-label="{{imgAltDescription}}">
+  <style>.default-color{ fill: currentColor; } .status-color{ fill: var(--svgStatusColor); }</style>
+  <g class="foreground-shape">
+    <path class="status-color" d="…" />
+    <path class="default-color" d="…" />
   </g>
-  <path class="backgroundShape" d="…" />
+  <path class="default-color" d="…" />
 </svg>
 ```
-sCss
+SCSS
 ```scss
-svg[name="FileName"] {
-  .foregroundShape {
-    .fillColor {
-      fill: $theme-colors.primary;
+// Apply color to parent sets the value of all elements of the SVG where `fill` value is `currentColor`
+.svg-container {
+  color: $colors.neutral;
+}
+
+// -OR- apply color within the SVG to a specific element
+.svg-img {
+  .foreground-shape {
+    .default-color {
+      fill: $colors.primary;
     }
   }
 }
@@ -85,7 +91,7 @@ svg[name="FileName"] {
 Dynamic JS logic for state related colors
 ```js
 if STATUS === 'success' {
-  var(--statusColor) = var(--status-success)
+  var(--svgStatusColor) = var(--color-status-success)
 };
 ```
 
