@@ -7,11 +7,7 @@ SVG are XML code files used for displaying vectorial images that has the benefit
 &nbsp;
 ## Design SVG
 
-### Code SVG image for CSS
-
-Only SVG that are **coded inline within the DOM** of a document can be then styled via CSS.
-
-Use the [_**SVGOMG**_ webapp](/martindubenet/wed-dev-design/wiki/app-•-svgO-to-optimse-SVG-image-files) to clean your SVG file of any propriatary code and garbage that comes from vectorial drawing application. Even if [Inkscape](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-InkScape-for-SVG-and-vectorial-image-editing) is more respectful in this regard, better then [Illustrator](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Adobe-Illustrator) who generates massive metas pollution, nothing does a better job then dropping your SVG file within SVGOMG.
+> Use the [_**SVGOMG**_ webapp](/martindubenet/wed-dev-design/wiki/app-•-svgO-to-optimse-SVG-image-files) to clean your SVG file of any propriatary code and garbage that comes from vectorial drawing application. Even if [Inkscape](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-InkScape-for-SVG-and-vectorial-image-editing) is more respectful in this regard, better then [Illustrator](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Adobe-Illustrator) who generates massive metas pollution, nothing does a better job then dropping your SVG file within SVGOMG.
 
 #### Common metas that you may not need
 
@@ -37,15 +33,15 @@ Use the [_**SVGOMG**_ webapp](/martindubenet/wed-dev-design/wiki/app-•-svgO-to
    * Good for static image ONLY!
    * You can not interact with the layers of your SVG image as you can with inline SVG code that is in the DOM of your document.
 
-##### DOM
+DOM
 ```html
-<img class="svg mapped-image" alt="Alternative image description text" />
+<img class="svg-square-icon mapped-image" alt="Alternative image description text" />
 ```
-##### SCSS
+SCSS
 ```scss
-.svg {
+.svg-square-icon {
   width: 24px;
-  height: 24px;
+  aspect-ratio: 1 / 1;
   background: transparent no-repeat center center;
   background-size: 100% auto;
 
@@ -55,11 +51,19 @@ Use the [_**SVGOMG**_ webapp](/martindubenet/wed-dev-design/wiki/app-•-svgO-to
 }
 ```
 
-### Set class within SVG
-CSS is supported both from within the SVG but also accessable from your project CSS files.
-SVG file
+### CSS variable within SVG
+CSS variables `var(--varName)` are supported both from within the SVG but also accessable from your project CSS files.
+
+DOM
+```html
+<div class="svg-container">
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-img" … /svg>
+</div>
+````
+
+Complexe SVG file
 ```xml
-<svg name="FileName" role="img" aria-label="ImgAltDescription">
+<svg xmlns="http://www.w3.org/2000/svg" class="svg-img" name="FileName" role="img" aria-label="{{imgAltDescription}}">
   <style>.fillColor{ fill: currentcolor; }.fillStatusColor{ fill: var(--statusColor); }</style>
   <g class="foregroundShape">
     <path class="fillStatusColor" d="…" />
@@ -68,7 +72,7 @@ SVG file
   <path class="backgroundShape" d="…" />
 </svg>
 ```
-Site's CSS
+sCss
 ```scss
 svg[name="FileName"] {
   .foregroundShape {
@@ -78,68 +82,98 @@ svg[name="FileName"] {
   }
 }
 ```
-Dynamic logic
+Dynamic JS logic for state related colors
 ```js
 if STATUS === 'success' {
   var(--statusColor) = var(--status-success)
 };
 ```
 
-### _USE SYMBOLs_ for inline SVG image within the DOM
+### _USE SYMBOLs_ for mapping SVG image within the DOM
 
-The best practice to integrate multiple SVG images into a site, especially if they are reused multiple times, is through the use of the `<symbol>` and `<use>` tags as described in this Mozilla documentation and that you can observe on the Google Business site (among others).
+The best practice to load SVG files into a site, especially if they are reused multiple times like for icons, is through the use of the `<symbol>` and `<use>` tags as described in this Mozilla documentation and that you can observe on the Google Business site (among others).
 
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Element/symbol
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Element/use
 
-##### SCSS
-```scss
-.shape {
-	position: relative;
-	width: 600px;
-	height: 300px;
-	clip-path: polygon(100% 0, 0 0, 0 100%);
-	background-color: black;
-	background: linear-gradient(315deg, #383938 0%, #010101 100%);
-
-	svg.img-container {
-		position: absolute;
-		top: 0;
-		right: 0;
-		bottom: 0;
-		left: 0;
-		width: 100%;
-		height: 100%;
-	}
-}
-svg#icon-example {
-	.hexagone {
-		fill: #383938;
-	}
-	.character-color {
-		fill: #fff;
-	}
-}
+DOM
+```html
+<body>
+…
+<main>
+  <header class="svg-container">
+    <svg id="site-logo" class="svg-img" role="img" aria-label="{{brand.name}} logo" focusable="false">
+      <use xlink:href="#brand-colors-logo"></use>
+    </svg>
+    <h1>{{brand.name}}</h1>
+  </header>
+  …
+  <a class="svg-container">
+    <svg class="svg-img--square no-print-display" role="img" aria-hidden="true" focusable="false">
+      <use xlink:href="#icon-close"></use>
+    </svg>
+    Close
+  </a>
+  …
+</main>
+<svg xmlns="http://www.w3.org/2000/svg" id="iconsMap" aria-hidden="true" focusable="false" style="display:none">
+  <symbol id="icon-close" viewbox="0 -960 960 960">
+    <path class="material-symbol--close" style="fill: currentColor" d="…"/>
+  </symbol>
+  <symbol id="icon-menu" viewbox="0 0 24 24">
+    <path class="material-symbol--menu" style="fill: currentColor" d="…"/>
+  </symbol>
+  <symbol id="brand-colors-logo" viewbox="0 0 591.7 610">
+    <path class="txt-color" d="…" />
+    <path class="txt-color" d="…" />
+    <path class="hexagone-path shape--background" d="…" />
+    <path class="hexagone-path shape--left-foreground" d="…" />
+  </symbol>
+  <symbol id="brand-monochrome-logo" viewbox="0 0 24 24">
+    <path style="fill: currentColor" d="…" />
+  </symbol>
+</svg>
+</body>
+</html>
 ```
 
-##### DOM
-```html
-<figure class="shape">
-    <svg class="img-container" role="img" aria-label="@Resources.Image.TriangleDescription">
-        <use xlink:href="#icon-example"></use>
-    </svg>
-</figure>
+SCSS
+```scss
+.svg-img {
+  &--square {
+    aspect-ratio: 1 / 1;
+  }
 
-…
+  // Apply drop-shadow on all <path> elements nested within symbol's <use> except for #site-logo
+  &:not(#site-logo) {
+    use {
+      filter: drop-shadow(0 0 2px rgba(black, 0.7));
+    }
+  }
 
-<svg xmlns="http://www.w3.org/2000/svg">
-    <symbol id="icon-example" viewbox="0 0 591.7 610" class="svg-symbol-icon icon-support">
-        <path class="character-color" d="M298.4 162.6c-45.1 0-73.1 19.8-95.2 54.7l42.5 32 .1-.1c15.9-20.4 25.5-32.3 48.6-32.3 16.2 0 36.3 10.4 36.3 26.2 0 11.9-9.8 18-25.9 27-18.7 10.5-43.4 23.5-43.4 56.2V360H325v-31.5c0-22.6 66.1-23.6 66.1-84.8-.1-46.1-47.9-81.1-92.7-81.1z" />
-        <path class="hexagone bg" d="M295.6 604.8L36.4 455.1V155.8L295.6 6.1l259.2 149.7v299.3L295.6 604.8zM102.9 416.7L295.6 528l192.8-111.3V194.2L295.6 82.9 102.9 194.2v222.5z" />
-        <path class="character-color" d="M296 387.9c-23.7 0-42.9 19.2-42.9 42.9 0 7.5 1.9 14.6 5.3 20.7l37.5 21.6 37.6-21.7c3.4-6.1 5.3-13.1 5.3-20.6.1-23.7-19.1-42.9-42.8-42.9z" />
-        <path class="hexagone left half" d="M295.7 528h-.1L102.9 416.7V194.2L295.6 82.9h.1V6.2l-.1-.1L36.4 155.8v299.3l259.2 149.7h.1z" />
-    </symbol>
-</svg>
+  // Apply colors
+  #brand-colors-logo {
+    .txt-color {
+      fill: White;
+    }
+    .hexagone-path {
+      &.shape {
+        &--background      { fill: Green; }
+        &--left-foreground { fill: Lime; }
+      }
+    }
+  }
+}
+
+// Site header
+#site-logo {
+  position: relative;
+  width: 600px;
+  aspect-ratio: 2 / 1; // horizontal rectangle
+  clip-path: polygon(100% 0, 0 0, 0 100%);
+  background-color: black;
+  background: linear-gradient(315deg, #383938 0%, #010101 100%);
+}
 ```
 
 ![Example of SVG symbol use](https://i.imgur.com/GoZUibG.png)
