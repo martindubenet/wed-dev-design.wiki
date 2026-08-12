@@ -97,10 +97,14 @@ if STATUS === 'success' {
 
 ### _USE SYMBOLs_ for mapping SVG image within the DOM
 
-The best practice to load SVG files into a site, especially if they are <mark>reused multiple times like for icons</mark>, is through the use of the `<symbol>` and `<use>` tags as described in this Mozilla documentation and that you can observe on the Google Business site (among others).
+The best practice to load SVG files into a site, especially if they are <mark>reused multiple times like for icons</mark>, is through the use of the `<symbol>` and `<use>` SVG tags as described in this Mozilla documentation and that you can observe on the Google Business site (among others).
+
+![Example of SVG symbol use](https://i.imgur.com/GoZUibG.png)
 
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Element/symbol
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Element/use
+
+#### Example
 
 DOM
 ```html
@@ -181,8 +185,6 @@ SCSS
   background: linear-gradient(315deg, #383938 0%, #010101 100%);
 }
 ```
-
-![Example of SVG symbol use](https://i.imgur.com/GoZUibG.png)
 
 &nbsp;
 ## Specifications
