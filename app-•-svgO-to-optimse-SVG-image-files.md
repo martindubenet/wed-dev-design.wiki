@@ -1,4 +1,4 @@
-&#91;&nbsp; [SVG images](martindubenet/wed-dev-design/wiki/code-•-SVG-images)  &nbsp;&#93;&#91;&nbsp; _Use svgOMG app_ &nbsp;&#93;
+&#91;&nbsp; [Code SVG images](martindubenet/wed-dev-design/wiki/code-•-SVG-images)  &nbsp;&#93;&#91;&nbsp; _Use svgOMG app_ &nbsp;&#93;
 
 # Use [svgOMG app](https://jakearchibald.github.io/svgomg/)
 
