@@ -1,4 +1,4 @@
-&#91;&nbsp; _SVG images_  &nbsp;&#93;&#91;&nbsp; [Use svgOMG](martindubenet/wed-dev-design/wiki/app-•-svgO-to-optimse-SVG-image-files) &nbsp;&#93;
+&#91;&nbsp; _Code SVG images_  &nbsp;&#93;&#91;&nbsp; [Use svgOMG app](martindubenet/wed-dev-design/wiki/app-•-svgO-to-optimse-SVG-image-files) &nbsp;&#93;
 
 # SVG images
 
