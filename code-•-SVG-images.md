@@ -76,14 +76,14 @@ SCSS
 ```scss
 // Apply color to parent sets the value of all elements of the SVG where `fill` value is `currentColor`
 .svg-container {
-  color: $colors.neutral;
-}
+  color: $themeColors.neutral;
 
-// -OR- apply color within the SVG to a specific element
-.svg-img {
-  .foreground-shape {
-    .default-color {
-      fill: $colors.primary;
+  // -OR- apply color within the SVG to a specific element
+  .svg-img {
+    .foreground-shape {
+      .default-color {
+        fill: $themeColors.primary;
+      }
     }
   }
 }
