@@ -1,6 +1,6 @@
 &#91;&nbsp; _Code SVG images_  &nbsp;&#93;&#91;&nbsp; [Use svgOMG app](martindubenet/wed-dev-design/wiki/app-•-svgO-to-optimse-SVG-image-files) &nbsp;&#93;
 
-# SVG images
+# Code SVG images
 
 SVG are XML code files used for displaying vectorial images that has the benefit of Resizability, High-definition and Animation compliance (via JavaScript). It offers the best ration of file size VS image quality you can get for the web and mobile needs of the internet.
 
