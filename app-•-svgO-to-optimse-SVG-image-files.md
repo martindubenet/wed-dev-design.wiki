@@ -1,3 +1,5 @@
+&#91;&nbsp; [SVG images](martindubenet/wed-dev-design/wiki/code-•-SVG-images)  &nbsp;&#93;&#91;&nbsp; _Use svgOMG app_ &nbsp;&#93;
+
 # Use [svgOMG app](https://jakearchibald.github.io/svgomg/)
 
 > https://jakearchibald.github.io/svgomg/ — a github project hosted by [Jack Harchibald](https://jakearchibald.com/).
