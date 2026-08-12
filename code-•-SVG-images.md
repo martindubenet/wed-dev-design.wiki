@@ -11,7 +11,7 @@ SVG are XML code files used for displaying vectorial images that has the benefit
 
 Only SVG that are **coded inline within the DOM** of a document can be then styled via CSS.
 
-Use the [_**SVGOMG**_ webapp](https://jakearchibald.github.io/svgomg/) to clean your SVF file of any propriatary code and garbage that comes from vectorial drawing application. Even if [Inkscape](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-InkScape-for-SVG-and-vectorial-image-editing) is more respectful in this regard, better then [Illustrator](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Adobe-Illustrator) who generates massive metas pollution, nothing does a better job then dropping your SVG file within SVGOMG.
+Use the [_**SVGOMG**_ webapp](/martindubenet/wed-dev-design/wiki/app-•-svgO-to-optimse-SVG-image-files) to clean your SVF file of any propriatary code and garbage that comes from vectorial drawing application. Even if [Inkscape](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-InkScape-for-SVG-and-vectorial-image-editing) is more respectful in this regard, better then [Illustrator](/martindubenet/wed-dev-design/wiki/app-%E2%80%A2-Adobe-Illustrator) who generates massive metas pollution, nothing does a better job then dropping your SVG file within SVGOMG.
 
 #### Common metas that you may not need
 
