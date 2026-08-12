@@ -9,14 +9,16 @@
 
 ## my options
 
-### Global Settings
+#### Global Settings
 1. ❌ Show original
 2. ✅ Compare gzipped
 3. ❌ Prettify markup
 4. ❌ Multipass
-### Number of precision ~ 40%
-### Transform precision ~ 60% 
-### Features set to false
+#### Number of precision
+* Slide to `~ 40%`
+#### Transform precision
+* Slide to `~ 60%`
+#### Features set to false
 1. ✅ Remove doctype
 2. ✅ …
 3. ✅ …
