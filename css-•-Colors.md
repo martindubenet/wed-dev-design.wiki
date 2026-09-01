@@ -125,7 +125,7 @@ This value takes the computed value of the property from its parent element. ([D
 
 &nbsp;
 
-## CSS color variables for design systems
+## CSS color functions for design systems
 
 ### Cascading logic within CSS variables
 
