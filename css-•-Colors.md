@@ -125,7 +125,21 @@ This value takes the computed value of the property from its parent element. ([D
 
 &nbsp;
 
-## Contrast color
+## CSS color variables for design systems
+
+### Cascading logic within CSS variables
+
+The common good practice is to define your CSS variables in the [`:root {}`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:root) pseudo-class, so that it can be referenced globally. But... **IF** it is not define anywhere, the CSS `var()` function will read the next comma seperated value on that same color declaration.
+
+```css
+* { 
+  color: var(--color-primary-main, blue);
+}
+```
+
+This is very usefull when building a vanilla (or white label) design system, allowing your client-user to declare his own values in the `:root {}` of his project.
+
+### Contrast color
 The `contrast-color()` function commonly ensures [the WCAG AA minimum contrast](https://w3c.github.io/wcag/guidelines/22/#contrast-minimum) but the browsers may use different and better algorithms.
 
 That function enables specifying a `background-color` and automatically generating a contrasting text `color`, or vice versa. It avoids the need to maintain background-text color pairs.
