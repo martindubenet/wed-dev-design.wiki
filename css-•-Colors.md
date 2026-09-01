@@ -113,7 +113,6 @@ HUE values are based on the 360° HSB color wheel.
 
 &nbsp;
 
-
 ## Text inherit color
 
 This value takes the computed value of the property from its parent element. ([Dev.Moz.](https://developer.mozilla.org/en-US/docs/Web/CSS/inherit))
@@ -123,6 +122,22 @@ This value takes the computed value of the property from its parent element. ([D
   color: inherit;
 }
 ```
+
+&nbsp;
+
+## Contrast color
+The `contrast-color()` function commonly ensures [the WCAG AA minimum contrast](https://w3c.github.io/wcag/guidelines/22/#contrast-minimum) but the browsers may use different and better algorithms.
+
+That function enables specifying a `background-color` and automatically generating a contrasting text `color`, or vice versa. It avoids the need to maintain background-text color pairs.
+
+```css
+* { 
+  color: contrast-color( var(--color-primary-main) );
+  background-color: var(--color-primary-main);
+}
+```
+> Live [demo from Kevin Powell on Youtube](https://www.youtube.com/watch?v=JEJbSGtZxOw).
+
 
 &nbsp;
 
