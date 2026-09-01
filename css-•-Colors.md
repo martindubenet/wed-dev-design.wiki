@@ -115,7 +115,7 @@ HUE values are based on the 360° HSB color wheel.
 
 ## Text inherit color
 
-The `inherit` value takes the computed value of a property from its parent element ([Dev.Moz.](https://developer.mozilla.org/en-US/docs/Web/CSS/inherit)). This works for text `color` but it is better practice today to use the `currentColor` keyword to represent the value of an element's [color](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/color) property. This lets you use the color value on properties that do not receive it by default.
+The `inherit` value takes the computed value of a property from its parent element ([Dev.Moz.](https://developer.mozilla.org/en-US/docs/Web/CSS/inherit)). This works for text `color` but it is better practice today to use the [`currentColor` keyword](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value#currentcolor_keyword) to represent the value of an element's [color](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/color) property. This lets you use the color value on properties that do not receive it by default.
 
 ```css
 * { 
