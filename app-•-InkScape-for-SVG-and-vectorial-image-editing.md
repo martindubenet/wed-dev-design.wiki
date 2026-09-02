@@ -30,9 +30,12 @@ Click the shoe-horse magnet <kbd>🧲</kbd> icon located in the Right area of th
 ### Apply shadow to an object
 
 1. Select your object using the <kbd>Select (S)</kbd>, 1st tool in the left sidebar.
-1. From the top menu and select <kbd>Filters</kbd> ➥ <kbd>Shadows and Glows</kbd> ➥ <kbd>Drop Shadow</kbd>.
-1. Check the <kbd>Live Preview</kbd> box in the menu that appears so you can see your changes right away.
-1. Adjust the `Blur radius`, `Horizontal offset`, `Vertical offset`, or `color options` to fit your design.
+1. From the top menu and select <kbd>Filters</kbd> ➥ <kbd>Filter Gallery</kbd>,
+1. From the **Filter Gallery** dialog, scroll down to <kbd>Shadows and Glows</kbd> ➥ <kbd>Drop Shadow</kbd>.
+1. This now opens a second dialog for **Drop Shadow** but this one is a distinct application window. _If you want you can drag it out of the main InkScape window_.
+   1. Check the `✅ Live Preview` option that appears in the lower-left so you can see your changes right away.
+   1. In the **Options** tab adjust the `Blur radius`, `Horizontal offset`, `Vertical offset` and select the `Shadow type`.
+   1. In the 2nd tab **Blur color** adjust color to fit your design.
 1. Click <kbd>Apply</kbd>, then close the menu.
 
 
