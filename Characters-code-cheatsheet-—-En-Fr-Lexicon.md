@@ -284,7 +284,8 @@ Bilingual lexicon of commonly used encoded characters, including the accents and
 | ◇ | `&#9671;` | 25c7 | White diamond, Figma component instance | Losange vide
 | ◊ | `&loz;`| 25ca | Diamond, Lozenge | Losange | [fa](https://fontawesome.com/icons/Diamond&c=shapes) |
 | © | `&copy;` | 00a9 | Copyrights | Droits | [fa](https://fontawesome.com/icons/Copy&c=business) |
-| ® | `&reg;` | | Registered | _Enregistré_ | [fa](https://fontawesome.com/icons/Registered&c=business) |
+| ® | `&reg;` | 00ae | Registered | _Enregistré_ | [fa](https://fontawesome.com/icons/Registered&c=business) |
+| ™ | `&#8482;` | 2122 | Trade mark (TM) sign | Marque de commerce déposée (MD)
 | ℋ | `&hamilt;` | 210b | Heading, HTML hash tags (h1, h2, h3, h4, h5, h6) | Balises HTML de d’entête
 
 
