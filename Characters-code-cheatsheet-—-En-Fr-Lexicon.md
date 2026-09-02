@@ -1,4 +1,4 @@
-# ![wiki tab](https://martindube.net/assets/img/ext/github_wiki-martindubenet_heading--02.svg) wdd / Characters code cheatsheet
+# ![wiki tab](https://martindube.net/assets/img/ext/github_wiki-martindubenet_heading--02.svg) [wdd](martindubenet/wed-dev-design/wiki/) / Characters code cheatsheet
 Bilingual lexicon of commonly used encoded characters, including the accents and punctuations of the Latin alphabet of French.
 
 > **FR:** _Lexique bilingue des caractères encodée communément utilisés, incluant les accents et ponctuations de l’alphabet latin du français._
