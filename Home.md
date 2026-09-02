@@ -1,6 +1,4 @@
-# ![wiki tab](https://i.imgur.com/kZQieDi.png) _Web Dev &amp; Design_
-
-> ![autoportrait](https://martindube.net/assets/img/MartinDube-autoportrait-sketch2021.svg)<br/>
+# ![wiki tab](https://martindube.net/assets/img/ext/github_wiki-martindubenet_heading--02.svg) Web Dev &amp; Design
 > _Welcome to my shared personnal notes. Navigate the **sidebar menu** to find all my precious documents. Search for keywords._
 > 
 > #### My set of commonly used quote punctuations and other symbols
