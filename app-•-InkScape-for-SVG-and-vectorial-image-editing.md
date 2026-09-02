@@ -27,6 +27,15 @@ Click the shoe-horse magnet <kbd>🧲</kbd> icon located in the Right area of th
    >
    > ![Install Google Fonts for all users is required by InkScape](https://i.imgur.com/kRgePxw.png)
 
+### Apply shadow to an object
+
+1. Select your object using the <kbd>Select (S)</kbd>, 1st tool in the left sidebar.
+1. From the top menu and select <kbd>Filters</kbd> ➥ <kbd>Shadows and Glows</kbd> ➥ <kbd>Drop Shadow</kbd>.
+1. Check the <kbd>Live Preview</kbd> box in the menu that appears so you can see your changes right away.
+1. Adjust the `Blur radius`, `Horizontal offset`, `Vertical offset`, or `color options` to fit your design.
+1. Click <kbd>Apply</kbd>, then close the menu.
+
+
 &nbsp;
 
 ## Preferences
