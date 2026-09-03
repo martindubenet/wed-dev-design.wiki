@@ -152,7 +152,9 @@
 
 # 3D Rendering
 
-[Blender](https://www.blender.org/), a pwerful free open-source cross-OS application, natively supports panoramic/equirectangular cameras (via the Cycles rendering engine). You can integrate your Insta360 video as a giant environment texture (World), then place your 3D objects in the center of this sphere. **Blender** transfers geometry (3D objects), textures, materials (via Blender's standard Principled BSDF shader), lights, cameras, and even animations (clicks, character movements, rotations). Your script, using [Three.js](https://threejs.org/) (or a framework like [React Three Fiber](https://r3f.docs.pmnd.rs/)), loads this `.glb` file format in a single line of code to display it dynamically in the browser.
+[Blender](https://www.blender.org/), a powerful free open-source cross-OS application, natively supports panoramic/equirectangular cameras (via the Cycles rendering engine). You can integrate your Insta360 video as a giant environment texture (World), then place your 3D objects in the center of this sphere. **Blender** transfers geometry (3D objects), textures, materials (via Blender's standard Principled BSDF shader), lights, cameras, and even animations (clicks, character movements, rotations). Your script, using [Three.js](https://threejs.org/) (or a framework like [React Three Fiber](https://r3f.docs.pmnd.rs/)), loads this `.glb` file format in a single line of code to display it dynamically in the browser.
+
+_Blender_ can be used to add 3D objects to a 360VR vidéo capted from **insta360 X4** (or newer) camera.
 
 # Entertainment
 
