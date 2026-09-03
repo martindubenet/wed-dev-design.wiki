@@ -150,6 +150,10 @@
 1. [WinPython](https://winpython.github.io/) : Running Python on Windows OS (7, 8 and 10)
 1. [Wox launcher](/Wox-launcher/Wox) : Fast task launcher for Windows
 
+# 3D Rendering
+
+[Blender](https://www.blender.org/), a pwerful free open-source cross-OS application, natively supports panoramic/equirectangular cameras (via the Cycles rendering engine). You can integrate your Insta360 video as a giant environment texture (World), then place your 3D objects in the center of this sphere. **Blender** transfers geometry (3D objects), textures, materials (via Blender's standard Principled BSDF shader), lights, cameras, and even animations (clicks, character movements, rotations). Your script, using [Three.js](https://threejs.org/) (or a framework like [React Three Fiber](https://r3f.docs.pmnd.rs/)), loads this `.glb` file format in a single line of code to display it dynamically in the browser.
+
 # Entertainment
 
 1. [Netflix for Windows](https://www.microsoft.com/store/productId/9WZDNCRFJ3TJ)
