@@ -59,7 +59,7 @@ The acronym of «_**User Experience**_» which is the global aspect that the end
 
 &nbsp;
 
-[<kbd title="Scroll back to top">[↥]</kbd>](#lexicon)
+<a href="#lexicon" title="Scroll back to top"><img src="https://raw.githubusercontent.com/1idweb/svg-icons/main/icon-ui-box24/symbol_directionTop_box24.svg" /></a>
 ### Front-end development keywords
 
 #### Angular
@@ -144,7 +144,7 @@ An open-source JavaScript module bundler based on (and requiring) the _Node_ app
 
 &nbsp;
 
-[<kbd title="Scroll back to top">[↥]</kbd>](#lexicon)
+<a href="#lexicon" title="Scroll back to top"><img src="https://raw.githubusercontent.com/1idweb/svg-icons/main/icon-ui-box24/symbol_directionTop_box24.svg" /></a>
 ### Project management keywords 
 
 * **Agile** is a software development term that justifies reading [this wikipedia page](https://en.wikipedia.org/wiki/Agile_software_development)
@@ -161,7 +161,7 @@ A rudimentary version of a product with just enough features to be usable by ear
 
 &nbsp;
 
-[<kbd title="Scroll back to top">[↥]</kbd>](#lexicon)
+<a href="#lexicon" title="Scroll back to top"><img src="https://raw.githubusercontent.com/1idweb/svg-icons/main/icon-ui-box24/symbol_directionTop_box24.svg" /></a>
 ### Roles and ressources wording
 
 Common work flow examples
@@ -236,11 +236,11 @@ Person that translate UI mockups in HTML markup for the web browsers. They are W
 | **kebab-case** | White spaces are replaced by **hyphens** (`-`) | All lowercases.<br />_Standard nomenclature for (CSS) class names and (SEO) metas._ | `an-example`
 | **snake_case** | White spaces are replaced by **underscores** (`_`) | All lowercases.<br />_Not recommanded in URLs and SEO metas because search engine bots concatenate words separated by underscores._ | `an_example`
 
-
+https://raw.githubusercontent.com/1idweb/svg-icons/main/
 
 &nbsp;
 
-[<kbd title="Scroll back to top">[↥]</kbd>](#lexicon)
+<a href="#lexicon"><img src="https://raw.githubusercontent.com/1idweb/svg-icons/main/icon-ui-box24/symbol_directionTop_box24.svg" /></a>
 ## Other documents and ressources
 
 * http://1idweb.com/doc/cheatsheet/
