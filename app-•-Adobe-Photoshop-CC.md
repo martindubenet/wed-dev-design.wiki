@@ -62,7 +62,7 @@ Do not forget to check the option `✅ Embed Color Profile: sRGB IEC61966-2.1` t
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Export Clipboard`
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Resize Image During Place`
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Always Create Smart Objects when Placing`
-   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Preset Syncing`
+   * <kbd>Uncheck</kbd>`⬜ Create new layer when brushing`
 * **Interface ➥ Options**
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Show Channels in Color`
 * **Workplace ➥ Options**
