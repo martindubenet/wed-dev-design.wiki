@@ -72,12 +72,24 @@ Do not forget to check the option `✅ Embed Color Profile: sRGB IEC61966-2.1` t
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Floating Document Windows Docking`
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Large Tabs`
 * **Tools**
-   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Show Tooltips`
-   * <kbd>Uncheck</kbd>`⬜ Show Rich Tooltips`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enables Gestures`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Use Shift Key for Tool Switch`
    * <kbd>Uncheck</kbd>`⬜ Overscroll`
-   * <kbd>Uncheck</kbd>`⬜ Zoom with Scroll Wheel`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Flick Panning`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Couble Click Layer Mask Launches Select and Mask Workspace`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Vary Round Brush Hardness based on HUD vertical movement`
+   * <kbd>Uncheck</kbd>`⬜ Disable brush opacity based on HUD vertical movement`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Arrow Keys Rotate Brush Tip`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Use Paintbrush Tip To Erase While Using a Stylus Eraser`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Snap Vertical Tools and Transforms to Pixel Grid`
+   * <kbd>Uncheck</kbd>`⬜ Show Reference Point when using Transform`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Spring-loaded Tool Shortcuts`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Zoom with Scroll Wheel`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Animated Zoom`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Zoom Resize Windows`
+   * ~~<kbd>Uncheck</kbd>`⬜ Show Rich Tooltips`~~
 * **File Handling ➥ Cloud Documents Local Working Directory**
-   * Choose Directory : Select your **SSD external drive volume**
+   * Choose Directory : Create a dedicated directory on your **SSD external drive volume** named «<kbd>Adobe cloud documents local working directory</kbd>».
 * **Transparency & Gamut**
    * Choose a lighter grid color
 * **Units & Rulers**
@@ -85,8 +97,14 @@ Do not forget to check the option `✅ Embed Color Profile: sRGB IEC61966-2.1` t
 * **Plugins**
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Developer Mode`
 * **Technology Previews**
-   * <kbd>Uncheck</kbd>`⬜ Enable Native Canvas Rulers`
-   * <kbd>Uncheck</kbd>`⬜ Enable Content Credentials (Beta)`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Preserve Details 2.0 Upscale`
+   * <kbd>Uncheck</kbd>`⬜ Enable Content-Aware Tracing Tool`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Precise color management for HDR display`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Precise previews for 16-bit documents`
+   * <kbd>Uncheck</kbd>`⬜ Open JPEG without Background layer`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Modern User Interface`
+   * ~~<kbd>Uncheck</kbd>`⬜ Enable Native Canvas Rulers`~~
+   * ~~<kbd>Uncheck</kbd>`⬜ Enable Content Credentials (Beta)`~~
 
 ### Actions (`.atn`)
 * MacOS Terminal : `~/Library/Application Support/Adobe/Adobe Photoshop 2022/Presets/Actions`
