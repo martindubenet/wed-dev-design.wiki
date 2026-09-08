@@ -66,8 +66,11 @@ Do not forget to check the option `✅ Embed Color Profile: sRGB IEC61966-2.1` t
 * **Interface ➥ Options**
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Show Channels in Color`
 * **Workplace ➥ Options**
+   * <kbd>Uncheck</kbd>`⬜ Auto-Collapse Iconic Panels`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Auto-Show Hidden Panels`
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Open Documents as Tabs`
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Enable Floating Document Windows Docking`
+   * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Large Tabs`
 * **Tools**
    * &nbsp;&nbsp;&nbsp;<kbd>Check</kbd>`✅ Show Tooltips`
    * <kbd>Uncheck</kbd>`⬜ Show Rich Tooltips`
