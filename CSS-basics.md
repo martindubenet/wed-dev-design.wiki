@@ -407,7 +407,7 @@ This cheatsheet is based on « [**_Specifics on CSS Specificity_**](https://css-
 
 &nbsp;
 
-## Hellips (3 dots)
+## Ellipsis (3 dots) ending text
 Truncating text that overflows a container and replacing the truncated part by `&hellip;` character « … ». It is a good practice to duplicate the entire text string as a `title`attribute or `tooltip` component.
 > ```css
 > text-overflow: ellipsis;
