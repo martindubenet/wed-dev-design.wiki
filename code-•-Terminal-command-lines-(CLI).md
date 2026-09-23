@@ -56,17 +56,19 @@ cd c: && cd /c/wamp64/www/
 ## Unix mail
 When launching a Terminal window (on  macOS) you may have a line that says « `You have mail` ». This is NOT your usual E-mail, this is your Unix server mail system. These mail messages are probably about tested email form submits that did not got delivered.
 
+**mail** is one of many _**cron**_ sequencer. _[**Cron**](https://en.wikipedia.org/wiki/Cron) is a time-based job scheduler. A scheduled job is known as a cron job._
+
 1. Launch the mail app from CLI
    > `mail`
 1. View the entire inbox of mail
    > `cat /var/mail/$USER`
 1. To delete all mail messages
-   * > `: > /var/mail/$USER`
-   * Or
-      > ```
-      > d *
-      > q
-      > ```
+   > `: > /var/mail/$USER`<br />
+   > Or
+   > ```
+   > d *
+   > q
+   > ```
 
 
 &nbsp;
