@@ -268,7 +268,9 @@ In macOS the naming convention cascade:
 
 ## External Hard Drive Formats
 
-New Apple Silicon generation of Macs supports `exFAT` format but, IF your external hard drives is for Macs only and never connects to Windows, it is a best practice to format your driver in « `AFPS` » format.
+New Apple Silicon generation of Macs supports « `exFAT` » format but, IF your external hard drives is for Macs only and never connects to Windows, it is a best practice to format your driver in « **`AFPS`** » format.
+
+**_AFPS_** format solves the `._*` file polution problem for good. As a bonus, APFS handles symbolic links, Unix permissions (the executable bit, which Git tracks), and journaling, reducing the risk of corruption if the disk is disconnected without being ejected while _exFAT_ has none of this.
 
 &nbsp;
 
