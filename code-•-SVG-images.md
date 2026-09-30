@@ -24,34 +24,30 @@ SVG are XML code files used for displaying vectorial images that has the benefit
 
 ## Use SVG
 
-### As background-image via CSS
-* **PROs:** 
-   * This technique makes source code very clean and easy to read for collegue developers.
-   * Supports the mouse events (`:hover`)
-   * Good for static image.
-* **CONs:** 
-   * Good for static image ONLY!
-   * You can not interact with the layers of your SVG image as you can with inline SVG code that is in the DOM of your document.
+### As background-image URL via CSS
 
 DOM
 ```html
-<img class="svg-square-icon mapped-image" alt="Alternative image description text" />
+<img class="svg-square-img icon--add" alt="Alternative image description text" />
 ```
 SCSS
 ```scss
-.svg-square-icon {
+.svg-square-img {
   width: 24px;
   aspect-ratio: 1 / 1;
   background: transparent no-repeat center center;
   background-size: 100% auto;
 
-  &.mapped-image {
+  &.icon {
+    &--add {
 
-    // as static image
-    background-image: url('/assets/img/image-file.svg');
+    // EITHER as static image
+    background-image: url('/assets/image/icon-square__add.svg');
 
-    // as inline code where all elements are editable via CSS (fill, fill-opacity, etc...)
+    // OR as inline code where all elements are editable via CSS (fill, fill-opacity, etc...)
     background-image: url('data:image/svg+xml, <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" aria-hidden="true"><path style="fill:currentColor" d="M11 13H5v-2h6V5h2v6h6v2h-6v6h-2z"/></svg>');
+
+    }
   }
 }
 ```
