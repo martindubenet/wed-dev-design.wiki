@@ -28,21 +28,22 @@ SVG are XML code files used for displaying vectorial images that has the benefit
 
 DOM
 ```html
-<img class="svg-square-img icon--add" alt="Alternative image description text" />
+<img class="svg-square-img icon__add--outlined icon--size-md" alt="Alternative image description text" />
 ```
 SCSS
 ```scss
 .svg-square-img {
-  width: 24px;
   aspect-ratio: 1 / 1;
   background: transparent no-repeat center center;
   background-size: 100% auto;
 
   &.icon {
-    &--add {
+    width: var(--icon-size-md);
+
+    &__add--outlined {
 
       // EITHER as static image
-      background-image: url('/assets/image/icon-square__add.svg');
+      background-image: url('/assets/image/icon__add--outlined.svg');
 
       // OR as inline code where all elements are editable via CSS (fill, fill-opacity, etc...)
       background-image: url('data:image/svg+xml, <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" aria-hidden="true"><path style="fill:currentColor" d="M11 13H5v-2h6V5h2v6h6v2h-6v6h-2z"/></svg>');
