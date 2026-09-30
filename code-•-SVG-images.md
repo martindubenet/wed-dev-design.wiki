@@ -46,7 +46,12 @@ SCSS
   background-size: 100% auto;
 
   &.mapped-image {
-    background-image: url(/assets/img/my-image.svg);
+
+    // as static image
+    background-image: url('/assets/img/image-file.svg');
+
+    // as inline code where all elements are editable via CSS (fill, fill-opacity, etc...)
+    background-image: url('data:image/svg+xml, <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" aria-hidden="true"><path style="fill:currentColor" d="M11 13H5v-2h6V5h2v6h6v2h-6v6h-2z"/></svg>');
   }
 }
 ```
