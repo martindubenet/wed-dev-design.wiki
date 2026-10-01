@@ -52,14 +52,14 @@
    1. $ [Figma app](https://www.figma.com/downloads/) : Figma is a webapp for fast design interactive UI mockups. But it is also available as standalone app on your station allowing better notifications throughout the OS.
    1. $$$$ [Axure](https://www.axure.com/) for a wopping 5000 $/year licence.
 1. [Affinity](https://affinity.serif.com/en-us/designer/desktop/) <mark>~~$~~ free</mark> standalone application (multi OS app) in which the <kbd>Layout</kbd> is for designing UI mockups.
+1. [Color Declination Picker](https://codepen.io/martindubenet/full/ZZLMMa) : Online open-sourced Webapp from [_Mozilla Developer Network_](https://developer.mozilla.org/fr/docs/Web/CSS/Couleurs_CSS/S%C3%A9lecteur_de_couleurs).
 1. [FontBase](https://fontba.se/) : Multi OS <mark>~~$~~ free</mark> font manager app.
 1. [Gimp](https://www.gimp.org/downloads/) : Photo editing _à la Photoshop_.
 1. [Google Stitch](https://stitch.withgoogle.com/) : _Vide design_ of user interface (UI) via Ai agent.
-1. [SkyFonts](https://www.fonts.com/web-fonts/google) : To sync and manage Google Fonts on my work station.
+1. [IngeTrazo](https://ingetrazo.com/en/) <mark>~~$~~ free</mark> open-source 3D modeler for architecture, engineering and industrial design. Images rendered with Blender, and DXF, COLLADA, glTF or OBJ files. Export in IFC 4 format to take the model to other programs.
 1. [InkScape](/martindubenet/wed-dev/wiki/app-•-InkScape) : Vertorial drawing app. Great for SVG files.
 1. [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS <mark>~~$~~ free</mark> app.
-1. [Color Declination Picker](https://codepen.io/martindubenet/full/ZZLMMa) : Online open-sourced Webapp from [_Mozilla Developer Network_](https://developer.mozilla.org/fr/docs/Web/CSS/Couleurs_CSS/S%C3%A9lecteur_de_couleurs)
-1. [IngeTrazo](https://ingetrazo.com/en/) <mark>~~$~~ free</mark> open-source 3D modeler for architecture, engineering and industrial design. Images rendered with Blender, and DXF, COLLADA, glTF or OBJ files. Export in IFC 4 format to take the model to other programs.
+1. [SkyFonts](https://www.fonts.com/web-fonts/google) : To sync and manage Google Fonts on my work station.
 
 > _If you need to Uninstall Adobe CC app on Windows you will need the official [official Adobe CC Uninstaller](https://helpx.adobe.com/creative-cloud/help/uninstall-creative-cloud-desktop-app.html)_
 
