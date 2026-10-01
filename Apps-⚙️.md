@@ -59,6 +59,7 @@
 1. [InkScape](/martindubenet/wed-dev/wiki/app-•-InkScape) : Vertorial drawing app. Great for SVG files.
 1. [Just Color Picker](http://annystudio.com/software/colorpicker/#jcp-download) : Multi OS <mark>~~$~~ free</mark> app.
 1. [Color Declination Picker](https://codepen.io/martindubenet/full/ZZLMMa) : Online open-sourced Webapp from [_Mozilla Developer Network_](https://developer.mozilla.org/fr/docs/Web/CSS/Couleurs_CSS/S%C3%A9lecteur_de_couleurs)
+1. [IngeTrazo](https://ingetrazo.com/en/) Free open-source 3D modeler for architecture, engineering and industrial design. Images rendered with Blender, and DXF, COLLADA, glTF or OBJ files. Export in IFC 4 format to take the model to other programs.
 
 > _If you need to Uninstall Adobe CC app on Windows you will need the official [official Adobe CC Uninstaller](https://helpx.adobe.com/creative-cloud/help/uninstall-creative-cloud-desktop-app.html)_
 
