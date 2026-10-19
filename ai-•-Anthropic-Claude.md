@@ -8,7 +8,7 @@ Knowledges for power users
 
 ### Coworker folder access on  macOS
 
-Since macOS 27 we have, to prevent Ai agent to access more then they should, Apple requires us to list every application we allow access to our local data.
+To prevent Ai agent to access more then they should, since macOS 27 Apple requires us to list every application we allow access to our local data.
 
 1. System Settings ➥ Privacy & Security ➥ Full Disk Access
 1. Click <kbd>[+]</kbd> to add **Claude** app to the list and enable the full disk access `Switch` ✅.
