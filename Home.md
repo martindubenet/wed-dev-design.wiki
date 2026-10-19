@@ -32,6 +32,9 @@ This is a creative methodology inspired by the _Agile Scrum_ approach of breakin
 #### Design System†
 Modular collection of reusable components, guided by clear standards, that can be assembled together to build any number of applications.
 
+#### Design Thinking
+...
+
 #### Pattern Library
 Pattern Library, sometime referred to as Style Guide, is a collection of the assets and components you use to build a digital product.
 
