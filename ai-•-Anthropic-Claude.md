@@ -4,6 +4,15 @@ Knowledges for power users
 
 &nbsp;
 
+## Required set-up 
+
+### Coworker folder access on  macOS
+
+Since macOS 27
+
+1. System Settings ➥ Privacy & Security ➥ Full Disk Access
+1. Click <kbd>[+]</kbd> to add **Claude** app to the list and enable the full disk access `Switch` ✅.
+
 ## Tips & Tricks
 
 ### Keyboard shortcuts for local application
