@@ -82,7 +82,7 @@ Figma
 
 In Figma's logic **each text comment is a thread**.
 
-1. From the Bottom Toolbar, click the bubble icon.
+1. From the Bottom Toolbar, click the speech bubble icon.
 1. Click where you want to comment about. By default Figma should select the closer graphical element to apply your comment to.
 1. Choosing from the list of registered users will forward them your message by E-mail.
 1. In either case, adressed to a user or anonymous, the messages will be displayed as sticky positionned white bubbles CTA with the author's avatar.
