@@ -189,7 +189,8 @@ In Figma's logic **each text comment is a thread**.
 
 ### Toggle between Light and Dark palettes within Figma in _Design_ mode
 
-![When in Design mode, click on the « Apply variable mode » icon located in the Right Sidebar](https://i.ibb.co/7N5m8jp/Figma-Design-Apply-variable-mode.gif)
+<img width="60%" src="https://i.ibb.co/1t0cHGXt/Figma-Toggle-variable-mode-in-DESIGN-GUI-v2025.png" alt=""/><br />
+<img width="60%" src="https://i.ibb.co/7N5m8jp/Figma-Design-Apply-variable-mode.gif" alt=""/>
 
 ### Create component's variants
 
