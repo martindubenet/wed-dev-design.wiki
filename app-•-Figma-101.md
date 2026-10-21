@@ -53,7 +53,7 @@ Figma
 
 ### The 3 main areas
 
-<img src="https://i.ibb.co/TDGpMpyY/Figma-main-areas-GUI-v2026.png" style="width:50%; min-width:220px;" alt="Figma main areas" />
+<img src="https://i.ibb.co/8gN2pmTF/Figma-main-areas-GUI-v2026.png" style="width:50%; min-width:220px;" alt="Figma main areas" />
 
 1. **Left sidebar** is about navigating the (1a) file, (1b) pages and their layers.
    > **1a:** Since 2026 many high level navigation elements have been regrouped vertically within the far left column.
