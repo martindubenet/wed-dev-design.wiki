@@ -53,17 +53,18 @@ Figma
 
 ### The 3 main areas
 
-<img src="https://i.ibb.co/8gN2pmTF/Figma-main-areas-GUI-v2026.png" style="width:40%; min-width:120px;" alt="Figma main areas" />
+<img src="https://i.ibb.co/8gN2pmTF/Figma-main-areas-GUI-v2026.png" width="50%" style="min-width:200px" alt="Figma main areas" />
 
 1. **Left sidebar** is about navigating the (1a) file, (1b) pages and their layers.
    > **1a:** Since 2026 many high level navigation elements have been regrouped vertically within the far left column.
-1. **Right sidebar** is, depending of your active mode in the **bottom toolbar**. When switching to `Dev Mode` you get a view that replicates the **Web Inspector** of your browser.
 1. **Bottom toolbar** from where you toggle between 
    1. **Draw mode** <kbd>ꜛSHIFT</kbd>+<kbd>P</kbd>,
    1. **Design mode** <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd>,
    1. **Motion mode** (BETA),
-   1. **Dev mode** <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd>.
-      > ![Bottom toolbar](https://i.ibb.co/sJcXrwqJ/Figma-menu-bottom-toolbar-Toggle-3-modes-710x250.png)
+   1. **Dev mode** <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd>
+1. **Right sidebar** is, depending of your active mode in the **bottom toolbar**. When switching to this mode you get a view that replicates the **Web Inspector** of your browser.
+
+<img src="https://i.ibb.co/sJcXrwqJ/Figma-menu-bottom-toolbar-Toggle-3-modes-710x250.png" width="50%" style="min-width:200px" alt="Bottom toolbar" />
 
 ## How to navigate within a Figma file
 
