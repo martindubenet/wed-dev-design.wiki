@@ -62,7 +62,7 @@ Figma
    1. **Design mode** <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd>,
    1. **Motion mode** (BETA),
    1. **Dev mode** <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd>
-1. **Right sidebar** is, depending of your active mode in the **bottom toolbar**. When switching to this mode you get a view that replicates the **Web Inspector** of your browser.
+1. **Right sidebar** is, depending of your active mode in the (2) **bottom toolbar**. When bootom toolbar (2) is switch to **Dev Mode** the right sidebar replicates the **Web Inspector** of your browser and variables.
 
 <img src="https://i.ibb.co/sJcXrwqJ/Figma-menu-bottom-toolbar-Toggle-3-modes-710x250.png" width="50%" style="min-width:200px" alt="Bottom toolbar" />
 
