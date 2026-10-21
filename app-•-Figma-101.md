@@ -59,10 +59,10 @@ Figma
    > **1a:** Since 2026 many high level navigation elements have been regrouped vertically within the far left column.
 1. **Right sidebar** is, depending of your active mode in the **bottom toolbar**, about either **Inspection** when in `Dev Mode` or `Design` if not.
 1. **Bottom toolbar** from where you toggle between 
-   * **Dev mode** <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd>,
-   * **Motion mode** (BETA),
-   * **Design mode** <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd>,
-   * **Draw mode** <kbd>ꜛSHIFT</kbd>+<kbd>P</kbd>.
+   1. **Draw mode** <kbd>ꜛSHIFT</kbd>+<kbd>P</kbd>,
+   1. **Design mode** <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd>,
+   1. **Motion mode** (BETA),
+   1. **Dev mode** <kbd>ꜛSHIFT</kbd>+<kbd>D</kbd>.
       > ![Bottom toolbar](https://i.ibb.co/sJcXrwqJ/Figma-menu-bottom-toolbar-Toggle-3-modes-710x250.png)
 
 ## How to navigate within a Figma file
