@@ -26,9 +26,9 @@
 
 <img alt="Atomic Design concept responsabilities" src="https://1idweb.com/ui/img/wiki/Atomic-design-systems-responsabilities.svg" width="100%" />
 
-Once a mockup is developed, tested and on live on production servers, coming from a design system or not, the designers should not be allowed to do design request on an existing (web) product without a proper request to do so.
+Once a mockup is developed, tested and live on production servers, coming from a design system or not, the designers should not be allowed to do design request on an existing (web) product without a proper request to do so.
 
-Therefor when editing _Atoms_, _Molecules_ and _Organisms_ styles it is the **designers responsibility** to validate with (front-end) developers that the new styles don't break **existing _Components_**.
+Therefor when editing _Atoms_, _Molecules_ and _Organisms_ styles, it is the **designers responsibility** to validate with (front-end) developers that the new styles don't break **existing _Components_**.
 
 
 &nbsp;
