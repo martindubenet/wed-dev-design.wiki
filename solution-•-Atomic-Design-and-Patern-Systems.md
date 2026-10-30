@@ -35,7 +35,7 @@ Therefor when editing _Atoms_, _Molecules_ and _Organisms_ styles, it is the **d
 
 ## Tools
 
-### Figma for VS Code extension
+### Figma for VS Code
 
 Previous to Ai agents, the « [_Figma for VS Code extension_](https://marketplace.visualstudio.com/items?itemName=figma.figma-vscode-extension) » provided an easy way for developers to access and inspect designs right from VS Code. You can navigate and inspect design files, collaborate with designers, track changes, and speed up design implementation—all without leaving your development environment.
 
