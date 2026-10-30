@@ -43,3 +43,9 @@ Previous to Ai agents, the « [_Figma for VS Code extension_](https://marketplac
 
 > ... _we (now) live is a crazy word where our brains can't keep up with the pace at which things evolve. Ask your AI agent for the latest news._
 
+
+
+
+&nbsp;
+
+&nbsp;
