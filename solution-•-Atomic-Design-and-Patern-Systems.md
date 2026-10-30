@@ -20,6 +20,8 @@
 | **Templates** | Layout of common site block or pages based on a purpose | Site `<header>`, `<footer>` and common `<main>` contents  — Index of articles (list) pages — Detailed article pages — Media player pages — Search results pages — Interactive form pages |
 | **Pages** | A unique page that as it’s own mockup or specifications | Homepage — Contact us — 404 Error — Legal terms of usage and/or privacy statements |
 
+&nbsp;
+
 ### Responsabilities of design systems maintenance
 
 <img alt="Atomic Design concept responsabilities" src="https://1idweb.com/ui/img/wiki/Atomic-design-systems-responsabilities.svg" width="100%" />
