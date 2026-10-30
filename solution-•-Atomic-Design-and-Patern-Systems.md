@@ -33,18 +33,13 @@ Therefor when editing _Atoms_, _Molecules_ and _Organisms_ styles, it is the **d
 
 &nbsp;
 
-## Systems
+## Tools
 
 ### Figma for VS Code extension
 
-The « [_Figma for VS Code extension_](https://marketplace.visualstudio.com/items?itemName=figma.figma-vscode-extension) » provides an easy way for developers to access and inspect designs right from VS Code. You can navigate and inspect design files, collaborate with designers, track changes, and speed up design implementation—all without leaving your development environment.
+Previous to Ai agents, the « [_Figma for VS Code extension_](https://marketplace.visualstudio.com/items?itemName=figma.figma-vscode-extension) » provided an easy way for developers to access and inspect designs right from VS Code. You can navigate and inspect design files, collaborate with designers, track changes, and speed up design implementation—all without leaving your development environment.
 
+### AI agents
 
-### Architecture Diagrams
-
-> [_A Visual Vocabulary to Relate Systems, Products & Brands_](https://medium.com/eightshapes-llc/design-systems-architecture-diagrams-3fc13ec979e3)
->
-> ![Diagram](https://miro.medium.com/max/276/1*us7qmiDvAh0RoeWsqKNteA.png)
-
-
+> ... _we (now) live is a crazy word where our brains can't keep up with the pace at which things evolve. Ask your AI agent for the latest news._
 
