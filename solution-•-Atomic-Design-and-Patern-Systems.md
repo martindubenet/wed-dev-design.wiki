@@ -5,7 +5,7 @@
 
 &nbsp;
 
-![Atomic Design concept](https://i.ibb.co/DfZ2ypFC/Atomic-design-systems.png)
+<img alt="Atomic Design concept responsabilities" src="https://1idweb.com/ui/img/wiki/Classic-atomic-design-system.svg" width="60%" />
 
 &nbsp;
 
@@ -22,7 +22,7 @@
 
 ### Responsabilities of design systems maintenance
 
-![Atomic design system components responsibility](https://i.ibb.co/Kx4z0bv6/Atomic-design-systems-responsabilities.png)
+<img alt="Atomic Design concept responsabilities" src="https://1idweb.com/ui/img/wiki/Atomic-design-systems-responsabilities.svg" width="100%" />
 
 Once a mockup is developed, tested and on live on production servers, coming from a design system or not, the designers should not be allowed to do design request on an existing (web) product without a proper request to do so.
 
@@ -37,35 +37,6 @@ Therefor when editing _Atoms_, _Molecules_ and _Organisms_ styles it is the **de
 
 The « [_Figma for VS Code extension_](https://marketplace.visualstudio.com/items?itemName=figma.figma-vscode-extension) » provides an easy way for developers to access and inspect designs right from VS Code. You can navigate and inspect design files, collaborate with designers, track changes, and speed up design implementation—all without leaving your development environment.
 
-### _Atomic Patern Systems_ solutions
-
-* [**Fractal**](/frctl/fractal)
-* [**PaternLab Node**](/pattern-lab/patternlab-node)
-   * https://patternlab.io/docs/starterkits/
-
-<mark>↓⚠ Adobe XD is now obsolete</mark>
-
-> ### [Adobe XD](https://github.com/martindubenet/wed-dev/wiki/app-%E2%80%A2-Adobe-XD) Design System Package
-> 
-> ![XD](https://i.vimeocdn.com/video/949605506_260x146.jpg)
-> 
-> Adobe’s design systems relies on **_Fonts_**, **_Tokens_** _and_ **_Components_** instead of the _Atomic_ nomenclature.
-> 
-> * Video presentation: [Announcement: Adobe XD extensions for Visual Studio Code and Design System Packages (DSP)](https://vimeo.com/466431987)
-> * [**Design System Package (_DSP_)**](https://github.com/AdobeXD/design-system-package-dsp) on GitHub
->    * [Spectrum](https://spectrum.adobe.com/) is a design system build as a Adobe XD DSP demo : https://spectrum.adobe.com/
->       * https://opensource.adobe.com/spectrum-css/
->       * https://react-spectrum.adobe.com/react-spectrum/index.html
-> * Compatible with:
->    * https://www.knapsack.cloud/
->    * https://draculatheme.com/ui
->    * https://specifyapp.com/
-
-<mark>↑⚠ Adobe XD is now obsolete</mark>
-
-More about Adobe's design systems
-
-* How to use [Design Systems with Creative Cloud Libraries](https://helpx.adobe.com/ca/xd/help/design-systems.html) when working as a creative team member.
 
 ### Architecture Diagrams
 
