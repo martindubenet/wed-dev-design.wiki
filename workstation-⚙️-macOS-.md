@@ -131,7 +131,9 @@ Native screen recordings (or _**screencasts**_) are saved within the (hidden by 
 > _For more characters visit the «_ [HTML characters cheatcheat](https://github.com/martindubenet/wed-dev/wiki/HTML-vs-HEX-characters-cheatsheet-%E2%80%93-En-Fr-lexicon) _»_
 
 
-### [Automator app](https://support.apple.com/en-ca/guide/automator/welcome/mac)
+### Automator app
+
+> The _Automator User Guide_ is available on Apple support : https://support.apple.com/en-ca/guide/automator/welcome/mac
 
 #### Create custom actions for shortcuts
 
