@@ -105,6 +105,7 @@ In Figma's logic **each text comment is a thread**.
 
 | Description | Windows keys | MacOS keys | Menu 
 | --- | --- | --- | ---
+| ❖ Toggle the variable selector window from within an option input | <kbd>=</kbd> | <kbd>=</kbd>
 | 🏠 Go to Figma **Dashbaord**<br/>or **1st&nbsp;tab** if in browser | <kbd>Ctrl</kbd>+<kbd>1</kbd> | <kbd>⌘Command</kbd>+<kbd>1</kbd> |
 | Show **Quick actions** dialog | <kbd>Ctrl</kbd>+<kbd>/</kbd> | <kbd>⌘Command</kbd>+<kbd>/</kbd> | `Main menu`➥`Quick actions …`
 | Toggle all **app GUI** visibility | <kbd>Ctrl</kbd>+<kbd>&bsol;</kbd> | <kbd>⌘Command</kbd>+<kbd>&bsol;</kbd> | `Main menu`➥`View`➥`Show/Hide Ui`
