@@ -1,4 +1,4 @@
-# <img width="64px" src="https://static.wikia.nocookie.net/ipod/images/a/ab/Automator.png/revision/latest?cb=20160908152407" alt="Otto the Automator" /> Automator
+# <img width="64px" src="https://static.wikia.nocookie.net/ipod/images/a/ab/Automator.png/revision/latest?cb=20160908152407" alt="Otto the Automator" /> Automator for custom Quick Actions
 
 ## Set-up
 
