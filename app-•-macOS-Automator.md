@@ -1,6 +1,4 @@
-# <img width="64px" src="https://static.wikia.nocookie.net/ipod/images/a/ab/Automator.png/revision/latest?cb=20160908152407" alt="Otto the Automator" /> Automator for custom Quick Actions
-
-## Set-up
+# <img width="64px" src="https://static.wikia.nocookie.net/ipod/images/a/ab/Automator.png/revision/latest?cb=20160908152407" alt="Otto the Automator" /> Set-up Automator for custom Quick Actions
 
 Generic setup shared by my Finder Quick Actions ([`watermarkImg`](https://github.com/martindubenet/watermarkImg), [`addDateImg`](https://github.com/martindubenet/addDateImg), [`renameForServer`](https://github.com/martindubenet/renameForServer)): each one is a Python script called by an Automator **Quick Action**, plus a small native SwiftUI app (built locally) that only shows its window and posts the end-of-task notification.
 
