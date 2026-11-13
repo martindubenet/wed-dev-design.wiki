@@ -11,7 +11,8 @@ One single application now contains the 3 previous solutions, here refered to as
 > 1. **Pixel**
 > 1. **Layout**
 > 1. **Canva Ai**
-> Alot more _Studios_ are available by clicking the contextual menu next to it.
+
+A lot more _Studios_ are available by clicking the contextual menu next to it.
 
 # Shortcuts
 
