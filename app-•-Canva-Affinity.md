@@ -1,6 +1,7 @@
 # Canva Affinity
 
 * https://www.affinity.studio/en
+* [Learning Ressources](https://www.affinity.studio/en/resources)
 
 Since Canva baught it, _Affinity_ is now a free unified application supported on both MacOS, Windows and soon on iPadOS.
 
