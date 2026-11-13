@@ -19,3 +19,9 @@ A lot more _Studios_ are available by clicking the contextual menu next to it.
 ## Zoom
 
 Same as macOS, <kbd>⌥ Command</kbd>+🖱<kbd>⇳ Scroll-wheel</kbd> to zoom in and out.
+
+
+
+&nbsp;
+
+&nbsp;
